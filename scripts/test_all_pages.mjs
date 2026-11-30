@@ -91,6 +91,10 @@ await import('../dist/ultralearning-data.js');
 await import('../dist/ultralearning.js');
 await import('../dist/realworld-apps-data.js');
 await import('../dist/realworld-apps.js');
+await import('../dist/exam-drills-data.js');
+await import('../dist/exam-drills.js');
+await import('../dist/tve-periodic-data.js');
+await import('../dist/tve-periodic-mastery.js');
 console.log('✔ All ESM modules load and evaluate cleanly.');
 
 await import('./check-curriculum-notes.mjs');

@@ -1,0 +1,167 @@
+// 英語補充題組（會考閱讀風格短文＋段考綜合文法），與 english-*.mjs 合併
+export default {
+  'english-1': { qs: [
+    { s: '會考', t: '自我介紹短文', q: 'Read: “Hi, I’m Kai. I am thirteen years old. My mother is a nurse, and my father works at a bookstore. My sister Nina doesn’t like sports, but she loves drawing. On weekends, our family goes to the mountains.” Which is TRUE?', o: ['Kai’s father is a nurse.', 'Nina loves drawing.', 'Nina likes sports very much.', 'Kai’s family goes to the beach on weekends.'], a: 1, k: ['do / does 用法'],
+      x: ['My mother is a nurse → 護士是媽媽，不是爸爸，(A) 錯。', 'she loves drawing → Nina 喜歡畫畫，(B) 正確。', 'doesn’t like sports → Nina 不喜歡運動，(C) 錯。', 'our family goes to the mountains → 去山上，不是海邊，(D) 錯。', '故選 (B)。'],
+      d: ['護士是媽媽。', '正確。', '與 doesn’t like sports 矛盾。', '週末是去山上。'],
+      v: ['Where does Kai’s father work?', 'At a bookstore.'] },
+    { s: '段考', t: '綜合句型', q: '— ___ your brother ___ breakfast at home?  — No, he ___. He usually buys a sandwich at a store.', o: ['Does; eat; doesn’t', 'Do; eats; don’t', 'Is; eat; isn’t', 'Does; eats; does'], a: 0, k: ['do / does 用法'],
+      x: ['主詞 your brother 是單數第三人稱，疑問句用 Does。', 'Does 之後動詞用原形 eat。', '否定簡答用 No, he doesn’t.', '後句 He usually buys… 說明他不在家吃早餐。', '故選 (A)。'],
+      d: ['正確。', '主詞單數應用 Does，且 do 後接原形。', '一般動詞疑問句不用 Is。', 'Does 後接原形，且回答應為否定。'],
+      v: ['— Do your parents drive to work? — Yes, they ___.', 'do'] }
+  ] },
+  'english-2': { qs: [
+    { s: '會考', t: '圖片情境敘述', q: 'Read: “It’s 4 p.m. in the park. Some kids are flying kites. An old man is sitting on a bench and reading a newspaper. Two dogs are running after a ball. A girl is selling lemonade near the gate.” What is the old man doing?', o: ['He is flying a kite.', 'He is reading a newspaper.', 'He is selling lemonade.', 'He is running after a ball.'], a: 1, k: ['現在進行式 be＋V-ing，描述正在進行的動作'],
+      x: ['用關鍵字 old man 回原文定位。', 'An old man is sitting on a bench and reading a newspaper.', '他正坐在長椅上看報紙。', '放風箏的是孩子們、賣檸檬汁的是女孩、追球的是狗。', '故選 (B)。'],
+      d: ['那是孩子們。', '正確。', '那是女孩。', '那是狗。'],
+      v: ['Where is the girl selling lemonade?', 'Near the gate.'] },
+    { s: '段考', t: '時態綜合', q: 'My brother ___ soccer every Sunday, but this Sunday he ___ his homework because he has a test on Monday.', o: ['plays; is doing', 'is playing; does', 'play; doing', 'plays; does'], a: 0, k: ['頻率副詞位置'],
+      x: ['every Sunday 表示習慣 → 現在簡單式 plays。', 'this Sunday 與「但是」形成對比，表示這次特別的安排正在進行 → is doing。', '兩個時態凸顯「平常」與「這次」的差別。', '句意：我哥哥每週日踢足球，但這週日他在寫功課，因為週一有考試。', '故選 (A)。'],
+      d: ['正確。', '前半句是習慣，用簡單式。', '主詞單數要加 s，且缺 be 動詞。', '後半句要表現此刻的不同安排。'],
+      v: ['She ___ (walk) to school every day, but today she ___ (take) a taxi.', 'walks; is taking'] }
+  ] },
+  'english-3': { qs: [
+    { s: '會考', t: '旅遊日記', q: 'Read: “Last summer, my family went to Penghu. On the first day, we rode bikes along the beach. The next day, we took a boat to a small island and saw many fish. We will go back next year because we loved it.” What did the family do on the second day?', o: ['They rode bikes along the beach.', 'They took a boat to an island.', 'They went back home.', 'They went to Penghu again.'], a: 1, k: ['過去簡單式描述過去事件'],
+      x: ['On the first day：沿海邊騎腳踏車。', 'The next day（第二天）：搭船到小島，看到很多魚。', 'We will go back next year：明年會再去（未來計畫）。', '題目問第二天 → 搭船去小島。', '故選 (B)。'],
+      d: ['那是第一天。', '正確。', '原文未提到第二天回家。', '那是明年的計畫。'],
+      v: ['Why will the family go back to Penghu?', 'Because they loved it.'] },
+    { s: '段考', t: '時態判斷綜合', q: 'I ___ my grandma two days ago, and I ___ her again next Sunday.', o: ['visit; visited', 'visited; will visit', 'will visit; visited', 'visited; visit'], a: 1, k: ['will 與 be going to'],
+      x: ['two days ago（兩天前）→ 過去式 visited。', 'next Sunday（下週日）→ 未來式 will visit。', '一句中可依時間副詞使用不同時態。', '句意：我兩天前去看奶奶，下週日還會再去。', '故選 (B)。'],
+      d: ['時態顛倒。', '正確。', '時態顛倒。', '後半句應為未來式。'],
+      v: ['He ___ (not / go) to school yesterday because he ___ (be) sick.', 'didn’t go; was'] }
+  ] },
+  'english-4': { qs: [
+    { s: '會考', t: '產品比較', q: 'Phone A: weight 180 g, battery 20 hours, price $9,000. Phone B: weight 200 g, battery 25 hours, price $8,500. Phone C: weight 170 g, battery 18 hours, price $10,000. Which statement is TRUE?', o: ['Phone A is the lightest.', 'Phone B has the longest battery life.', 'Phone C is the cheapest.', 'Phone B is lighter than Phone A.'], a: 1, k: ['最高級常加 the 並界定範圍'],
+      x: ['重量：C 170 g 最輕 → (A) 錯，最輕的是 C。', '電池：B 25 小時最長 → (B) 正確。', '價格：B $8,500 最便宜 → (C) 錯。', 'B 200 g 比 A 180 g 重 → (D) 錯。', '故選 (B)。'],
+      d: ['最輕的是 Phone C。', '正確。', '最便宜的是 Phone B。', 'Phone B 比較重。'],
+      v: ['Which phone is the most expensive?', 'Phone C.'] },
+    { s: '段考', t: '動詞後接結構', q: 'My sister hopes ___ a singer, and she practices ___ every day.', o: ['becoming; to sing', 'to become; singing', 'become; sing', 'to become; to sing'], a: 1, k: ['to V 與 V-ing 動詞'],
+      x: ['hope 後接 to V：hopes to become。', 'practice 後接 V-ing：practices singing。', '這是「動詞決定後接結構」的典型題。', '句意：我姊姊希望成為歌手，她每天練習唱歌。', '故選 (B)。'],
+      d: ['兩者顛倒。', '正確。', '缺少 to 或 -ing。', 'practice 不接 to V。'],
+      v: ['He decided ___ (quit) playing video games.', 'to quit'] },
+    { s: '會考', t: '比較級對話', q: 'A: Which is ___, the train or the bus?  B: The train. It only takes one hour, but the bus takes two.', o: ['fast', 'faster', 'fastest', 'more fast'], a: 1, k: ['比較級變化規則'],
+      x: ['Which…, A or B? 是兩者比較的問句，用比較級。', 'fast 是短形容詞，比較級 faster。', 'B 回答火車只要一小時、公車要兩小時，火車比較快。', '若是三者以上則用 fastest。', '故選 (B)。'],
+      d: ['問句是兩者比較。', '正確。', '最高級用於三者以上。', '短字不用 more。'],
+      v: ['Which is the ___ (cheap) of the three?', 'cheapest'] }
+  ] },
+  'english-7': { patch: [['名詞單複數與指示詞搭配', 'this/that＋單數名詞＋is；these/those＋複數名詞＋are。回答 this/that 問句用 it，回答 these/those 問句用 they。例：Are these your shoes? — Yes, they are.'], ['祈使句三種語氣', "命令（Sit down.）、請求（Please sit down.）、禁止（Don't sit here.）；以 Let's 開頭表示提議（Let's sit here.）。"]], qs: [
+    { s: '會考', t: '教室規則', q: 'Classroom rules: “Raise your hand before you speak. Don’t eat in class. Please keep your desk clean. Turn off your phone during lessons.” Which is NOT a rule?', o: ['Raise your hand before speaking.', 'Keep your desk clean.', 'Eat lunch at your desk during class.', 'Turn off your phone in class.'], a: 2, k: ['祈使句禮貌用法'],
+      x: ['規則：舉手發言、保持桌面整潔、上課關手機。', 'Don’t eat in class → 上課不能吃東西。', '(C) 上課時在座位吃午餐，違反規則，不是規則。', '題目問 NOT a rule。', '故選 (C)。'],
+      d: ['是規則。', '是規則。', '正確：違反 Don’t eat in class。', '是規則。'],
+      v: ['寫出一條你的班規（祈使句）。', '例如 Don’t be late for class.'] },
+    { s: '段考', t: '單複數綜合', q: 'Look at those ___ over there. They are playing with their ___.', o: ['child; toy', 'children; toys', 'childs; toyes', 'children; toyies'], a: 1, k: ['常見不規則複數'],
+      x: ['those 是複數指示詞，後面接複數名詞。', 'child 的複數是 children（不規則）。', 'toy 是「母音 o＋y」結尾，直接加 s → toys。', '句意：看那邊那些孩子，他們正在玩玩具。', '故選 (B)。'],
+      d: ['those 後要接複數。', '正確。', '拼寫錯誤。', 'toy 是母音＋y，直接加 s。'],
+      v: ['These ___ (box) are full of ___ (book).', 'boxes; books'] },
+    { s: '會考', t: '標示判讀', q: 'Signs in a library: Sign 1 “Please speak quietly.” Sign 2 “No food or drinks.” Sign 3 “Return books here.” Which sign tells you where to put the books you borrowed?', o: ['Sign 1', 'Sign 2', 'Sign 3', 'None of them'], a: 2, k: ['祈使句禮貌用法'],
+      x: ['Sign 1：請輕聲說話。', 'Sign 2：禁止飲食。', 'Sign 3：Return books here → 在這裡還書。', '題目問借來的書要放哪裡 → Sign 3。', '故選 (C)。'],
+      d: ['與還書無關。', '與還書無關。', '正確。', 'Sign 3 說明還書處。'],
+      v: ['What does Sign 2 mean?', '不能帶食物或飲料。'] },
+    { s: '段考', t: '指示詞與單複數', q: '___ shoes are too small for me. Can I try ___ pair over there?', o: ['These; that', 'This; those', 'These; those', 'That; this'], a: 0, k: ['Demonstratives indicate distance and number'],
+      x: ['shoes 是複數，且在身邊試穿 → These shoes。', 'pair（一雙）是單數名詞，且在遠處 over there → that pair。', '指示詞要依「遠近」與「單複數」決定。', '句意：這雙鞋對我太小了，我可以試那邊那一雙嗎？', '故選 (A)。'],
+      d: ['正確。', 'shoes 是複數。', 'pair 是單數。', 'shoes 是複數，且第二空在遠處。'],
+      v: ['___ (這些) pens are mine, and ___ (那支) pen is yours.', 'These; that'] }
+  ] },
+  'english-8': { patch: [['There be 與時態', '過去式用 There was／There were（There were many people at the party.）；未來用 There will be（There will be a test tomorrow.）。']], qs: [
+    { s: '會考', t: '社區介紹', q: 'Read: “There is a big park in my neighborhood. There are two basketball courts and a small pond in it. My friends and I often play basketball there after school, but we never swim in the pond because it is not allowed.” Which is TRUE?', o: ['There is one basketball court in the park.', 'The writer often plays basketball in the park.', 'The writer sometimes swims in the pond.', 'There are two ponds in the park.'], a: 1, k: ['There be 句型規則'],
+      x: ['There are two basketball courts → 有兩座籃球場，(A) 錯。', 'we often play basketball there → 常在那裡打籃球，(B) 正確。', 'we never swim in the pond → 從不在池塘游泳，(C) 錯。', 'a small pond → 只有一個池塘，(D) 錯。', '故選 (B)。'],
+      d: ['有兩座。', '正確。', '從不游泳。', '只有一個池塘。'],
+      v: ['Why don’t they swim in the pond?', 'Because it is not allowed.'] },
+    { s: '段考', t: 'can 與頻率綜合', q: 'My grandma is 80 years old, but she can still ___ for an hour, and she ___ goes to bed before ten.', o: ['walks; always', 'walk; always', 'walking; never', 'to walk; usually'], a: 1, k: ['can 的三種意思'],
+      x: ['can 後接原形動詞：can still walk。', '頻率副詞放在一般動詞 goes 之前：always goes。', '句意：我奶奶八十歲了，但仍能走一個小時，而且她總是十點前就寢。', '(C)(D) can 後形式錯誤。', '故選 (B)。'],
+      d: ['can 後不加 s。', '正確。', 'can 後不接 V-ing。', 'can 後不接 to V。'],
+      v: ['My brother can’t ___ (ride) a bike, but he can ___ (swim).', 'ride; swim'] },
+    { s: '會考', t: '問卷統計', q: 'Survey of 20 students — “How often do you read books?” Every day: 4 / Often: 6 / Sometimes: 7 / Never: 3. Which is TRUE?', o: ['Most students never read books.', 'Seven students sometimes read books.', 'Half of the students read every day.', 'Nobody reads every day.'], a: 1, k: ['頻率表達'],
+      x: ['Sometimes：7 人 → (B) 正確。', 'Never 只有 3 人，不是大多數 → (A) 錯。', 'Every day 只有 4 人，不是一半（10 人）→ (C) 錯。', '有 4 人每天讀 → (D) 錯。', '故選 (B)。'],
+      d: ['只有 3 人從不閱讀。', '正確。', '4 人不是一半。', '有 4 人每天讀。'],
+      v: ['How many students read often or every day?', '10 students.'] }
+  ] },
+  'english-9': { qs: [
+    { s: '會考', t: '停電事件', q: 'Read: “Last night, a typhoon hit our city. At 9 p.m., the power went out. My mom was cooking soup, my dad was taking a shower, and I was doing my homework. We lit some candles and played cards until the power came back.” What was the writer’s dad doing when the power went out?', o: ['Cooking soup', 'Taking a shower', 'Doing homework', 'Playing cards'], a: 1, k: ['when / while 判斷'],
+      x: ['停電（the power went out）是打斷的短動作。', '當時各人正在做的事用過去進行式描述。', 'my dad was taking a shower → 爸爸正在洗澡。', '玩牌是停電「之後」才做的事。', '故選 (B)。'],
+      d: ['那是媽媽。', '正確。', '那是作者。', '那是停電之後的活動。'],
+      v: ['What did the family do after the power went out?', 'They lit candles and played cards.'] },
+    { s: '段考', t: '數量詞綜合', q: 'There isn’t ___ milk in the fridge, and there are only ___ eggs left. Let’s go shopping.', o: ['many; a little', 'much; a few', 'a few; much', 'little; many'], a: 1, k: ['可數與不可數數量詞'],
+      x: ['milk 不可數，否定句用 much：isn’t much milk。', 'eggs 可數，「只剩幾顆」用 a few（only a few）。', '所以要去買東西。', '句意：冰箱裡沒多少牛奶，蛋也只剩幾顆，我們去買東西吧。', '故選 (B)。'],
+      d: ['milk 不可數，eggs 可數，兩者顛倒。', '正確。', '兩者顛倒。', 'isn’t little 語意不通。'],
+      v: ['How ___ (much/many) sugar do you need? How ___ (much/many) cups?', 'much; many'] }
+  ] },
+  'english-10': { qs: [
+    { s: '會考', t: '餐廳評論', q: 'Review: “The new noodle shop looks nice, and the staff sound friendly on the phone. The beef noodles taste great, but the soup smells a little too strong for me. I’ll still go back.” What does the writer NOT like?', o: ['How the shop looks', 'The staff', 'The taste of the beef noodles', 'The smell of the soup'], a: 3, k: ['連綴動詞常見錯誤'],
+      x: ['looks nice、sound friendly、taste great 都是正面評價。', 'but the soup smells a little too strong for me → 湯的味道對作者來說太重。', 'but 引出唯一的缺點。', '作者仍會再去，表示整體正面。', '故選 (D)。'],
+      d: ['外觀是正面評價。', '店員是正面評價。', '牛肉麵很好吃。', '正確：but 之後的缺點。'],
+      v: ['Find a linking verb + adjective in the review.', 'looks nice / taste great / smells strong'] },
+    { s: '段考', t: '感官動詞綜合', q: 'I heard my neighbor ___ the violin last night. It sounded ___.', o: ['play; beautiful', 'to play; beautifully', 'played; beauty', 'plays; beautifully'], a: 0, k: ['感官動詞句型'],
+      x: ['hear＋受詞＋原形：heard my neighbor play（聽到完整演奏）。', 'sound 是連綴動詞，後接形容詞：sounded beautiful。', '不加 to，也不接過去式。', '句意：我昨晚聽到鄰居拉小提琴，聽起來很美。', '故選 (A)。'],
+      d: ['正確。', '感官動詞後不加 to；sound 後接形容詞。', '不接過去式；beauty 是名詞。', '受詞後不接第三人稱單數。'],
+      v: ['She watched the kids ___ (play) in the yard. (正在玩)', 'playing'] },
+    { s: '會考', t: '最高級排名', q: 'Top 3 favorite snacks in our class: 1st — fried chicken (15 votes), 2nd — bubble tea (12 votes), 3rd — shaved ice (8 votes). Which sentence is TRUE?', o: ['Shaved ice is the most popular snack.', 'Fried chicken is the most popular snack.', 'Bubble tea got the fewest votes.', 'Bubble tea is more popular than fried chicken.'], a: 1, k: ['Superlatives compare three or more items'],
+      x: ['票數：炸雞 15 > 珍奶 12 > 剉冰 8。', '最受歡迎（the most popular）是炸雞。', '票數最少（the fewest votes）是剉冰。', '珍奶比炸雞少，所以 (D) 錯。', '故選 (B)。'],
+      d: ['剉冰票數最少。', '正確。', '票數最少的是剉冰。', '方向相反。'],
+      v: ['How many more votes did fried chicken get than shaved ice?', 'Seven more votes.'] }
+  ] },
+  'english-11': { patch: [['授與動詞判斷口訣', '「給出去」用 to（give, send, show, lend, pass）；「為你做」用 for（buy, make, cook, get, find）；人放在前面時兩者都不用介系詞。']], qs: [
+    { s: '會考', t: '生日卡片', q: 'Card: “Dear Grandpa, thank you for the books you sent to me. Mom made a cake for you, and I drew a picture for you, too. We will show you our new puppy this weekend. Love, Mia.” What did Grandpa do?', o: ['He made a cake.', 'He sent books to Mia.', 'He drew a picture.', 'He bought a puppy.'], a: 1, k: ['授與動詞分類'],
+      x: ['thank you for the books you sent to me → 爺爺寄書給 Mia。', 'Mom made a cake for you → 做蛋糕的是媽媽。', 'I drew a picture for you → 畫圖的是 Mia。', '小狗是他們家的，週末要給爺爺看。', '故選 (B)。'],
+      d: ['做蛋糕的是媽媽。', '正確。', '畫圖的是 Mia。', '原文說要給爺爺看小狗。'],
+      v: ['What will they show Grandpa this weekend?', 'Their new puppy.'] },
+    { s: '段考', t: '使役綜合', q: 'The teacher had us ___ in groups, and she let each group ___ its own topic.', o: ['work; choose', 'to work; to choose', 'working; chose', 'worked; choosing'], a: 0, k: ['使役動詞語意'],
+      x: ['have（使役，要求）＋受詞＋原形：had us work。', 'let（允許）＋受詞＋原形：let each group choose。', '使役動詞後都接原形，不加 to。', '句意：老師要我們分組合作，並讓每組自己選題目。', '故選 (A)。'],
+      d: ['正確。', '使役動詞後不加 to。', '形式錯誤。', '形式錯誤。'],
+      v: ['My parents won’t let me ___ (stay) up late.', 'stay'] },
+    { s: '會考', t: '時間長度推算', q: 'Read: “Jack started learning Japanese in 2022. Now it is 2026, and he has studied it for ___ years. He has visited Japan twice since he started.”', o: ['two', 'three', 'four', 'six'], a: 2, k: ['since 接子句'],
+      x: ['開始學習：2022 年。', '現在：2026 年。', '持續時間＝2026 − 2022＝4 年 → for four years。', 'since he started 也表示「從開始學以來」去過日本兩次。', '故選 (C)。'],
+      d: ['計算錯誤。', '計算錯誤。', '正確。', '把兩次旅行誤加。'],
+      v: ['改用 since 表達：He has studied Japanese ___ 2022.', 'since'] }
+  ] },
+  'english-12': { patch: [['間接問句常見開頭', "Do you know…? / Could you tell me…? / I wonder… / I'm not sure…；後面一律接「疑問詞（或 if/whether）＋主詞＋動詞」的直述語序，句尾標點依主要句子決定。"]], qs: [
+    { s: '會考', t: '服務台對話', q: 'At a train station — Traveler: “Excuse me, could you tell me ___?”  Staff: “Platform 3. It leaves in ten minutes.”', o: ['where does the train to Taichung leave', 'where the train to Taichung leaves', 'where leaves the train to Taichung', 'the train to Taichung leaves where'], a: 1, k: ['間接問句三步驟'],
+      x: ['could you tell me 後面接間接問句。', '間接問句語序：疑問詞＋主詞＋動詞 → where the train to Taichung leaves。', '去掉 does，動詞恢復 leaves（主詞為單數）。', '工作人員回答月台與時間。', '故選 (B)。'],
+      d: ['保留了疑問句語序。', '正確。', '語序錯誤。', '語序錯誤。'],
+      v: ['Could you tell me how much ___ (this ticket / cost)?', 'this ticket costs'] },
+    { s: '段考', t: '附加問句綜合', q: 'You didn’t forget to bring your passport, ___?', o: ['didn’t you', 'did you', 'do you', 'were you'], a: 1, k: ['附加問句規則'],
+      x: ['主句 didn’t forget 是否定句，附加問句用肯定。', '主句時態是過去式、助動詞 did → did you?', '附加問句的助動詞要與主句一致。', '句意：你沒有忘記帶護照，對吧？', '故選 (B)。'],
+      d: ['否定句應接肯定附加。', '正確。', '時態不一致。', '主句不是 be 動詞句。'],
+      v: ['She can’t speak French, ___?', 'can she'] }
+  ] },
+  'english-13': { patch: [['交通與介系詞', 'by bus／by car／by MRT（不加冠詞）；on foot（步行）；get on／off the bus（上下公車），get in／out of the car（上下汽車）。']], qs: [
+    { s: '會考', t: '樓層指引', q: 'Mall guide: “1F — Supermarket / 2F — Clothing / 3F — Bookstore and Café / 4F — Movie theater. The restrooms are next to the elevator on every floor.” Where can you buy a novel and then have coffee?', o: ['On the first floor', 'On the second floor', 'On the third floor', 'On the fourth floor'], a: 2, k: ['位置片語'],
+      x: ['買小說要去書店（Bookstore）。', '喝咖啡要去咖啡廳（Café）。', '兩者都在 3F。', '樓層用 on：on the third floor。', '故選 (C)。'],
+      d: ['1 樓是超市。', '2 樓是服飾。', '正確。', '4 樓是電影院。'],
+      v: ['Where are the restrooms?', 'Next to the elevator on every floor.'] },
+    { s: '段考', t: '介系詞綜合', q: 'We usually have dinner ___ seven ___ night, but ___ Christmas Eve we eat later.', o: ['at; at; on', 'in; at; in', 'at; in; at', 'on; on; in'], a: 0, k: ['時間介系詞例外'],
+      x: ['確切時刻：at seven。', 'at night 是固定用法。', '特定的節日當天：on Christmas Eve。', '句意：我們通常晚上七點吃晚餐，但平安夜吃得比較晚。', '故選 (A)。'],
+      d: ['正確。', '時刻不用 in。', 'night 用 at，節日當天用 on。', '時刻不用 on。'],
+      v: ['The museum is closed ___ Mondays and ___ New Year’s Day.', 'on; on'] }
+  ] },
+  'english-14': { qs: [
+    { s: '會考', t: '比賽規則', q: 'Contest rules: “If you finish the quiz in 10 minutes, you will get 5 bonus points. Unless you write your name on the paper, your score will not count.” Leo finished in 8 minutes but forgot to write his name. What will happen?', o: ['He will get 5 bonus points.', 'His score will not count.', 'He will win first place.', 'He can take the quiz again.'], a: 1, k: ['unless 轉換'],
+      x: ['條件一：10 分鐘內完成 → 有 5 分加分（Leo 8 分鐘完成，符合）。', '條件二：Unless you write your name＝If you don’t write your name → 成績不算。', 'Leo 忘了寫名字，所以成績不算。', '即使符合加分條件，整個成績不算，加分也沒有意義。', '故選 (B)。'],
+      d: ['成績不算，加分無效。', '正確。', '原文未提及名次。', '原文未提及重考。'],
+      v: ['用 if 改寫 unless 句。', 'If you don’t write your name on the paper, your score will not count.'] },
+    { s: '段考', t: '條件句綜合', q: 'If you ___ any questions, please ___ your hand.', o: ['will have; raise', 'have; raise', 'have; will raise', 'had; raised'], a: 1, k: ['祈使句與條件'],
+      x: ['if 條件子句用現在式：If you have any questions。', '主要子句是祈使句，用原形動詞：please raise your hand。', '條件句中不用 will。', '句意：如果你有任何問題，請舉手。', '故選 (B)。'],
+      d: ['條件句不用 will。', '正確。', '祈使句不用 will。', '時態不合。'],
+      v: ['If it ___ (be) cold tomorrow, ___ (wear) a jacket.', 'is; wear'] }
+  ] },
+  'english-15': { qs: [
+    { s: '會考', t: '人物配對', q: 'Read: “The girl I sit next to is Rita. The boy she often talks to is her twin brother, Ray. The teacher they both like is Mr. Tsai.” Who does Rita often talk to?', o: ['The writer', 'Ray', 'Mr. Tsai', 'Her sister'], a: 1, k: ['長句閱讀技巧'],
+      x: ['The boy [(whom) she often talks to] is her twin brother, Ray.', '省略受格關代，介系詞 to 留在子句尾。', '所以 Rita 常跟她的雙胞胎哥哥（弟弟）Ray 說話。', 'Mr. Tsai 是他們都喜歡的老師。', '故選 (B)。'],
+      d: ['原文未提及。', '正確。', '那是他們喜歡的老師。', 'Ray 是兄弟。'],
+      v: ['Who sits next to the writer?', 'Rita.'] }
+  ] },
+  'english-16': { qs: [
+    { s: '會考', t: '活動海報整合', q: 'Poster: “Night Market Food Festival — Fri & Sat, 5–11 p.m. Free entry. Show your student ID to get 10% off at any stall. *Closed if it rains heavily.” Ann (a student) wants to buy a $200 meal on Saturday at 6 p.m. If the weather is fine, how much will she pay?', o: ['$200', '$180', '$190', '$20'], a: 1, k: ['多文本整合步驟'],
+      x: ['時間：週六 6 p.m. 在活動時間（5–11 p.m.）內。', '天氣好，活動不會取消。', '學生證享 10% off：200 × 0.9＝180 元。', '入場免費，不需另付門票。', '故選 (B)。'],
+      d: ['沒有用學生優惠。', '正確。', '打錯折扣。', '那是折扣金額。'],
+      v: ['When will the festival be closed?', 'If it rains heavily.'] },
+    { s: '段考', t: '克漏字綜合', q: 'Cloze: “Plastic bags are cheap and useful. ___, they are bad for the environment because they take hundreds of years to break down. ___, more people now bring their own bags.”', o: ['However; Therefore', 'Therefore; However', 'For example; Instead', 'In addition; However'], a: 0, k: ['轉折詞功能'],
+      x: ['第一空：前面說塑膠袋便宜好用，後面說對環境有害，語意轉折 → However。', '第二空：因為對環境有害，所以更多人自備購物袋，因果關係 → Therefore。', '克漏字要分別分析每個空格前後的邏輯關係。', '兩空都要成立才是答案。', '故選 (A)。'],
+      d: ['正確。', '兩空顛倒。', '第一空不是舉例。', '第一空不是補充。'],
+      v: ['“Many students like sports. ___, Ken plays basketball every day.”', 'For example'] },
+    { s: '會考', t: '圖表趨勢', q: 'Line graph “Visitors to the city museum”: 2022 — 20,000 / 2023 — 26,000 / 2024 — 31,000 / 2025 — 29,000. Which is TRUE?', o: ['The number of visitors went up every year.', 'The museum had the most visitors in 2024.', 'There were fewer visitors in 2023 than in 2022.', 'In 2025, the number of visitors went up.'], a: 1, k: ['infographics'],
+      x: ['2022→2023→2024 持續上升，2025 下降（31,000→29,000）。', '所以不是每年都上升，(A) 錯；2025 年是下降，(D) 錯。', '最多的一年是 2024 年 31,000 人，(B) 正確。', '2023 年 26,000 比 2022 年 20,000 多，(C) 錯。', '故選 (B)。'],
+      d: ['2025 年下降。', '正確。', '方向相反。', '2025 年下降。'],
+      v: ['How many more visitors were there in 2024 than in 2022?', '11,000 more.'] }
+  ] }
+};

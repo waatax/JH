@@ -47,8 +47,13 @@ const escapeHtml = str => String(str ?? '').replace(/[&<>"']/g, c => ({
 }[c]));
 
 export function renderPeriodicExamsPage(container, targetId) {
-  if (targetId) {
-    const parts = targetId.split('-');
+  let effectiveTarget = targetId;
+  if (!effectiveTarget && typeof location !== 'undefined' && location.hash.includes('?')) {
+    const qp = new URLSearchParams(location.hash.split('?')[1] || '');
+    effectiveTarget = qp.get('target') || '';
+  }
+  if (effectiveTarget) {
+    const parts = effectiveTarget.split('-');
     if (parts.length >= 3) {
       activeGrade = parseInt(parts[0], 10) || 7;
       activeTerm = parseInt(parts[1], 10) || 1;
@@ -107,6 +112,12 @@ export function renderPeriodicExamsPage(container, targetId) {
         <div class="periodic-actions-bar">
           <button class="button print-btn" type="button" id="btn-print-handout">
             🖨️ 一鍵列印本單元段考講義
+          </button>
+          <a class="button secondary" href="#/tve" id="btn-periodic-arena" title="進入遊戲化段考連擊闖關與統測頂標總部">
+            🎮 本回段考連擊闖關 × 統測頂標 →
+          </a>
+          <button class="button ghost" type="button" id="btn-periodic-blindfold" aria-pressed="false">
+            🙈 遮蔽重點自我回想
           </button>
           <div class="periodic-search-wrap">
             <input type="search" id="periodic-search-input" placeholder="🔍 搜尋段考考點（如：光合作用、二元一次、關係代名詞...）" value="${escapeHtml(searchQuery)}" />
@@ -464,6 +475,18 @@ function wirePeriodicEvents(container) {
   if (printBtn) {
     printBtn.onclick = () => {
       window.print();
+    };
+  }
+
+  // Active Recall Blindfold Toggle
+  const blindBtn = container.querySelector('#btn-periodic-blindfold');
+  if (blindBtn) {
+    blindBtn.onclick = () => {
+      const rootWrap = container.querySelector('.periodic-exams-container');
+      if (!rootWrap) return;
+      const on = rootWrap.classList.toggle('is-blindfolded');
+      blindBtn.setAttribute('aria-pressed', String(on));
+      blindBtn.textContent = on ? '👁️ 顯示全部考點解析' : '🙈 遮蔽重點自我回想';
     };
   }
 

@@ -13,6 +13,11 @@ import { workedCases, renderWorkedCase } from '../dist/worked-cases.js';
 import { examTypesData, renderExamTypeAndExample } from '../dist/exam-types-data.js';
 import { unitWonderData } from '../dist/joyful-learning.js';
 import { supplements, renderSupplement } from '../dist/supplements.js';
+import { examDrills } from '../dist/exam-drills-data.js';
+import { renderExamDrills } from '../dist/exam-drills.js';
+import { assessmentCases } from '../dist/assessment-evidence.js';
+import { transferPractice } from '../dist/transfer-practice.js';
+import { tvePeriodicUnitData, renderLessonTvePeriodicSection } from '../dist/tve-periodic-mastery.js';
 
 const baseline = JSON.parse(fs.readFileSync('docs/expansion-baseline.json', 'utf8'));
 const preOptBaselinePath = 'docs/expansion-pre-opt-baseline.json';
@@ -23,6 +28,11 @@ const pre2026Path = 'docs/expansion-pre-2026-11-26-baseline.json';
 const pre2026Baseline = fs.existsSync(pre2026Path)
   ? JSON.parse(fs.readFileSync(pre2026Path, 'utf8'))
   : null;
+// 4. Pre-2026-11-27 baseline（段考×會考題型實戰補強前）：每個單元再成長 ≥ 20%
+const pre1127Path = 'docs/expansion-pre-2026-11-27-baseline.json';
+const pre1127Baseline = JSON.parse(fs.readFileSync(pre1127Path, 'utf8'));
+const pre1127BeforeById = Object.fromEntries(pre1127Baseline.units.map(u => [u.id, u.after]));
+assert.deepEqual(Object.keys(pre1127BeforeById).sort(), units.map(u => u.id).sort());
 
 const count = text => [...text.replace(/\s/g, '')].length;
 
@@ -105,10 +115,38 @@ const rows = units.map(u => {
       ...unitWonderData[u.id].kpBlitz.flatMap(bq => [bq.prompt, ...bq.options, bq.cheer])
     ] : [])
   ];
+  const baselineCount = count([...existing, ...additions].join(''));
+  const d = examDrills[u.id];
+  const tp = tvePeriodicUnitData[u.id];
+  assert(tp && renderLessonTvePeriodicSection(u).includes('step-tve-periodic'), `TVE & Periodic Exam mastery section not rendered: ${u.id}`);
+  const latest = [
+    ...(d ? [
+      d.focus,
+      ...d.types.flatMap(([name, , clue, knowledge, method]) => [name, clue, knowledge, method]),
+      ...d.patch.flat(),
+      ...d.qs.flatMap(q => [q.q, ...q.o, ...q.x, ...q.d, ...(q.v || [])])
+    ] : []),
+    ...(tp ? [
+      ...tp.publisherDeepMatrix.flatMap(row => [row.focus, row.examTip]),
+      ...tp.preExamChecklist,
+      tp.tveBridge.tveSubject,
+      tp.tveBridge.vhsBridge,
+      tp.tveBridge.topTierKey,
+      tp.challenge.stem,
+      ...tp.challenge.options,
+      ...tp.challenge.steps,
+      ...tp.challenge.diagnostics
+    ] : []),
+    ...(assessmentCases[u.id] || []).flatMap(([, , type, reasoning, prompt, steps]) => [type, reasoning, prompt, ...steps]),
+    ...(transferPractice[u.id] || [])
+  ];
+  const normalize = value => value.replace(/\s/g, '');
+  const priorTexts = new Set([...existing, ...additions].map(normalize));
+  const uniqueLatest = [...new Set(latest.map(normalize))].filter(value => !priorTexts.has(value));
   existing.forEach(t => originalTeaching.add(t));
-  additions.forEach(t => newTeaching.add(t));
+  [...additions, ...uniqueLatest].forEach(t => newTeaching.add(t));
 
-  const current = count([...existing, ...additions].join('')), added = current - before.chars;
+  const current = baselineCount + count(uniqueLatest.join('')), added = current - before.chars;
 
   // 1. Historical baseline (c54dc06)
   assert(current >= before.chars * 1.30, `${u.id}: less than 30% growth from historical baseline`);
@@ -129,6 +167,17 @@ const rows = units.map(u => {
     assert(current >= pre2026Before * 1.20, `${u.id}: less than 20% growth over 2026-11-26 baseline (got ${cycle2026GrowthPercent}%, before=${pre2026Before}, current=${current})`);
   }
 
+  // 4. 2026-11-27 cycle: EVERY unit MUST grow >= 20% over the pre-2026-11-27 baseline
+  const pre1127Before = pre1127BeforeById[u.id];
+  const cycle1127GrowthPercent = Number(((current - pre1127Before) / pre1127Before * 100).toFixed(2));
+  const remainingTo20Percent = Math.max(0, Math.ceil(pre1127Before * 6 / 5) - current);
+  assert(uniqueLatest.length > 0, `Missing new lesson practice for ${u.id}`);
+  if (d) {
+    assert(d.qs.length >= 5 && d.types.length >= 4 && d.patch.length >= 2, `Incomplete multiple-choice drills: ${u.id}`);
+    assert(d.qs.every(q => q.loc.every(([, where]) => where)), `Drill knowledge point not traced back to lesson page: ${u.id}`);
+  }
+  assert(renderExamDrills(u).includes('step-exam-drills'), `Exam drills not rendered: ${u.id}`);
+
   const examHtml = renderExamTypeAndExample(u);
   const suppHtml = renderSupplement(u);
   assert(renderWorkedCase(u).includes('case-solution'), `Example not rendered: ${u.id}`);
@@ -146,7 +195,12 @@ const rows = units.map(u => {
     growthPercent: Number((added / before.chars * 100).toFixed(2)),
     historicalGrowthPercent: Number((added / before.chars * 100).toFixed(2)),
     preOptGrowthPercent,
-    cycle2026GrowthPercent
+    cycle2026GrowthPercent,
+    pre1127Before,
+    cycle1127GrowthPercent,
+    remainingTo20Percent,
+    drillQuestions: d?.qs.length ?? 0,
+    writtenQuestions: (assessmentCases[u.id]?.length ?? 0) + Number(Boolean(transferPractice[u.id]))
   };
 });
 
@@ -169,6 +223,11 @@ const cycle2026Added = after - pre2026Total;
 const cycle2026GrowthPercent = pre2026Total ? Number((cycle2026Added / pre2026Total * 100).toFixed(2)) : 0;
 const cycle2026MinUnitGrowth = Math.min(...rows.map(u => u.cycle2026GrowthPercent));
 
+const pre1127Total = pre1127Baseline.afterCharacters;
+const cycle1127Added = after - pre1127Total;
+const cycle1127GrowthPercent = pre1127Total ? Number((cycle1127Added / pre1127Total * 100).toFixed(2)) : 0;
+const cycle1127MinUnitGrowth = Math.min(...rows.map(u => u.cycle1127GrowthPercent));
+
 const report = {
   baselineCommit: baseline.commit,
   method: baseline.method,
@@ -185,6 +244,14 @@ const report = {
   minimumUnitGrowthPercent: Math.min(...rows.map(u => u.historicalGrowthPercent)),
   preOptMinimumUnitGrowthPercent: preOptMinUnitGrowth,
   cycle2026MinimumUnitGrowthPercent: cycle2026MinUnitGrowth,
+  pre1127BaselineCharacters: pre1127Total,
+  cycle1127CountingMethod: '每課排除與既有教材或本輪新增文字完全相同的段落與欄位。以去除空白後的字元數統計。題型來源標籤、題號、連結與介面文案不計。',
+  cycle1127AddedCharacters: cycle1127Added,
+  cycle1127GrowthPercent,
+  cycle1127MinimumUnitGrowthPercent: cycle1127MinUnitGrowth,
+  cycle1127UnitsAtTarget: rows.filter(u => u.remainingTo20Percent === 0).length,
+  examDrillQuestions: rows.reduce((n, u) => n + u.drillQuestions, 0),
+  writtenQuestions: rows.reduce((n, u) => n + u.writtenQuestions, 0),
   growthPercent: Number((added / baseline.total * 100).toFixed(2)),
   unitsWithAddedTeaching: rows.length,
   newWorkedExamples: rows.length * 3,
@@ -195,3 +262,8 @@ const report = {
 
 fs.writeFileSync('docs/expansion-report.json', JSON.stringify(report, null, 2));
 console.log(JSON.stringify({ ...report, units: undefined }, null, 2));
+const belowTarget = rows.filter(u => u.remainingTo20Percent > 0);
+if (belowTarget.length) {
+  console.error(`${belowTarget.length} units are below 20% growth. See remainingTo20Percent in docs/expansion-report.json.`);
+  if (!process.argv.includes('--report-only')) process.exitCode = 1;
+}

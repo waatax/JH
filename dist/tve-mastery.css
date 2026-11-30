@@ -1,0 +1,1246 @@
+/* ==========================================================================
+   dist/tve-mastery.css
+   1. 統測頂標（TVE）× 段考期中期末全制霸 × 全版本教材視覺系統
+   2. 遊戲化連擊評量 HUD（Combo / 50-50 / Question Dots / XP Celebration）
+   3. 全裝置極致響應式排版：手機直式最優化 · 平板雙欄 · 桌機寬螢幕 · 橫向模式
+   ========================================================================== */
+
+:root,
+html[data-theme="sage"],
+html[data-theme="day"] {
+  --joy-gold-bg: #fff8e6;
+  --joy-gold-border: #f3d078;
+  --joy-gold-ink: #8a5300;
+  --joy-teal-bg: #e6f7f4;
+  --joy-teal-border: #8ad6c8;
+  --joy-teal-ink: #0d5c54;
+  --joy-blue-bg: #ebf4ff;
+  --joy-blue-border: #9ec5fe;
+  --joy-blue-ink: #134b8a;
+  --joy-ok-bg: #ecfdf3;
+  --joy-ok-border: #6ce9a6;
+  --joy-ok-ink: #136538;
+  --joy-ng-bg: #fef2f2;
+  --joy-ng-border: #fca5a5;
+  --joy-ng-ink: #991b1b;
+}
+
+html[data-theme="paper"] {
+  --joy-gold-bg: #fcf2d6;
+  --joy-gold-border: #e5c275;
+  --joy-gold-ink: #734406;
+  --joy-teal-bg: #e4f2ed;
+  --joy-teal-border: #8ec4b4;
+  --joy-teal-ink: #145347;
+  --joy-blue-bg: #eaeff8;
+  --joy-blue-border: #9fb7de;
+  --joy-blue-ink: #1e4273;
+  --joy-ok-bg: #ebf6ec;
+  --joy-ok-border: #84c78d;
+  --joy-ok-ink: #1b5e20;
+  --joy-ng-bg: #fcebe9;
+  --joy-ng-border: #e69a94;
+  --joy-ng-ink: #8c1d18;
+}
+
+html[data-theme="dark"] {
+  --joy-gold-bg: #332711;
+  --joy-gold-border: #78581d;
+  --joy-gold-ink: #fcd34d;
+  --joy-teal-bg: #13322e;
+  --joy-teal-border: #25695f;
+  --joy-teal-ink: #5eead4;
+  --joy-blue-bg: #16293d;
+  --joy-blue-border: #2b527a;
+  --joy-blue-ink: #93c5fd;
+  --joy-ok-bg: #143323;
+  --joy-ok-border: #286e48;
+  --joy-ok-ink: #86efac;
+  --joy-ng-bg: #381b1d;
+  --joy-ng-border: #7f2d32;
+  --joy-ng-ink: #fca5a5;
+}
+
+/* Badges & Pills */
+.tve-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.24rem 0.72rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.35;
+  border: 1px solid transparent;
+}
+.tve-pill.gold {
+  background: var(--joy-gold-bg);
+  border-color: var(--joy-gold-border);
+  color: var(--joy-gold-ink);
+}
+.tve-pill.teal {
+  background: var(--joy-teal-bg);
+  border-color: var(--joy-teal-border);
+  color: var(--joy-teal-ink);
+}
+.tve-pill.blue {
+  background: var(--joy-blue-bg);
+  border-color: var(--joy-blue-border);
+  color: var(--joy-blue-ink);
+}
+
+/* Home TVE × Periodic Exam Quick-Launch Banner */
+.tve-home-banner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1.25rem;
+  align-items: center;
+  margin: 1.35rem 0;
+  padding: clamp(1.1rem, 2.8vw, 1.75rem);
+  border-radius: 18px;
+  border: 1.5px solid var(--joy-gold-border);
+  background: linear-gradient(135deg, var(--surface) 0%, var(--joy-gold-bg) 160%);
+  box-shadow: var(--card-shadow);
+}
+.tve-home-pills,
+.tve-badge-strip,
+.tve-challenge-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+  margin-bottom: 0.55rem;
+}
+.tve-home-banner h2 {
+  margin: 0.25rem 0 0.5rem;
+  font-size: clamp(1.2rem, 2.2vw, 1.52rem);
+  line-height: 1.4;
+}
+.tve-home-banner p {
+  margin: 0 0 0.9rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+.tve-home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+.tve-home-stats-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  min-width: 190px;
+  padding: 1rem 1.15rem;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  text-align: center;
+}
+.tve-stat-ring strong {
+  display: block;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--accent);
+  line-height: 1.15;
+}
+.tve-stat-ring strong small {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+.tve-stat-ring span {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+.tve-mini-metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  padding-top: 0.55rem;
+  border-top: 1px dashed var(--border);
+  font-size: 0.78rem;
+}
+.tve-mini-metrics span {
+  display: block;
+  color: var(--text-subtle);
+}
+.tve-mini-metrics strong {
+  color: var(--text);
+  font-size: 0.88rem;
+}
+
+/* #/tve Hub Page */
+.tve-hub-page {
+  display: grid;
+  gap: 1.4rem;
+  min-width: 0;
+}
+.tve-hero-card {
+  padding: clamp(1.15rem, 3vw, 2rem);
+  border-radius: 20px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--card-shadow);
+}
+.tve-hero-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1.25rem;
+  align-items: start;
+}
+.tve-hero-card h1 {
+  margin: 0.35rem 0 0.55rem;
+  font-size: clamp(1.45rem, 3vw, 2.1rem);
+  line-height: 1.3;
+}
+.tve-hero-lead {
+  margin: 0;
+  color: var(--text-muted);
+  line-height: 1.75;
+}
+.tve-hero-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(88px, 1fr));
+  gap: 0.6rem;
+}
+.tve-kpi-box {
+  padding: 0.75rem 0.85rem;
+  border-radius: 12px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  text-align: center;
+}
+.tve-kpi-box strong {
+  display: block;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--accent);
+}
+.tve-kpi-box span {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+.tve-panorama-infograph {
+  margin: 1.15rem 0 0;
+}
+.tve-panorama-infograph svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.tve-section-card {
+  padding: clamp(1rem, 2.6vw, 1.75rem);
+}
+.tve-sec-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem;
+  margin-bottom: 1rem;
+}
+.tve-sec-title-row {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  min-width: 0;
+}
+.tve-sec-title-row h2 {
+  margin: 0.25rem 0 0;
+  font-size: clamp(1.18rem, 2.2vw, 1.5rem);
+}
+.tve-sec-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+.tve-vec-icon {
+  flex-shrink: 0;
+}
+
+/* Selector Strip & Cluster Tabs */
+.tve-selector-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+}
+.tve-sel-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+.tve-sel-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+.tve-chip-btn,
+.tve-cluster-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 40px;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.86rem;
+  font-weight: 700;
+  transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.12s ease;
+}
+.tve-chip-btn:hover,
+.tve-cluster-tab:hover {
+  border-color: var(--accent);
+  background: var(--surface-hover);
+}
+.tve-chip-btn.active,
+.tve-cluster-tab.active {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: var(--brand-contrast);
+}
+.tve-cluster-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.tve-cluster-detail-box {
+  padding: 1.1rem;
+  border-radius: 14px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+}
+.tve-cluster-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+.tve-cluster-meta-grid > div {
+  padding: 0.75rem 0.9rem;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.tve-cluster-meta-grid strong {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+.tve-cluster-summary {
+  margin: 0 0 1rem;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  border-left: 4px solid var(--accent);
+  background: var(--surface);
+  line-height: 1.75;
+}
+.tve-unit-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+  gap: 0.85rem;
+}
+.tve-unit-mini-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.95rem 1rem;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: transform 0.16s ease, border-color 0.16s ease;
+}
+.tve-unit-mini-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+.tve-unit-mini-card h3,
+.tve-unit-mini-card h4 {
+  margin: 0.15rem 0;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.tve-unit-mini-card p {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+.tve-mini-card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.35rem;
+}
+
+/* Per-Lesson Section (#step-tve-periodic) */
+.tve-lesson-mastery {
+  scroll-margin-top: 8.5rem;
+}
+.tve-lesson-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.9rem;
+  margin-bottom: 1.1rem;
+}
+.tve-lesson-title-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  flex: 1 1 20rem;
+  min-width: 0;
+}
+.tve-lesson-title-wrap h2 {
+  margin: 0;
+  font-size: clamp(1.22rem, 2.3vw, 1.55rem);
+  line-height: 1.38;
+}
+.tve-lesson-quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.tve-visual-split {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+.tve-chart-card,
+.tve-bridge-card {
+  margin: 0;
+  padding: 1.05rem 1.15rem;
+  border-radius: 14px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+}
+.tve-card-kicker {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-weight: 800;
+  font-size: 0.92rem;
+  color: var(--text);
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px dashed var(--border);
+}
+.tve-mini-tag {
+  font-size: 0.74rem;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--joy-gold-bg);
+  color: var(--joy-gold-ink);
+  border: 1px solid var(--joy-gold-border);
+}
+.tve-bars-stack {
+  display: grid;
+  gap: 0.75rem;
+}
+.tve-bar-label-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  margin-bottom: 0.28rem;
+}
+.tve-bar-track {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+.tve-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+}
+.tve-bar-green { background: linear-gradient(90deg, #2e7d32, #4ade80); }
+.tve-bar-blue  { background: linear-gradient(90deg, #0369a1, #38bdf8); }
+.tve-bar-amber { background: linear-gradient(90deg, #b45309, #fbbf24); }
+.tve-chart-note {
+  margin: 0.8rem 0 0;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+.tve-bridge-dl {
+  margin: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+.tve-bridge-dl dt {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--accent);
+}
+.tve-bridge-dl dd {
+  margin: 0.15rem 0 0;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+/* Pre-Exam Checklist */
+.tve-preexam-box {
+  margin: 1.15rem 0;
+  padding: 1rem 1.15rem;
+  border-radius: 14px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--svg-teal, #0f766e);
+}
+.tve-preexam-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.7rem;
+}
+.tve-check-list {
+  display: grid;
+  gap: 0.5rem;
+}
+.tve-check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+.tve-check-item input[type="checkbox"] {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-top: 0.22rem;
+  accent-color: var(--accent);
+  flex-shrink: 0;
+}
+.tve-check-item.is-checked {
+  border-color: var(--joy-ok-border);
+  background: var(--joy-ok-bg);
+}
+
+/* Gamified Dual-Track Challenge & Live Arena */
+.tve-challenge-arena,
+.tve-live-arena {
+  margin-top: 1.15rem;
+  padding: clamp(0.95rem, 2.5vw, 1.4rem);
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1.5px solid var(--joy-gold-border);
+  box-shadow: var(--card-shadow);
+}
+.tve-challenge-arena.is-solved {
+  border-color: var(--joy-ok-border);
+}
+.tve-challenge-header,
+.tve-arena-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 0.75rem;
+}
+.tve-xp-chip,
+.tve-hud-pill,
+.drill-hud-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.24rem 0.68rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+.tve-hud-pill.combo,
+.drill-hud-chip.combo {
+  background: var(--joy-gold-bg);
+  border-color: var(--joy-gold-border);
+  color: var(--joy-gold-ink);
+}
+.drill-hud-chip.xp {
+  background: var(--joy-teal-bg);
+  border-color: var(--joy-teal-border);
+  color: var(--joy-teal-ink);
+}
+.tve-arena-hud,
+.drill-gamify-hud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+.tve-challenge-stem,
+.tve-arena-stem {
+  margin: 0.65rem 0 0.95rem;
+  font-size: 1.02rem;
+  font-weight: 650;
+  line-height: 1.72;
+  color: var(--text);
+}
+.tve-challenge-opts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 0.6rem;
+}
+.tve-opt-btn {
+  display: grid;
+  grid-template-columns: 1.85rem minmax(0, 1fr);
+  align-items: start;
+  gap: 0.65rem;
+  min-height: 50px;
+  padding: 0.7rem 0.85rem;
+  border-radius: 11px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--text);
+  text-align: left;
+  transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.1s ease;
+}
+.tve-opt-btn:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: var(--surface-hover);
+}
+.tve-opt-btn:active:not(:disabled) {
+  transform: scale(0.99);
+}
+.tve-opt-letter {
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-weight: 800;
+  font-size: 0.88rem;
+}
+.tve-opt-btn.is-picked-right {
+  border-color: var(--joy-ok-border);
+  background: var(--joy-ok-bg);
+  color: var(--joy-ok-ink);
+}
+.tve-opt-btn.is-picked-wrong {
+  border-color: var(--joy-ng-border);
+  background: var(--joy-ng-bg);
+  color: var(--joy-ng-ink);
+}
+.tve-opt-btn.is-eliminated,
+.drill-opt.is-eliminated {
+  opacity: 0.38;
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+.tve-arena-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 0.85rem;
+}
+.tve-challenge-feedback {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 12px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+}
+.tve-fb-banner {
+  padding: 0.65rem 0.9rem;
+  border-radius: 9px;
+  margin-bottom: 0.75rem;
+}
+.tve-fb-banner.ok {
+  background: var(--joy-ok-bg);
+  border: 1px solid var(--joy-ok-border);
+  color: var(--joy-ok-ink);
+}
+.tve-fb-banner.ng {
+  background: var(--joy-ng-bg);
+  border: 1px solid var(--joy-ng-border);
+  color: var(--joy-ng-ink);
+}
+.tve-fb-steps ol,
+.tve-fb-diags ul {
+  margin: 0.45rem 0 0.75rem;
+  padding-left: 1.3rem;
+  line-height: 1.7;
+  font-size: 0.92rem;
+}
+.tve-fb-diags li.is-ans {
+  color: var(--joy-ok-ink);
+  font-weight: 700;
+}
+.tve-arena-finish {
+  text-align: center;
+  padding: 1rem 0.5rem;
+}
+.tve-finish-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+.tve-finish-stats > div {
+  padding: 0.85rem;
+  border-radius: 12px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+}
+.tve-finish-stats strong {
+  display: block;
+  font-size: 1.35rem;
+  color: var(--accent);
+}
+
+/* Gamified Exam Drills Upgrades (Dots, 50/50, Celebration) */
+.drill-head {
+  justify-content: space-between;
+}
+.drill-head-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+.drill-hint-5050 {
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--text);
+  font-size: 0.78rem;
+  font-weight: 700;
+  min-height: 34px;
+}
+.drill-hint-5050:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: var(--surface-hover);
+}
+.drill-hint-5050:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.drill-jump-dots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.38rem;
+  margin-bottom: 0.85rem;
+}
+.drill-dot-btn {
+  min-width: 34px;
+  height: 34px;
+  padding: 0 0.45rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+.drill-dot-btn.is-cur {
+  border-color: var(--brand);
+  background: var(--brand);
+  color: var(--brand-contrast);
+}
+.drill-dot-btn.is-ok:not(.is-cur) {
+  border-color: var(--joy-ok-border);
+  background: var(--joy-ok-bg);
+  color: var(--joy-ok-ink);
+}
+.drill-dot-btn.is-ng:not(.is-cur) {
+  border-color: var(--joy-ng-border);
+  background: var(--joy-ng-bg);
+  color: var(--joy-ng-ink);
+}
+.drill-celebrate-banner {
+  margin-bottom: 0.85rem;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  background: var(--joy-gold-bg);
+  border: 1px solid var(--joy-gold-border);
+  color: var(--joy-gold-ink);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+/* Periodic Exam Handout Blindfold Mode */
+.periodic-exams-container.is-blindfolded .knowledge-details p,
+.periodic-exams-container.is-blindfolded .knowledge-rule span,
+.periodic-exams-container.is-blindfolded .pitfall-fix p {
+  filter: blur(6px);
+  user-select: none;
+  transition: filter 0.2s ease;
+  cursor: pointer;
+}
+.periodic-exams-container.is-blindfolded .knowledge-card:hover .knowledge-details p,
+.periodic-exams-container.is-blindfolded .knowledge-card:hover .knowledge-rule span,
+.periodic-exams-container.is-blindfolded .pitfall-card:hover .pitfall-fix p {
+  filter: none;
+}
+
+/* ==========================================================================
+   MULTI-DEVICE RESPONSIVE EXCELLENCE:
+   1. Mobile Portrait (<= 640px) — Zero Horizontal Scroll, Crisp Stack & Touch Ergonomics
+   2. Tablet Portrait & Landscape (641px - 1180px) — Balanced 2-Column Grids
+   3. Mobile/Tablet Short Landscape (orientation: landscape & max-height: 560px)
+   4. Wide Desktop (>= 1440px) — Panoramic Breathing Room
+   ========================================================================== */
+
+/* Global overflow safety for nested grids/SVGs & Dark Mode High-Contrast Polish */
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+html[data-theme="dark"] .teaching-table caption {
+  color: #cbd5e1;
+}
+html[data-theme="dark"] .teaching-table thead th {
+  background: #172b24 !important;
+  color: #ecfdf5 !important;
+  border-color: #2c4a3e !important;
+}
+html[data-theme="dark"] .teaching-table tbody th,
+html[data-theme="dark"] .tve-pub-table tbody th,
+html[data-theme="dark"] .tve-strategy-table tbody th {
+  background: #14251f !important;
+  color: #a7f3d0 !important;
+  border-color: #264037 !important;
+}
+html[data-theme="dark"] .responsive-teaching-wrap .teaching-table tbody td::before {
+  color: #6ee7b7 !important;
+}
+html[data-theme="dark"] .tag,
+html[data-theme="dark"] .pill,
+html[data-theme="dark"] .meta-chip,
+html[data-theme="dark"] .eyebrow-pill,
+html[data-theme="dark"] .lesson-meta span {
+  background: #182d26;
+  color: #d1fae5;
+  border-color: #2b4c40;
+}
+html[data-theme="dark"] .tag.accent,
+html[data-theme="dark"] .step-label {
+  color: #6ee7b7;
+}
+html[data-theme="dark"] .lesson-step-nav,
+html[data-theme="dark"] .lesson-journey-nav,
+html[data-theme="dark"] .table-wrap,
+html[data-theme="dark"] .studio-tool-tabs {
+  scrollbar-color: rgba(148, 163, 184, 0.42) rgba(15, 25, 21, 0.65);
+}
+html[data-theme="dark"] .lesson-step-nav::-webkit-scrollbar,
+html[data-theme="dark"] .lesson-journey-nav::-webkit-scrollbar {
+  height: 6px;
+}
+html[data-theme="dark"] .lesson-step-nav::-webkit-scrollbar-track,
+html[data-theme="dark"] .lesson-journey-nav::-webkit-scrollbar-track {
+  background: rgba(15, 25, 21, 0.75);
+  border-radius: 999px;
+}
+html[data-theme="dark"] .lesson-step-nav::-webkit-scrollbar-thumb,
+html[data-theme="dark"] .lesson-journey-nav::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.42);
+  border-radius: 999px;
+}
+
+.tve-live-arena {
+  scroll-margin-top: 96px;
+}
+
+.workspace,
+main,
+.lesson,
+.tve-hub-page,
+.tve-hub-page > *,
+.tve-hero-card,
+.tve-hero-top > *,
+.tve-section-card,
+.tve-lesson-mastery,
+.responsive-teaching-wrap,
+.periodic-exams-container {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.workspace,
+main,
+.lesson,
+.tve-hub-page,
+.periodic-exams-container {
+  overflow-x: clip;
+}
+.kp-svg-wrapper svg,
+.diagram-svg-wrap svg,
+.visual-svg-canvas svg,
+.tve-panorama-infograph svg {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+.topbar #grade,
+.reading-tools > summary {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* Explicit Card Mode (All Viewports when user clicks 直式圖卡) */
+.responsive-teaching-wrap[data-table-mode="cards"] .teaching-table {
+  min-width: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  display: block;
+  box-sizing: border-box;
+}
+.responsive-teaching-wrap[data-table-mode="cards"] .teaching-table thead {
+  display: none;
+}
+.responsive-teaching-wrap[data-table-mode="cards"] .teaching-table caption,
+.responsive-teaching-wrap[data-table-mode="cards"] .teaching-table tbody {
+  display: block;
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box;
+}
+.responsive-teaching-wrap[data-table-mode="cards"] .teaching-table tbody tr {
+  display: block;
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box;
+  background: var(--surface, #ffffff);
+  border: 1px solid var(--border, #d8e2dc);
+  border-left: 4px solid var(--brand, #193e35);
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+}
+.responsive-teaching-wrap[data-table-mode="cards"] .teaching-table tbody th,
+.responsive-teaching-wrap[data-table-mode="cards"] .teaching-table tbody td {
+  display: block;
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box;
+  border: none;
+  padding: 4px 0;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.responsive-teaching-wrap[data-table-mode="cards"] .teaching-table tbody td::before {
+  content: attr(data-label) "：";
+  font-weight: 800;
+  color: var(--brand, #193e35);
+  font-size: 0.82rem;
+}
+
+/* 1. Mobile Portrait Optimal Display (<= 640px) */
+@media (max-width: 640px) {
+  .responsive-teaching-wrap[data-table-mode="auto"] .teaching-table {
+    min-width: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    display: block;
+    box-sizing: border-box;
+  }
+  .responsive-teaching-wrap[data-table-mode="auto"] .teaching-table thead {
+    display: none;
+  }
+  .responsive-teaching-wrap[data-table-mode="auto"] .teaching-table caption,
+  .responsive-teaching-wrap[data-table-mode="auto"] .teaching-table tbody {
+    display: block;
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box;
+  }
+  .responsive-teaching-wrap[data-table-mode="auto"] .teaching-table tbody tr {
+    display: block;
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box;
+    background: var(--surface, #ffffff);
+    border: 1px solid var(--border, #d8e2dc);
+    border-left: 4px solid var(--brand, #193e35);
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+  }
+  .responsive-teaching-wrap[data-table-mode="auto"] .teaching-table tbody th,
+  .responsive-teaching-wrap[data-table-mode="auto"] .teaching-table tbody td {
+    display: block;
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box;
+    border: none;
+    padding: 4px 0;
+    text-align: left;
+    overflow-wrap: anywhere;
+  }
+  .responsive-teaching-wrap[data-table-mode="auto"] .teaching-table tbody td::before {
+    content: attr(data-label) "：";
+    font-weight: 800;
+    color: var(--brand, #193e35);
+    font-size: 0.82rem;
+  }
+  .topbar {
+    padding: 8px 12px !important;
+    gap: 6px !important;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+  .topbar-left {
+    width: 100%;
+    min-width: 0;
+  }
+  .topbar-titles {
+    font-size: 0.84rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .topbar .top-actions {
+    width: 100%;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    gap: 6px !important;
+    overflow: visible !important;
+  }
+  .topbar .search-trigger {
+    min-height: 40px;
+    padding: 6px 10px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .topbar .search-trigger kbd {
+    display: none;
+  }
+  .reading-tools > summary,
+  .topbar #grade {
+    min-height: 40px;
+    padding: 4px 8px;
+    font-size: 0.8rem;
+  }
+
+  .tve-home-banner,
+  .tve-hero-top {
+    grid-template-columns: 1fr;
+  }
+  .tve-home-stats-card {
+    width: 100%;
+  }
+  .tve-hero-kpis {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .tve-kpi-box {
+    padding: 0.55rem 0.4rem;
+  }
+  .tve-kpi-box strong {
+    font-size: 1rem;
+  }
+  .tve-home-actions .button,
+  .tve-sec-actions .button {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+  .tve-challenge-opts {
+    grid-template-columns: 1fr;
+  }
+  .tve-cluster-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .tve-cluster-tabs::-webkit-scrollbar {
+    display: none;
+  }
+  .tve-cluster-tab {
+    flex: 0 0 auto;
+  }
+  .lesson .lesson-journey-nav {
+    top: 86px;
+    padding: 6px 4px;
+  }
+  .kp-badge-row {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .kp-card-actions {
+    width: 100%;
+    display: flex;
+    gap: 6px;
+  }
+  .kp-card-actions button {
+    flex: 1 1 auto;
+    min-height: 38px;
+  }
+  .mobile-bottom-nav {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+}
+
+/* 1.5 Compact Tablet Portrait & Phone Landscape Drawer Ergonomics (<= 960px or short landscape) */
+@media (max-width: 960px), (orientation: landscape) and (max-height: 520px) {
+  .mobile-menu-trigger {
+    display: inline-flex;
+  }
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 280px;
+    max-width: 82vw;
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+    transform: translateX(-100%);
+    transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 1000;
+    box-shadow: 4px 0 25px rgba(0, 0, 0, 0.22);
+    overflow-y: auto;
+  }
+  .sidebar.drawer-open {
+    transform: translateX(0);
+  }
+  .workspace {
+    margin-left: 0 !important;
+  }
+  .topbar {
+    height: auto;
+    padding: 8px 16px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
+
+/* 2. Tablet Portrait & Landscape (641px - 1180px) */
+@media (min-width: 641px) and (max-width: 1180px) {
+  .tve-home-banner,
+  .tve-hero-top {
+    grid-template-columns: 1fr;
+  }
+  .tve-home-stats-card {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+  }
+  .tve-mini-metrics {
+    border-top: 0;
+    border-left: 1px dashed var(--border);
+    padding-top: 0;
+    padding-left: 1rem;
+  }
+  .tve-unit-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tve-challenge-opts,
+  .drill-opts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* 3. Mobile & Compact Tablet Landscape Ergonomics (orientation: landscape) */
+@media (orientation: landscape) and (max-height: 560px) {
+  .topbar {
+    position: static;
+    padding: 6px 14px !important;
+  }
+  .lesson .lesson-journey-nav {
+    top: 0;
+    padding: 4px 6px;
+  }
+  .tve-challenge-opts,
+  .drill-opts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .mobile-bottom-nav {
+    height: 46px;
+  }
+  .mobile-bottom-nav .nav-icon {
+    font-size: 0.95rem;
+  }
+  .mobile-bottom-nav .nav-text {
+    font-size: 0.68rem;
+  }
+  /* Landscape Studio compact 2-pane split on phone landscape (e.g. 844x390) */
+  .studio-workspace {
+    flex-direction: row !important;
+  }
+  .studio-sidebar:not(.force-open) {
+    display: none;
+  }
+  .studio-lecture {
+    flex: 1.25 1 0;
+    min-width: 0;
+    padding: 12px 16px 40px;
+  }
+  .studio-tool-pane {
+    width: min(44vw, 350px) !important;
+    min-height: 0 !important;
+  }
+  .studio-tool-tabs {
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+  .studio-tab-btn {
+    flex: 0 0 auto;
+    padding: 8px 10px;
+    font-size: 0.78rem;
+  }
+  .studio-tab-panel {
+    padding: 8px 10px;
+  }
+  .scratchpad-toolbar {
+    padding: 4px 8px;
+    gap: 4px;
+    margin-bottom: 6px;
+  }
+}
+
+/* 4. Wide Desktop Display (>= 1440px) */
+@media (min-width: 1440px) {
+  main {
+    max-width: 1240px;
+  }
+  .tve-unit-cards-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media print {
+  .tve-home-actions,
+  .tve-lesson-quick-links,
+  .tve-arena-actions,
+  .drill-jump-dots,
+  .drill-hint-5050,
+  [data-tve-5050] {
+    display: none !important;
+  }
+}

@@ -36,8 +36,14 @@ function renderSourceCases(id) {
 }
 
 function renderQuestion(q, index, studio) {
-  return `<article class="drill-card" data-drill data-kind="${esc(q.s)}" data-answer="${q.a}" hidden>
-    <div class="drill-head"><span class="drill-src ${q.s === '會考' ? 'drill-src-cap' : ''}">${esc(q.s)}型</span><h4>${esc(q.t)}</h4></div>
+  return `<article class="drill-card" data-drill data-drill-idx="${index}" data-kind="${esc(q.s)}" data-answer="${q.a}" hidden>
+    <div class="drill-head">
+      <div class="drill-head-left">
+        <span class="drill-src ${q.s === '會考' ? 'drill-src-cap' : ''}">${esc(q.s)}型</span>
+        <h4>${esc(q.t)}</h4>
+      </div>
+      <button type="button" class="drill-hint-5050" data-drill-5050 title="排除兩個錯誤誘答選項">🎯 50/50 排除誘答</button>
+    </div>
     <p class="drill-stem" tabindex="-1">${esc(q.q)}</p>
     <div class="drill-opts" role="group" aria-label="第 ${index + 1} 題選項">
       ${q.o.map((option, i) => `<button type="button" class="drill-opt" data-opt="${i}"><span class="drill-letter">${letters[i]}</span><span>${esc(option)}</span></button>`).join('')}
@@ -65,7 +71,7 @@ export function renderExamDrills(u, { studio = false, practical = false } = {}) 
     <h4>${esc(name)}</h4><span class="drill-src">${esc(kind)}</span>
     <dl><dt>識別線索</dt><dd>${esc(clue)}</dd><dt>必備觀念</dt><dd>${esc(knowledge)}</dd><dt>解題方法</dt><dd>${esc(method)}</dd></dl>
   </article>`).join('');
-  const exercise = data ? `<details class="drill-disclosure"><summary>題型索引與必備觀念</summary>
+  const exercise = data ? `<details class="drill-disclosure"><summary>題型索引與必備觀念（${data.types.length} 類高頻題型＋微觀補強）</summary>
     <p>${esc(data.focus)}</p>
     <div class="drill-type-grid">${types}</div>
     <div class="drill-patch" ${studio ? '' : 'id="drill-knowledge"'}><h4>知識點補強</h4>
@@ -74,22 +80,28 @@ export function renderExamDrills(u, { studio = false, practical = false } = {}) 
   </details>
   <section class="drill-session" aria-label="選擇題練習">
     <div class="drill-session-bar">
-      <label>題型 <select data-drill-filter><option value="">全部題型</option><option>段考</option><option>會考</option></select></label>
+      <label>題型 <select data-drill-filter><option value="">全部題型 (${data.qs.length})</option><option value="段考">段考期中期末</option><option value="會考">會考素養大考</option></select></label>
+      <div class="drill-gamify-hud">
+        <span class="drill-hud-chip combo" data-drill-combo>🔥 連擊 x0</span>
+        <span class="drill-hud-chip xp" data-drill-xp>⭐ +0 XP</span>
+      </div>
       <span data-drill-position role="status"></span>
     </div>
     <progress class="drill-progress" data-drill-progress aria-label="已作答進度" max="${data.qs.length}" value="0"></progress>
+    <div class="drill-jump-dots" data-drill-dots aria-label="題號快速切換"></div>
+    <div class="drill-celebrate-banner" data-drill-celebrate hidden></div>
     ${data.qs.map((q, i) => renderQuestion(q, i, studio)).join('')}
     <div class="drill-controls">
-      <button class="button small secondary" type="button" data-drill-prev>上一題</button>
-      <button class="button small" type="button" data-drill-next>下一題</button>
+      <button class="button small secondary" type="button" data-drill-prev>← 上一題</button>
+      <button class="button small" type="button" data-drill-next>下一題 →</button>
     </div>
   </section>` : '';
   if (studio && !data) return '';
   return `<section class="lesson-step exam-drills" id="${studio ? 'studio-exam-drills' : 'step-exam-drills'}" aria-label="章末練習">
     <header class="drill-heading">
-      <div><h2>${studio ? '段考與會考題型練習' : '章末練習'}</h2>
-      <p>${data ? '依段考與會考的常見評量形式練習，作答後可回查觀念與逐步解法。' : practical ? '完成實作題後，依參考解法檢查你的過程與證據。' : '寫下你的解題理由，對照參考解法找出需要補強的步驟。'}</p></div>
-      ${data ? `<span class="drill-total">${data.qs.length} 題原創練習</span>` : ''}
+      <div><h2>${studio ? '🎮 段考與會考題型連擊練習' : '🎮 章末段考・會考題型實戰闖關'}</h2>
+      <p>${data ? '依段考（期中／期末）與會考常見評量形式設計，支援連擊計分、50/50 破題輔助與逐步回查觀念。' : practical ? '完成實作題後，依參考解法檢查你的過程與證據。' : '寫下你的解題理由，對照參考解法找出需要補強的步驟。'}</p></div>
+      ${data ? `<span class="drill-total">⚡ ${data.qs.length} 題原創闖關</span>` : ''}
     </header>
     ${studio ? '' : `<details class="drill-disclosure drill-evidence"${sourceCases && !data && !companion ? ' open' : ''}>
       <summary>原卷、教材版本與官方課綱</summary>
@@ -127,22 +139,59 @@ export function wireExamDrills(container) {
   const next = section.querySelector('[data-drill-next]');
   const position = section.querySelector('[data-drill-position]');
   const progress = section.querySelector('[data-drill-progress]');
+  const comboEl = section.querySelector('[data-drill-combo]');
+  const xpEl = section.querySelector('[data-drill-xp]');
+  const dotsWrap = section.querySelector('[data-drill-dots]');
+  const celebrateEl = section.querySelector('[data-drill-celebrate]');
+
   let current = 0;
   let visible = all;
+  let combo = 0;
+  let sessionXP = 0;
+
+  function renderDots() {
+    if (!dotsWrap) return;
+    dotsWrap.innerHTML = visible.map((card, i) => {
+      const stateCls = card.dataset.result === 'ok' ? 'is-ok' : (card.dataset.result === 'ng' ? 'is-ng' : '');
+      const curCls = i === current ? 'is-cur' : '';
+      return `<button type="button" class="drill-dot-btn ${stateCls} ${curCls}" data-dot-idx="${i}" aria-label="前往第 ${i + 1} 題">${i + 1}</button>`;
+    }).join('');
+    dotsWrap.querySelectorAll('[data-dot-idx]').forEach(btn => {
+      btn.onclick = () => {
+        current = Number(btn.dataset.dotIdx);
+        update(true);
+      };
+    });
+  }
 
   function update(focus = false) {
+    if (!visible.length) return;
+    if (current >= visible.length) current = visible.length - 1;
     const active = visible[current];
     const answered = visible.filter(card => card.dataset.answered).length;
+    const correctCount = visible.filter(card => card.dataset.result === 'ok').length;
     all.forEach(card => { card.hidden = card !== active; });
     previous.disabled = current === 0;
     next.disabled = current === visible.length - 1;
     progress.max = visible.length;
     progress.value = answered;
-    position.textContent = `第 ${current + 1} / ${visible.length} 題・已作答 ${answered} 題`;
+    position.textContent = `第 ${current + 1} / ${visible.length} 題・已答對 ${correctCount} / ${answered} 題`;
+    if (comboEl) comboEl.textContent = `🔥 連擊 x${combo}`;
+    if (xpEl) xpEl.textContent = `⭐ +${sessionXP} XP`;
+    if (celebrateEl) {
+      if (answered === visible.length && visible.length > 0) {
+        const pct = Math.round((correctCount / visible.length) * 100);
+        celebrateEl.hidden = false;
+        celebrateEl.innerHTML = `🏆 <strong>本回 ${visible.length} 題全數作答完成！</strong> 答對率 <strong>${pct}%</strong>（${correctCount}/${visible.length}）· 累積獲得 <strong>+${sessionXP} XP</strong>！${pct === 100 ? ' 🌟 滿貫全對制霸！' : ' 點擊紅點題號可重做錯題衝刺 100%！'}`;
+      } else {
+        celebrateEl.hidden = true;
+      }
+    }
+    renderDots();
     if (focus) {
       const stem = active.querySelector('.drill-stem');
-      stem.focus({ preventScroll: true });
-      stem.scrollIntoView({ block: 'nearest' });
+      stem?.focus({ preventScroll: true });
+      stem?.scrollIntoView({ block: 'nearest' });
     }
   }
 
@@ -160,32 +209,67 @@ export function wireExamDrills(container) {
     const options = [...card.querySelectorAll('[data-opt]')];
     const feedback = card.querySelector('.drill-feedback');
     const solution = card.querySelector('.drill-solution');
+    const btn5050 = card.querySelector('[data-drill-5050]');
+
+    if (btn5050) {
+      btn5050.addEventListener('click', () => {
+        if (card.dataset.answered) return;
+        const wrongs = options.filter((_, i) => i !== answer && !_.disabled);
+        wrongs.slice(0, 2).forEach(b => {
+          b.disabled = true;
+          b.setAttribute('aria-disabled', 'true');
+          b.classList.add('is-eliminated');
+        });
+        btn5050.disabled = true;
+        btn5050.textContent = '🎯 已排除 2 誘答';
+        card.dataset.usedHint = 'true';
+      });
+    }
+
     options.forEach(option => option.addEventListener('click', () => {
       if (card.dataset.answered) return;
       card.dataset.answered = 'true';
       const pick = Number(option.dataset.opt);
       const right = pick === answer;
+      card.dataset.result = right ? 'ok' : 'ng';
+      if (right) {
+        combo += 1;
+        const gain = card.dataset.usedHint ? 8 : (12 + Math.min(combo, 5) * 2);
+        sessionXP += gain;
+        feedback.textContent = `✓ 答對了！（🔥 連擊 x${combo} · +${gain} XP）請核對解題理由。`;
+      } else {
+        combo = 0;
+        feedback.textContent = `○ 這次選了 ${letters[pick]}，正解是 ${letters[answer]}。請核對解題步驟，弄懂後可按下方「重做本題」！`;
+      }
       options.forEach((button, i) => {
         button.setAttribute('aria-disabled', 'true');
         button.classList.toggle('is-right', i === answer);
         button.classList.toggle('is-wrong', i === pick && !right);
       });
-      feedback.textContent = right ? '答對了。請核對解題理由。' : `這次選了 ${letters[pick]}，正解是 ${letters[answer]}。請核對解題步驟。`;
       feedback.className = 'drill-feedback ' + (right ? 'ok' : 'ng');
       solution.open = true;
       update();
     }));
+
     card.querySelector('[data-drill-reset]').addEventListener('click', () => {
       delete card.dataset.answered;
+      delete card.dataset.result;
+      delete card.dataset.usedHint;
+      if (btn5050) {
+        btn5050.disabled = false;
+        btn5050.textContent = '🎯 50/50 排除誘答';
+      }
       options.forEach(button => {
+        button.disabled = false;
         button.removeAttribute('aria-disabled');
-        button.classList.remove('is-right', 'is-wrong');
+        button.classList.remove('is-right', 'is-wrong', 'is-eliminated');
       });
       feedback.className = 'drill-feedback';
       feedback.textContent = '';
       solution.open = false;
       update(true);
     });
+
     card.querySelectorAll('[data-lesson-target]').forEach(link => link.addEventListener('click', event => {
       event.preventDefault();
       const target = document.getElementById(link.dataset.lessonTarget);
