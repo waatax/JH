@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
+  <title>因數、倍數與質因數分解（A4 完整重點講義）｜知行學院重點筆記</title>
+  <link rel="stylesheet" href="../notes.css">
+  <script src="../notes.js" defer></script>
+</head>
+<body>
+<a class="skip screen-only" href="#main">跳到主要內容</a>
+<header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a href="../index.html#catalog">章節目錄</a>
+  <a href="../index.html#downloads">A4 / A3 整冊下載</a>
+  <a href="../index.html#sources">均一與課綱依據</a>
+  <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
+</nav></header>
+<main id="main" class="shell note-shell">
+  <div class="note-toolbar screen-only">
+    <div class="actions">
+      <a class="button" download href="../pdf/math-2.pdf">⬇ 下載完整 A4 PDF</a>
+      <a class="button outline" href="../a3/math-2.html">🗺️ 切換 A3 橫式全景版</a>
+      <a class="button outline" download href="../pdf-a3/math-2.pdf">⬇ 下載 A3 全景 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+    </div>
+    <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
+  </div>
+  <article class="note" data-note-id="math-2">
+  <header class="note-head">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
+
+        <line x1="12" y1="48" x2="52" y2="48" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="18" y1="12" x2="18" y2="54" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M22 44 Q34 12 48 42" fill="none" stroke="#ef6c00" stroke-width="2.8" stroke-linecap="round"/>
+        <circle cx="35" cy="27" r="3.5" fill="#ef6c00"/>
+        <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
+
+  </svg></div>
+    <div class="note-head-text">
+      <div class="note-head-meta">
+        <span class="metadata">數學 · 國一上學期</span>
+        <span class="pill">核心章節講義</span>
+        <span class="pill">108 課綱 N-7-1 · N-7-2 · n-IV-1</span>
+      </div>
+      <h1>因數、倍數與質因數分解</h1>
+      <p class="core">質數只有 1 與自己兩個正因數。最大公因數用共同質因數的較小次方；最小公倍數用所有質因數的較大次方。</p>
+    </div>
+  </header>
+
+  <!-- 01 & 02: Cornell Cue Rail + Complete Unabridged Comparison Table -->
+  <div class="cornell-grid">
+    <aside class="cue-rail" aria-label="康乃爾提取線索與三版教材焦點">
+      <h2><span class="sec-num">01</span>康乃爾提取線索</h2>
+      <div class="cue-block"><strong>考場題眼與判題線索</strong><p>題幹出現「2、3、5、9、11 倍數判別」、「標準分解式指數比較」、「平分裝袋且無剩餘（最多幾袋）」或「週期同時相遇／拼成最小正方形」。</p></div>
+      <div class="cue-block"><strong>破題核心策略</strong><p><span class="recall-target">看到「平分、裁切小正方形、設等距路燈（求份數最多／間距最大）」鎖定最大公因數 GCD；看到「同時再度發生、長方形拼成大正方形」鎖定最小公倍數 LCM；算出 GCD/LCM 後必再讀題確認問的是「袋數」還是「每袋個數」！</span></p></div>
+      <div class="cue-block"><strong>記憶口訣錨點</strong><p><span class="recall-target">① 抓基準：最大公因數看仔細（共同質因數，取較小次方） ② 分左右：共同分組對照同時重逢，關鍵就在「最小公倍數」 ③ 避陷阱：小心「1 不是質數；互質不代表兩個數各自都是質數，例如」別中計 ④ 穩驗算：最後代回「12 必須同時整除兩種數量；只用 48＋60 再」拿滿分！</span></p></div>
+      <div class="cue-block"><strong>康軒 · 翰林 · 南一三版焦點</strong><ul class="cue-pub-list"><li><b>康軒（康軒 7年級上：2-2最大公因數與最小公倍數）：</b>最大公因數：共同質因數，取較小次方。</li><li><b>翰林（翰林 7年級上：質因數分解 最大公因數與最小公倍數 分數的四則運算 指數律）：</b>所有質因數，取較大次方｜實例與界線：LCM＝2³×3²＝72</li><li><b>南一（動手推理）：</b>解題三步思維鏈：48＝2⁴×3，60＝2²×3×5。 ➔ 共同質因數取較小次方：2²×3＝12，所以最多 12 包。</li></ul></div>
+    </aside>
+
+    <section class="notes-main">
+      <h2><span class="sec-num">02</span>章節重點（完整結構對照表）</h2>
+      <div class="note-table-wrap">
+        <table class="note-table">
+          <thead><tr><th style="width:20%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:35%;">課本實例與應用</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">最大公因數</th><td><span class="recall-target">共同質因數，取較小次方</span></td><td><span class="recall-target">24＝2³×3；36＝2²×3²；GCD＝12</span></td></tr><tr><th scope="row">最小公倍數</th><td><span class="recall-target">所有質因數，取較大次方</span></td><td><span class="recall-target">LCM＝2³×3²＝72</span></td></tr><tr><th scope="row">互質</th><td><span class="recall-target">最大公因數為 1</span></td><td><span class="recall-target">8 與 9 互質，但都不是質數</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- 03: Native Vector SVG Concept Diagram -->
+  <section class="note-diagram-card"><h2><span class="sec-num">03</span>視覺結構圖解</h2>
+    <div class="diagram-box">
+      <div class="diagram-header">
+        <span class="diagram-icon">📐</span>
+        <div class="diagram-title-group">
+          <strong>短除法與質因數分解樹</strong>
+          <span class="subtle">公因數取共同質因數較小次方，公倍數取所有質因數較大次方</span>
+        </div>
+      </div>
+      <div class="diagram-svg-wrap">
+        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="質因數分解" xmlns="http://www.w3.org/2000/svg">
+    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+
+      <!-- Venn Diagram / Factor branches -->
+      <circle cx="210" cy="105" r="70" fill="#e6f3eb" stroke="#45825b" stroke-width="2" fill-opacity="0.6"/>
+      <circle cx="330" cy="105" r="70" fill="#fdf4e3" stroke="#c4821a" stroke-width="2" fill-opacity="0.6"/>
+      <text x="165" y="60" font-size="14" font-weight="700" fill="#45825b">24 的質因數</text>
+      <text x="375" y="60" font-size="14" font-weight="700" fill="#c4821a">36 的質因數</text>
+      <text x="165" y="110" font-size="15" font-weight="700" fill="#2d5c48">2</text>
+      <text x="270" y="95" font-size="15" font-weight="700" fill="#1e3831">2² × 3</text>
+      <text x="270" y="118" font-size="11" fill="#687b74" text-anchor="middle">(最大公因數 12)</text>
+      <text x="375" y="110" font-size="15" font-weight="700" fill="#c4821a">3</text>
+      <rect x="120" y="175" width="300" height="26" rx="6" fill="#ffffff" stroke="#d6dfd9"/>
+      <text x="270" y="193" font-size="12" font-weight="600" fill="#2d5c48" text-anchor="middle">最小公倍數 LCM ＝ 2 × (2² × 3) × 3 ＝ 72</text>
+
+  </svg>
+      </div>
+      <p class="diagram-caption">以 24 與 36 為例：24＝2³×3，36＝2²×3²。最大公因數 GCD＝2²×3＝12；最小公倍數 LCM＝2³×3²＝72。</p>
+    </div>
+  </section>
+
+  <!-- 04: Complete Deep Supplement Notes & Boundary Table (for core units) -->
+  <section class="full-section">
+    <h2><span class="sec-num">04</span>深度補充講義：最大真因數反推、標準分解式指數上下界與公因公倍判準</h2>
+    <p>正整數 N 扣掉 1 與自己以外的因數中，「除自己外最大的正因數（最大真因數）」必等於 N 除以它的「最小質因數 p」，即 最大真因數 ＝ N ÷ p，由此可逆推原數 N ＝ 最大真因數 × p。</p><p>將正整數寫成標準分解式 N＝p₁^a₁ × p₂^a₂ × … 後，若 A 是 B 的倍數（B 是 A 的因數），則 A 在每一個質因數上的指數次方都必須「大於或等於」B 的對應次方；求最大公因數取共同質因數較小次方，求最小公倍數取所有質因數較大次方。</p><p>互質定義為 gcd(a, b)＝1（兩數沒有大於 1 的共同質因數），絕不代表兩數本身都是質數（例如合數 8＝2³ 與 9＝3² 互質）；而數字 1 只有 1 個正因數，既不是質數也不是合數。</p>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">偶數最大真因數</th><td><span class="recall-target">偶數 N 的最小質因數必為 2</span></td><td><span class="recall-target">除自己外最大因數即為 N/2，例如 84 的最大真因數為 42</span></td></tr><tr><th scope="row">奇數最小質因數反推</th><td><span class="recall-target">若最大真因數為 35＝5×7，則 p≤5 且為奇質數</span></td><td><span class="recall-target">最小質因數 p 可能為 3（N＝105）或 5（N＝175），須核對 p 是否真為最小</span></td></tr><tr><th scope="row">因倍數指數不等式</th><td><span class="recall-target">2³×3²×5 是 2^a×3^b 的倍數 ⇒ 0≤a≤3 且 0≤b≤2</span></td><td><span class="recall-target">逐一檢查每個質因數次方是否不超過被整除數之次方</span></td></tr><tr><th scope="row">GCD×LCM 恆等檢核</th><td><span class="recall-target">對任意兩正整數 a、b，gcd(a,b)×lcm(a,b)＝a×b</span></td><td><span class="recall-target">注意此乘積公式僅對「兩個數」恆成立，三個數以上不可直接套用</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 05: School Midterm/Final & CAP Exam Archetypes -->
+  <section class="full-section archetype-section">
+    <h2><span class="sec-num">05</span>段考 × 會考 必考題型全覽</h2>
+    <p class="quiet sec-lead" style="margin-bottom:.35rem;">命題定位：近七年會考考查 5 次 · 七上第二次段考絕對核心、會考前段與中段高頻題</p>
+    <div class="archetype-grid">
+      <div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 I</span><span class="quiet">七上第二次段考基礎必考題</span></div>
+        <strong class="arch-title">2、3、4、5、9、11 倍數判別法與未知數位推理</strong>
+        <p><strong>必備知識：</strong>回推必備知識：4 的倍數看末兩位數；9（或 3）的倍數看各位數字總和是否被 9（或 3）整除；11 的倍數看「（奇數位數字和）−（偶數位數字和）」是否為 0 或 11 的倍數。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步先用末位數規則（2、4、5）鎖定個位數 △ 的有限可能 ➔ 第 2 步代入數字和（3、9）或奇偶位差（11）求 □ ➔ 第 3 步注意 0≤□≤9 單一數位限制並驗算。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 II</span><span class="quiet">七上第二次段考核心計算題</span></div>
+        <strong class="arch-title">標準分解式形式直接寫出 GCD 與 LCM</strong>
+        <p><strong>必備知識：</strong>回推必備知識：標準分解式底數必須全部是質數且由小到大排列（合數 6 必須先拆成 2×3 合併次方！）；GCD 取兩數共同質因數的最低次方，LCM 取兩數出現過所有質因數的最高次方。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步檢查式中有無合數（如 4, 6, 8, 9, 10, 15）並徹底拆成質數合併指數 ➔ 第 2 步對齊相同質因數欄位 ➔ 第 3 步依「公因取小、公倍取大」寫出結果。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 III</span><span class="quiet">七上第二次段考素養壓軸題</span></div>
+        <strong class="arch-title">長方形拼正方形塊數限制與植樹角落問題</strong>
+        <p><strong>必備知識：</strong>回推必備知識：最小正方形邊長 L＝lcm(長, 寬)，需用 (L/長)×(L/寬)＝m 塊；若放大為 k 倍大正方形（邊長 kL），所需塊數是以「平方倍 m×k²」成長！封閉多邊形等距種樹棵數＝周長÷間距。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步先求最小正方形邊長 lcm 與基本塊數 m ➔ 第 2 步解 m×k² ≤ 總塊數上限，找出最大正整數 k ➔ 第 3 步還原邊長 kL 與剩餘塊數（總數 − mk²）。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06: Worked Reasoning + Pitfall Defense + Authentic 5-Step Exam Practice -->
+  <div class="dual-strip">
+    <section class="work-card">
+      <h2><span class="sec-num">06</span>示範與推理</h2>
+      <p class="ex-prompt">有 48 枝鉛筆、60 個橡皮擦，分成內容完全相同的禮包且沒有剩餘，最多可分幾包？</p>
+      <ol class="steps"><li><span class="recall-target">48＝2⁴×3，60＝2²×3×5。</span></li><li><span class="recall-target">共同質因數取較小次方：2²×3＝12，所以最多 12 包。</span></li><li><span class="recall-target">每包鉛筆 48÷12＝4 枝，橡皮擦 60÷12＝5 個。</span></li></ol>
+    </section>
+    <section class="pitfall-card">
+      <h2><span class="sec-num">07</span>易錯避坑雷達</h2>
+      <p>1 不是質數；互質不代表兩個數各自都是質數，例如 8 與 9。</p>
+      <p class="supp-tip"><strong>防呆驗算檢查：</strong>12 必須同時整除兩種數量；只用 48＋60 再平均，不能保證每包內容相同。</p>
+    </section>
+  </div>
+
+  <section class="full-section">
+    <h2><span class="sec-num">08</span>實戰典範例題與五步階梯詳解</h2>
+    <div class="exam-worked-box">
+      <p class="exam-worked-stem">【111 會考數學精選改編】文具禮包平分裝袋之最大公因數應用：某文具店有原子筆 72 枝、筆記本 96 本、橡皮擦 120 個。店長想將這些文具全部分裝成若干個內容完全相同的福袋，且每種文具剛好分完沒有剩餘。請問最多可分裝成多少個福袋？此時每個福袋內有幾本筆記本？</p>
+      <ul class="exam-worked-opts"><li><strong>(A)</strong> 最多 12 個福袋，每袋有 8 本筆記本</li><li><strong>(B)</strong> 最多 24 個福袋，每袋有 4 本筆記本</li><li><strong>(C)</strong> 最多 24 個福袋，每袋有 5 本筆記本</li><li><strong>(D)</strong> 最多 48 個福袋，每袋有 2 本筆記本</li></ul>
+      <details class="answer-panel">
+        <summary>展開正確答案（B）與五步詳解</summary>
+        <div class="answer-body">
+          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】已知三種文具總數分別為原子筆 72 枝、筆記本 96 本、橡皮擦 120 個。關鍵句「內容完全相同且沒有剩餘」表示福袋個數必須同時整除 72、96、120；「最多可分裝成多少個」即求三數的最大公因數 gcd(72, 96, 120)，第二問再求「每袋筆記本數」。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱最大公因數原理（N-7-2）：將各數化為標準分解式後，取「共同擁有的質因數之最小次方」相乘即得最大公因數；而「每袋筆記本數 ＝ 筆記本總數 96 ÷ 福袋總數」。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+1. 將三數分別作質因數標準分解：
+   • 72 ＝ 8 × 9 ＝ 2³ × 3²
+   • 96 ＝ 32 × 3 ＝ 2⁵ × 3¹
+   • 120 ＝ 8 × 3 × 5 ＝ 2³ × 3¹ × 5¹
+2. 求最大公因數：三數共同質因數為 2 與 3，取最低次方得 gcd(72, 96, 120) ＝ 2³ × 3¹ ＝ 8 × 3 ＝ 24（最多可裝 24 個福袋）。
+3. 求每袋筆記本數量：96 ÷ 24 ＝ 4 本（順帶一提：原子筆每袋 72÷24＝3 枝，橡皮擦每袋 120÷24＝5 個），完全吻合選項 (B)。</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+• 選項 (A) 錯誤：短除法未除盡（漏除一個 2），只算出公因數 12 而非「最大」公因數 24。
+• 選項 (C) 錯誤：第一問算對 24 個福袋，但第二問粗心拿橡皮擦的數量 120 ÷ 24 ＝ 5 個張冠李戴當成筆記本數量。
+• 選項 (D) 錯誤：48 雖能整除 96，但 72 ÷ 48 與 120 ÷ 48 皆有餘數，非三數公因數。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版在短除法教學中皆強調：求「三個數」的最大公因數必須三個數都能被同除才算公因數（與求三個數最小公倍數兩兩可除不同）！逆向驗算：3、4、5 三數互質（gcd(3,4,5)＝1），證明 24 確為最大袋數無誤。</li></ol>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Active Recall Self-Test & 1/3/7/14-Day Spaced Repetition -->
+  <section class="recall-section">
+    <h2><span class="sec-num">09</span>闔上筆記，試著回想</h2>
+    <ol class="questions">
+      <li>24 與 36 的最大公因數是？<ul class="options"><li>A．6</li><li>B．12</li><li>C．24</li><li>D．72</li></ul></li><li>兩班車分別每 12 分、18 分發車，同時出發後至少幾分鐘再同時發車？<ul class="options"><li>A．6</li><li>B．24</li><li>C．36</li><li>D．72</li></ul></li>
+      <li><strong>費曼遷移任務：</strong>把 24 張紅卡與 36 張藍卡平均分成最多份，每份都包含兩色且沒有剩餘。</li>
+    </ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+    <details class="answer-panel">
+      <summary>參考解答與自評</summary>
+      <div class="answer-body">
+        <p><strong>第 1 題：</strong>B（12）。24＝2³×3，36＝2²×3²，取較小次方得 2²×3＝12。</p><p><strong>第 2 題：</strong>C（36）。時間要同時是 12 和 18 的倍數，最小公倍數為 36。</p>
+        <p><strong>進階自測參考：</strong>某正整數 N 不是偶數，且除自己以外最大的正因數為 45。若已知 N 的最小質因數為 3，求 N 的值並寫出其標準分解式驗算。 ➔ 因 N 的最大真因數 ＝ N ÷ 最小質因數 ＝ 45，且最小質因數為 3，故 N ＝ 45 × 3 ＝ 135。驗算：135 ＝ 3³ × 5，不是偶數，最小質因數確為 3，正因數由大到小為 135、45、27…，完全吻合。</p>
+        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
+      </div>
+    </details>
+    <div class="sr-bar">
+      <span><strong>科學間隔複習追蹤</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      </div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>課綱依據</strong>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=38" target="_blank" rel="noopener">N-7-1（PDF 38 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=38" target="_blank" rel="noopener">N-7-2（PDF 38 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=12" target="_blank" rel="noopener">n-IV-1（PDF 12 頁）</a></p>
+
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/math-7" target="_blank" rel="noopener">均一｜7 年級數學</a> · 知行學院完整版 A4 講義</p>
+    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/math-2">因數、倍數與質因數分解</a></p>
+  </footer>
+</article>
+  <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">
+    <a class="button outline" href="./math-1.html">← 上一章：正負數與絕對值</a>
+    <a class="quiet" href="../index.html?subject=math#catalog">共 40 章 · 第 2 章</a>
+    <a class="button outline" href="./math-3.html">下一章：分數運算與科學記號 →</a>
+  </nav>
+</main>
+</body>
+</html>

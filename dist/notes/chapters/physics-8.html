@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
+  <title>浮力與阿基米德原理（A4 完整重點講義）｜知行學院重點筆記</title>
+  <link rel="stylesheet" href="../notes.css">
+  <script src="../notes.js" defer></script>
+</head>
+<body>
+<a class="skip screen-only" href="#main">跳到主要內容</a>
+<header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a href="../index.html#catalog">章節目錄</a>
+  <a href="../index.html#downloads">A4 / A3 整冊下載</a>
+  <a href="../index.html#sources">均一與課綱依據</a>
+  <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
+</nav></header>
+<main id="main" class="shell note-shell">
+  <div class="note-toolbar screen-only">
+    <div class="actions">
+      <a class="button" download href="../pdf/physics-8.pdf">⬇ 下載完整 A4 PDF</a>
+      <a class="button outline" href="../a3/physics-8.html">🗺️ 切換 A3 橫式全景版</a>
+      <a class="button outline" download href="../pdf-a3/physics-8.pdf">⬇ 下載 A3 全景 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+    </div>
+    <a href="../index.html?subject=physics#catalog" class="quiet">← 回理化・物理目錄</a>
+  </div>
+  <article class="note" data-note-id="physics-8">
+  <header class="note-head">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="理化・物理學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#eff6ff" stroke="#1d4ed8" stroke-opacity="0.28" stroke-width="1.6"/>
+
+        <ellipse cx="32" cy="32" rx="20" ry="8" transform="rotate(-30 32 32)" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+        <ellipse cx="32" cy="32" rx="20" ry="8" transform="rotate(30 32 32)" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+        <ellipse cx="32" cy="32" rx="20" ry="8" transform="rotate(90 32 32)" fill="none" stroke="#d97706" stroke-width="1.8" stroke-dasharray="3,2"/>
+        <circle cx="32" cy="32" r="5.5" fill="#d97706"/>
+        <circle cx="46" cy="24" r="3" fill="#1d4ed8"/>
+
+  </svg></div>
+    <div class="note-head-text">
+      <div class="note-head-meta">
+        <span class="metadata">理化・物理 · 國二上學期</span>
+        <span class="pill">核心章節講義</span>
+        <span class="pill">108 課綱 Eb-IV-6 · tr-IV-1</span>
+      </div>
+      <h1>浮力與阿基米德原理</h1>
+      <p class="core">浸在流體中的物體受到向上的浮力，浮力大小等於物體所排開的流體重量（B＝V_排×D_液）。物體密度小於液體密度時上浮為浮體（B＝物重）；密度大於液體密度時下沉為沈體（B＝V_物×D_液＜物重）。</p>
+    </div>
+  </header>
+
+  <!-- 01 & 02: Cornell Cue Rail + Complete Unabridged Comparison Table -->
+  <div class="cornell-grid">
+    <aside class="cue-rail" aria-label="康乃爾提取線索與三版教材焦點">
+      <h2><span class="sec-num">01</span>康乃爾提取線索</h2>
+      <div class="cue-block"><strong>考場題眼與判題線索</strong><p>題幹出現「物體投入水／食鹽水／酒精中判斷浮沉」、「彈簧秤空氣中讀數 vs 浸入液中讀數」、「冰塊融化液面升降」或「貨輪由河水駛入海水吃水線變化」。</p></div>
+      <div class="cue-block"><strong>破題核心策略</strong><p><span class="recall-target">解浮力題絕對禁止一上來就亂代公式！永遠執行黃金兩步曲：【第 1 步比密度】D_物 ＜ D_液 為浮體，D_物 ＝ D_液 為懸浮體，D_物 ＞ D_液 為沉體；【第 2 步選軌道】凡浮體與懸浮體一律鎖死「B ＝ 物體本身重量 W（與液體密度無關！）」；凡完全沒入之沉體一律鎖死「B ＝ V_物 × D_液（與液體密度成正比，與沉沒深度無關！）」。</span></p></div>
+      <div class="cue-block"><strong>記憶口訣錨點</strong><p><span class="recall-target">① 抓基準：阿基米德原理看仔細（物體在流體中所受向上浮力，等於其所排開流體的重量：B） ② 分左右：浮力對照漂浮平衡，關鍵就在「沉體浮力條件」 ③ 避陷阱：小心「浮體所受的浮力等於「物體本身重量」，不是排開全部」別中計 ④ 穩驗算：最後代回「「浮力等於物重」只適用於沒有其他鉛直力的平衡情境」拿滿分！</span></p></div>
+      <div class="cue-block"><strong>康軒 · 翰林 · 南一三版焦點</strong><ul class="cue-pub-list"><li><b>康軒（從實例理解）：</b>阿基米德原理：物體在流體中所受向上浮力，等於其所排開流體的重量：B = ρ液 · V排 · g。</li><li><b>翰林（比較判準）：</b>物體密度大於液體密度 (ρ物 &gt; ρ液)，物體下沉至底，此時排開體積等於物體全部體積 (V排 = V物)｜實例與界線：鐵塊沈入水中：浮力 B = ρ水 · V物 &lt; W鐵；繼續往深水處下沉，只要 V排 不變則浮力不變</li><li><b>南一（動手推理）：</b>解題三步思維鏈：自由漂浮且靜止時，鉛直方向力平衡，浮力＝6 N。 ➔ 下壓使浸入體積增加，排開水的重量增加，因此浮力通常增大。</li></ul></div>
+    </aside>
+
+    <section class="notes-main">
+      <h2><span class="sec-num">02</span>章節重點（完整結構對照表）</h2>
+      <div class="note-table-wrap">
+        <table class="note-table">
+          <thead><tr><th style="width:20%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:35%;">課本實例與應用</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">阿基米德原理</th><td><span class="recall-target">物體在流體中所受向上浮力，等於其所排開流體的重量：B = ρ液 · V排 · g</span></td><td><span class="recall-target">物體在空氣中重 W，浸入水中秤得視重 W&#39;，則浮力 B = W - W&#39;（視重減輕量）</span></td></tr><tr><th scope="row">沉體浮力條件</th><td><span class="recall-target">物體密度大於液體密度 (ρ物 &gt; ρ液)，物體下沉至底，此時排開體積等於物體全部體積 (V排 = V物)</span></td><td><span class="recall-target">鐵塊沈入水中：浮力 B = ρ水 · V物 &lt; W鐵；繼續往深水處下沉，只要 V排 不變則浮力不變</span></td></tr><tr><th scope="row">浮體平衡條件</th><td><span class="recall-target">物體密度小於液體密度 (ρ物 &lt; ρ液)，物體漂浮平衡，向上浮力剛好等於物體總重 (B = W物)</span></td><td><span class="recall-target">木塊浮於水面：ρ水 · V排 · g = ρ木 · V物 · g；露出液面體積與液體密度成反比</span></td></tr><tr><th scope="row">同一物體不同液體漂浮</th><td><span class="recall-target">同一艘輪船自淡水河駛入大海（海水密度較大），浮力皆等於船重維持不變，但在海水中吃水較淺</span></td><td><span class="recall-target">漂浮物體在各液體中所受浮力相同；密度越大的液體中，浸入之 V排 越小</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- 03: Native Vector SVG Concept Diagram -->
+  <section class="note-diagram-card"><h2><span class="sec-num">03</span>視覺結構圖解</h2>
+    <div class="diagram-box">
+      <div class="diagram-header">
+        <span class="diagram-icon">📐</span>
+        <div class="diagram-title-group">
+          <strong>液體壓力與阿基米德浮力平衡模型</strong>
+          <span class="subtle">浮力 B ＝ 排開液體重 ＝ V_排 × D_液</span>
+        </div>
+      </div>
+      <div class="diagram-svg-wrap">
+        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="浮力與阿基米德" xmlns="http://www.w3.org/2000/svg">
+    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+
+      <!-- Beaker -->
+      <rect x="80" y="50" width="160" height="110" rx="4" fill="none" stroke="#3b789e" stroke-width="2.5"/>
+      <!-- Water Fill -->
+      <rect x="82" y="80" width="156" height="78" fill="#e8f3fa" fill-opacity="0.6"/>
+      <text x="210" y="95" font-size="11" font-weight="700" fill="#3b789e">液體 D_液</text>
+      <!-- Floating Body -->
+      <rect x="130" y="65" width="40" height="35" rx="3" fill="#fdf4e3" stroke="#c4821a" stroke-width="2"/>
+      <text x="150" y="87" font-size="11" font-weight="700" fill="#c4821a" text-anchor="middle">浮體</text>
+      <!-- Force vectors for floating body -->
+      <line x1="150" y1="50" x2="150" y2="30" stroke="#2d5c48" stroke-width="2.5"/>
+      <polygon points="150,25 146,33 154,33" fill="#2d5c48"/>
+      <text x="150" y="20" font-size="11" font-weight="700" fill="#2d5c48" text-anchor="middle">浮力 B</text>
+      <!-- Right Comparison Summary -->
+      <g transform="translate(280, 45)">
+        <rect x="0" y="0" width="220" height="125" rx="8" fill="#ffffff" stroke="#d6dfd9"/>
+        <text x="110" y="25" font-size="13" font-weight="800" fill="#1e3831" text-anchor="middle">狀態受力關鍵比較</text>
+        <line x1="15" y1="35" x2="205" y2="35" stroke="#d6dfd9"/>
+        <text x="20" y="55" font-size="12" font-weight="700" fill="#c4821a">● 浮體 (沉入部分)：</text>
+        <text x="35" y="72" font-size="11" fill="#687b74">B ＝ W_物 ＝ V_排 × D_液</text>
+        <text x="20" y="95" font-size="12" font-weight="700" fill="#b84735">● 沉體 (完全沉底)：</text>
+        <text x="35" y="112" font-size="11" fill="#687b74">B ＜ W_物 ， 視重 W' ＝ W − B</text>
+      </g>
+
+  </svg>
+      </div>
+      <p class="diagram-caption">浮體 (D_物 < D_液)：浮力等於物重，靜止於表面；沉體 (D_物 > D_液)：浮力小於物重，在液體中秤重變輕（視重 W＝W−B）。</p>
+    </div>
+  </section>
+
+  <!-- 04: Complete Deep Supplement Notes & Boundary Table (for core units) -->
+  <section class="full-section">
+    <h2><span class="sec-num">04</span>深度補充講義：浮體沉體雙軌判準、跨液體船隻吃水深度與彈簧秤液中減重法</h2>
+    <p>解浮力題切忌不分類就直接代公式！拿到題目先比物體密度 D物 與液體密度 D液：① 若 D物＜D液 為浮體，必優先用平衡法 B＝W物；② 若 D物＞D液 為沉體，必用排開液重法 B＝V物×D液；③ 若懸掛於彈簧秤下，則 B＝W空氣−W液中。</p><p>同一浮體（如貨輪或密度計）在純水與海水中皆漂浮時，因本身重量不變，故所受浮力「完全相等（B淡水＝B海水＝W船）」！但由 B＝V排×D液 知海水密度較大，排開海水體積 V排 較小，因此船由河口駛入大海時船身會微幅上浮（吃水變淺）。</p><p>純水冰塊（D冰≈0.9 g/cm³）漂浮在純水面上時，B＝W冰 ⇒ V排×1.0＝W冰，即排開水的體積 V排 恰好等於這塊冰完全熔化成水後的體積 V熔水（W冰÷1.0），故冰塊在純水中完全熔化後，杯內水面高度維持不變！</p>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">同體積比浮力</th><td><span class="recall-target">體積皆 100 cm³ 的保麗龍（D＝0.2）與鐵塊（D＝7.8）投入水中</span></td><td><span class="recall-target">保麗龍浮起 V排＝20 cm³（B＝20 gw）＜鐵塊沉底 V排＝100 cm³（B＝100 gw）</span></td></tr><tr><th scope="row">同質量比浮力</th><td><span class="recall-target">質量皆 100 g 的木塊（D＝0.6）與鋁塊（D＝2.7）投入水中</span></td><td><span class="recall-target">木塊浮體 B＝W＝100 gw ＞ 鋁塊沉體 B＝(100/2.7)×1.0≈37 gw</span></td></tr><tr><th scope="row">沉體深度影響</th><td><span class="recall-target">實心石塊完全沒入水面下 10 cm 處下沉至水面下 80 cm 處</span></td><td><span class="recall-target">V排 恆等於石塊體積且水密度不變，故下沉過程浮力大小維持不變</span></td></tr><tr><th scope="row">彈簧秤雙液求密度</th><td><span class="recall-target">金屬球空氣重 80 gw、浸水讀數 60 gw、浸未知液讀數 56 gw</span></td><td><span class="recall-target">水浮力 20 gw ⇒ V球＝20 cm³；未知液浮力 24 gw ⇒ D液＝24/20＝1.2 g/cm³</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 05: School Midterm/Final & CAP Exam Archetypes -->
+  <section class="full-section archetype-section">
+    <h2><span class="sec-num">05</span>段考 × 會考 必考題型全覽</h2>
+    <p class="quiet sec-lead" style="margin-bottom:.35rem;">命題定位：近七年會考（109～115）考查 7 次 · 八下第三次段考頭號大魔王與會考物理區別度關鍵題</p>
+    <div class="archetype-grid">
+      <div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 I</span><span class="quiet">八下第三次段考必考實驗圖表題</span></div>
+        <strong class="arch-title">彈簧秤吊掛圓柱體緩慢浸入液面之「讀數 vs 下降深度」折線圖判讀</strong>
+        <p><strong>必備知識：</strong>回推必備知識：① h＝0 時彈簧秤讀數即為物體實重 W；② 逐漸沒入過程 V_排 增加，浮力線性變大、彈簧秤讀數線性變小；③ 完全沒入後（折線變水平段！）即使深度再增加，V_排 固定等於 V_物，故浮力維持最大值 B_max ＝ W − W&#39;_水平段 ＝ V_物 × D_液 不再改變！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步讀 y 軸起點得物重 W ➔ 第 2 步讀水平段讀數 W&#39; 算出最大浮力 B ＝ W − W&#39; ➔ 第 3 步若液體為水（D＝1 g/cm³），最大浮力克重數值直接等於物體體積 V_物（cm³），再代入另一未知液體求 D_液！</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 II</span><span class="quiet">八下第三次段考與會考最高頻比較題</span></div>
+        <strong class="arch-title">同一物體投入不同密度液體 vs 同體積／同質量不同物體投入水中之浮力排序</strong>
+        <p><strong>必備知識：</strong>回推必備知識：① 同一物體在不同液體只要「皆為浮體（如貨輪在河水與海水）」，浮力皆等於船重 W，故 B_河 ＝ B_海（在密度大的海水中只是排開體積 V_排 變小、船身浮高一點！）；② 不同物體放同一液體（水）若「體積相同」，必比較實際排開水體積 V_排：完全沉底的鐵球與鋁球 V_排＝V_全 最大且相等，浮在水面的木球只沒入一部分 V_排 較小，故 B_鐵 ＝ B_鋁 ＞ B_木！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步先逐一比對每個物體密度與液體密度標出「浮」或「沉」 ➔ 第 2 步「同物重比浮力」優先看 B＝W（浮體相等＞沉體） ➔ 第 3 步「同液體比浮力」優先看誰的沒入體積 V_排 大（B＝V_排×D_液）。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 III</span><span class="quiet">八下第三次段考資優壓軸題</span></div>
+        <strong class="arch-title">純冰塊在水與鹽水中融化之液面高度變化與潛水艇沉浮控制</strong>
+        <p><strong>必備知識：</strong>回推必備知識：冰塊浮於純水時為浮體，B ＝ W_冰 ＝ m_冰 gw，故原來排開水的體積 V_排 ＝ B ÷ D_水 ＝ m_冰 ÷ 1 ＝ m_冰 cm³；當冰塊完全融化成水，質量守恆 m_化成水 ＝ m_冰，化成水的體積 V_水 ＝ m_冰 ÷ 1 ＝ m_冰 cm³，兩體積完全相等（V_水 ＝ V_排），故純水中冰融化水面「完全不變」！但若浮在密度 D＞1 的鹽水上，原來 V_排 ＝ m_冰/D ＜ V_水，融化後液面會「上升」！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步用浮體平衡寫出融化前排開液體體積 V_排 ＝ m_冰 ÷ D_液 ➔ 第 2 步用質量守恆寫出融化後水體積 V_水 ＝ m_冰 ÷ 1 ➔ 第 3 步直接比較 D_液 與 1 g/cm³ 大小判定液面不變或升降。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06: Worked Reasoning + Pitfall Defense + Authentic 5-Step Exam Practice -->
+  <div class="dual-strip">
+    <section class="work-card">
+      <h2><span class="sec-num">06</span>示範與推理</h2>
+      <p class="ex-prompt">重 6 N 木塊漂在水面，求浮力；壓到完全浸沒時浮力可能仍是 6 N 嗎？</p>
+      <ol class="steps"><li><span class="recall-target">自由漂浮且靜止時，鉛直方向力平衡，浮力＝6 N。</span></li><li><span class="recall-target">下壓使浸入體積增加，排開水的重量增加，因此浮力通常增大。</span></li><li><span class="recall-target">完全浸沒需額外向下力平衡多出的浮力，不能仍只用物重決定。</span></li></ol>
+    </section>
+    <section class="pitfall-card">
+      <h2><span class="sec-num">07</span>易錯避坑雷達</h2>
+      <p>浮體所受的浮力等於「物體本身重量」，不是排開全部物體體積的液體重；沈體沉入水底越深，若液體密度不變且未觸底壓緊，所受浮力維持不變。</p>
+      <p class="supp-tip"><strong>防呆驗算檢查：</strong>「浮力等於物重」只適用於沒有其他鉛直力的平衡情境，不是任何浸水物體都成立。</p>
+    </section>
+  </div>
+
+  <section class="full-section">
+    <h2><span class="sec-num">08</span>實戰典範例題與五步階梯詳解</h2>
+    <div class="exam-worked-box">
+      <p class="exam-worked-stem">【112 會考自然科精選改編】密度表判讀物體浮沉狀態與浮力大小計算：實驗桌上有甲、乙、丙三個實心正方體物塊，其質量與體積測量數據如下：
+• 甲物塊：質量 60 公克，體積 100 立方公分
+• 乙物塊：質量 100 公克，體積 100 立方公分
+• 丙物塊：質量 180 公克，體積 100 立方公分
+今將甲、乙、丙三個物塊同時輕放入裝滿純水（密度為 1.0 g/cm³）的深燒杯中（互不接觸且水足夠深），待靜止平衡後，甲、乙、丙三物塊所受浮力大小分別為 B_甲、B_乙、B_丙，則下列何者正確？</p>
+      <ul class="exam-worked-opts"><li><strong>(A)</strong> B_甲 ＝ 100 gw，且 B_甲 ＝ B_乙 ＝ B_丙</li><li><strong>(B)</strong> B_甲 ＝ 60 gw、B_乙 ＝ 100 gw、B_丙 ＝ 100 gw，故 B_乙 ＝ B_丙 ＞ B_甲</li><li><strong>(C)</strong> B_甲 ＝ 60 gw、B_乙 ＝ 100 gw、B_丙 ＝ 180 gw，故 B_丙 ＞ B_乙 ＞ B_甲</li><li><strong>(D)</strong> B_甲 ＝ 40 gw、B_乙 ＝ 100 gw、B_丙 ＝ 80 gw，故 B_乙 ＞ B_丙 ＞ B_甲</li></ul>
+      <details class="answer-panel">
+        <summary>展開正確答案（B）與五步詳解</summary>
+        <div class="answer-body">
+          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】三個實心物塊體積皆為 V ＝ 100 cm³，質量分別為 m_甲＝60 g、m_乙＝100 g、m_丙＝180 g，放入純水（D_水 ＝ 1.0 g/cm³）中。切忌看到體積都是 100 cm³ 就直接以為三個都排開 100 cm³ 的水！</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱浮力雙軌判準（Eb-IV-6）：
+1. 先算密度 D ＝ m / V 判定浮沉：D_物 ＜ 1.0 為浮體；D_物 ＝ 1.0 為懸浮體；D_物 ＞ 1.0 為沉體。
+2. 浮體與懸浮體受力平衡：浮力 B ＝ 物重 W；沉體完全沒入：浮力 B ＝ V_物 × D_液。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+1. 計算密度定浮沉：
+   • 甲：D_甲 ＝ 60 ÷ 100 ＝ 0.6 g/cm³ ＜ 1.0 ➔ 浮體（部分露出水面）！
+   • 乙：D_乙 ＝ 100 ÷ 100 ＝ 1.0 g/cm³ ＝ 1.0 ➔ 懸浮體（完全沒入水中任意處靜止）！
+   • 丙：D_丙 ＝ 180 ÷ 100 ＝ 1.8 g/cm³ ＞ 1.0 ➔ 沉體（完全沒入沉至杯底）！
+2. 計算三者所受浮力：
+   • 甲為浮體：B_甲 ＝ 甲本身重量 ＝ 60 gw（僅排開 60 cm³ 的水，40 cm³ 露出水面）。
+   • 乙為懸浮體：B_乙 ＝ 乙本身重量 ＝ 100 gw（排開 100 cm³ 水）。
+   • 丙為沉體：完全沒入 V_排 ＝ 100 cm³，故 B_丙 ＝ V_丙 × D_水 ＝ 100 × 1.0 ＝ 100 gw（小於其重量 180 gw 故下沉，差額 80 gw 由杯底支撐力承擔）。
+3. 比較大小：B_乙（100 gw）＝ B_丙（100 gw）＞ B_甲（60 gw），故選 (B)！</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+• 選項 (A) 錯誤：沒先比密度，誤以為甲也會整顆沒入水中排開 100 cm³ 水（若甲受 100 gw 浮力大於物重 60 gw，早就往上浮出水面了！）。
+• 選項 (C) 錯誤：對沉體丙誤套浮體公式 B＝W＝180 gw（若丙受 180 gw 浮力就不會沉底了！）。
+• 選項 (D) 錯誤：把甲露出體積 40 與丙杯底支撐力 80 誤當成浮力。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】這題完美示範阿基米德原理最大防坑點：「同體積物體丟入水中，最多只能排開自己體積 100 cm³ 的水（浮力天花板就是 100 gw）！」一眼就能把宣稱 B_丙＝180 gw 的選項秒刪！</li></ol>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Active Recall Self-Test & 1/3/7/14-Day Spaced Repetition -->
+  <section class="recall-section">
+    <h2><span class="sec-num">09</span>闔上筆記，試著回想</h2>
+    <ol class="questions">
+      <li>將質量 300 g、體積 500 cm³ 的保麗龍塊完全壓入純水中，此時保麗龍塊所受的浮力大小為？<ul class="options"><li>A．300 gw</li><li>B．500 gw</li><li>C．200 gw</li><li>D．800 gw</li></ul></li><li>同一顆鐵球先後放入純水（密度 1.0 g/cm³）與濃食鹽水（密度 1.2 g/cm³）中，鐵球皆沉入底部，則在何者中所受浮力較大？<ul class="options"><li>A．純水中較大</li><li>B．食鹽水中較大</li><li>C．兩者浮力相等</li><li>D．無法判斷</li></ul></li>
+      <li><strong>費曼遷移任務：</strong>拿一顆油土先捏成實心球放入水中觀察沉浮，再捏成碗狀小船放入水中，解釋為何相同質量的油土能浮起來。</li>
+    </ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+    <details class="answer-panel">
+      <summary>參考解答與自評</summary>
+      <div class="answer-body">
+        <p><strong>第 1 題：</strong>B（500 gw）。完全壓入水中時排開水體積等於物體體積 500 cm³，浮力＝500 cm³×1 g/cm³＝500 gw。</p><p><strong>第 2 題：</strong>B（食鹽水中較大）。鐵球在兩液體中皆完全沒入（V_排相同），因食鹽水密度較大，依 B＝V_排×D_液，在食鹽水中浮力較大。</p>
+        <p><strong>進階自測參考：</strong>一實心均質金屬塊在空氣中以彈簧秤測得重量為 270 gw；將其完全浸入純水（密度 1.0 g/cm³）中且不觸碰杯底時，彈簧秤讀數變為 170 gw。若改將此金屬塊完全浸入密度 0.80 g/cm³ 的酒精中，彈簧秤讀數將變為多少 gw？此金屬密度為何？ ➔ 金屬塊完全浸入純水中所受浮力 B水＝270−170＝100 gw；由 B水＝V物×D水 得金屬塊體積 V物＝100÷1.0＝100 cm³，故金屬密度 D物＝270÷100＝2.7 g/cm³（鋁）。改完全浸入酒精中，所受浮力 B酒＝V物×D酒＝100×0.80＝80 gw，此時彈簧秤讀數＝270−80＝190 gw。</p>
+        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
+      </div>
+    </details>
+    <div class="sr-bar">
+      <span><strong>科學間隔複習追蹤</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      </div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>課綱依據</strong>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf" target="_blank" rel="noopener">十二年國教自然科學課程綱要</a>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=29" target="_blank" rel="noopener">Eb-IV-6（PDF 29 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=25" target="_blank" rel="noopener">tr-IV-1（PDF 25 頁）</a></p>
+
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/cooc" target="_blank" rel="noopener">均一｜酷課雲學科專區</a> · 知行學院完整版 A4 講義</p>
+    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/physics-8">浮力與阿基米德原理</a></p>
+  </footer>
+</article>
+  <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">
+    <a class="button outline" href="./physics-3.html">← 上一章：光的反射、折射與成像</a>
+    <a class="quiet" href="../index.html?subject=physics#catalog">共 17 章 · 第 4 章</a>
+    <a class="button outline" href="./physics-9.html">下一章：液體壓力與大氣壓力 →</a>
+  </nav>
+</main>
+</body>
+</html>

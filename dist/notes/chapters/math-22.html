@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
+  <title>等差級數與求和公式（A4 完整重點講義）｜知行學院重點筆記</title>
+  <link rel="stylesheet" href="../notes.css">
+  <script src="../notes.js" defer></script>
+</head>
+<body>
+<a class="skip screen-only" href="#main">跳到主要內容</a>
+<header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a href="../index.html#catalog">章節目錄</a>
+  <a href="../index.html#downloads">A4 / A3 整冊下載</a>
+  <a href="../index.html#sources">均一與課綱依據</a>
+  <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
+</nav></header>
+<main id="main" class="shell note-shell">
+  <div class="note-toolbar screen-only">
+    <div class="actions">
+      <a class="button" download href="../pdf/math-22.pdf">⬇ 下載完整 A4 PDF</a>
+      <a class="button outline" href="../a3/math-22.html">🗺️ 切換 A3 橫式全景版</a>
+      <a class="button outline" download href="../pdf-a3/math-22.pdf">⬇ 下載 A3 全景 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+    </div>
+    <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
+  </div>
+  <article class="note" data-note-id="math-22">
+  <header class="note-head">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
+
+        <line x1="12" y1="48" x2="52" y2="48" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="18" y1="12" x2="18" y2="54" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M22 44 Q34 12 48 42" fill="none" stroke="#ef6c00" stroke-width="2.8" stroke-linecap="round"/>
+        <circle cx="35" cy="27" r="3.5" fill="#ef6c00"/>
+        <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
+
+  </svg></div>
+    <div class="note-head-text">
+      <div class="note-head-meta">
+        <span class="metadata">數學 · 國二下學期</span>
+        <span class="pill">核心章節講義</span>
+        <span class="pill">108 課綱 N-8-5 · n-IV-8</span>
+      </div>
+      <h1>等差級數與求和公式</h1>
+      <p class="core">等差級數是等差數列各項相加的和。首項 a₁、末項 aₙ、項數 n、公差 d 時，總和 Sₙ＝n(a₁＋aₙ)/2；若將 aₙ＝a₁＋(n−1)d 代入，亦可寫成 Sₙ＝n[2a₁＋(n−1)d]/2。求和時先確認項數 n 是關鍵。</p>
+    </div>
+  </header>
+
+  <!-- 01 & 02: Cornell Cue Rail + Complete Unabridged Comparison Table -->
+  <div class="cornell-grid">
+    <aside class="cue-rail" aria-label="康乃爾提取線索與三版教材焦點">
+      <h2><span class="sec-num">01</span>康乃爾提取線索</h2>
+      <div class="cue-block"><strong>考場題眼與判題線索</strong><p>題幹出現「共 n 排座位／鋼管堆疊共幾根」、「每天比前一天多存 d 元共存多少元」、「已知前 n 項和 Sₙ 反求第 n 項 aₙ」或「遞減等差級數前幾項和 Sₙ 最大」。</p></div>
+      <div class="cue-block"><strong>破題核心策略</strong><p><span class="recall-target">算等差級數和永遠先集齊「項數 n」！（若只給首項、末項與公差，務必先用植樹間隔公式 <code class="supp-code">n ＝ (aₙ − a₁) ÷ d ＋ 1</code> 求出項數，千萬別漏加 <code class="supp-code">1</code>！）；有首末項用 <code class="supp-code">n(a₁ ＋ aₙ) / 2</code>，給首項與公差用 <code class="supp-code">n[2a₁ ＋ (n − 1)d] / 2</code>；遇到「首項為正、公差為負，問前幾項和 Sₙ 最大」，只要把所有「大於 0 的正數項」全部加起來即為最大值！</span></p></div>
+      <div class="cue-block"><strong>記憶口訣錨點</strong><p><span class="recall-target">① 抓基準：首末項求和公式看仔細（Sₙ = n(a₁ + aₙ) / 2，項數乘以平均） ② 分左右：第 n 項對照前 n 項和，關鍵就在「公差求和公式」 ③ 避陷阱：小心「計算項數時容易忘記加 1（項數 n＝(末項−首項」別中計 ④ 穩驗算：最後代回「排與排之間只有 14 次增加；把 15×2 加到」拿滿分！</span></p></div>
+      <div class="cue-block"><strong>康軒 · 翰林 · 南一三版焦點</strong><ul class="cue-pub-list"><li><b>康軒（康軒 8年級下：1-1等差數列；康軒 8年級下：1-1等差數列、1-2等差級數；康軒 8年級下：1-2等差級數；康軒 8年級下：1-3等比數列；康軒 8年級下：1-3等比數列、2-1函數與函數圖形）：</b>首末項求和公式：Sₙ = n(a₁ + aₙ) / 2，項數乘以平均值。</li><li><b>翰林（比較判準）：</b>Sₙ = n[2a₁ + (n - 1)d] / 2，未知末項時使用｜實例與界線：首項 5、公差 4：S₈ = 8[2(5) + 7(4)]/2 = 8(38)/2 = 152</li><li><b>南一（動手推理）：</b>解題三步思維鏈：第 15 排＝12＋14×2＝40 席。 ➔ 首尾和 12＋40＝52，總和＝15×52÷2＝390 席。</li></ul></div>
+    </aside>
+
+    <section class="notes-main">
+      <h2><span class="sec-num">02</span>章節重點（完整結構對照表）</h2>
+      <div class="note-table-wrap">
+        <table class="note-table">
+          <thead><tr><th style="width:20%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:35%;">課本實例與應用</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">首末項求和公式</th><td><span class="recall-target">Sₙ = n(a₁ + aₙ) / 2，項數乘以平均值</span></td><td><span class="recall-target">首項 3、末項 39、項數 10：S₁₀ = 10(3 + 39)/2 = 210</span></td></tr><tr><th scope="row">公差求和公式</th><td><span class="recall-target">Sₙ = n[2a₁ + (n - 1)d] / 2，未知末項時使用</span></td><td><span class="recall-target">首項 5、公差 4：S₈ = 8[2(5) + 7(4)]/2 = 8(38)/2 = 152</span></td></tr><tr><th scope="row">級數與通項關係</th><td><span class="recall-target">aₙ = Sₙ - Sₙ₋₁（n ≥ 2）；a₁ = S₁</span></td><td><span class="recall-target">已知 Sₙ = 2n² + 3n，則 a₁ = S₁ = 5，a₂ = S₂ - S₁ = 14 - 5 = 9</span></td></tr><tr><th scope="row">生活情境求和</th><td><span class="recall-target">堆疊木樁、劇院座位、存錢計畫等應用問題</span></td><td><span class="recall-target">最前排 20 坐位，每排增 2 位，共 15 排：S₁₅ = 15[40 + 14×2]/2 = 510</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- 03: Native Vector SVG Concept Diagram -->
+  <section class="note-diagram-card"><h2><span class="sec-num">03</span>視覺結構圖解</h2>
+    <div class="diagram-box">
+      <div class="diagram-header">
+        <span class="diagram-icon">📐</span>
+        <div class="diagram-title-group">
+          <strong>等差級數倒轉相加與求和公式推導</strong>
+          <span class="subtle">Sₙ ＝ n(a₁ ＋ aₙ) / 2 ＝ n[2a₁ ＋ (n−1)d] / 2</span>
+        </div>
+      </div>
+      <div class="diagram-svg-wrap">
+        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="等差級數求和" xmlns="http://www.w3.org/2000/svg">
+    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+
+      <g transform="translate(60, 45)">
+        <rect x="0" y="0" width="420" height="70" rx="8" fill="#e6f3eb" stroke="#45825b" stroke-width="1.5"/>
+        <text x="30" y="30" font-size="13" font-weight="700" fill="#2d5c48">  Sₙ ＝ a₁ ＋ a₂ ＋ … ＋ aₙ</text>
+        <text x="30" y="55" font-size="13" font-weight="700" fill="#2d5c48">＋Sₙ ＝ aₙ ＋ … ＋ a₂ ＋ a₁</text>
+      </g>
+      <text x="270" y="135" font-size="12" font-weight="800" fill="#b84735" text-anchor="middle">2 Sₙ ＝ n × (a₁ ＋ aₙ)</text>
+      <rect x="140" y="150" width="260" height="40" rx="8" fill="#fdf4e3" stroke="#c4821a" stroke-width="2"/>
+      <text x="270" y="176" font-size="14" font-weight="800" fill="#c4821a" text-anchor="middle">Sₙ ＝ n(a₁ ＋ aₙ) / 2</text>
+
+  </svg>
+      </div>
+      <p class="diagram-caption">將數列首尾配對倒轉相加，每組和皆為 (a₁＋aₙ)，總共有 n 組，折半即得等差級數梯形求和公式。</p>
+    </div>
+  </section>
+
+  <!-- 04: Complete Deep Supplement Notes & Boundary Table (for core units) -->
+  <section class="full-section">
+    <h2><span class="sec-num">04</span>深度補充講義：等差級數項數植樹加一、梯形求和公式與前 n 項和極值判讀</h2>
+    <p>等差級數求和（N-8-5）有兩套等價核心公式：已知首項 a₁、末項 aₙ 與項數 n 時，首選高斯梯形公式 Sₙ ＝ n(a₁＋aₙ)/2；已知首項 a₁、公差 d 與項數 n 時，代入 aₙ＝a₁＋(n−1)d 得 Sₙ ＝ n[2a₁＋(n−1)d]/2。</p><p>若題目只給首項、末項與公差（如求 23＋27＋31＋…＋99），第一步必先求「項數 n」：利用 n ＝ (末項 − 首項) ÷ 公差 ＋ 1（植樹原理：頭尾兩項都包含，間隔數加 1 才是總項數！），漏加 1 是八下第一次段考最常見失誤。</p><p>進階級數兩大段考考點：① 已知前 n 項和公式 Sₙ（如 Sₙ＝2n²＋3n）反求第 n 項時，當 n≥2 用 aₙ ＝ Sₙ − Sₙ₋₁，n＝1 用 a₁ ＝ S₁；② 首項為正、公差為負的遞減等差數列求 Sₙ 最大值時，只需找出「所有大於或等於 0 的項」全部相加（若出現 0 項，含不含 0 項總和相同，故最大值對應兩個 n）！</p>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">先求項數再代梯形公式</th><td><span class="recall-target">20＋24＋28＋…＋80：項數 n＝(80−20)÷4＋1＝16</span></td><td><span class="recall-target">總和 S₁₆ ＝ 16×(20＋80)÷2 ＝ 8×100 ＝ 800</span></td></tr><tr><th scope="row">奇數項級數等於中間項乘 n</th><td><span class="recall-target">等差級數共 (2k−1) 項時，S₂ₖ₋₁ ＝ 項數 × 正中央項 aₖ</span></td><td><span class="recall-target">例如 S₉ ＝ 9(a₁＋a₉)/2 ＝ 9 × a₅，已知 S₉＝90 立得 a₅＝10</span></td></tr><tr><th scope="row">由 Sₙ 差值還原單項 aₙ</th><td><span class="recall-target">a₁ ＝ S₁；當 n≥2 時，aₙ ＝ Sₙ − Sₙ₋₁</span></td><td><span class="recall-target">例如 S₁₀ − S₉ 即為第 10 項 a₁₀，S₁₀ − S₇ 為 a₈＋a₉＋a₁₀</span></td></tr><tr><th scope="row">遞減級數和最大臨界點</th><td><span class="recall-target">a₁＝25, d＝−4 ⇒ aₙ＝29−4n ≥ 0 ⇒ n ≤ 7.25</span></td><td><span class="recall-target">前 7 項皆為正數、第 8 項起變負數，故 n＝7 時 S₇ 有唯一最大值</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 05: School Midterm/Final & CAP Exam Archetypes -->
+  <section class="full-section archetype-section">
+    <h2><span class="sec-num">05</span>段考 × 會考 必考題型全覽</h2>
+    <p class="quiet sec-lead" style="margin-bottom:.35rem;">命題定位：近七年會考（109～115）考查 6 次 · 八下第一次段考壓軸與會考數列級數必考題</p>
+    <div class="archetype-grid">
+      <div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 I</span><span class="quiet">八下第一次段考必考基礎陷阱題</span></div>
+        <strong class="arch-title">給首項、末項與公差先求「項數 n ＝ (末−首)/d ＋ 1」再套梯形公式求和</strong>
+        <p><strong>必備知識：</strong>回推必備知識：先找範圍內第一個合格首項（<code class="supp-code">7×14＋2 ＝ 100</code>，若含端點則首項 100，若問「之間不含端點」則首項 <code class="supp-code">7×15＋2 ＝ 107</code>）與最後一個合格末項（<code class="supp-code">7×42＋2 ＝ 296</code>），公差 <code class="supp-code">d ＝ 7</code>；項數 <code class="supp-code">n ＝ (末項 − 首項) ÷ 7 ＋ 1</code>，最後代入 <code class="supp-code">Sₙ ＝ n(首 ＋ 末) / 2</code>。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步用除法精確抓出範圍內第一項 <code class="supp-code">a₁</code> 與最後一項 <code class="supp-code">aₙ</code> ➔ 第 2 步套 <code class="supp-code">(aₙ − a₁) ÷ d ＋ 1</code> 求項數 n ➔ 第 3 步套梯形公式除以 2。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 II</span><span class="quiet">八下第一次段考與會考核心應用題</span></div>
+        <strong class="arch-title">階梯劇場座位／木材堆疊總數與等差中項奇數項速算（S₂ₖ₋₁ ＝ 項數 × 正中央項）</strong>
+        <p><strong>必備知識：</strong>回推必備知識：因為首尾對稱配對 <code class="supp-code">a₁ ＋ a₁₅ ＝ 2 a₈</code>，故奇數項等差級數和 <code class="supp-code">S₁₅ ＝ 15 × (a₁＋a₁₅)/2 ＝ 15 × a₈</code>！已知 <code class="supp-code">S₁₅ ＝ 225</code>，連首項公差都不用算，直接 <code class="supp-code">225 ÷ 15 ＝ 15</code> 一秒得出正中央項 <code class="supp-code">a₈ ＝ 15</code>！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步生活排數題先確認總排數 n、首排 <code class="supp-code">a₁</code> 與公差 <code class="supp-code">d</code> ➔ 第 2 步若項數為奇數 <code class="supp-code">2k−1</code> 且給總和求中央項 <code class="supp-code">aₖ</code>，直接用 <code class="supp-code">S ÷ 項數</code> 秒殺！</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 III</span><span class="quiet">八下第一次段考壓軸挑戰題</span></div>
+        <strong class="arch-title">遞減等差級數「前 n 項和 Sₙ 何時有最大值」與「由 Sₙ 公式相減還原 aₙ ＝ Sₙ − Sₙ₋₁」</strong>
+        <p><strong>必備知識：</strong>回推必備知識：① 當數列由正遞減變負時，只要還加正數總和就會繼續變大，一旦加上負數總和就開始變小！故令 <code class="supp-code">aₙ ≥ 0</code> 找出所有非負項加總即得 <code class="supp-code">Sₙ</code> 最大值（注意：若某項恰好等於 <code class="supp-code">0</code>，加不加 0 總和一樣大，此時最大值對應兩個相鄰的 n！）；② 第 10 項單獨的值 <code class="supp-code">a₁₀ ＝ 前 10 項總和 S₁₀ − 前 9 項總和 S₉</code>！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步求 Sₙ 極值千萬別展開二次函數配方，直接解 <code class="supp-code">aₙ ≥ 0</code> 抓出最後一個正數項（並檢查有無 0 項！） ➔ 第 2 步給 <code class="supp-code">Sₙ</code> 多項式求單項 <code class="supp-code">a₁₀</code> 直接算 <code class="supp-code">S₁₀ − S₉</code>！</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06: Worked Reasoning + Pitfall Defense + Authentic 5-Step Exam Practice -->
+  <div class="dual-strip">
+    <section class="work-card">
+      <h2><span class="sec-num">06</span>示範與推理</h2>
+      <p class="ex-prompt">劇場第一排 12 席，每後一排增加 2 席，共 15 排，總共有幾席？</p>
+      <ol class="steps"><li><span class="recall-target">第 15 排＝12＋14×2＝40 席。</span></li><li><span class="recall-target">首尾和 12＋40＝52，總和＝15×52÷2＝390 席。</span></li><li><span class="recall-target">也可用 15×12＋2×(0＋1＋…＋14) 檢查同一結果。</span></li></ol>
+    </section>
+    <section class="pitfall-card">
+      <h2><span class="sec-num">07</span>易錯避坑雷達</h2>
+      <p>計算項數時容易忘記加 1（項數 n＝(末項−首項)/公差 ＋ 1）；公式中的分母是除以 2，不可漏掉。</p>
+      <p class="supp-tip"><strong>防呆驗算檢查：</strong>排與排之間只有 14 次增加；把 15×2 加到首排會多算一段公差。</p>
+    </section>
+  </div>
+
+  <section class="full-section">
+    <h2><span class="sec-num">08</span>實戰典範例題與五步階梯詳解</h2>
+    <div class="exam-worked-box">
+      <p class="exam-worked-stem">【111 會考數學精選改編】階梯式露天劇場座位總數之等差級數求解：一個扇形露天劇場共有 20 排座位，已知最前方的第 1 排設有 18 個座位，往後每一排都固定比前一排多設 2 個座位。請問這個露天劇場全部 20 排總共有多少個座位？</p>
+      <ul class="exam-worked-opts"><li><strong>(A)</strong> 700 個</li><li><strong>(B)</strong> 740 個</li><li><strong>(C)</strong> 760 個</li><li><strong>(D)</strong> 800 個</li></ul>
+      <details class="answer-panel">
+        <summary>展開正確答案（B）與五步詳解</summary>
+        <div class="answer-body">
+          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】劇場總排數（項數）<code class="supp-code">n ＝ 20</code>；第 1 排座位數（首項）<code class="supp-code">a₁ ＝ 18</code>；往後每排多 2 個（公差 <code class="supp-code">d ＝ ＋2</code>）。目標求全部 20 排總座位數（等差級數前 20 項和 <code class="supp-code">S₂₀</code>）。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱等差級數求和公式（N-8-5）：先算第 20 排末項 <code class="supp-code">a₂₀ ＝ a₁ ＋ (20 − 1)d</code>，再套梯形公式 <code class="supp-code">S₂₀ ＝ 20 × (a₁ ＋ a₂₀) ÷ 2</code>。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+1. 求最後一排（第 20 排）座位數 <code class="supp-code">a₂₀</code>：<code class="supp-code">a₂₀ ＝ 18 ＋ 19 × 2 ＝ 18 ＋ 38 ＝ 56</code> 個。
+2. 套用等差級數梯形求和公式：<code class="supp-code">S₂₀ ＝ 20 × (18 ＋ 56) ÷ 2 ＝ 10 × 74 ＝ 740</code> 個。
+3. 雙重驗算（展開式）：<code class="supp-code">20 × [2(18) ＋ 19 × 2] ÷ 2 ＝ 10 × (36 ＋ 38) ＝ 740</code> 個，完全符合選項 (B)！</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+• 選項 (A) 錯誤：算末項時少加了兩次公差（誤算成 <code class="supp-code">18 ＋ 17×2</code> 或乘法筆誤）。
+• 選項 (C) 錯誤：最常見失誤——誤以為第 20 排要加 <code class="supp-code">20</code> 次公差（把末項算成 <code class="supp-code">18 ＋ 20×2 ＝ 58</code>，導致總和變成 <code class="supp-code">10 × 76 ＝ 760</code>）！
+• 選項 (D) 錯誤：粗估整數倍運算失誤。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版皆提醒：先花 5 秒單獨算出末項 <code class="supp-code">a₂₀ ＝ 56</code> 寫出來，再代 <code class="supp-code">(首 ＋ 末) × 項數 ÷ 2</code>，比直接背長長的 <code class="supp-code">[2a₁＋(n−1)d]</code> 公式更直觀且更不容易抄錯括號！</li></ol>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Active Recall Self-Test & 1/3/7/14-Day Spaced Repetition -->
+  <section class="recall-section">
+    <h2><span class="sec-num">09</span>闔上筆記，試著回想</h2>
+    <ol class="questions">
+      <li>等差級數首項 4，公差 3，前 10 項的和 S₁₀ 為多少？<ul class="options"><li>A．145</li><li>B．160</li><li>C．175</li><li>D．190</li></ul></li><li>連續正整數從 1 加到 50（1＋2＋3＋…＋50）的總和是？<ul class="options"><li>A．1225</li><li>B．1275</li><li>C．1300</li><li>D．2550</li></ul></li>
+      <li><strong>費曼遷移任務：</strong>一個階梯形鋼管堆，最上層 5 根，每往下一層多 2 根，共堆疊 10 層，利用等差級數公式計算鋼管總數。</li>
+    </ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+    <details class="answer-panel">
+      <summary>參考解答與自評</summary>
+      <div class="answer-body">
+        <p><strong>第 1 題：</strong>C（175）。套用公式 Sₙ＝n[2a₁＋(n−1)d]/2，得 10×[2×4＋9×3]/2＝10×35/2＝175。</p><p><strong>第 2 題：</strong>B（1275）。套用梯形求和公式：項數 50，S₅₀＝50×(1＋50)/2＝25×51＝1275。</p>
+        <p><strong>進階自測參考：</strong>在 50 到 150 之間（含頭尾）所有被 6 除餘 2 的正整數共有幾個？它們的總和是多少？ ➔ 被 6 除餘 2 的數構成公差 d＝6 的等差數列。在 50～150 間最小者為 6×8＋2 ＝ 50（首項 a₁＝50），最大者為 6×24＋2 ＝ 146（末項 aₙ＝146）。項數 n ＝ (146 − 50) ÷ 6 ＋ 1 ＝ 96 ÷ 6 ＋ 1 ＝ 17 個。總和 S₁₇ ＝ 17 × (50 ＋ 146) ÷ 2 ＝ 17 × 98 ＝ 1666。</p>
+        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
+      </div>
+    </details>
+    <div class="sr-bar">
+      <span><strong>科學間隔複習追蹤</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      </div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>課綱依據</strong>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=40" target="_blank" rel="noopener">N-8-5（PDF 40 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=12" target="_blank" rel="noopener">n-IV-8（PDF 12 頁）</a></p>
+
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/math-8" target="_blank" rel="noopener">均一｜8 年級數學</a> · 知行學院完整版 A4 講義</p>
+    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/math-22">等差級數與求和公式</a> ｜ <strong>相關課綱補強</strong>　<a href="./math-sequences.html">數列規律與等比數列</a></p>
+  </footer>
+</article>
+  <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">
+    <a class="button outline" href="./math-15.html">← 上一章：平行線、四邊形與尺規</a>
+    <a class="quiet" href="../index.html?subject=math#catalog">共 40 章 · 第 23 章</a>
+    <a class="button outline" href="./math-23.html">下一章：多邊形的內角和與外角和 →</a>
+  </nav>
+</main>
+</body>
+</html>

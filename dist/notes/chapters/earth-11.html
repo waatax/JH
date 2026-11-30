@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
+  <title>地震波傳播特性與臺灣活動斷層防震防災（A4 完整重點講義）｜知行學院重點筆記</title>
+  <link rel="stylesheet" href="../notes.css">
+  <script src="../notes.js" defer></script>
+</head>
+<body>
+<a class="skip screen-only" href="#main">跳到主要內容</a>
+<header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a href="../index.html#catalog">章節目錄</a>
+  <a href="../index.html#downloads">A4 / A3 整冊下載</a>
+  <a href="../index.html#sources">均一與課綱依據</a>
+  <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
+</nav></header>
+<main id="main" class="shell note-shell">
+  <div class="note-toolbar screen-only">
+    <div class="actions">
+      <a class="button" download href="../pdf/earth-11.pdf">⬇ 下載完整 A4 PDF</a>
+      <a class="button outline" href="../a3/earth-11.html">🗺️ 切換 A3 橫式全景版</a>
+      <a class="button outline" download href="../pdf-a3/earth-11.pdf">⬇ 下載 A3 全景 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+    </div>
+    <a href="../index.html?subject=earth#catalog" class="quiet">← 回地球科學目錄</a>
+  </div>
+  <article class="note" data-note-id="earth-11">
+  <header class="note-head">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="地球科學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#ecfeff" stroke="#0e7490" stroke-opacity="0.28" stroke-width="1.6"/>
+
+        <circle cx="32" cy="32" r="17" fill="#a5f3fc" stroke="#0e7490" stroke-width="2.2"/>
+        <path d="M18 28 Q26 22 33 27 T47 26" fill="none" stroke="#0e7490" stroke-width="2"/>
+        <path d="M17 38 Q26 33 34 39 T46 37" fill="none" stroke="#ca8a04" stroke-width="2"/>
+        <ellipse cx="32" cy="32" rx="25" ry="7" transform="rotate(-22 32 32)" fill="none" stroke="#ca8a04" stroke-width="1.8"/>
+
+  </svg></div>
+    <div class="note-head-text">
+      <div class="note-head-meta">
+        <span class="metadata">地球科學 · 國三上學期</span>
+        <span class="pill">核心章節講義</span>
+        <span class="pill">108 課綱 Ia-IV-4 · tr-IV-1</span>
+      </div>
+      <h1>地震波傳播特性與臺灣活動斷層防震防災</h1>
+      <p class="core">地下岩層斷裂錯動引發地震，釋放能量以地震波向外傳播。體波分為 P 波（原發波、縱波，介質振動與波前進平行，波速較快先到達）與 S 波（剪力波、橫波，介質振動與波前進垂直，波速慢但振幅大、破壞力強）。地震預警系統利用 P 波先到達的數秒到數十秒時差發出警報。臺灣活動斷層眾多，防震需重視建物耐震結構與緊急避難演練。</p>
+    </div>
+  </header>
+
+  <!-- 01 & 02: Cornell Cue Rail + Complete Unabridged Comparison Table -->
+  <div class="cornell-grid">
+    <aside class="cue-rail" aria-label="康乃爾提取線索與三版教材焦點">
+      <h2><span class="sec-num">01</span>康乃爾提取線索</h2>
+      <div class="cue-block"><strong>考場題眼與判題線索</strong><p>題幹附上「中央氣象署地震報告單（含震源深度、芮氏規模、各縣市震度）」、「多測站 P 波與 S 波抵達時刻紀錄表」、「國家級強震即時警報預警秒數與盲區」或「盆地場址效應、土壤液化條件與防震三步驟」。</p></div>
+      <div class="cue-block"><strong>破題核心策略</strong><p><span class="recall-target">看到地震報告先鎖定鐵律：「同一次地震，全臺灣、全世界所有測站算出的『地震規模』永遠只有同一個數字（甲＝乙＝丙）！」只有「震度」會隨震央距與地質鬆軟度而不同。看到 P 波與 S 波抵達時間表，立刻相減求「S−P 到達時間差 Δt」：Δt 越小代表離震央越近（易落入預警盲區），Δt 越大代表離震央越遠（預警黃金秒數越長）！</span></p></div>
+      <div class="cue-block"><strong>記憶口訣錨點</strong><p><span class="recall-target">① 抓基準：地震波 P 波與 S 波看仔細（P 波（縱波）：質點振動平行波傳播，速度快，先到達地） ② 分左右：規模對照震度，關鍵就在「地震規模 vs 各地震度」 ③ 避陷阱：小心「地震規模（如芮氏規模 6.5）代表地震釋放的能量」別中計 ④ 穩驗算：最後代回「單站距離不能唯一定位震央；需要多站資料與合適模型」拿滿分！</span></p></div>
+      <div class="cue-block"><strong>康軒 · 翰林 · 南一三版焦點</strong><ul class="cue-pub-list"><li><b>康軒（從實例理解）：</b>地震波 P 波與 S 波：P 波（縱波）：質點振動平行波傳播，速度快，先到達地面。</li><li><b>翰林（比較判準）：</b>芮氏規模 (M)：描述地震釋放總能量，單次地震只有一個數值（無單位）｜實例與界線：震度 (Intensity)：描述特定測站地面搖晃程度，臺灣採 0~7 級（含 5弱/5強/6弱/6強）</li><li><b>南一（動手推理）：</b>解題三步思維鏈：P 波通常較快，S 波較慢，離震源越遠，兩者傳播時間差通常越大。 ➔ 因此乙站較遠，這是相對距離判斷。</li></ul></div>
+    </aside>
+
+    <section class="notes-main">
+      <h2><span class="sec-num">02</span>章節重點（完整結構對照表）</h2>
+      <div class="note-table-wrap">
+        <table class="note-table">
+          <thead><tr><th style="width:20%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:35%;">課本實例與應用</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">地震波 P 波與 S 波</th><td><span class="recall-target">P 波（縱波）：質點振動平行波傳播，速度快，先到達地面</span></td><td><span class="recall-target">S 波（橫波）：質點振動垂直波傳播，速度慢，剪切破壞力大，不能通過外地核液態</span></td></tr><tr><th scope="row">地震規模 vs 各地震度</th><td><span class="recall-target">芮氏規模 (M)：描述地震釋放總能量，單次地震只有一個數值（無單位）</span></td><td><span class="recall-target">震度 (Intensity)：描述特定測站地面搖晃程度，臺灣採 0~7 級（含 5弱/5強/6弱/6強）</span></td></tr><tr><th scope="row">活動斷層與地表破裂</th><td><span class="recall-target">過去十萬年內曾活動且未來可能再次活動的斷層</span></td><td><span class="recall-target">車籠埔斷層於 921 地震造成地表逆衝錯動，斷層帶上方建築破壞最烈</span></td></tr><tr><th scope="row">防震避險黃金三原則</th><td><span class="recall-target">地震發生時：趴下 (Drop)、掩護 (Cover)、穩住 (Hold on)</span></td><td><span class="recall-target">保護頭頸部、遠離玻璃吊燈、切勿盲目向外狂奔跳樓；平時備妥緊急避難包</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- 03: Native Vector SVG Concept Diagram -->
+  <section class="note-diagram-card"><h2><span class="sec-num">03</span>視覺結構圖解</h2>
+    <div class="diagram-box">
+      <div class="diagram-header">
+        <span class="diagram-icon">📐</span>
+        <div class="diagram-title-group">
+          <strong>地震波 P波與 S波傳播特性及時差判讀</strong>
+          <span class="subtle">P波（縱波／快／上下震動）率先抵達，S波（橫波／慢／破壞力大）緊隨其後</span>
+        </div>
+      </div>
+      <div class="diagram-svg-wrap">
+        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="地震波特性比較" xmlns="http://www.w3.org/2000/svg">
+    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+
+      <!-- P Wave (Compressional) -->
+      <g transform="translate(50, 30)">
+        <rect x="0" y="0" width="440" height="60" rx="6" fill="#e8f3fa" stroke="#3b789e"/>
+        <text x="20" y="26" font-size="13" font-weight="800" fill="#3b789e">P 波 (Primary Wave) · 縱波 / 疏密波</text>
+        <text x="20" y="46" font-size="11" fill="#1e3831">速度最快 (5~7 km/s) · 先抵達 · 介質上下震動 · 可穿透固、液、氣態</text>
+        <!-- Wave marks -->
+        <line x1="330" y1="18" x2="330" y2="42" stroke="#3b789e" stroke-width="3"/>
+        <line x1="340" y1="18" x2="340" y2="42" stroke="#3b789e" stroke-width="3"/>
+        <line x1="355" y1="18" x2="355" y2="42" stroke="#3b789e" stroke-width="1"/>
+        <line x1="375" y1="18" x2="375" y2="42" stroke="#3b789e" stroke-width="1"/>
+        <line x1="390" y1="18" x2="390" y2="42" stroke="#3b789e" stroke-width="3"/>
+        <line x1="400" y1="18" x2="400" y2="42" stroke="#3b789e" stroke-width="3"/>
+      </g>
+      <!-- S Wave (Shear) -->
+      <g transform="translate(50, 105)">
+        <rect x="0" y="0" width="440" height="60" rx="6" fill="#faece8" stroke="#b84735"/>
+        <text x="20" y="26" font-size="13" font-weight="800" fill="#b84735">S 波 (Secondary Wave) · 橫波 / 剪力波</text>
+        <text x="20" y="46" font-size="11" fill="#1e3831">速度較慢 (3~4 km/s) · 後抵達 · 左右劇烈搖晃破壞大 · 僅能穿透固態</text>
+        <!-- Sine wave -->
+        <path d="M 330 30 Q 345 10 360 30 T 390 30 T 420 30" fill="none" stroke="#b84735" stroke-width="2.5"/>
+      </g>
+      <text x="270" y="190" font-size="12" font-weight="700" fill="#2d5c48" text-anchor="middle">防震預警核心：利用電波速度 >> S波破壞波，爭取數秒至數十秒避難黃金時間</text>
+
+  </svg>
+      </div>
+      <p class="diagram-caption">震央距離愈遠，P波與S波抵達測站的「P-S 時間差」愈大，利用三座測站交會圓即可精確鎖定震央。</p>
+    </div>
+  </section>
+
+  <!-- 04: Complete Deep Supplement Notes & Boundary Table (for core units) -->
+  <section class="full-section">
+    <h2><span class="sec-num">04</span>深度補充講義：地震體波（P 波 vs. S 波）到時差強震即時警報 × 土壤液化與斷層防災工程</h2>
+    <p>地震波物理特性精準對照：地下斷層錯動瞬間同時發出體波 P 波與 S 波（傳抵地表後再激發振幅最大、破壞力極強的表面波）。「P 波（Primary wave 初達波／縱波／壓縮波）」介質振動方向與波前進方向平行（上下顛簸感），波速最快（地殼中約 5～7 km/s），可穿過固態、液態與氣態；「S 波（Secondary wave 次達波／橫波／剪力波）」介質振動方向與波前進方向垂直（水平左右劇烈搖晃，對建築樑柱剪力破壞遠大於 P 波！），波速較慢（約 3～4 km/s），且「僅能通過固態介質，無法穿過液態外地核（科學家據此發現地球外核為液態！）」。</p><p>強震即時警報（國家級警報）科學原理與預警盲區：利用靠近震央的地震站先偵測到波速快的「P 波」，立即以接近光速的電磁波通訊網路（約 30 萬 km/s ＞＞ 地震波速！）傳送訊號運算，在破壞力強的「S 波」尚未抵達遠處都會區之前的數秒至數十秒黃金時差發布警報（高鐵自動減速、晶圓廠停機、校園掩護）。注意：(1) 距離震央愈「遠」的測站，P 波與 S 波到達的時間差（S−P 到時差）愈「長」，獲得的預警秒數愈多；(2) 緊鄰震央正上方周圍數十公里內的「預警盲區」，因 S 波幾乎緊跟 P 波瞬間抵達，會出現「先劇烈搖晃、手機警報同時或稍後才響」的正常物理限制！</p><p>場址效應、土壤液化三要件與防震避險三步驟：(1) 盆地與鬆軟沖積層放大效應：地震波傳入臺北盆地等鬆軟沉積層時波速減慢、振幅放大且搖晃時間拉長（故宜蘭花蓮外海深層地震時，臺北震度有時甚至高於鄰近縣市！）；(2) 土壤液化三項缺一不可條件：「疏鬆細砂土層 ＋ 地下水位極淺（孔隙充滿水） ＋ 強烈地震搖晃」，震動瞬間水壓驟升使砂粒失去摩擦力呈泥漿流體狀，導致地基淺的老舊建物傾斜下沉（可藉打設深基樁至堅硬岩盤或改良地盤防治）；(3) 地震發生當下黃金保命動作為「趴下（Drop）、掩護（Cover，躲堅固桌下護住頭頸）、穩住（Hold on，抓緊桌腳）」，切忌在劇烈搖晃時奔跑衝向樓梯或搭乘電梯！</p>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">P 波 vs. S 波震動與波速</th><td><span class="recall-target">P 波：縱波、波速快先到（上下震動）、固液氣皆通；S 波：橫波、波速慢後到（水平搖晃破壞大）、僅通固體</span></td><td><span class="recall-target">S 波與 P 波到時差 Δt ＝ d/vₛ − d/vₚ；某站 Δt 越大，代表該站距離震源越「遠」！</span></td></tr><tr><th scope="row">強震即時警報物理限制</th><td><span class="recall-target">電磁波訊號（3×10⁵ km/s）追趕領先 S 波（≈3.5 km/s）；近震央盲區預警秒數 ≈ 0 秒</span></td><td><span class="recall-target">目前科學尚「無法在斷層錯動前精準預測地震發生的日期時間與規模」，僅能做震後數秒「即時預警」！</span></td></tr><tr><th scope="row">土壤液化潛勢區條件</th><td><span class="recall-target">海埔新生地、河口三角洲、舊河道等「鬆軟飽和細砂＋高地下水位」地區最易發生</span></td><td><span class="recall-target">堅硬安山岩或花岡岩盤山坡地不會發生土壤液化（山區地震主要防範崩塌落石與震後豪雨土石流）</span></td></tr><tr><th scope="row">臺灣車籠埔斷層教訓</th><td><span class="recall-target">1999 年 921 集集大地震（芮氏規模 7.3）：車籠埔逆斷層錯動，上盤（東側山區）大幅抬升數公尺</span></td><td><span class="recall-target">活動斷層帶兩側一定範圍內禁限建醫院學校等重要設施，老舊軟弱底層（一樓挑高騎樓少牆）最易倒塌</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 05: School Midterm/Final & CAP Exam Archetypes -->
+  <section class="full-section archetype-section">
+    <h2><span class="sec-num">05</span>段考 × 會考 必考題型全覽</h2>
+    <p class="quiet sec-lead" style="margin-bottom:.35rem;">命題定位：近七年會考（109～115）考查 7 次（臺灣地震時事必考！） · 九上段考與會考超高頻題</p>
+    <div class="archetype-grid">
+      <div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 I</span><span class="quiet">九上第二次段考必考觀念送分兼陷阱題</span></div>
+        <strong class="arch-title">氣象署地震報告判讀：震源與震央、芮氏地震規模 vs 新制震度分級與盆地效應</strong>
+        <p><strong>必備知識：</strong>回推必備知識：震源在地下、震央在地表正上方（深度＜70 km 稱淺源地震）；地震規模（如芮氏規模 6.2）代表震源釋放總能量，有小數點、無「級」字，同一次地震各地規模完全相等；震度代表各地搖晃程度（0～4 級、5弱、5強、6弱、6強、7級），受震央距離、震源深度及鬆軟沖積層「場址放大效應（盆地效應）」影響。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步看題目問「規模」還是「震度」：問同次地震規模一律選「甲＝乙＝丙」 ➔ 第 2 步檢查單位格式（規模有小數無級、震度整數或強弱有級） ➔ 第 3 步遇遠處都會區震度異常偏大，歸因於盆地或鬆軟沉積層場址效應。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 II</span><span class="quiet">九上段考與會考經典數據推算題</span></div>
+        <strong class="arch-title">P 波與 S 波傳播速率差、震央距計算與強震即時警報預警盲區</strong>
+        <p><strong>必備知識：</strong>回推必備知識：P 波（縱波／壓縮波）波速最快先抵達使地面上下震動；S 波（橫波／剪力波）波速較慢後抵達使地面劇烈水平搖晃致災最重，且 S 波無法通過液態外地核；設震央距 d，則 Δt ＝ tS − tP ＝ d/vS − d/vP，故 Δt 與震央距 d 成正比！強震警報利用電磁波（30 萬 km/s）遠快於地震波，但近震央區在發報前 S 波已到，形成「預警盲區」。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步逐站計算 Δt ＝ (S 波抵達時刻) − (P 波抵達時刻)，Δt 由小到大即震央距由近到遠 ➔ 第 2 步代公式 d÷vS − d÷vP ＝ Δt 解出精確距離 ➔ 第 3 步用「該站 S 波抵達時刻 − 警報發出時刻」求預警秒數（≤0 即盲區）。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 III</span><span class="quiet">九上段考防災素養必考題</span></div>
+        <strong class="arch-title">土壤液化成因三要素、逆斷層上下盤災損與室內防震三步驟</strong>
+        <p><strong>必備知識：</strong>回推必備知識：土壤液化須同時具備三大條件：① 疏鬆未固結的細砂質沉積層、② 地下水位極高（砂粒孔隙充滿水）、③ 強烈地震搖晃使孔隙水壓驟升，砂粒失去接觸支撐力呈泥水狀噴砂使建物傾斜下陷；室內避震唯一標準動作為「趴下、掩護、穩住（Drop, Cover, Hold on）」保護頭頸，切勿搖晃中奔跑開門或搭電梯。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步判別液化潛勢區鎖定「河口平原、海埔新生地、高地下水位砂層」（排除堅硬岩盤山區） ➔ 第 2 步室內遇震優先就地躲堅固桌下握桌腳護頭頸 ➔ 第 3 步搖晃完全停止後再關閉火源電源、走樓梯疏散。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06: Worked Reasoning + Pitfall Defense + Authentic 5-Step Exam Practice -->
+  <div class="dual-strip">
+    <section class="work-card">
+      <h2><span class="sec-num">06</span>示範與推理</h2>
+      <p class="ex-prompt">同一次地震，甲站 P、S 波到時差 4 秒，乙站 10 秒，簡化同介質模型下哪站較遠？</p>
+      <ol class="steps"><li><span class="recall-target">P 波通常較快，S 波較慢，離震源越遠，兩者傳播時間差通常越大。</span></li><li><span class="recall-target">因此乙站較遠，這是相對距離判斷。</span></li><li><span class="recall-target">若要算實際距離還需波速或走時曲線，不能直接把秒數當公里。</span></li></ol>
+    </section>
+    <section class="pitfall-card">
+      <h2><span class="sec-num">07</span>易錯避坑雷達</h2>
+      <p>地震規模（如芮氏規模 6.5）代表地震釋放的能量大小，單一次地震只有「一個數值」；地震震度（如 4 級、5 弱）代表各地搖晃劇烈程度，隨距震央遠近與地質而各地不同。</p>
+      <p class="supp-tip"><strong>防呆驗算檢查：</strong>單站距離不能唯一定位震央；需要多站資料與合適模型。</p>
+    </section>
+  </div>
+
+  <section class="full-section">
+    <h2><span class="sec-num">08</span>實戰典範例題與五步階梯詳解</h2>
+    <div class="exam-worked-box">
+      <p class="exam-worked-stem">【113 會考地科地震報告原型改編】花蓮近海地震之規模一致性、震度分級與盆地場址效應：某日臺灣東部發生一起有感地震，交通部中央氣象署發布之地震報告摘要如下：
+• 發震時間：07 時 58 分 09 秒
+• 震央位置：花蓮縣政府南南東方 25.0 公里（臺灣東部海域）
+• 震源深度：15.4 公里
+• 芮氏地震規模：6.2
+• 各地最大震度：花蓮市 5 弱、宜蘭市 4 級、桃園市 2 級、臺北市 3 級、高雄市 1 級
+若花蓮市、宜蘭市、桃園市與臺北市四個地震測站針對本次地震所推算出的地震規模數值分別記為 M花、M宜、M桃、M北，根據上述地震報告與地球科學原理，下列敘述何者完全正確？</p>
+      <ul class="exam-worked-opts"><li><strong>(A)</strong> 四地測站推算之地震規模大小關係為：M花 ＞ M宜 ＞ M北 ＞ M桃，且花蓮市測得規模為 6.2 級</li><li><strong>(B)</strong> 本次地震震源深度 15.4 公里屬於深源地震；震央是指地下岩層最初發生斷裂錯動的起始位置</li><li><strong>(C)</strong> 四地測站推算之地震規模關係為：M花 ＝ M宜 ＝ M北 ＝ M桃 ＝ 6.2；臺北市震央距雖大於或相近於桃園部分地區，震度卻達 3 級高於桃園市的 2 級，主因與臺北盆地鬆軟沉積層的「場址放大效應」有關</li><li><strong>(D)</strong> 地震規模每增加 1.0 代表地表搖晃震度固定增加 1 級，因此規模 6.2 地震在全臺各地造成的建築物搖晃程度皆相同</li></ul>
+      <details class="answer-panel">
+        <summary>展開正確答案（C）與五步詳解</summary>
+        <div class="answer-body">
+          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】題幹提供標準氣象署地震報告：震源深度 15.4 km、芮氏規模 6.2，最大震度花蓮 5 弱、宜蘭 4 級、桃園 2 級、臺北 3 級、高雄 1 級。關鍵提問為比較四站測得的「地震規模 M花、M宜、M桃、M北」大小，並解釋臺北震度（3 級）反超桃園（2 級）的地質原因。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱地震規模與震度判準（Ia-IV-4）：
+1. 震源 vs 震央：地下岩層破裂起始點稱「震源」（深度 0～70 km 為淺源地震、70～300 km 中源、＞300 km 深源）；震源垂直投影至地表之點稱「震央」。
+2. 地震規模（Magnitude）：衡量震源釋放「總能量」大小，取至小數點後一位、不加「級」字；同一次地震只有單一能量釋放，各地測站經距離修正後推算出的規模理論上完全相同！
+3. 震度（Intensity）：衡量各地地表實際搖晃程度，一般隨震央距增加而遞減，但「盆地地形與鬆軟沖積層」會產生地震波共振與減速增幅（場址效應／盆地效應），使震度異常放大、搖晃時間拉長。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+1. 比較四站地震規模：由於四站紀錄的是「同一次地震」，故 M花 ＝ M宜 ＝ M北 ＝ M桃 ＝ 6.2（無「級」字）。
+2. 剖析臺北與桃園震度差異：臺北市位於臺北盆地內部，下方堆積深厚鬆軟的河湖相泥砂沖積層，地震波傳入盆地時波速變慢、振幅顯著放大且在盆地邊緣反覆反射（盆地場址效應），導致臺北震度（3 級）高於地層較堅硬的桃園臺地（2 級），完全吻合選項 (C)。</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+• 選項 (A) 錯誤：典型把「震度大小排序」誤當成「規模大小排序」的陷阱！且地震規模絕不可加單位「級」（寫『規模 6.2 級』在段考是非與選擇題必錯！）。
+• 選項 (B) 錯誤：震源深度 15.4 km 遠小於 70 km，屬於致災風險最高的「淺源地震」而非深源地震；且將震源（地下破裂點）與震央（地表投影點）定義顛倒。
+• 選項 (D) 錯誤：芮氏規模每增加 1.0，釋放能量約變為 32 倍，與各地「震度級數」並非 1 對 1 加法關係，且各地震度隨距離與地質而異。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版均以「電燈泡瓦數（規模＝發光源功率唯一）vs 書桌照度（震度＝遠近亮暗不同）」比喻規模與震度。另外注意 2020 年起氣象署新制將原 5 級與 6 級細分為「5弱、5強、6弱、6強」，看到這些字眼一眼認出是「震度」！</li></ol>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Active Recall Self-Test & 1/3/7/14-Day Spaced Repetition -->
+  <section class="recall-section">
+    <h2><span class="sec-num">09</span>闔上筆記，試著回想</h2>
+    <ol class="questions">
+      <li>地震發生時，測站通常會先偵測到波速較快、造成地表上下垂直跳動的地震波是？<ul class="options"><li>A．S 波（橫波）</li><li>B．P 波（縱波）</li><li>C．表面波</li><li>D．雷利波</li></ul></li><li>關於地震「規模」與「震度」的比較，下列敘述何者正確？<ul class="options"><li>A．同一次地震在各地測得的地震規模皆不相同</li><li>B．地震規模代表釋放總能量，一次地震只有一個數值</li><li>C．離震央越遠的地點震度必定完全相同</li><li>D．地震規模單位通常標記為「級」</li></ul></li>
+      <li><strong>費曼遷移任務：</strong>查詢住家或學校附近的活動斷層分佈圖，並列出家庭防災背包必備的五項應急物資與逃生避難原則。</li>
+    </ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+    <details class="answer-panel">
+      <summary>參考解答與自評</summary>
+      <div class="answer-body">
+        <p><strong>第 1 題：</strong>B（P 波（縱波））。P 波（Primary wave）是縱波，在岩石中傳播速度最快，最先到達測站，引起平行波前進方向的振動（上下震動）。</p><p><strong>第 2 題：</strong>B（地震規模代表釋放總能量，一次地震只有一個數值）。地震規模（如規模 6.8）無單位，代表震源釋放能量大小，一次地震只有一個值；震度（0 至 7 級）表示各地搖晃程度。</p>
+        <p><strong>進階自測參考：</strong>花蓮外海發生淺源地震，假設地殼中 P 波波速為 6 km/s、S 波波速為 3.5 km/s，震源距離某地震測站 84 公里，且中央氣象署在地震發生後第 8 秒完成定位發出手機警報（電磁波傳輸時間忽略不計）。請計算：(1) 該測站紀錄到的 P 波與 S 波到達時間差為幾秒？(2) 位於該測站旁的學校師生在收到手機警報後，還有幾秒時間才迎來 S 波劇烈搖晃？ ➔ (1) P 波抵達時間 tₚ ＝ 84 ÷ 6 ＝ 14 秒；S 波抵達時間 tₛ ＝ 84 ÷ 3.5 ＝ 24 秒，故 P 波與 S 波到達時間差為 24 − 14 ＝「10 秒」；(2) 手機警報於震後第 8 秒送達，S 波於第 24 秒抵達，故師生收到警報後還有 24 − 8 ＝「16 秒」黃金反應時間執行「趴下、掩護、穩住」（其中第 14 秒會先感到較輕微的 P 波上下震動，第 24 秒才迎來劇烈 S 波水平搖晃）。</p>
+        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
+      </div>
+    </details>
+    <div class="sr-bar">
+      <span><strong>科學間隔複習追蹤</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      </div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>課綱依據</strong>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf" target="_blank" rel="noopener">十二年國教自然科學課程綱要</a>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=30" target="_blank" rel="noopener">Ia-IV-4（PDF 30 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=25" target="_blank" rel="noopener">tr-IV-1（PDF 25 頁）</a></p>
+
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/cooc" target="_blank" rel="noopener">均一｜酷課雲學科專區</a> · 知行學院完整版 A4 講義</p>
+    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/earth-11">地震波傳播特性與臺灣活動斷層防震防災</a></p>
+  </footer>
+</article>
+  <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">
+    <a class="button outline" href="./earth-9.html">← 上一章：大氣氣團、鋒面系統與天氣災害</a>
+    <a class="quiet" href="../index.html?subject=earth#catalog">共 14 章 · 第 7 章</a>
+    <a class="button outline" href="./earth-atmosphere-spheres.html">下一章：地球四大圈層、大氣垂直溫度分層與海水特性 →</a>
+  </nav>
+</main>
+</body>
+</html>

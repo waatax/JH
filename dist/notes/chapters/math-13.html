@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
+  <title>等差數列與一次函數（A4 完整重點講義）｜知行學院重點筆記</title>
+  <link rel="stylesheet" href="../notes.css">
+  <script src="../notes.js" defer></script>
+</head>
+<body>
+<a class="skip screen-only" href="#main">跳到主要內容</a>
+<header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a href="../index.html#catalog">章節目錄</a>
+  <a href="../index.html#downloads">A4 / A3 整冊下載</a>
+  <a href="../index.html#sources">均一與課綱依據</a>
+  <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
+</nav></header>
+<main id="main" class="shell note-shell">
+  <div class="note-toolbar screen-only">
+    <div class="actions">
+      <a class="button" download href="../pdf/math-13.pdf">⬇ 下載完整 A4 PDF</a>
+      <a class="button outline" href="../a3/math-13.html">🗺️ 切換 A3 橫式全景版</a>
+      <a class="button outline" download href="../pdf-a3/math-13.pdf">⬇ 下載 A3 全景 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+    </div>
+    <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
+  </div>
+  <article class="note" data-note-id="math-13">
+  <header class="note-head">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
+
+        <line x1="12" y1="48" x2="52" y2="48" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="18" y1="12" x2="18" y2="54" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M22 44 Q34 12 48 42" fill="none" stroke="#ef6c00" stroke-width="2.8" stroke-linecap="round"/>
+        <circle cx="35" cy="27" r="3.5" fill="#ef6c00"/>
+        <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
+
+  </svg></div>
+    <div class="note-head-text">
+      <div class="note-head-meta">
+        <span class="metadata">數學 · 國二下學期</span>
+        <span class="pill">核心章節講義</span>
+        <span class="pill">108 課綱 N-8-4 · F-8-1 · f-IV-1</span>
+      </div>
+      <h1>等差數列與一次函數</h1>
+      <p class="core">等差數列每次增加固定公差 d，第 n 項 aₙ＝a₁＋(n−1)d。一次函數 y＝ax＋b 中 a 是變化率、b 是 y 截距。</p>
+    </div>
+  </header>
+
+  <!-- 01 & 02: Cornell Cue Rail + Complete Unabridged Comparison Table -->
+  <div class="cornell-grid">
+    <aside class="cue-rail" aria-label="康乃爾提取線索與三版教材焦點">
+      <h2><span class="sec-num">01</span>康乃爾提取線索</h2>
+      <div class="cue-block"><strong>考場題眼與判題線索</strong><p>題幹出現「每往後一項固定加減 d（公差）」、「火柴棒／花片排第 n 個圖形需要幾個」、「一次函數 y＝ax＋b（a≠0）與常數函數 y＝b（水平線）通過象限與交點」。</p></div>
+      <div class="cue-block"><strong>破題核心策略</strong><p><span class="recall-target">等差數列牢記「第 n 項比第 1 項只多走 <code class="supp-code">(n − 1)</code> 步公差」：<code class="supp-code">aₙ ＝ a₁ ＋ (n − 1)d</code>，且公差 <code class="supp-code">d ＝ 後項 − 前項</code>（可正、可負、可為 0）！線型函數 <code class="supp-code">y ＝ ax ＋ b</code> 先看 <code class="supp-code">a</code> 定傾斜（<code class="supp-code">a＞0</code> 右上爬升、<code class="supp-code">a＜0</code> 右下遞減、<code class="supp-code">a＝0</code> 為常數函數水平線，而鉛直線 <code class="supp-code">x＝c</code> 對同一 x 有無限多 y，不是函數！），再看 <code class="supp-code">b</code> 定 y 軸截距 <code class="supp-code">(0, b)</code>。</span></p></div>
+      <div class="cue-block"><strong>記憶口訣錨點</strong><p><span class="recall-target">① 抓基準：公差定義看仔細（後項減前項之固定差值 d = aₙ - aₙ₋₁） ② 分左右：相鄰差對照一次函數，關鍵就在「第 n 項公式」 ③ 避陷阱：小心「第 n 項只走了 n−1 次公差；截距不是斜率」別中計 ④ 穩驗算：最後代回「截距 3 不是首項，因為首項對應 n＝1；連續函」拿滿分！</span></p></div>
+      <div class="cue-block"><strong>康軒 · 翰林 · 南一三版焦點</strong><ul class="cue-pub-list"><li><b>康軒（康軒 8年級下：1-1等差數列；康軒 8年級下：1-1等差數列、1-2等差級數；康軒 8年級下：1-2等差級數；康軒 8年級下：1-3等比數列；康軒 8年級下：1-3等比數列、2-1函數與函數圖形）：</b>公差定義：後項減前項之固定差值 d = aₙ - aₙ₋₁。</li><li><b>翰林（比較判準）：</b>aₙ = a₁ + (n - 1)d，共有 (n - 1) 個公差間距｜實例與界線：首項 4、公差 3，第 15 項 a₁₅ = 4 + 14 × 3 = 46</li><li><b>南一（動手推理）：</b>解題三步思維鏈：公差為 11−7＝4，第 20 項比第 1 項多 19 次公差。 ➔ a₂₀＝7＋19×4＝83。</li></ul></div>
+    </aside>
+
+    <section class="notes-main">
+      <h2><span class="sec-num">02</span>章節重點（完整結構對照表）</h2>
+      <div class="note-table-wrap">
+        <table class="note-table">
+          <thead><tr><th style="width:20%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:35%;">課本實例與應用</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">公差定義</th><td><span class="recall-target">後項減前項之固定差值 d = aₙ - aₙ₋₁</span></td><td><span class="recall-target">數列 5, 2, -1, -4 之公差 d = 2 - 5 = -3</span></td></tr><tr><th scope="row">第 n 項公式</th><td><span class="recall-target">aₙ = a₁ + (n - 1)d，共有 (n - 1) 個公差間距</span></td><td><span class="recall-target">首項 4、公差 3，第 15 項 a₁₅ = 4 + 14 × 3 = 46</span></td></tr><tr><th scope="row">等差中項</th><td><span class="recall-target">若 a, b, c 成等差，則 b = (a + c) / 2</span></td><td><span class="recall-target">7 與 19 的等差中項為 (7 + 19)/2 = 13</span></td></tr><tr><th scope="row">項數求法</th><td><span class="recall-target">項數 n = (末項 - 首項)/公差 + 1，n 必為正整數</span></td><td><span class="recall-target">求 7, 11, ..., 99 的項數：n = (99 - 7)/4 + 1 = 24</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- 03: Native Vector SVG Concept Diagram -->
+  <section class="note-diagram-card"><h2><span class="sec-num">03</span>視覺結構圖解</h2>
+    <div class="diagram-box">
+      <div class="diagram-header">
+        <span class="diagram-icon">📐</span>
+        <div class="diagram-title-group">
+          <strong>一元一次不等式解集與數線圖示規範</strong>
+          <span class="subtle">大於向右、小於向左；含等號為實心圓點，不含等號為空心圓點</span>
+        </div>
+      </div>
+      <div class="diagram-svg-wrap">
+        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="不等式解集數線" xmlns="http://www.w3.org/2000/svg">
+    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+
+      <!-- Number Line 1: x > 2 -->
+      <g transform="translate(50, 40)">
+        <line x1="0" y1="25" x2="440" y2="25" stroke="#d6dfd9" stroke-width="2"/>
+        <polygon points="440,25 432,20 432,30" fill="#d6dfd9"/>
+        <text x="20" y="15" font-size="13" font-weight="700" fill="#3b789e">案例 A：x ＞ 2 (空心點向右)</text>
+        <line x1="200" y1="20" x2="200" y2="30" stroke="#687b74" stroke-width="1.5"/>
+        <text x="200" y="45" font-size="12" fill="#687b74" text-anchor="middle">2</text>
+        <!-- Ray -->
+        <line x1="200" y1="25" x2="410" y2="25" stroke="#3b789e" stroke-width="4"/>
+        <circle cx="200" cy="25" r="5" fill="#ffffff" stroke="#3b789e" stroke-width="2.5"/>
+      </g>
+      <!-- Number Line 2: x <= -1 (with negative reversal note) -->
+      <g transform="translate(50, 120)">
+        <line x1="0" y1="25" x2="440" y2="25" stroke="#d6dfd9" stroke-width="2"/>
+        <polygon points="440,25 432,20 432,30" fill="#d6dfd9"/>
+        <text x="20" y="15" font-size="13" font-weight="700" fill="#b84735">案例 B：−3x ≧ 3 ➔ x ≦ −1 (乘除負數變號)</text>
+        <line x1="260" y1="20" x2="260" y2="30" stroke="#687b74" stroke-width="1.5"/>
+        <text x="260" y="45" font-size="12" fill="#687b74" text-anchor="middle">−1</text>
+        <!-- Ray -->
+        <line x1="260" y1="25" x2="60" y2="25" stroke="#b84735" stroke-width="4"/>
+        <circle cx="260" cy="25" r="5" fill="#b84735"/>
+      </g>
+
+  </svg>
+      </div>
+      <p class="diagram-caption">不等式兩邊同乘或同除以「負數」時，不等號方向必須反轉！例如：−2x < 6 ➔ 兩邊同除以 −2 ➔ x > −3。</p>
+    </div>
+  </section>
+
+  <!-- 04: Complete Deep Supplement Notes & Boundary Table (for core units) -->
+  <section class="full-section">
+    <h2><span class="sec-num">04</span>深度補充講義：等差通項間隔邏輯、一次函數斜率截距與逐期倍率模型對比</h2>
+    <p>108 課綱（N-8-4）核心在於認識公差 d＝aₙ−aₙ₋₁ 及由首項與公差求一般項 aₙ＝a₁＋(n−1)d（第 1 項走到第 n 項只跨過 n−1 個間隔！）；至於由兩個不相鄰且皆非首項的項值（如給 a₅ 與 a₁₂）反求公差 d＝(aₘ−aₖ)/(m−k)，屬校內段考常見延伸技巧。</p><p>一次函數 y＝ax＋b（F-8-1）圖形為一直線：a 控制每當 x 增加 1 單位時 y 的固定變化量（對應等差數列的公差 d），b 為圖形與 y 軸交點 (0, b) 的縱坐標；常數函數 y＝b（a＝0）為平行 x 軸（或重合）的水平線。</p><p>跨表徵情境務必區分「每次固定加減同一數（等差／線型）」與「每期固定增減一定百分比（倍率乘冪）」：從第 1 年到第 n 年共經過 (n−1) 次變化，增加 p% 是乘以 (1＋p/100)，減少 p% 是乘以 (1−p/100)。</p>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">等差間隔次數</th><td><span class="recall-target">a₁₀ ＝ a₁ ＋ 9d；延伸兩項差 a₁₂ − a₅ ＝ 7d</span></td><td><span class="recall-target">下標相減即為公差個數，切忌把第 10 項誤寫成加 10d</span></td></tr><tr><th scope="row">等差 vs 百分比倍率</th><td><span class="recall-target">每年加 10 為 100, 110, 120；每年增 10% 為 100, 110, 121</span></td><td><span class="recall-target">固定差額成等差直線；固定百分比成長倍率為 1.1ⁿ</span></td></tr><tr><th scope="row">一次函數兩軸交點</th><td><span class="recall-target">y ＝ −2x ＋ 6 交 y 軸於 (0, 6)，交 x 軸於 (3, 0)</span></td><td><span class="recall-target">求 y 軸交點令 x＝0；求 x 軸交點令 y＝0，圍成直角三角形面積為 9</span></td></tr><tr><th scope="row">時間跨度間隔檢核</th><td><span class="recall-target">2024 年初至 2027 年初共經過 3 年（3 次變化）</span></td><td><span class="recall-target">年份相減 2027−2024＝3 即為跨越次數，不是 4 次</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 05: School Midterm/Final & CAP Exam Archetypes -->
+  <section class="full-section archetype-section">
+    <h2><span class="sec-num">05</span>段考 × 會考 必考題型全覽</h2>
+    <p class="quiet sec-lead" style="margin-bottom:.35rem;">命題定位：近七年會考（109～115）考查 6 次 · 八下第一次與第二次段考必考規律與函數題</p>
+    <div class="archetype-grid">
+      <div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 I</span><span class="quiet">八下第一次段考基礎必考規律題</span></div>
+        <strong class="arch-title">火柴棒／正多邊形拼接圖形規律之首項 a₁ 與公差 d 建模</strong>
+        <p><strong>必備知識：</strong>回推必備知識：第 1 個正方形用 <code class="supp-code">a₁ ＝ 4</code> 根，之後每多接 1 個正方形因為共用 1 條邊，只需固定多加 <code class="supp-code">d ＝ 3</code> 根！故第 n 個圖形需 <code class="supp-code">aₙ ＝ 4 ＋ 3(n − 1) ＝ 3n ＋ 1</code> 根（千萬別誤寫成 <code class="supp-code">4n</code> 漏扣共用邊！）。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步實際數出前三個圖數量 <code class="supp-code">a₁, a₂, a₃</code> 確認相鄰差 <code class="supp-code">d</code> 固定 ➔ 第 2 步套用 <code class="supp-code">aₙ ＝ a₁ ＋ (n − 1)d</code> 化簡通式並代 <code class="supp-code">n＝1, 2</code> 驗算 ➔ 第 3 步代入目標項數或列不等式求最大整數 n。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 II</span><span class="quiet">八下第二次段考與會考函數核心題</span></div>
+        <strong class="arch-title">線型函數 y＝ax＋b 圖形通過象限判讀與兩點代回求函數值</strong>
+        <p><strong>必備知識：</strong>回推必備知識：將 <code class="supp-code">(x₁, y₁)</code> 與 <code class="supp-code">(x₂, y₂)</code> 代入 <code class="supp-code">y ＝ ax ＋ b</code> 解二元一次聯立即可求出唯一線型函數；常數函數 <code class="supp-code">y ＝ k</code>（a＝0）圖形平行 x 軸（若 <code class="supp-code">k＝0</code> 即為 x 軸本身，不通過任何象限！）；鉛直線 <code class="supp-code">x ＝ 3</code> 一個 x 對應無限多個 y，違反「一個輸入恰對應一個輸出」之函數定義！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步畫十字坐標軸依題意畫出直線草圖 ➔ 第 2 步看直線由左而右上升（a＞0）或下降（a＜0），看交 y 軸於上半軸（b＞0）或下半軸（b＜0） ➔ 第 3 步給兩點數據時用聯立方程式求 <code class="supp-code">a, b</code>。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 III</span><span class="quiet">八下第一次段考進階挑戰題（N-8-4 段考延伸）</span></div>
+        <strong class="arch-title">給定兩個不相鄰且皆非首項之項值（aₘ 與 aₖ）反推公差、首項與首次變負項</strong>
+        <p><strong>必備知識：</strong>回推必備知識（段考延伸 N-8-4）：第 m 項與第 k 項之間相差 <code class="supp-code">(m − k)</code> 個公差，即 <code class="supp-code">aₘ − aₖ ＝ (m − k)d</code>，不必繞遠路列二元聯立即可秒得公差 d；求第幾項開始為負數，解一元一次不等式 <code class="supp-code">a₁ ＋ (n − 1)d ＜ 0</code> 取最小正整數 n。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步用 <code class="supp-code">(項值差) ÷ (項次差)</code> 直接算出公差 d ➔ 第 2 步由任一已知項回推 <code class="supp-code">a₁</code> 或目標項 <code class="supp-code">a₂₀ ＝ a₁₂ ＋ 8d</code> ➔ 第 3 步列 <code class="supp-code">aₙ ＜ 0</code> 求首次小於 0 之正整數項次。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06: Worked Reasoning + Pitfall Defense + Authentic 5-Step Exam Practice -->
+  <div class="dual-strip">
+    <section class="work-card">
+      <h2><span class="sec-num">06</span>示範與推理</h2>
+      <p class="ex-prompt">數列 7、11、15、19…的第 20 項是多少？把第 n 項表示成一次式。</p>
+      <ol class="steps"><li><span class="recall-target">公差為 11−7＝4，第 20 項比第 1 項多 19 次公差。</span></li><li><span class="recall-target">a₂₀＝7＋19×4＝83。</span></li><li><span class="recall-target">aₙ＝7＋(n−1)×4＝4n＋3；n 只能取正整數項次。</span></li></ol>
+    </section>
+    <section class="pitfall-card">
+      <h2><span class="sec-num">07</span>易錯避坑雷達</h2>
+      <p>第 n 項只走了 n−1 次公差；截距不是斜率。</p>
+      <p class="supp-tip"><strong>防呆驗算檢查：</strong>截距 3 不是首項，因為首項對應 n＝1；連續函數與離散數列的定義域不同。</p>
+    </section>
+  </div>
+
+  <section class="full-section">
+    <h2><span class="sec-num">08</span>實戰典範例題與五步階梯詳解</h2>
+    <div class="exam-worked-box">
+      <p class="exam-worked-stem">【112 會考數學精選改編】等差數列首項公差規律與圖形拼接項數推算：小妍用等長吸管依規律在桌上排出相連的正五邊形圖案：第 1 個圖形（1 個正五邊形）用了 5 根吸管，第 2 個圖形（2 個相連正五邊形，共用 1 邊）用了 9 根吸管，第 3 個圖形用了 13 根吸管。若依此規律繼續排下去，排第 15 個圖形需要幾根吸管？若她手邊共有 90 根吸管，最多可獨立排出第幾個完整的圖形？</p>
+      <ul class="exam-worked-opts"><li><strong>(A)</strong> 第 15 個圖需 61 根；90 根最多可排出第 22 個圖</li><li><strong>(B)</strong> 第 15 個圖需 65 根；90 根最多可排出第 22 個圖</li><li><strong>(C)</strong> 第 15 個圖需 61 根；90 根最多可排出第 21 個圖</li><li><strong>(D)</strong> 第 15 個圖需 75 根；90 根最多可排出第 18 個圖</li></ul>
+      <details class="answer-panel">
+        <summary>展開正確答案（A）與五步詳解</summary>
+        <div class="answer-body">
+          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】觀察前 3 個圖形的吸管數依序為：<code class="supp-code">a₁ ＝ 5</code>、<code class="supp-code">a₂ ＝ 9</code>、<code class="supp-code">a₃ ＝ 13</code>。每多排 1 個相連正五邊形因為與前一個共用 1 根吸管，只需固定增加 <code class="supp-code">4</code> 根，構成首項 <code class="supp-code">a₁ ＝ 5</code>、公差 <code class="supp-code">d ＝ 4</code> 的等差數列！</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱等差數列核心公式（N-8-4）：第 n 項 <code class="supp-code">aₙ ＝ a₁ ＋ (n − 1)d</code>。第一問代入 <code class="supp-code">n ＝ 15</code>；第二問列不等式 <code class="supp-code">aₙ ≤ 90</code> 求最大正整數 <code class="supp-code">n</code>（注意是單獨排第 n 個圖，不是把圖 1 到圖 n 全部同時留在桌上！）。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+1. 建立第 n 圖一般項公式：<code class="supp-code">aₙ ＝ 5 ＋ (n − 1) × 4 ＝ 4n ＋ 1</code>（驗算：n＝1 得 5、n＝2 得 9、n＝3 得 13，完全正確）。
+2. 求第 15 個圖所需吸管數：<code class="supp-code">a₁₅ ＝ 4 × 15 ＋ 1 ＝ 60 ＋ 1 ＝ 61</code> 根。
+3. 求 90 根最多可排出第幾個圖：令 <code class="supp-code">4n ＋ 1 ≤ 90</code> ⇒ <code class="supp-code">4n ≤ 89</code> ⇒ <code class="supp-code">n ≤ 22.25</code>。因 n 為正整數，最多可排出第 <code class="supp-code">22</code> 個完整圖形（用掉 <code class="supp-code">4×22＋1＝89</code> 根，剩 1 根），故選 (A)！</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+• 選項 (B) 錯誤：套第 n 項公式時誤乘了 n 次公差算成 <code class="supp-code">5 ＋ 15 × 4 ＝ 65</code>（忘了第 15 項只走了 14 次公差！）。
+• 選項 (C) 錯誤：解不等式時將 <code class="supp-code">+1</code> 移項看錯成 <code class="supp-code">+1</code> 得 <code class="supp-code">4n ≤ 88</code> 或整數取捨少算 1。
+• 選項 (D) 錯誤：完全忽略相連正五邊形的「共用邊」，誤以 <code class="supp-code">5n</code> 計算。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】圖形規律題寫出 <code class="supp-code">aₙ ＝ 4n ＋ 1</code> 後，一定要代回 <code class="supp-code">n ＝ 1</code> 檢查是否等於 <code class="supp-code">a₁ ＝ 5</code>！這個 2 秒鐘的檢核動作能 100% 消滅「多加一次或少減一次公差」的失誤！</li></ol>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Active Recall Self-Test & 1/3/7/14-Day Spaced Repetition -->
+  <section class="recall-section">
+    <h2><span class="sec-num">09</span>闔上筆記，試著回想</h2>
+    <ol class="questions">
+      <li>等差數列 5、8、11…第 8 項為？<ul class="options"><li>A．24</li><li>B．26</li><li>C．29</li><li>D．40</li></ul></li><li>y＝−2x＋7，當 x 增加 3，y 如何變？<ul class="options"><li>A．增加 6</li><li>B．減少 6</li><li>C．增加 7</li><li>D．減少 2</li></ul></li>
+      <li><strong>費曼遷移任務：</strong>為「起跳 30 元，每公里 12 元」建立費用模型。</li>
+    </ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+    <details class="answer-panel">
+      <summary>參考解答與自評</summary>
+      <div class="answer-body">
+        <p><strong>第 1 題：</strong>B（26）。a₈＝5＋(8−1)×3＝26。</p><p><strong>第 2 題：</strong>B（減少 6）。變化量 Δy＝−2×3＝−6。</p>
+        <p><strong>進階自測參考：</strong>① 某等差數列首項 a₁＝15，公差 d＝−4，求第 12 項 a₁₂；② 另有一設備初值 500 萬元，每年折舊減少 2%，則滿三年後的價值應如何以乘方算式表示？ ➔ ① 由通項公式 a₁₂ ＝ a₁ ＋ (12−1)d ＝ 15 ＋ 11×(−4) ＝ 15 − 44 ＝ −29；② 每年減少 2% 代表保留前一年的 (1−0.02)＝0.98 倍，滿三年共經歷 3 次折舊，故價值表示為 500 × 0.98³ 萬元。</p>
+        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
+      </div>
+    </details>
+    <div class="sr-bar">
+      <span><strong>科學間隔複習追蹤</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      </div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>課綱依據</strong>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=40" target="_blank" rel="noopener">N-8-4（PDF 40 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=43" target="_blank" rel="noopener">F-8-1（PDF 43 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=13" target="_blank" rel="noopener">f-IV-1（PDF 13 頁）</a></p>
+    <p><strong>國中課綱範圍</strong>　核心為認識公差、由首項與公差求一般項。以兩個不相鄰且都非首項的項值反求首項或公差屬延伸（N-8-4）。</p>
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/math-8" target="_blank" rel="noopener">均一｜8 年級數學</a> · 知行學院完整版 A4 講義</p>
+    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/math-13">等差數列與一次函數</a> ｜ <strong>相關課綱補強</strong>　<a href="./math-sequences.html">數列規律與等比數列</a>、<a href="./math-linear-graphs.html">一次函數與常數函數的圖形</a></p>
+  </footer>
+</article>
+  <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">
+    <a class="button outline" href="./math-polynomial.html">← 上一章：一元多項式的項、係數與次數</a>
+    <a class="quiet" href="../index.html?subject=math#catalog">共 40 章 · 第 20 章</a>
+    <a class="button outline" href="./math-14.html">下一章：三角形全等與幾何推理 →</a>
+  </nav>
+</main>
+</body>
+</html>

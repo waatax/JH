@@ -9,6 +9,10 @@ import { lessonDeepening } from '../dist/lesson-deepening.js';
 import { officialAlignment, officialSources } from '../dist/official-alignment-data.js';
 import { renderWorkshop, schoolExamples, workshops } from '../dist/lesson-workshop.js';
 import { workshopSources } from '../dist/workshop-sources.js';
+import { renderExamDrills } from '../dist/exam-drills.js';
+import { examDrills } from '../dist/exam-drills-data.js';
+import { assessmentCases, assessmentPaper } from '../dist/assessment-evidence.js';
+import { transferPractice } from '../dist/transfer-practice.js';
 
 const read = name => JSON.parse(fs.readFileSync(name, 'utf8'));
 const baseline = read('docs/workshop-text-baseline.json');
@@ -97,5 +101,48 @@ test('Every cited CAP question, school reference, publisher link and outline pag
       assert(p.url.startsWith('https://') && (p.direct || p.codes.length || (p.school && p.page>0)),id);
     }
     if (schoolExamples[id]) assert(html.includes('target="_blank"') && html.includes(schoolExamples[id][2]),id);
+  }
+});
+
+test('Every lesson renders new practice and its original workshop', () => {
+  const prompts = new Set();
+  for (const unit of units) {
+    const {id} = unit;
+    const html = renderExamDrills(unit);
+    assert(html.includes('id="step-exam-drills"') && html.includes(`data-workshop="${id}"`), id);
+    assert(html.includes('原卷、教材版本與官方課綱') && !html.includes('undefined'), id);
+    assert(examDrills[id] || assessmentCases[id]?.length || transferPractice[id], id);
+    if (transferPractice[id]) {
+      const [, prompt, ...steps] = transferPractice[id];
+      assert(!prompts.has(prompt) && steps.length >= 3 && steps.every(step => step.length >= 15), id);
+      prompts.add(prompt);
+      assert(html.includes('data-assessed-case') && html.includes('class="assessed-solution" hidden'), id);
+    }
+    if (examDrills[id]) {
+      const studio = renderExamDrills(unit, {studio: true});
+      assert(html.includes('data-drill-filter') && html.includes('role="status"'), id);
+      assert(studio.includes('id="studio-exam-drills"') && !studio.includes('id="drill-knowledge"'), id);
+    }
+  }
+});
+
+test('New source cases point to an original paper and have transfer solutions', () => {
+  for (const [id, examples] of Object.entries(assessmentCases)) {
+    const unit = units.find(item => item.id === id);
+    assert(unit, id);
+    const html = renderExamDrills(unit);
+    for (const [source, question, , , prompt, steps, page] of examples) {
+      const [name, url] = assessmentPaper(source);
+      assert(name && question && prompt && steps.length >= 3, id);
+      assert(html.includes(url + (page ? '#page=' + page : '')), id);
+      if (page) {
+        const capPaper = url.match(/^\.\/downloads\/cap\/(\d+)-(\w+)\.pdf$/);
+        assert(capPaper && fs.existsSync('dist/' + url), url);
+        const [, year, subject] = capPaper;
+        assert.equal(bank.get(`${year}-${subject}-${question}`)?.page, page, id);
+      } else {
+        assert.equal(new URL(url).protocol, 'https:', id);
+      }
+    }
   }
 });

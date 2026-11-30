@@ -1,0 +1,279 @@
+.topbar .top-actions {
+  flex-wrap: nowrap;
+  overflow: visible;
+}
+.topbar .search-trigger, .topbar #grade, .reading-tools > summary { min-height: 44px; }
+.reading-tools { position: relative; flex: none; margin: 0; padding: 0; border: 0; background: transparent; }
+.reading-tools > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .5rem .7rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+  white-space: nowrap;
+}
+.reading-tools > summary::-webkit-details-marker { display: none; }
+.reading-tools > summary::after {
+  content: "";
+  width: .38rem;
+  height: .38rem;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg) translateY(-2px);
+}
+.reading-tools[open] > summary { background: var(--surface-alt); border-color: var(--accent); }
+.reading-tools-panel {
+  position: absolute;
+  inset: calc(100% + .6rem) 0 auto auto;
+  display: grid;
+  width: min(19.5rem, calc(100vw - 2rem));
+  padding: .25rem .75rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 0 12px 32px #0003;
+}
+.reading-tools-row { display: grid; gap: .4rem; padding: .65rem 0; }
+.reading-tools-row + .reading-tools-row { border-top: 1px solid var(--border); }
+.reading-tools-row > div { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; }
+.reading-tools-row > strong { color: var(--text-muted); font-size: .875rem; }
+.reading-tools .theme-btn, .reading-tools .font-scale-group,
+.reading-tools .shortcuts-btn, .reading-tools .pomodoro-btn,
+.reading-tools .level-topbar-pill, .reading-tools .streak-topbar-pill {
+  display: inline-flex !important;
+  align-items: center;
+  min-height: 44px;
+  width: auto !important;
+}
+.reading-tools .shortcuts-btn { width: auto; padding-inline: .75rem; gap: .4rem; font-size: .875rem; }
+.reading-tools .theme-label { display: inline !important; }
+.reading-tools .font-btn { min-height: 42px; }
+.lesson .landscape-studio-entry-banner {
+  flex-wrap: wrap;
+  background: var(--surface-alt);
+  border-color: var(--border);
+}
+.lesson .studio-entry-info { flex: 1 1 19rem; min-width: 0; }
+.lesson .studio-launch-btn { white-space: normal; min-height: 44px; }
+.lesson .studio-badge { color: var(--text); background: var(--surface); border: 1px solid var(--border); }
+.lesson .lesson-journey-nav {
+  align-items: center;
+  gap: .45rem;
+  padding: .55rem .25rem;
+  background: var(--surface);
+  border-block: 1px solid var(--border);
+  scrollbar-width: thin;
+  top: 72px;
+}
+.lesson .journey-chip { min-height: 44px; }
+.lesson .journey-chip[data-anchor="step-exam-drills"]:not(.active) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.lesson[data-cognitive-mode="see"] #step-exam-drills { display: none; }
+.exam-drills {
+  --answer-good: #226447;
+  --answer-bad: #a63230;
+  padding: 0;
+  overflow: visible;
+  scroll-margin-top: 9rem;
+}
+html[data-theme="dark"] .exam-drills {
+  --answer-good: #98d9af;
+  --answer-bad: #ffaba4;
+}
+.drill-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  justify-content: space-between;
+  gap: .75rem 1.25rem;
+  padding: clamp(1rem, 3vw, 1.85rem);
+  background: var(--surface-alt);
+  border-radius: inherit;
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+  border-bottom: 1px solid var(--border);
+}
+.drill-heading > div { flex: 1 1 23rem; min-width: 0; }
+.drill-heading h2 { margin: 0 0 .35rem; font-size: clamp(1.45rem, 2.6vw, 2rem); }
+.drill-heading p { margin: 0; color: var(--text-muted); line-height: 1.7; }
+.drill-total, .drill-src {
+  align-self: start;
+  display: inline-block;
+  padding: .2rem .7rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: .875rem;
+  font-weight: 700;
+}
+.drill-src-cap { background: var(--warning-bg); border-color: var(--warning-border); color: var(--warning-text); }
+.drill-disclosure, .drill-session, .chapter-workshop-inline {
+  margin: 1rem clamp(.75rem, 3vw, 1.85rem);
+  min-width: 0;
+}
+.drill-disclosure {
+  padding-inline: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.exam-drills summary {
+  padding-block: .75rem;
+  cursor: pointer;
+  color: var(--text);
+  font-weight: 700;
+}
+.drill-disclosure[open] { padding-bottom: 1rem; }
+.drill-evidence a, .drill-loc a { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
+.drill-evidence li { margin-block: .4rem; }
+.assessed-case {
+  margin-block: 1rem;
+  padding: clamp(.75rem, 2vw, 1.25rem);
+  background: var(--surface-alt);
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+.assessed-case h4, .assessed-case form strong { color: var(--text); }
+.assessed-case h4 { margin: 0; }
+.assessed-case label { display: grid; gap: .35rem; }
+.assessed-case textarea { width: 100%; resize: vertical; }
+.assessed-case .button { margin-top: .55rem; }
+.assessed-solution { margin-top: .75rem; }
+.drill-type-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: .75rem;
+}
+.drill-type-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: start;
+  gap: .5rem;
+  padding: .85rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+.drill-type-card h4 { margin: .15rem 0 0; }
+.drill-type-card dl { grid-column: 1 / -1; margin: 0; }
+.exam-drills dt { margin-top: .45rem; color: var(--text); font-weight: 700; }
+.exam-drills dd { margin: .1rem 0 .45rem; color: var(--text-muted); line-height: 1.6; }
+.drill-patch { margin-top: 1rem; padding: .85rem; border-inline-start: 3px solid var(--accent); scroll-margin-top: 9rem; }
+.drill-patch h4 { margin: 0; }
+.drill-patch dl { margin-bottom: 0; }
+.drill-session {
+  padding: clamp(.75rem, 2.5vw, 1.35rem);
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+.drill-session-bar, .drill-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+}
+.drill-session-bar label, .drill-session-bar [role="status"] { color: var(--text); font-weight: 650; }
+.drill-session-bar select, .drill-controls button { min-height: 44px; }
+.drill-progress { display: block; width: 100%; height: .55rem; accent-color: var(--accent); margin: .75rem 0 1rem; }
+.drill-card {
+  padding: clamp(.75rem, 2.5vw, 1.45rem);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+.drill-head { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.drill-head h4 { margin: 0; font-size: 1rem; }
+.drill-stem { margin-block: .8rem; color: var(--text); font-size: 1.05rem; line-height: 1.7; scroll-margin-top: 9rem; }
+.drill-opts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: .5rem;
+}
+.drill-opt {
+  display: grid;
+  grid-template-columns: 1.75rem minmax(0, 1fr);
+  align-items: start;
+  gap: .65rem;
+  min-height: 48px;
+  padding: .65rem;
+  font: inherit;
+  text-align: start;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+.drill-letter {
+  display: grid;
+  place-items: center;
+  width: 1.65rem;
+  height: 1.65rem;
+  border-radius: 5px;
+  background: var(--surface-alt);
+  color: var(--text);
+  font-weight: 750;
+}
+.drill-opt:hover:not([aria-disabled]) { background: var(--surface-hover); border-color: var(--accent); }
+.drill-opt[aria-disabled] { cursor: default; }
+.drill-opt.is-right { border-color: var(--answer-good); background: color-mix(in srgb, var(--answer-good) 9%, var(--surface)); }
+.drill-opt.is-wrong { border-color: var(--answer-bad); background: color-mix(in srgb, var(--answer-bad) 9%, var(--surface)); }
+.drill-feedback { margin: .85rem 0 .6rem; font-weight: 700; }
+.drill-feedback:empty { margin: 0; }
+.drill-feedback.ok, .drill-analysis .is-right { color: var(--answer-good); }
+.drill-feedback.ng { color: var(--answer-bad); }
+.drill-solution { margin-top: .7rem; border-top: 1px solid var(--border); }
+.drill-solution h5 { margin: 1rem 0 .35rem; font-size: 1rem; }
+.drill-solution li { margin-bottom: .45rem; line-height: 1.7; }
+.drill-variant { padding: .5rem .8rem; background: var(--surface-alt); border-radius: 8px; }
+.drill-controls { margin-top: .8rem; }
+.drill-controls button:disabled { opacity: .5; cursor: default; }
+.exam-drills :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.exam-drills .chapter-workshop-inline { padding: clamp(.75rem, 2vw, 1.25rem); }
+[data-theme="dark"] .sidebar .brand,
+[data-theme="dark"] .sidebar nav a.active,
+[data-theme="dark"] .bottom-nav-item.active { color: var(--text); }
+@media (max-width: 600px) {
+  .drill-opts { grid-template-columns: 1fr; }
+  .drill-session-bar [role="status"] { font-size: .875rem; }
+}
+@media (max-width: 768px) {
+  .workspace > .topbar, .workspace:has(.learning-entrance) > .topbar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: .3rem;
+    padding: .45rem .75rem;
+  }
+  .topbar .topbar-left { min-height: 38px; }
+  .topbar .top-actions { justify-content: flex-start; flex-wrap: nowrap; }
+  .topbar .search-trigger {
+    display: block;
+    min-width: 0;
+    overflow: hidden;
+    text-align: start;
+    text-overflow: ellipsis;
+  }
+  .topbar .search-trigger kbd { display: none; }
+  .topbar #grade { min-width: 0; max-width: 6.5rem; padding-inline: .4rem; }
+  .reading-tools-panel { position: fixed; inset: calc(100% + .35rem) .75rem auto auto; }
+  .lesson .lesson-journey-nav { top: 102px; }
+  .lesson .landscape-studio-entry-banner { padding: .8rem; }
+  .studio-launch-btn kbd { display: none; }
+}
+@media print {
+  .drill-controls, .drill-session-bar select, .drill-progress, [data-drill-reset] { display: none !important; }
+  .drill-card { break-inside: avoid; }
+}

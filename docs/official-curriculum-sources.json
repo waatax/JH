@@ -7,7 +7,7 @@
     "pages": 54,
     "sha256": "210b2bea291bbc294584a6ae5796f88e9481298e9ce82067138a0b6808dcd72c",
     "documentKind": "課程綱要",
-    "verifiedAt": "2026-11-22"
+    "verifiedAt": "2026-11-27"
   },
   {
     "id": "english",
@@ -17,7 +17,7 @@
     "pages": 73,
     "sha256": "83dde39b16dfd3df84e6d9b2abca4cb7e822d925c8b3d1f4cb0df01527fb0abe",
     "documentKind": "課程綱要",
-    "verifiedAt": "2026-11-22"
+    "verifiedAt": "2026-11-27"
   },
   {
     "id": "mindong",
@@ -27,7 +27,7 @@
     "pages": 44,
     "sha256": "a83be622ca0b13b345dec3a8380c273b9daf512a61e9a608dd20a5fb0d3aa64a",
     "documentKind": "課程綱要",
-    "verifiedAt": "2026-11-22"
+    "verifiedAt": "2026-11-27"
   },
   {
     "id": "sign",
@@ -37,7 +37,7 @@
     "pages": 61,
     "sha256": "7bd12291918de116ae3e9494d410b6fd079bccfeacf8a45ff9bf3dd596b09036",
     "documentKind": "課程綱要",
-    "verifiedAt": "2026-11-22"
+    "verifiedAt": "2026-11-27"
   },
   {
     "id": "math",
@@ -47,7 +47,7 @@
     "pages": 82,
     "sha256": "a9fd74c24933b16e256fcbcfe77ccf24e687dc5c5795b45215859d3a1439ef21",
     "documentKind": "課程綱要",
-    "verifiedAt": "2026-11-22"
+    "verifiedAt": "2026-11-27"
   },
   {
     "id": "social",
@@ -57,7 +57,7 @@
     "pages": 172,
     "sha256": "5ad53d3db32505c11213c05fefca761c727753dbfc7b76aef91260cf8c0568f5",
     "documentKind": "課程綱要",
-    "verifiedAt": "2026-11-22"
+    "verifiedAt": "2026-11-27"
   },
   {
     "id": "science",
@@ -67,7 +67,7 @@
     "pages": 235,
     "sha256": "e853ac06468b2d40fd9d3c63b97984adcada7de8ab490b76d6c347ea926132b0",
     "documentKind": "課程綱要",
-    "verifiedAt": "2026-11-22"
+    "verifiedAt": "2026-11-27"
   },
   {
     "id": "arts",
@@ -77,7 +77,7 @@
     "pages": 67,
     "sha256": "c10d7de533587f52641909e14650dccaef2dfee412048b8c53b42e779235325f",
     "documentKind": "課程綱要",
-    "verifiedAt": "2026-11-22"
+    "verifiedAt": "2026-11-27"
   },
   {
     "id": "integrative",
@@ -87,7 +87,7 @@
     "pages": 105,
     "sha256": "d2e1356e4c2d1b992fd6f0766e63b9eb954876b90b402270e4c9b57f6f94a385",
     "documentKind": "課程綱要",
-    "verifiedAt": "2026-11-22"
+    "verifiedAt": "2026-11-27"
   },
   {
     "id": "technology",
@@ -97,7 +97,7 @@
     "pages": 54,
     "sha256": "a346fa6c78d57bd2860b657b1cce96309c7939b6e5d9d6946d5cba344d55cc04",
     "documentKind": "課程綱要",
-    "verifiedAt": "2026-11-22"
+    "verifiedAt": "2026-11-27"
   },
   {
     "id": "health",
@@ -107,6 +107,6 @@
     "pages": 63,
     "sha256": "00ec8d43cb70f5a53c5fd5d879e05051e8be33cd114751fceccbe77460aa2ac4",
     "documentKind": "課程綱要",
-    "verifiedAt": "2026-11-22"
+    "verifiedAt": "2026-11-27"
   }
 ]

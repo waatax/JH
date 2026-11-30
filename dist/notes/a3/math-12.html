@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
+  <title>一元二次方程式（A3 橫式全景總整理）｜知行學院重點筆記</title>
+  <link rel="stylesheet" href="../notes-a3.css">
+  <script src="../notes.js" defer></script>
+</head>
+<body>
+<a class="skip screen-only" href="#main">跳到主要內容</a>
+<header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a href="../index.html#catalog">章節目錄</a>
+  <a href="../index.html#downloads">A4 / A3 整冊下載</a>
+  <a href="../index.html#sources">均一與課綱依據</a>
+  <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
+</nav></header>
+<main id="main" class="a3-shell">
+  <div class="note-toolbar screen-only">
+    <div class="actions">
+      <a class="button" download href="../pdf-a3/math-12.pdf">⬇ 下載 A3 橫式全景 PDF</a>
+      <a class="button outline" href="../chapters/math-12.html">📄 切換 A4 閱讀版</a>
+      <a class="button outline" download href="../pdf/math-12.pdf">⬇ 下載 A4 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A3 橫式</button>
+    </div>
+    <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
+  </div>
+  <article class="a3-sheet" data-note-id="math-12">
+  <header class="a3-banner">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="48" height="48" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
+
+        <line x1="12" y1="48" x2="52" y2="48" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="18" y1="12" x2="18" y2="54" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M22 44 Q34 12 48 42" fill="none" stroke="#ef6c00" stroke-width="2.8" stroke-linecap="round"/>
+        <circle cx="35" cy="27" r="3.5" fill="#ef6c00"/>
+        <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
+
+  </svg></div>
+    <div class="a3-banner-title">
+      <div class="note-head-meta">
+        <span class="metadata">數學 · 國二上學期 · A3 橫式全景複習講義</span>
+        <span class="pill">核心章節講義</span>
+        <span class="pill">108 課綱 A-8-6 · A-8-7 · a-IV-6</span>
+      </div>
+      <h1>一元二次方程式</h1>
+      <p class="core">先整理為 ax²＋bx＋c＝0（a≠0），再因式分解、配方或用公式解。零乘積性質：AB＝0 時 A 或 B 至少一個是 0。</p>
+    </div>
+    <aside class="a3-mnemonic-box">
+      <strong>記憶錨點與破題題眼</strong>
+      <p style="margin-bottom:.25rem;">① 抓基準：因式分解求解看仔細（將方程式整理為 AB = 0 形式，則 A = 0 ） ② 分左右：代數根對照情境解，關鍵就在「配方法步驟」 ③ 避陷阱：小心「x(x−3)＝0 不可直接除以 x，否則會遺失 」別中計 ④ 穩驗算：最後代回「檢查 5×8＝40 且 8−5＝3；代數有兩根，」拿滿分！</p>
+      <p style="color:var(--muted);">題幹出現「AB＝0 零乘積性質（不可亂除 x 漏根）」、「配方法補一次項係數一半之平方」、「判別式 D＝b²−4ac 判斷兩相異根／重根／無解」或「長方形草地開闢十字道路／商品降價增銷求營收」。</p>
+    </aside>
+  </header>
+
+  <div class="a3-bento">
+    <!-- COLUMN 1: Visual Diagram + Full Key-Points Table + 3-Publisher Focus -->
+    <div class="a3-col">
+      <section class="a3-card">
+        <h2><span class="sec-num">01</span>視覺結構圖解（SVG）</h2>
+        <div class="a3-diagram-wrap">
+    <div class="diagram-box">
+      <div class="diagram-header">
+        <span class="diagram-icon">📐</span>
+        <div class="diagram-title-group">
+          <strong>比例式與正比、反比函數關係對比</strong>
+          <span class="subtle">正比 y＝kx (過原點斜直線) vs 反比 xy＝k (雙曲線漸近坐標軸)</span>
+        </div>
+      </div>
+      <div class="diagram-svg-wrap">
+        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="正比與反比" xmlns="http://www.w3.org/2000/svg">
+    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+
+      <!-- Left: Direct Proportion -->
+      <g transform="translate(40, 20)">
+        <rect x="0" y="0" width="210" height="170" rx="8" fill="#ffffff" stroke="#d6dfd9"/>
+        <line x1="25" y1="140" x2="190" y2="140" stroke="#687b74" stroke-width="1.5"/>
+        <line x1="25" y1="140" x2="25" y2="25" stroke="#687b74" stroke-width="1.5"/>
+        <line x1="25" y1="140" x2="175" y2="40" stroke="#45825b" stroke-width="3"/>
+        <circle cx="25" cy="140" r="4" fill="#45825b"/>
+        <text x="105" y="25" font-size="13" font-weight="700" fill="#2d5c48" text-anchor="middle">正比：y ＝ kx</text>
+        <text x="105" y="45" font-size="11" fill="#687b74" text-anchor="middle">比值 y/x ＝ k 為定值</text>
+        <text x="105" y="160" font-size="11" font-weight="600" fill="#2d5c48" text-anchor="middle">過原點 (0,0) 的斜直線</text>
+      </g>
+      <!-- Right: Inverse Proportion -->
+      <g transform="translate(290, 20)">
+        <rect x="0" y="0" width="210" height="170" rx="8" fill="#ffffff" stroke="#d6dfd9"/>
+        <line x1="25" y1="140" x2="190" y2="140" stroke="#687b74" stroke-width="1.5"/>
+        <line x1="25" y1="140" x2="25" y2="25" stroke="#687b74" stroke-width="1.5"/>
+        <path d="M 40 40 Q 60 120 180 135" fill="none" stroke="#3b789e" stroke-width="3"/>
+        <text x="105" y="25" font-size="13" font-weight="700" fill="#3b789e" text-anchor="middle">反比：xy ＝ k</text>
+        <text x="105" y="45" font-size="11" fill="#687b74" text-anchor="middle">乘積 xy ＝ k 為定值</text>
+        <text x="105" y="160" font-size="11" font-weight="600" fill="#3b789e" text-anchor="middle">漸近坐標軸之雙曲線</text>
+      </g>
+
+  </svg>
+      </div>
+      <p class="diagram-caption">正比中比值 y/x 固定為常數 k；反比中乘積 xy 固定為常數 k。生活應用：等速運動距離與時間成正比，固定距離速度與時間成反比。</p>
+    </div>
+  </div>
+      </section>
+
+      <section class="a3-card">
+        <h2><span class="sec-num">02</span>章節核心重點完整比較表</h2>
+        <table class="a3-table">
+          <thead><tr><th style="width:22%;">辨識</th><th style="width:46%;">核心規則與定義</th><th style="width:32%;">實例核對</th></tr></thead>
+          <tbody>
+            <tr><td><strong>因式分解求解</strong></td><td><span class="recall-target">將方程式整理為 AB = 0 形式，則 A = 0 或 B = 0</span></td><td><span class="recall-target">(x - 3)(x + 2) = 0 → x = 3 或 -2</span></td></tr><tr><td><strong>配方法步驟</strong></td><td><span class="recall-target">二次項係數化為 1，常數項移右邊，兩邊同加 (b/2)²</span></td><td><span class="recall-target">x² + 6x = 7 → x² + 6x + 9 = 16 → (x + 3)² = 16</span></td></tr><tr><td><strong>公式解與判別式</strong></td><td><span class="recall-target">x = (-b ± √(b² - 4ac)) / (2a)；D = b² - 4ac</span></td><td><span class="recall-target">D &gt; 0 兩相異實根；D = 0 兩相等實根（重根）；D &lt; 0 無實數解</span></td></tr><tr><td><strong>幾何情境驗根</strong></td><td><span class="recall-target">邊長、時間、人數等實際物理量必為正數，負根或不合者應捨去</span></td><td><span class="recall-target">求長方形邊長 x，若得 x = 8 或 -3，捨去 -3</span></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="a3-card accent-card">
+        <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材對照</h2>
+        <ul class="cue-pub-list" style="gap:.28rem;">
+          <li><b>康軒（康軒 8年級上：4-1因式分解解一元二次方程式；康軒 8年級上：4-2配方法與公式解；康軒 8年級上：4-3應用問題）：</b>因式分解求解：將方程式整理為 AB = 0 形式，則 A = 0 或 B = 0。</li><li><b>翰林（比較判準）：</b>二次項係數化為 1，常數項移右邊，兩邊同加 (b/2)²｜實例與界線：x² + 6x = 7 → x² + 6x + 9 = 16 → (x + 3)² = 16</li><li><b>南一（南一 8年級上：乘法公式與多項式 平方根與畢氏定理 因式分解 一元二次方程式 統計資料處理與圖；南一 8年級上：因式分解法解一元二次方程式；南一 8年級上：配方法與一元二次方程式的公式解；南一 8年級上：一元二次方程式的應用）：</b>解題三步思維鏈：設寬 x，長 x＋3，列 x(x＋3)＝40。 ➔ 整理 x²＋3x−40＝0，分解 (x＋8)(x−5)＝0。</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- COLUMN 2: School/CAP Exam Archetypes + Deep Supplement Table + Pitfall Defense -->
+    <div class="a3-col">
+      <section class="a3-card">
+        <h2><span class="sec-num">04</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
+        <p style="font-size:.79rem;margin-bottom:.38rem;"><strong>破題核心策略：</strong>解一元二次方程式先移項整理為標準式 <code class="supp-code">ax² ＋ bx ＋ c ＝ 0</code>（令首項 <code class="supp-code">a ＞ 0</code>）：① 能提公因式或十字交乘者最快（佔考題 80%）；② 二次項係數為 1 且一次項係數為大偶數（如 <code class="supp-code">x² ＋ 20x − 96 ＝ 0</code>）用配方法最快；③ 無法十字分解時套公式解 <code class="supp-code">x ＝ [−b ± √(b²−4ac)] / (2a)</code>；應用題解出兩根後，務必檢查邊長、寬度、人數皆須大於 0 且不超過原長寬上限！</p>
+        <div class="a3-arch-list">
+          <div class="a3-arch-item">
+            <div class="a3-arch-head"><span class="pill">段考題型 I</span><strong>公因式方程式嚴禁同除以未知數（防漏根）與判別式 D＝b²−4ac＝0 重根求參數</strong><span class="quiet">（八上第三次段考必考防漏根與重根題）</span></div>
+            <div>回推必備知識：等量除法公理要求除數「絕對不為 0」，未知式 <code class="supp-code">(x−3)</code> 可能等於 0，故嚴禁兩邊同除 <code class="supp-code">(x−3)</code>！正確做法是移項到同一側提公因式 <code class="supp-code">(x−3)[(2x＋1)−(x＋5)]＝0</code> 得兩解；判別式 <code class="supp-code">D ＝ b² − 4ac</code>：D＞0 兩相異根、D＝0 重根（完全平方式）、D＜0 無解。</div>
+            <div class="a3-arch-sop">⚡ SOP：第 1 步看到等號兩邊有相同一次因式，一律移項相減提公因式（絕不直接約分！） ➔ 第 2 步看到「重根／恰有一解」且確定二次項係數 <code class="supp-code">a ≠ 0</code> 時，直接列 <code class="supp-code">b² − 4ac ＝ 0</code> 求解。</div>
+          </div><div class="a3-arch-item">
+            <div class="a3-arch-head"><span class="pill">段考題型 II</span><strong>配方法標準步驟（二次項係數先化為 1，再兩邊同加一次項係數一半的平方）</strong><span class="quiet">（八上第三次段考核心計算題）</span></div>
+            <div>回推必備知識：只有當二次項係數為 <code class="supp-code">1</code> 時，<code class="supp-code">x² ＋ mx</code> 補上 <code class="supp-code">(m/2)²</code> 才會變成完全平方式 <code class="supp-code">(x ＋ m/2)²</code>！故首項係數 <code class="supp-code">a ≠ 1</code> 的方程式配方第一步必須「全式同除以 a（如 <code class="supp-code">x² − 6x ＝ −5/2</code>）」，再兩邊同加 <code class="supp-code">(−3)² ＝ 9</code> 得 <code class="supp-code">(x − 3)² ＝ 13/2</code>。</div>
+            <div class="a3-arch-sop">⚡ SOP：第 1 步移常數項至右邊並將全式同除以二次項係數 a ➔ 第 2 步等號左右兩邊「同時加上」新一次項係數一半的平方 ➔ 第 3 步左邊寫成完全平方、右邊通分開平方根取正負。</div>
+          </div><div class="a3-arch-item">
+            <div class="a3-arch-head"><span class="pill">段考題型 III</span><strong>長方形草地開闢十字垂直道路之「邊緣平移法」與幾何定義域驗根</strong><span class="quiet">（八上第三次段考與會考經典應用題）</span></div>
+            <div>回推必備知識：不管道路開在中間還是歪斜（只要底寬皆為 x 且分別連接對邊），把道路全部平移推擠到長方形最右邊與最下邊，剩餘的四塊草地必能無縫拼成一個「長為 <code class="supp-code">(L − x)</code>、寬為 <code class="supp-code">(W − x)</code>」的新長方形！列式 <code class="supp-code">(L − x)(W − x) ＝ 剩餘面積</code> 最快，解出兩根後必捨去大於寬度 W 的不合理大根！</div>
+            <div class="a3-arch-sop">⚡ SOP：第 1 步平移道路寫出 <code class="supp-code">(長 − x)(寬 − x) ＝ 剩餘面積</code>（免扣重複小正方形！） ➔ 第 2 步展開移項十字交乘求兩根 ➔ 第 3 步以 <code class="supp-code">0 ＜ x ＜ 寬</code> 嚴格驗根捨去越界解。</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="a3-card">
+        <h2><span class="sec-num">05</span>深度補充判準表：零乘積性質防約分漏根、配方法判別式與幾何定義域驗根</h2>
+        <p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">解一元二次方程式時，若等號兩邊含有相同的未知數因式（如 (x−3)²＝5(x−3) 或 4x²＝8x），嚴禁兩邊同除以含 x 的式子！因為該式可能等於 0，同除會直接消滅一個合法根；正確做法是一律移項至左邊使右邊為 0，提公因式用 AB＝0 求解。</p><p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">判別式 D ＝ b² − 4ac 決定 ax²＋bx＋c＝0（a≠0）實根性質（A-8-6）：D＞0 有兩相異實根、D＝0 有重根（兩相等實根，原式可配成完全平方）、D＜0 無實數解；若題幹強調「一元二次方程式有重根」，除 D＝0 外還必須檢查首項係數 a≠0！</p><p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">幾何面積（如長方形土地開闢十字道路）與商業定價應用題（A-8-7）解出兩個代數根後，必須代回原情境檢查邊長、路寬或銷售量是否大於 0 且不超過原邊長，將違反實際限制的增根明確標註「不合」捨去。</p>
+        <table class="a3-table">
+          <thead><tr><th style="width:24%;">辨識</th><th style="width:42%;">做法與公式</th><th style="width:34%;">檢核防線</th></tr></thead>
+          <tbody>
+            <tr><td><strong>防約分漏根鐵律</strong></td><td><span class="recall-target">3x(x−2) ＝ 6(x−2) ⇒ (x−2)(3x−6)＝0 ⇒ x＝2（重根）</span></td><td><span class="recall-target">若 x(x−5)＝0 直接除以 x 會漏掉 x＝0 這一解</span></td></tr><tr><td><strong>配方法首項係數化 1</strong></td><td><span class="recall-target">2x²−8x＋3＝0 ⇒ x²−4x＝−3/2 ⇒ (x−2)²＝5/2</span></td><td><span class="recall-target">必須先將 x² 係數化為 1，兩邊再同加「一次項係數一半的平方」</span></td></tr><tr><td><strong>公式解與判別式</strong></td><td><span class="recall-target">x ＝ [−b ± √(b²−4ac)] / (2a)</span></td><td><span class="recall-target">當一次項係數為偶數 b＝2k 時，約分後為 (−k ± √(k²−ac))/a 更省力</span></td></tr><tr><td><strong>十字道路平移建模</strong></td><td><span class="recall-target">長 L、寬 W 草地開寬 x 十字路，剩餘面積＝(L−x)(W−x)</span></td><td><span class="recall-target">將道路平移至邊緣免扣重疊塊 x²，解出兩根必刪去 x≥W 之大根</span></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="a3-card warn-card">
+        <h2><span class="sec-num">06</span>易錯避坑雷達與防呆驗算</h2>
+        <p style="font-size:.8rem;line-height:1.46;">x(x−3)＝0 不可直接除以 x，否則會遺失 x＝0。</p>
+        <p style="font-size:.78rem;margin-top:.32rem;padding-top:.28rem;border-top:1px dashed var(--warn-border);color:var(--muted);"><strong>防呆驗算：</strong>檢查 5×8＝40 且 8−5＝3；代數有兩根，但情境只有一組可行長寬。</p>
+      </section>
+    </div>
+
+    <!-- COLUMN 3: Worked Example + Full 5-Step Exam Solution + Active Recall & Spaced Repetition -->
+    <div class="a3-col">
+      <section class="a3-card">
+        <h2><span class="sec-num">07</span>實戰典範例題與完整五步詳解</h2>
+
+          <div class="a3-practice-stem">
+            <strong>【111 會考數學精選改編】長方形草地十字道路平移模型與一元二次方程式驗根：</strong>一塊長 20 公尺、寬 15 公尺的長方形草地，在內部開闢了兩條寬度均為 x 公尺且分別平行於長邊與寬邊的筆直十字道路，其餘部分仍鋪設草皮。若開闢道路後剩餘的草皮總面積為 234 平方公尺，請問道路寬度 x 為多少公尺？
+            <ul class="a3-practice-opts"><li><strong>(A)</strong> 1 公尺</li><li><strong>(B)</strong> 2 公尺</li><li><strong>(C)</strong> 3 公尺</li><li><strong>(D)</strong> 4 公尺</li></ul>
+          </div>
+          <p style="font-size:.78rem;color:var(--accent);font-weight:750;margin-bottom:.22rem;">正確答案：(B) · 五步階梯解析</p>
+          <ol class="a3-steps-5"><li><span class="recall-target">【第 1 步：審題定位 · 題眼與已知】原長方形草地長 20 公尺、寬 15 公尺，內部開闢等寬 x 公尺的互相垂直十字道路，剩餘草皮面積為 234 平方公尺。注意物理邊界限制：道路寬度必須滿足 <code class="supp-code">0 ＜ x ＜ 15</code>！</span></li><li><span class="recall-target">【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱一元二次方程式幾何建模（A-8-7）：運用「道路邊緣平移法」，將水平道路下移至底邊、鉛直道路右移至右邊，則剩餘四塊草皮剛好合拼成一個長為 <code class="supp-code">(20 − x)</code> 公尺、寬為 <code class="supp-code">(15 − x)</code> 公尺的完整長方形！</span></li><li><span class="recall-target">【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+1. 依合併後長方形面積列式：<code class="supp-code">(20 − x)(15 − x) ＝ 234</code>。
+2. 展開並移項化為標準式：<code class="supp-code">300 − 35x ＋ x² ＝ 234</code> ⇒ <code class="supp-code">x² − 35x ＋ 66 ＝ 0</code>。
+3. 十字交乘因式分解：常數項 <code class="supp-code">＋66</code> 拆為 <code class="supp-code">(−2) × (−33)</code>，一次項 <code class="supp-code">(−2) ＋ (−33) ＝ −35</code>，得 <code class="supp-code">(x − 2)(x − 33) ＝ 0</code>。
+4. 解得 <code class="supp-code">x ＝ 2</code> 或 <code class="supp-code">x ＝ 33</code>。檢驗生活合理性：整塊草地寬僅 15 公尺，路寬不可能為 33 公尺（<code class="supp-code">x ＝ 33</code> 大於 15 不合捨去），故唯一正確路寬為 <code class="supp-code">x ＝ 2</code> 公尺，選 (B)！</span></li><li><span class="recall-target">【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+• 選項 (A) 錯誤：若 <code class="supp-code">x ＝ 1</code>，剩餘面積為 <code class="supp-code">19 × 14 ＝ 266 ≠ 234</code>。
+• 選項 (C) 錯誤：若直接用總面積扣兩條路面積時「忘記加回中間重疊多扣一次的 <code class="supp-code">x²</code>」（誤列 <code class="supp-code">300 − 20x − 15x ＝ 234</code> 無整數解而亂湊 3）。
+• 選項 (D) 錯誤：若 <code class="supp-code">x ＝ 4</code>，剩餘面積為 <code class="supp-code">16 × 11 ＝ 176 ≠ 234</code>。</span></li><li><span class="recall-target">【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版一致推薦「平移拼合列 <code class="supp-code">(20−x)(15−x)</code>」，比傳統「總面積 − 橫路 − 直路 ＋ 重疊 x²」少算三步且絕不會漏加中間那塊重疊正方形 <code class="supp-code">x²</code>！代回驗算：<code class="supp-code">18 × 13 ＝ 234</code> 平方公尺，秒殺確認！</span></li></ol>
+
+      </section>
+
+      <section class="a3-card">
+        <h2><span class="sec-num">08</span>闔上筆記，試著回想（主動提取自測）</h2>
+        <ol class="questions">
+          <li>x(x−5)＝0 的解是？<ul class="options"><li>A．只有 5</li><li>B．只有 0</li><li>C．0 或 5</li><li>D．−5 或 5</li></ul></li><li>長方形長比寬多 3，面積 40，寬是多少？<ul class="options"><li>A．4</li><li>B．5</li><li>C．8</li><li>D．10</li></ul></li>
+          <li><strong>遷移任務：</strong>解 x²＝4x，並檢查是否漏掉 0。</li>
+        </ol>
+        <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+        <details class="answer-panel">
+          <summary>參考解答與自評</summary>
+          <div class="answer-body">
+            <p><strong>第 1 題：</strong>C（0 或 5）。兩因式至少一個為零，所以 x＝0 或 x＝5。</p><p><strong>第 2 題：</strong>B（5）。設寬 x，x(x＋3)＝40 → (x＋8)(x−5)＝0。長度為正，取 x＝5。</p>
+          </div>
+        </details>
+        <div class="sr-bar">
+          <span><strong>1/3/7/14 天科學複習</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+          <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1</label>
+            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3</label>
+            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7</label>
+            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14</label>
+          </div>
+          <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <footer class="a3-footer">
+    <div><strong>課綱依據：</strong><a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>（A-8-6 p.43、A-8-7 p.43、a-IV-6 p.13）</div>
+    <div><strong>延伸資源：</strong><a href="https://www.junyiacademy.org/topics/math-8" target="_blank" rel="noopener">均一｜8 年級數學</a> · 知行學院 A3 橫式全景講義</div>
+  </footer>
+</article>
+  <nav class="chapter-seq-nav screen-only" aria-label="同科目 A3 上下章導覽">
+    <a class="button outline" href="./math-11.html">← 上一章 A3：因式分解</a>
+    <a class="quiet" href="../index.html?subject=math#catalog">共 40 章 · 第 17 章</a>
+    <a class="button outline" href="./math-root-distance.html">下一章 A3：根號估算、坐標距離與正三角形面積 →</a>
+  </nav>
+</main>
+</body>
+</html>

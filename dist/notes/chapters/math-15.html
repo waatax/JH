@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
+  <title>平行線、四邊形與尺規（A4 完整重點講義）｜知行學院重點筆記</title>
+  <link rel="stylesheet" href="../notes.css">
+  <script src="../notes.js" defer></script>
+</head>
+<body>
+<a class="skip screen-only" href="#main">跳到主要內容</a>
+<header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a href="../index.html#catalog">章節目錄</a>
+  <a href="../index.html#downloads">A4 / A3 整冊下載</a>
+  <a href="../index.html#sources">均一與課綱依據</a>
+  <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
+</nav></header>
+<main id="main" class="shell note-shell">
+  <div class="note-toolbar screen-only">
+    <div class="actions">
+      <a class="button" download href="../pdf/math-15.pdf">⬇ 下載完整 A4 PDF</a>
+      <a class="button outline" href="../a3/math-15.html">🗺️ 切換 A3 橫式全景版</a>
+      <a class="button outline" download href="../pdf-a3/math-15.pdf">⬇ 下載 A3 全景 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+    </div>
+    <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
+  </div>
+  <article class="note" data-note-id="math-15">
+  <header class="note-head">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
+
+        <line x1="12" y1="48" x2="52" y2="48" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="18" y1="12" x2="18" y2="54" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M22 44 Q34 12 48 42" fill="none" stroke="#ef6c00" stroke-width="2.8" stroke-linecap="round"/>
+        <circle cx="35" cy="27" r="3.5" fill="#ef6c00"/>
+        <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
+
+  </svg></div>
+    <div class="note-head-text">
+      <div class="note-head-meta">
+        <span class="metadata">數學 · 國二下學期</span>
+        <span class="pill">核心章節講義</span>
+        <span class="pill">108 課綱 S-8-3 · S-8-9 · S-8-12 · s-IV-3</span>
+      </div>
+      <h1>平行線、四邊形與尺規</h1>
+      <p class="core">平行線的同位角相等、內錯角相等。平行四邊形對邊相等且平行，對角線互相平分。矩形再多四個直角的條件。</p>
+    </div>
+  </header>
+
+  <!-- 01 & 02: Cornell Cue Rail + Complete Unabridged Comparison Table -->
+  <div class="cornell-grid">
+    <aside class="cue-rail" aria-label="康乃爾提取線索與三版教材焦點">
+      <h2><span class="sec-num">01</span>康乃爾提取線索</h2>
+      <div class="cue-block"><strong>考場題眼與判題線索</strong><p>題幹出現「L₁ ∥ L₂ 間之折線轉折角」、「長條紙帶摺疊重疊角（摺痕兩側對稱角相等＋平行內錯角相等＝等腰三角形！）」、「平行四邊形五大判別條件」或「尺規作圖圓規弧痕判讀中垂線／角平分線／等角複製」。</p></div>
+      <div class="cue-block"><strong>破題核心策略</strong><p><span class="recall-target">平行線三大黃金反射動作：① 看到平行線間有折點（M 字形或閃電形），立刻「過轉折頂點畫一條平行輔助線」拆成兩個內錯角；② 看到「平行長紙帶摺疊」，折線旁有「摺疊角相等」又有「平行內錯角相等」，重疊區必定是「等腰三角形」！③ 檢驗平行四邊形判別條件時，牢記「一組對邊平行且『同一組』對邊相等」才成立，若一組平行另一組相等可能是等腰梯形！</span></p></div>
+      <div class="cue-block"><strong>記憶口訣錨點</strong><p><span class="recall-target">① 抓基準：對邊與對角性質看仔細（平行四邊形兩組對邊分別等長、兩組對角分別相等、同側內） ② 分左右：性質順用對照判定逆用，關鍵就在「對角線互相平分」 ③ 避陷阱：小心「對角線等長不代表一定是正方形，矩形也成立」別中計 ④ 穩驗算：最後代回「圖形可旋轉，角的類別取決於相對位置；不要只記「上」拿滿分！</span></p></div>
+      <div class="cue-block"><strong>康軒 · 翰林 · 南一三版焦點</strong><ul class="cue-pub-list"><li><b>康軒（康軒 7年級下：6-1垂直、線對稱與三視圖；康軒 8年級下：3-1三角形與多邊形的內角與外角、3-2尺規作圖；康軒 8年級下：3-2尺規作圖）：</b>對邊與對角性質：平行四邊形兩組對邊分別等長、兩組對角分別相等、同側內角互補。</li><li><b>翰林（比較判準）：</b>兩對角線互相平分，交點為對稱中心｜實例與界線：OA = OC 且 OB = OD；將平行四邊形分成四個面積相等的小三角形</li><li><b>南一（動手推理）：</b>解題三步思維鏈：先把所求角與已知角標在兩平行線之間，確認位於截線同側。 ➔ 同側內角和為 180°，所以所求角＝180°−65°＝115°。</li></ul></div>
+    </aside>
+
+    <section class="notes-main">
+      <h2><span class="sec-num">02</span>章節重點（完整結構對照表）</h2>
+      <div class="note-table-wrap">
+        <table class="note-table">
+          <thead><tr><th style="width:20%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:35%;">課本實例與應用</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">對邊與對角性質</th><td><span class="recall-target">平行四邊形兩組對邊分別等長、兩組對角分別相等、同側內角互補</span></td><td><span class="recall-target">若 ∠A = 70°，則對角 ∠C = 70°，同側內角 ∠B = 110°</span></td></tr><tr><th scope="row">對角線互相平分</th><td><span class="recall-target">兩對角線互相平分，交點為對稱中心</span></td><td><span class="recall-target">OA = OC 且 OB = OD；將平行四邊形分成四個面積相等的小三角形</span></td></tr><tr><th scope="row">一組對邊平行且相等</th><td><span class="recall-target">判別為平行四邊形的充要條件之一</span></td><td><span class="recall-target">若 AB // CD 且 AB = CD，則四邊形 ABCD 必為平行四邊形</span></td></tr><tr><th scope="row">兩組對邊分別平行</th><td><span class="recall-target">平行四邊形的原始定義</span></td><td><span class="recall-target">AB // CD 且 AD // BC；常用於坐標系中向量或中點坐標推求第四頂點</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- 03: Native Vector SVG Concept Diagram -->
+  <section class="note-diagram-card"><h2><span class="sec-num">03</span>視覺結構圖解</h2>
+    <div class="diagram-box">
+      <div class="diagram-header">
+        <span class="diagram-icon">📐</span>
+        <div class="diagram-title-group">
+          <strong>二次函數拋物線頂點與開口方向幾何模型</strong>
+          <span class="subtle">標準式 y ＝ a(x − h)² ＋ k，頂點坐標 (h, k)，對稱軸 x ＝ h</span>
+        </div>
+      </div>
+      <div class="diagram-svg-wrap">
+        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="二次函數拋物線" xmlns="http://www.w3.org/2000/svg">
+    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+
+      <!-- Coordinate Axes -->
+      <line x1="60" y1="160" x2="480" y2="160" stroke="#d6dfd9" stroke-width="2"/>
+      <line x1="160" y1="20" x2="160" y2="190" stroke="#d6dfd9" stroke-width="2"/>
+      <text x="475" y="155" font-size="12" fill="#687b74">x</text>
+      <text x="168" y="32" font-size="12" fill="#687b74">y</text>
+      <!-- Axis of symmetry x = h -->
+      <line x1="300" y1="25" x2="300" y2="185" stroke="#687b74" stroke-width="1.5" stroke-dasharray="4,4"/>
+      <text x="300" y="198" font-size="11" font-weight="700" fill="#687b74" text-anchor="middle">對稱軸 x ＝ h</text>
+      <!-- Parabola curve opening up -->
+      <path d="M 180 35 Q 300 230 420 35" fill="none" stroke="#2d5c48" stroke-width="3"/>
+      <!-- Vertex (h, k) -->
+      <circle cx="300" cy="132" r="6" fill="#b84735"/>
+      <text x="300" y="120" font-size="13" font-weight="800" fill="#b84735" text-anchor="middle">頂點 V(h, k)</text>
+      <!-- Properties Panel -->
+      <rect x="50" y="35" width="90" height="95" rx="6" fill="#e6f3eb" stroke="#45825b"/>
+      <text x="95" y="58" font-size="12" font-weight="700" fill="#2d5c48" text-anchor="middle">a ＞ 0</text>
+      <text x="95" y="78" font-size="11" fill="#687b74" text-anchor="middle">開口向上</text>
+      <text x="95" y="98" font-size="11" font-weight="700" fill="#b84735" text-anchor="middle">最小值 k</text>
+      <text x="95" y="118" font-size="10" fill="#687b74" text-anchor="middle">當 x ＝ h</text>
+
+  </svg>
+      </div>
+      <p class="diagram-caption">當 a > 0 時開口向上，頂點為最低點，有最小值 k；當 a < 0 時開口向下，頂點為最高點，有最大值 k。|a| 愈大開口愈狹窄。</p>
+    </div>
+  </section>
+
+  <!-- 04: Complete Deep Supplement Notes & Boundary Table (for core units) -->
+  <section class="full-section">
+    <h2><span class="sec-num">04</span>深度補充講義：平行線折角輔助線、等距平行帶菱形軌跡與尺規作圖原理</h2>
+    <p>兩直線被截線所截時，「兩線平行」與「同位角相等、內錯角相等、同側內角互補（和為 180°）」互為充要條件（S-8-3）；遇到平行線間有 M 字形或鋸齒折點時，唯一通法是「過每一個轉折頂點作平行輔助線」拆解內錯角。</p><p>兩組平行線交錯構成平行四邊形（S-8-9）：若兩組平行線的「垂直間距相等」，利用同底或面積相等可證四邊等長，必交出「菱形」，此時對角線才會平分內角；若間距不相等則為一般平行四邊形（或長寬不等的矩形），對角線絕不平分內角！</p><p>尺規作圖（S-8-12）背後皆為全等幾何證明：作線段中垂線是構造四邊等長菱形（SSS）；作角平分線是以頂點為圓心取等半徑鎖定對稱交點構造 SSS 全等；將線段 n 等分則須滿足 n＝2ᵏ（連續作 k 次中垂線），如 8 等分需作 2³−1＝7 次或最少摺疊 3 次。</p>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">平行折角輔助線</th><td><span class="recall-target">L₁∥L₂，折點 P 在兩線間 ⇒ 過 P 作 L₃∥L₁</span></td><td><span class="recall-target">將轉折角拆為上、下兩個內錯角（或同側內角補角）相加</span></td></tr><tr><th scope="row">角平分線尺規原理</th><td><span class="recall-target">以頂點 O 為圓心畫弧交兩邊於 A、B，再以 A、B 為圓心同半徑交於 P</span></td><td><span class="recall-target">因 OA＝OB 且 AP＝BP、OP＝OP（SSS 全等），故 OP 平分 ∠AOB</span></td></tr><tr><th scope="row">等寬平行帶交出菱形</th><td><span class="recall-target">兩條寬度均為 h 的平行紙帶重疊區必為菱形</span></td><td><span class="recall-target">面積 ＝ 底₁×h ＝ 底₂×h ⇒ 鄰邊相等，對角線平分頂角</span></td></tr><tr><th scope="row">不等寬反例檢核</th><td><span class="recall-target">長 8、寬 4 的長方形對角線不平分 90° 內角</span></td><td><span class="recall-target">若平分 90° 必成 45°-45°-90° 等腰直角三角形，與 8≠4 矛盾</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 05: School Midterm/Final & CAP Exam Archetypes -->
+  <section class="full-section archetype-section">
+    <h2><span class="sec-num">05</span>段考 × 會考 必考題型全覽</h2>
+    <p class="quiet sec-lead" style="margin-bottom:.35rem;">命題定位：近七年會考（109～115）考查 6 次 · 八下第三次段考與會考幾何讀圖核心</p>
+    <div class="archetype-grid">
+      <div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 I</span><span class="quiet">八下第三次段考必考計算題</span></div>
+        <strong class="arch-title">平行線間 M 字折角輔助線與長方形紙帶摺疊等腰角度推算</strong>
+        <p><strong>必備知識：</strong>回推必備知識：① M 字折角過 B 作 L₃ ∥ L₁ ∥ L₂，開口向右的角等於開口向左的兩銳角和；② 長紙帶上下邊平行，沿 EF 摺疊時，「摺過去的角 ∠1 ＝ 原角 ∠2（全等對稱）」，且「原角 ∠2 ＝ 對邊內錯角 ∠3（平行線性質）」，故 <code class="supp-code">∠1 ＝ ∠3</code>，重疊三角形必為等腰三角形！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步過每個未貼平行線的折點補畫水平平行線 ➔ 第 2 步將已知鈍角換成補角或內錯銳角逐層傳遞 ➔ 第 3 步紙帶摺疊題必標出「摺疊對稱等角（180°−已知角）÷2」。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 II</span><span class="quiet">八下第三次段考核心觀念判別題</span></div>
+        <strong class="arch-title">平行四邊形五大正確判別條件 vs「一平行一等長（等腰梯形）」致命反例</strong>
+        <p><strong>必備知識：</strong>回推必備知識：五大保證成立條件為：① 兩組對邊分別平行；② 兩組對邊分別相等；③ 兩組對角分別相等；④ 兩條對角線互相平分；⑤「同一組」對邊平行且相等（如 <code class="supp-code">AD ∥ BC 且 AD ＝ BC</code>）。反例：若 <code class="supp-code">AD ∥ BC</code> 但相等的是另一組對邊 <code class="supp-code">AB ＝ CD</code>，畫出來可能是「等腰梯形」，不一定是平行四邊形！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步依頂點順時針畫出四邊形 A-B-C-D（切忌把對角線 AC 跟邊 AB 搞混！） ➔ 第 2 步逐一核對五大判準 ➔ 第 3 步看到「一平行、一相等」立刻檢查是不是同一組對邊！</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 III</span><span class="quiet">八下第二次／第三次段考與會考尺規題</span></div>
+        <strong class="arch-title">尺規作圖圓規交弧痕跡判讀與「分成 k：m 比例線段（2ⁿ 次中垂線）」最少次數</strong>
+        <p><strong>必備知識：</strong>回推必備知識：中垂線每次平分線段，分母必須是 <code class="supp-code">2ⁿ</code>（如 <code class="supp-code">3：5</code> 總份數 <code class="supp-code">3＋5＝8＝2³</code>，不可分 3 等份或 5 等份！）；注意問的是「分成 3：5 兩段（只需切出第 3 等分點，不需把全部 8 小格都切碎！）」，第 1 次切中點（4：4），第 2 次切左半中點（2：2：4），第 3 次切中間那段中點即得 3：5，故最少只需 <code class="supp-code">3</code> 次（若要把每小段都切開才需 <code class="supp-code">2³−1＝7</code> 次）！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步先檢查比例總份數 <code class="supp-code">a＋b</code> 約分後是否為 <code class="supp-code">2ⁿ</code>（若為 6、10、12 等含奇質因數者無法單靠中垂線完成） ➔ 第 2 步看清題目問「分成 a：b 兩段（需 n 次）」還是「全部切成 2ⁿ 個等長小段（需 2ⁿ−1 次）」。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06: Worked Reasoning + Pitfall Defense + Authentic 5-Step Exam Practice -->
+  <div class="dual-strip">
+    <section class="work-card">
+      <h2><span class="sec-num">06</span>示範與推理</h2>
+      <p class="ex-prompt">兩條平行線被截線切過，一個內角為 65°，求與它同側的另一內角，並說明依據。</p>
+      <ol class="steps"><li><span class="recall-target">先把所求角與已知角標在兩平行線之間，確認位於截線同側。</span></li><li><span class="recall-target">同側內角和為 180°，所以所求角＝180°−65°＝115°。</span></li><li><span class="recall-target">若改問內錯角，答案才是 65°，不能看見平行線就全部設相等。</span></li></ol>
+    </section>
+    <section class="pitfall-card">
+      <h2><span class="sec-num">07</span>易錯避坑雷達</h2>
+      <p>對角線等長不代表一定是正方形，矩形也成立。</p>
+      <p class="supp-tip"><strong>防呆驗算檢查：</strong>圖形可旋轉，角的類別取決於相對位置；不要只記「上面」或「下面」。</p>
+    </section>
+  </div>
+
+  <section class="full-section">
+    <h2><span class="sec-num">08</span>實戰典範例題與五步階梯詳解</h2>
+    <div class="exam-worked-box">
+      <p class="exam-worked-stem">【111 會考數學精選改編】平行線間 M 字折線輔助線與內錯角推導：平面上有兩條互相平行的直線 L₁ 與 L₂，點 A 在 L₁ 上、點 C 在 L₂ 上，點 B 位於 L₁ 與 L₂ 之間的區域並連成折線 ABC（開口朝右）。已知射線 BA 與 L₁ 向右方所夾的銳角為 42°，射線 BC 與 L₂ 向右方所夾的鈍角補角（即向右方所夾銳角）為 28°，請問折線轉折夾角 ∠ABC 的度數為何？</p>
+      <ul class="exam-worked-opts"><li><strong>(A)</strong> 60°</li><li><strong>(B)</strong> 70°</li><li><strong>(C)</strong> 80°</li><li><strong>(D)</strong> 110°</li></ul>
+      <details class="answer-panel">
+        <summary>展開正確答案（B）與五步詳解</summary>
+        <div class="answer-body">
+          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】已知 L₁ ∥ L₂，點 B 位於兩平行線內部形成標準 M 字（＞字形）折線 ABC。上方 BA 與 L₁ 右側夾銳角 42°，下方 BC 與 L₂ 右側夾銳角 28°，求中間轉折角 ∠ABC。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱平行線截角性質（S-8-3）：兩平行線被截線所截，內錯角相等。標準破題輔助線為「過轉折頂點 B 作一條直線 L₃ 平行於 L₁（因為 L₁ ∥ L₂，故 L₃ 亦平行於 L₂）」，將 ∠ABC 分割為上下兩個內錯角相加！</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+1. 過點 B 作直線 L₃ ∥ L₁ ∥ L₂，將 ∠ABC 分成上半角 ∠1 與下半角 ∠2。
+2. 因 L₁ ∥ L₃，由內錯角相等得上半角 <code class="supp-code">∠1 ＝ 42°</code>。
+3. 因 L₃ ∥ L₂，由內錯角相等得下半角 <code class="supp-code">∠2 ＝ 28°</code>。
+4. 故轉折夾角 <code class="supp-code">∠ABC ＝ ∠1 ＋ ∠2 ＝ 42° ＋ 28° ＝ 70°</code>，完全符合選項 (B)！</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+• 選項 (A) 錯誤：加法進位失誤把 42°＋28° 算成 60°。
+• 選項 (C) 錯誤：誤用兩倍角 <code class="supp-code">42° × 2</code> 粗估。
+• 選項 (D) 錯誤：算對 70° 後誤拿 180° 減 70° 求成了補角 110°。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】三大版本通用「鋸齒折角定律」：在兩平行線間不論轉幾個彎，只要把所有頂點都畫平行線，必滿足「所有開口朝左的銳角總和 ＝ 所有開口朝右的銳角總和」！秒算又好驗算！</li></ol>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Active Recall Self-Test & 1/3/7/14-Day Spaced Repetition -->
+  <section class="recall-section">
+    <h2><span class="sec-num">09</span>闔上筆記，試著回想</h2>
+    <ol class="questions">
+      <li>平行四邊形必定具有哪個性質？<ul class="options"><li>A．四邊等長</li><li>B．對角線垂直</li><li>C．對角線互相平分</li><li>D．四角相等</li></ul></li><li>正六邊形每一內角為？<ul class="options"><li>A．60°</li><li>B．90°</li><li>C．120°</li><li>D．135°</li></ul></li>
+      <li><strong>費曼遷移任務：</strong>畫平行四邊形，量測兩條對角線被交點分成的線段。</li>
+    </ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+    <details class="answer-panel">
+      <summary>參考解答與自評</summary>
+      <div class="answer-body">
+        <p><strong>第 1 題：</strong>C（對角線互相平分）。對角線互相平分是平行四邊形的一般性質，其他需要額外條件。</p><p><strong>第 2 題：</strong>C（120°）。內角和 (6−2)×180＝720°，除以 6 得 120°。</p>
+        <p><strong>進階自測參考：</strong>兩條寬度皆為 6 公分的長條形平行透明膠帶，以 60° 夾角斜向交疊，請問交疊區域是什麼特殊四邊形？其邊長與面積各為多少？ ➔ 因兩組對邊分別平行且平行間距皆為 6 公分，由面積 ＝ 底×高 可知相鄰兩邊等長，故交疊區域必為「菱形」。過一頂點作對邊垂線（高＝6），在 30°-60°-90° 直角三角形中，60° 對邊為 6，故斜邊（菱形邊長）＝ 6 ÷ (√3/2) ＝ 4√3 公分；菱形面積 ＝ 底 × 高 ＝ 4√3 × 6 ＝ 24√3 平方公分。</p>
+        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
+      </div>
+    </details>
+    <div class="sr-bar">
+      <span><strong>科學間隔複習追蹤</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      </div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>課綱依據</strong>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=41" target="_blank" rel="noopener">S-8-3（PDF 41 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=41" target="_blank" rel="noopener">S-8-9（PDF 41 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=42" target="_blank" rel="noopener">S-8-12（PDF 42 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=13" target="_blank" rel="noopener">s-IV-3（PDF 13 頁）</a></p>
+
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/math-8" target="_blank" rel="noopener">均一｜8 年級數學</a> · 知行學院完整版 A4 講義</p>
+    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/math-15">平行線、四邊形與尺規</a> ｜ <strong>相關課綱補強</strong>　<a href="./math-mirror.html">幾何符號、垂直與線對稱</a>、<a href="./math-triangle-angles.html">角的關係、三角形邊角與存在條件</a></p>
+  </footer>
+</article>
+  <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">
+    <a class="button outline" href="./math-14.html">← 上一章：三角形全等與幾何推理</a>
+    <a class="quiet" href="../index.html?subject=math#catalog">共 40 章 · 第 22 章</a>
+    <a class="button outline" href="./math-22.html">下一章：等差級數與求和公式 →</a>
+  </nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
+  <title>電路、電功率與磁作用（A3 橫式全景總整理）｜知行學院重點筆記</title>
+  <link rel="stylesheet" href="../notes-a3.css">
+  <script src="../notes.js" defer></script>
+</head>
+<body>
+<a class="skip screen-only" href="#main">跳到主要內容</a>
+<header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a href="../index.html#catalog">章節目錄</a>
+  <a href="../index.html#downloads">A4 / A3 整冊下載</a>
+  <a href="../index.html#sources">均一與課綱依據</a>
+  <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
+</nav></header>
+<main id="main" class="a3-shell">
+  <div class="note-toolbar screen-only">
+    <div class="actions">
+      <a class="button" download href="../pdf-a3/physics-7.pdf">⬇ 下載 A3 橫式全景 PDF</a>
+      <a class="button outline" href="../chapters/physics-7.html">📄 切換 A4 閱讀版</a>
+      <a class="button outline" download href="../pdf/physics-7.pdf">⬇ 下載 A4 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A3 橫式</button>
+    </div>
+    <a href="../index.html?subject=physics#catalog" class="quiet">← 回理化・物理目錄</a>
+  </div>
+  <article class="a3-sheet" data-note-id="physics-7">
+  <header class="a3-banner">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="48" height="48" viewBox="0 0 64 64" role="img" aria-label="理化・物理學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#eff6ff" stroke="#1d4ed8" stroke-opacity="0.28" stroke-width="1.6"/>
+
+        <ellipse cx="32" cy="32" rx="20" ry="8" transform="rotate(-30 32 32)" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+        <ellipse cx="32" cy="32" rx="20" ry="8" transform="rotate(30 32 32)" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+        <ellipse cx="32" cy="32" rx="20" ry="8" transform="rotate(90 32 32)" fill="none" stroke="#d97706" stroke-width="1.8" stroke-dasharray="3,2"/>
+        <circle cx="32" cy="32" r="5.5" fill="#d97706"/>
+        <circle cx="46" cy="24" r="3" fill="#1d4ed8"/>
+
+  </svg></div>
+    <div class="a3-banner-title">
+      <div class="note-head-meta">
+        <span class="metadata">理化・物理 · 國三下學期 · A3 橫式全景複習講義</span>
+        <span class="pill">核心章節講義</span>
+        <span class="pill">108 課綱 Kc-IV-7 · Kc-IV-8 · Kc-IV-4 · tr-IV-1</span>
+      </div>
+      <h1>電路、電功率與磁作用</h1>
+      <p class="core">電流需要閉合導電路徑。歐姆定律 V＝IR 適用於符合條件的電阻元件。串聯電流相同，並聯各支路兩端電壓相同。功率 P＝VI。</p>
+    </div>
+    <aside class="a3-mnemonic-box">
+      <strong>記憶錨點與破題題眼</strong>
+      <p style="margin-bottom:.25rem;">① 抓基準：串聯電流看仔細（各元件電流相同） ② 分左右：串聯對照並聯，關鍵就在「串聯電壓／電阻」 ③ 避陷阱：小心「電流不是流過電阻就被消耗掉；消耗或轉換的是電能」別中計 ④ 穩驗算：最後代回「瓦特不是焦耳；若用度電，須先換 kW 與小時，不」拿滿分！</p>
+      <p style="color:var(--muted);">題幹出現「串聯／並聯燈泡誰比較亮」、「歐姆定律 V＝IR 圖線」、「電功率 P＝IV＝I²R＝V²/R」、「度（kWh）電費計算」或「延長線過載／保險絲無熔絲開關／短路」。</p>
+    </aside>
+  </header>
+
+  <div class="a3-bento">
+    <!-- COLUMN 1: Visual Diagram + Full Key-Points Table + 3-Publisher Focus -->
+    <div class="a3-col">
+      <section class="a3-card">
+        <h2><span class="sec-num">01</span>視覺結構圖解（SVG）</h2>
+        <div class="a3-diagram-wrap">
+    <div class="diagram-box">
+      <div class="diagram-header">
+        <span class="diagram-icon">📐</span>
+        <div class="diagram-title-group">
+          <strong>歐姆定律與串聯／並聯電路特性圖解</strong>
+          <span class="subtle">歐姆定律 V ＝ I × R；串聯電流處處相等，並聯各支路電壓相同</span>
+        </div>
+      </div>
+      <div class="diagram-svg-wrap">
+        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="歐姆定律與電路" xmlns="http://www.w3.org/2000/svg">
+    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+
+      <!-- Series Circuit (Left) -->
+      <g transform="translate(40, 20)">
+        <rect x="0" y="0" width="210" height="165" rx="8" fill="#ffffff" stroke="#d6dfd9"/>
+        <text x="105" y="25" font-size="13" font-weight="800" fill="#2d5c48" text-anchor="middle">串聯電路 (Series)</text>
+        <!-- Loop -->
+        <rect x="35" y="45" width="140" height="70" rx="4" fill="none" stroke="#1e3831" stroke-width="2"/>
+        <!-- Resistor 1 & 2 -->
+        <rect x="60" y="38" width="30" height="14" fill="#e6f3eb" stroke="#45825b"/>
+        <text x="75" y="49" font-size="9" font-weight="700" fill="#2d5c48" text-anchor="middle">R₁</text>
+        <rect x="120" y="38" width="30" height="14" fill="#e6f3eb" stroke="#45825b"/>
+        <text x="135" y="49" font-size="9" font-weight="700" fill="#2d5c48" text-anchor="middle">R₂</text>
+        <!-- Battery bottom -->
+        <line x1="95" y1="110" x2="95" y2="120" stroke="#b84735" stroke-width="3"/>
+        <line x1="105" y1="105" x2="105" y2="125" stroke="#2d5c48" stroke-width="2"/>
+        <text x="105" y="140" font-size="11" font-weight="700" fill="#2d5c48" text-anchor="middle">電流相同：I_總 ＝ I₁ ＝ I₂</text>
+        <text x="105" y="155" font-size="10" fill="#687b74" text-anchor="middle">電壓分配：V_總 ＝ V₁ ＋ V₂</text>
+      </g>
+      <!-- Parallel Circuit (Right) -->
+      <g transform="translate(290, 20)">
+        <rect x="0" y="0" width="210" height="165" rx="8" fill="#ffffff" stroke="#d6dfd9"/>
+        <text x="105" y="25" font-size="13" font-weight="800" fill="#3b789e" text-anchor="middle">並聯電路 (Parallel)</text>
+        <!-- Loop & Branches -->
+        <line x1="35" y1="50" x2="175" y2="50" stroke="#1e3831" stroke-width="2"/>
+        <line x1="35" y1="85" x2="175" y2="85" stroke="#1e3831" stroke-width="2"/>
+        <line x1="35" y1="50" x2="35" y2="115" stroke="#1e3831" stroke-width="2"/>
+        <line x1="175" y1="50" x2="175" y2="115" stroke="#1e3831" stroke-width="2"/>
+        <line x1="35" y1="115" x2="175" y2="115" stroke="#1e3831" stroke-width="2"/>
+        <!-- Resistors in branches -->
+        <rect x="90" y="43" width="30" height="14" fill="#e8f3fa" stroke="#3b789e"/>
+        <text x="105" y="54" font-size="9" font-weight="700" fill="#3b789e" text-anchor="middle">R₁</text>
+        <rect x="90" y="78" width="30" height="14" fill="#e8f3fa" stroke="#3b789e"/>
+        <text x="105" y="89" font-size="9" font-weight="700" fill="#3b789e" text-anchor="middle">R₂</text>
+        <text x="105" y="140" font-size="11" font-weight="700" fill="#3b789e" text-anchor="middle">電壓相同：V_總 ＝ V₁ ＝ V₂</text>
+        <text x="105" y="155" font-size="10" fill="#687b74" text-anchor="middle">電流分流：I_總 ＝ I₁ ＋ I₂</text>
+      </g>
+
+  </svg>
+      </div>
+      <p class="diagram-caption">串聯總電阻 R_總＝R₁＋R₂（愈串愈大）；並聯總電阻 1/R_總＝1/R₁＋1/R₂（愈並愈小，一燈壞他燈仍亮）。</p>
+    </div>
+  </div>
+      </section>
+
+      <section class="a3-card">
+        <h2><span class="sec-num">02</span>章節核心重點完整比較表</h2>
+        <table class="a3-table">
+          <thead><tr><th style="width:22%;">辨識</th><th style="width:46%;">核心規則與定義</th><th style="width:32%;">實例核對</th></tr></thead>
+          <tbody>
+            <tr><td><strong>串聯電流</strong></td><td><span class="recall-target">各元件電流相同</span></td><td><span class="recall-target">只有一條通路</span></td></tr><tr><td><strong>串聯電壓／電阻</strong></td><td><span class="recall-target">電壓相加；R總＝R1＋R2</span></td><td><span class="recall-target">2 Ω 和 4 Ω 串聯接 12 V：I＝2 A</span></td></tr><tr><td><strong>並聯電壓</strong></td><td><span class="recall-target">各支路兩端電壓相同</span></td><td><span class="recall-target">支路電流依 I＝V/R 決定</span></td></tr><tr><td><strong>並聯電流／電阻</strong></td><td><span class="recall-target">總電流是支路和；1/R總＝1/R1＋1/R2</span></td><td><span class="recall-target">2 Ω 與 4 Ω 並聯：R總＝4/3 Ω</span></td></tr><tr><td><strong>電能</strong></td><td><span class="recall-target">P＝VI；E＝Pt</span></td><td><span class="recall-target">千瓦乘小時才是度電；瓦特是功率</span></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="a3-card accent-card">
+        <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材對照</h2>
+        <ul class="cue-pub-list" style="gap:.28rem;">
+          <li><b>康軒（從實例理解）：</b>串聯電流：各元件電流相同。</li><li><b>翰林（比較判準）：</b>電壓相加；R總＝R1＋R2｜實例與界線：2 Ω 和 4 Ω 串聯接 12 V：I＝2 A</li><li><b>南一（動手推理）：</b>解題三步思維鏈：I＝V/R＝12/6＝2 A。 ➔ P＝VI＝12×2＝24 W，也可用 I²R 檢查。</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- COLUMN 2: School/CAP Exam Archetypes + Deep Supplement Table + Pitfall Defense -->
+    <div class="a3-col">
+      <section class="a3-card">
+        <h2><span class="sec-num">04</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
+        <p style="font-size:.79rem;margin-bottom:.38rem;"><strong>破題核心策略：</strong>看到燈泡比亮度，唯一指標是「實際消耗電功率 P」！先判串並聯：① 串聯時各元件電流 I 相等，套 P＝I²R（電阻 R 越大越亮）；② 並聯時各支路電壓 V 相等，套 P＝V²/R（電阻 R 越小越亮）！若題目給額定規格如「110 V、100 W」，先用 R＝V²/P 反推燈絲固定電阻，再代回新電路求實際功率。</p>
+        <div class="a3-arch-list">
+          <div class="a3-arch-item">
+            <div class="a3-arch-head"><span class="pill">段考題型 I</span><strong>串並聯電路之電流、電壓分配與安培計／伏特計正確接法</strong><span class="quiet">（九上電學／九下第一次段考必考基礎題）</span></div>
+            <div>回推必備知識：電荷守恆決定串聯處處電流相等（I＝I₁＝I₂）、並聯總電流等於各支路電流和（I＝I₁＋I₂）；能量位差決定串聯總電壓等於分壓和（V＝V₁＋V₂）、並聯各支路端電壓相等（V＝V₁＝V₂）；局部電阻若被一條無電阻導線並聯跨接，即發生「短路」，電流全走導線導致該燈泡不亮！</div>
+            <div class="a3-arch-sop">⚡ SOP：第 1 步從電池正極出發順著電流路徑描色，判斷串聯、並聯或有無導線跨接短路 ➔ 第 2 步標上串聯等 I、並聯等 V ➔ 第 3 步套用 V＝IR 求各段未知讀數。</div>
+          </div><div class="a3-arch-item">
+            <div class="a3-arch-head"><span class="pill">段考題型 II</span><strong>不同電阻燈泡在串聯 vs 並聯下的明暗逆轉與額定規格換算</strong><span class="quiet">（九下第一次段考與會考最高頻題型）</span></div>
+            <div>回推必備知識：燈泡出廠後燈絲電阻 R 近似固定（由額定值 R ＝ V_額² ÷ P_額 決定，故 60W 燈泡電阻比 20W 燈泡小：R_甲 ＜ R_乙）；並聯接 110V 時端電壓皆為 110V，P＝V²/R 故 R_甲 小者功率大較亮；一旦改為「串聯」，通過兩燈電流 I 完全相同，套 P＝I²R 則電阻較大的乙（R_乙 ＝ 3 R_甲）實際消耗電功率是甲的 3 倍，故乙反而更亮！</div>
+            <div class="a3-arch-sop">⚡ SOP：第 1 步由額定標示 R＝V²/P 判定兩燈電阻大小比 ➔ 第 2 步確認實際接法是並聯（等 V 用 V²/R）還是串聯（等 I 用 I²R） ➔ 第 3 步比較實際電功率 P 定明暗。</div>
+          </div><div class="a3-arch-item">
+            <div class="a3-arch-head"><span class="pill">段考題型 III</span><strong>家庭用電度數（kWh）電費計算與延長線並聯過載跳電評估</strong><span class="quiet">（九下第一次段考生活素養必考題）</span></div>
+            <div>回推必備知識：家庭用電插座皆為「並聯」（各電器電壓同為 110V 且可獨立開關）；並聯越開越多高功率電器時，各支路電流相加使「總電流 I_總 ＝ P_總 ÷ V」暴增，超過延長線安全電流上限引發電線發燙走火（過載），須靠串聯在總幹線上的無熔絲開關自動跳脫保護；1 度電 ＝ 1 千瓦（kW）× 1 小時（h）＝ 3.6 × 10⁶ 焦耳。</div>
+            <div class="a3-arch-sop">⚡ SOP：第 1 步算安全功率上限 P_max ＝ V × I_安全（如 110V × 15A ＝ 1650W）並比對並聯電器總瓦數和 ➔ 第 2 步算度數務必先把瓦（W）除以 1000 換成千瓦（kW），再乘使用小時數（h）！</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="a3-card">
+        <h2><span class="sec-num">05</span>深度補充判準表：串並聯電阻分流分壓、燈泡額定電功率換算與家庭用電度數安全</h2>
+        <p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">電器標示「110 V、100 W」代表額定電壓與額定功率，解題第一步必先求出電器固定內阻 R＝V額²/P額（假設溫度對電阻影響忽略）；當改接至 55 V 電源時電壓減半，由 P實＝V實²/R 知實際消耗電功率變為原來的 1/4（即 25 W），而非 50 W！</p><p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">比較兩不同規格燈泡亮度一律看「實際消耗電功率 P實」：① 串聯時電流 I 相同，用 P＝I²R 判讀，內阻 R 越大者越亮（原額定瓦數越小者反而越亮！）；② 並聯時電壓 V 相同，用 P＝V²/R 判讀，內阻 R 越小者越亮。</p><p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">家庭電器皆採「並聯」連接以確保各電器獨立啟閉且獲得穩定額定電壓；同時開啟過多高功率電器會使並聯總電阻變小、總幹線電流 I總＝ΣI支 劇增引發電線走火，無熔絲開關（NFB）須「串聯」於總電源火線上超載自動跳脫。</p>
+        <table class="a3-table">
+          <thead><tr><th style="width:24%;">辨識</th><th style="width:42%;">做法與公式</th><th style="width:34%;">檢核防線</th></tr></thead>
+          <tbody>
+            <tr><td><strong>額定內阻求法</strong></td><td><span class="recall-target">甲燈（110 V、100 W）與乙燈（110 V、50 W）比內阻</span></td><td><span class="recall-target">由 R＝V²/P 知 R甲＝121 Ω、R乙＝242 Ω（R甲：R乙＝1：2）</span></td></tr><tr><td><strong>兩燈串聯比亮度</strong></td><td><span class="recall-target">將上述甲、乙兩燈串聯接於 110 V 電源</span></td><td><span class="recall-target">串聯電流同，P＝I²R ⇒ P甲：P乙＝1：2，原 50 W 的乙燈反而較亮！</span></td></tr><tr><td><strong>安培計伏特計接法</strong></td><td><span class="recall-target">安培計極小電阻須串聯；伏特計極大電阻須並聯</span></td><td><span class="recall-target">安培計若誤並聯於電池兩端會造成短路瞬間燒毀儀器</span></td></tr><tr><td><strong>電費度數換算</strong></td><td><span class="recall-target">1 度電＝1 千瓦·小時（1 kWh）＝1000 W×3600 s＝3.6×10⁶ J</span></td><td><span class="recall-target">1200 W 吹風機每天吹 10 分鐘，30 天耗電 1.2×(300/60)＝6 度</span></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="a3-card warn-card">
+        <h2><span class="sec-num">06</span>易錯避坑雷達與防呆驗算</h2>
+        <p style="font-size:.8rem;line-height:1.46;">電流不是流過電阻就被消耗掉；消耗或轉換的是電能。</p>
+        <p style="font-size:.78rem;margin-top:.32rem;padding-top:.28rem;border-top:1px dashed var(--warn-border);color:var(--muted);"><strong>防呆驗算：</strong>瓦特不是焦耳；若用度電，須先換 kW 與小時，不可直接拿分鐘相乘。</p>
+      </section>
+    </div>
+
+    <!-- COLUMN 3: Worked Example + Full 5-Step Exam Solution + Active Recall & Spaced Repetition -->
+    <div class="a3-col">
+      <section class="a3-card">
+        <h2><span class="sec-num">07</span>實戰典範例題與完整五步詳解</h2>
+
+          <div class="a3-practice-stem">
+            <strong>【113 會考自然科精選改編】額定規格燈泡串並聯切換之實際電功率與亮度判讀：</strong>實驗桌上有甲、乙兩顆鎢絲燈泡，甲燈泡標示為「110 V、100 W」，乙燈泡標示為「110 V、25 W」，假設燈絲電阻不隨溫度改變。今進行兩次接線實驗：實驗一將甲、乙兩燈泡「並聯」接於 110 V 電源；實驗二將甲、乙兩燈泡改為「串聯」接於同一 110 V 電源（兩燈皆未燒毀）。關於兩燈泡電阻大小與兩次實驗中的亮度比較，下列何者正確？
+            <ul class="a3-practice-opts"><li><strong>(A)</strong> 燈絲電阻甲 ＞ 乙；實驗一與實驗二中皆是甲燈泡較亮</li><li><strong>(B)</strong> 燈絲電阻甲 ＜ 乙；實驗一中甲燈泡較亮，實驗二中乙燈泡較亮</li><li><strong>(C)</strong> 燈絲電阻甲 ＜ 乙；實驗一與實驗二中皆是甲燈泡較亮</li><li><strong>(D)</strong> 燈絲電阻甲 ＞ 乙；實驗一中甲燈泡較亮，實驗二中兩燈泡一樣亮</li></ul>
+          </div>
+          <p style="font-size:.78rem;color:var(--accent);font-weight:750;margin-bottom:.22rem;">正確答案：(B) · 五步階梯解析</p>
+          <ol class="a3-steps-5"><li><span class="recall-target">【第 1 步：審題定位 · 題眼與已知】給定兩燈額定標示：甲（110 V、100 W）、乙（110 V、25 W），電阻固定不變。需先比較兩燈電阻 R_甲 與 R_乙，再分別判定「110 V 並聯（實驗一）」與「110 V 串聯（實驗二）」下誰的實際電功率較大（較亮）。</span></li><li><span class="recall-target">【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱電功率與串並聯公式（Kc-IV-7、Kc-IV-8）：
+1. 由額定值求固定電阻：P ＝ V² / R ⇒ R ＝ V² / P（額定電壓相同時，額定瓦數越大，燈絲電阻反而越小！）。
+2. 燈泡亮度完全取決於「實際電功率 P_實」：並聯等電壓看 P ＝ V²/R；串聯等電流看 P ＝ I²R。</span></li><li><span class="recall-target">【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+1. 比較燈絲電阻：R_甲 ＝ 110² / 100，R_乙 ＝ 110² / 25 ⇒ R_乙 是 R_甲 的 4 倍，故電阻「甲 ＜ 乙」。
+2. 判定實驗一（並聯於 110 V）：兩燈兩端電壓皆剛好等於額定電壓 110 V，故 P_甲實 ＝ 100 W ＞ P_乙實 ＝ 25 W ➔ 甲燈泡較亮。
+3. 判定實驗二（串聯於 110 V）：串聯時通過甲、乙兩燈的電流 I 完全相等！代入 P_實 ＝ I²R，因為 R_乙 ＝ 4 R_甲，所以 P_乙實 ＝ 4 P_甲實 ➔ 乙燈泡反而比甲燈泡亮（亮度為 4 倍）！故選 (B)。</span></li><li><span class="recall-target">【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+• 選項 (A) 錯誤：誤以為 100 W 數字大電阻就大，且誤以為標示 100 W 在任何接法下都永遠比較亮。
+• 選項 (C) 錯誤：算對電阻甲＜乙，但忽略串聯時兩燈分壓不同（電阻大的乙分到 4/5 的電壓即 88 V，甲只分到 22 V），誤以為 100 W 燈泡在串聯時依然較亮！
+• 選項 (D) 錯誤：電阻比反，且誤以為串聯電流相等就會一樣亮（電流相等還要乘電阻 R 才是電功率！）。</span></li><li><span class="recall-target">【第 5 步：版本對照 · 跨版本教材提點與大考心法】這題是國中電學排名第一的必考神題！背熟黃金結論：「家用 110V 高瓦數燈泡其實是『粗短低電阻』燈絲；正常並聯高瓦亮，一旦串聯低瓦（高電阻）大翻盤變超亮！」</span></li></ol>
+
+      </section>
+
+      <section class="a3-card">
+        <h2><span class="sec-num">08</span>闔上筆記，試著回想（主動提取自測）</h2>
+        <ol class="questions">
+          <li>電壓 12 V、電阻 4 Ω，電流為？<ul class="options"><li>A．0.33 A</li><li>B．3 A</li><li>C．8 A</li><li>D．48 A</li></ul></li><li>兩電阻並聯在同一電池上，何者相同？<ul class="options"><li>A．各支路電流必相同</li><li>B．各支路電壓</li><li>C．兩電阻值</li><li>D．各支路功率必相同</li></ul></li>
+          <li><strong>遷移任務：</strong>在虛擬電路中固定電壓，預測電阻加倍後電流如何變化。</li>
+        </ol>
+        <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+        <details class="answer-panel">
+          <summary>參考解答與自評</summary>
+          <div class="answer-body">
+            <p><strong>第 1 題：</strong>B（3 A）。I＝V/R＝12/4＝3 A。</p><p><strong>第 2 題：</strong>B（各支路電壓）。並聯各支路接在相同兩端點，因此電位差相同。</p>
+          </div>
+        </details>
+        <div class="sr-bar">
+          <span><strong>1/3/7/14 天科學複習</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+          <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1</label>
+            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3</label>
+            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7</label>
+            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14</label>
+          </div>
+          <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <footer class="a3-footer">
+    <div><strong>課綱依據：</strong><a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf" target="_blank" rel="noopener">十二年國教自然科學課程綱要</a>（Kc-IV-7 p.32、Kc-IV-8 p.32、Kc-IV-4 p.32、tr-IV-1 p.25）</div>
+    <div><strong>延伸資源：</strong><a href="https://www.junyiacademy.org/topics/cooc" target="_blank" rel="noopener">均一｜酷課雲學科專區</a> · 知行學院 A3 橫式全景講義</div>
+  </footer>
+</article>
+  <nav class="chapter-seq-nav screen-only" aria-label="同科目 A3 上下章導覽">
+    <a class="button outline" href="./physics-circular-power.html">← 上一章 A3：功率計算、圓周運動向心加速度與氣體壓體關係</a>
+    <a class="quiet" href="../index.html?subject=physics#catalog">共 17 章 · 第 14 章</a>
+    <a class="button outline" href="./physics-11.html">下一章 A3：靜電現象與庫侖定律 →</a>
+  </nav>
+</main>
+</body>
+</html>

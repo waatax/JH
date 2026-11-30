@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
+  <title>變數、條件與迴圈（A4 完整重點講義）｜知行學院重點筆記</title>
+  <link rel="stylesheet" href="../notes.css">
+  <script src="../notes.js" defer></script>
+</head>
+<body>
+<a class="skip screen-only" href="#main">跳到主要內容</a>
+<header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a href="../index.html#catalog">章節目錄</a>
+  <a href="../index.html#downloads">A4 / A3 整冊下載</a>
+  <a href="../index.html#sources">均一與課綱依據</a>
+  <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
+</nav></header>
+<main id="main" class="shell note-shell">
+  <div class="note-toolbar screen-only">
+    <div class="actions">
+      <a class="button" download href="../pdf/computing-2.pdf">⬇ 下載完整 A4 PDF</a>
+      <a class="button outline" href="../a3/computing-2.html">🗺️ 切換 A3 橫式全景版</a>
+      <a class="button outline" download href="../pdf-a3/computing-2.pdf">⬇ 下載 A3 全景 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+    </div>
+    <a href="../index.html?subject=computing#catalog" class="quiet">← 回資訊科技目錄</a>
+  </div>
+  <article class="note" data-note-id="computing-2">
+  <header class="note-head">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="資訊科技學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#ecfeff" stroke="#0f766e" stroke-opacity="0.28" stroke-width="1.6"/>
+
+        <rect x="13" y="15" width="38" height="26" rx="4" fill="#fff" stroke="#0f766e" stroke-width="2.2"/>
+        <polyline points="24,23 19,28 24,33" fill="none" stroke="#4f46e5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <polyline points="40,23 45,28 40,33" fill="none" stroke="#4f46e5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="34" y1="21" x2="30" y2="35" stroke="#0f766e" stroke-width="2" stroke-linecap="round"/>
+        <line x1="24" y1="48" x2="40" y2="48" stroke="#0f766e" stroke-width="2.4" stroke-linecap="round"/>
+        <line x1="32" y1="41" x2="32" y2="48" stroke="#0f766e" stroke-width="2.4"/>
+
+  </svg></div>
+    <div class="note-head-text">
+      <div class="note-head-meta">
+        <span class="metadata">資訊科技 · 國二上學期</span>
+        <span class="pill">核心章節講義</span>
+        <span class="pill">108 課綱 資P-IV-2 · 運t-IV-4</span>
+      </div>
+      <h1>變數、條件與迴圈</h1>
+      <p class="core">變數儲存資料，條件選擇執行路徑，迴圈重複處理。追蹤變數每一步的值，可以找出程式錯誤。</p>
+    </div>
+  </header>
+
+  <!-- 01 & 02: Cornell Cue Rail + Complete Unabridged Comparison Table -->
+  <div class="cornell-grid">
+    <aside class="cue-rail" aria-label="康乃爾提取線索與三版教材焦點">
+      <h2><span class="sec-num">01</span>康乃爾提取線索</h2>
+      <div class="cue-block"><strong>考場題眼與判題線索</strong><p>題幹出現「x ← x ＋ 3 變數覆蓋」、「兩變數交換需暫存變數 temp」、「AND / OR / NOT 複合邏輯運算」或「重複執行 N 次／重複直到條件成立之迴圈累加總和」。</p></div>
+      <div class="cue-block"><strong>破題核心策略</strong><p><span class="recall-target">追蹤程式題嚴禁只用眼睛空看！一律在考卷空白處畫「變數追蹤表（Trace Table）」，每執行一行賦值或跑完一輪迴圈，就把舊值劃掉寫上新值；遇到 <code class="supp-code">a = b; b = a</code> 立刻識破兩者都會變成 b 的舊值（交換失敗，必須用 <code class="supp-code">temp = a; a = b; b = temp</code>）！</span></p></div>
+      <div class="cue-block"><strong>記憶口訣錨點</strong><p><span class="recall-target">① 抓基準：循序結構 (Sequential)看仔細（程式碼由上至下依序逐行執行，前一行未完成前不跳步執行） ② 分左右：條件分支對照迴圈終止，關鍵就在「選擇判斷結構 (Selection)」 ③ 避陷阱：小心「賦值不是數學等式；x＝x＋1 在程式中表示把舊值」別中計 ④ 穩驗算：最後代回「如果忘記 i 更新，條件可能永遠成立；追蹤表要同」拿滿分！</span></p></div>
+      <div class="cue-block"><strong>康軒 · 翰林 · 南一三版焦點</strong><ul class="cue-pub-list"><li><b>康軒（從實例理解）：</b>循序結構 (Sequential)：程式碼由上至下依序逐行執行，前一行未完成前不跳步執行下一行。</li><li><b>翰林（比較判準）：</b>依條件布林運算式之真假 (True/False) 決定程式執行分支路徑 (if / elif / else)｜實例與界線：若成績 ≥ 60 輸出「及格」，否則輸出「補考」；巢狀判斷需注意條件邊界互斥性與縮排階層</li><li><b>南一（動手推理）：</b>解題三步思維鏈：依次追蹤 sum：1、3、6、10、15，i 每輪增加一。 ➔ 完成 i＝5 那輪後 i 成為 6，條件 6≤5 不成立而停止。</li></ul></div>
+    </aside>
+
+    <section class="notes-main">
+      <h2><span class="sec-num">02</span>章節重點（完整結構對照表）</h2>
+      <div class="note-table-wrap">
+        <table class="note-table">
+          <thead><tr><th style="width:20%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:35%;">課本實例與應用</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">循序結構 (Sequential)</th><td><span class="recall-target">程式碼由上至下依序逐行執行，前一行未完成前不跳步執行下一行</span></td><td><span class="recall-target">變數必須先宣告賦值後，才能在後續運算式中讀取使用，否則引發未定義變數錯誤</span></td></tr><tr><th scope="row">選擇判斷結構 (Selection)</th><td><span class="recall-target">依條件布林運算式之真假 (True/False) 決定程式執行分支路徑 (if / elif / else)</span></td><td><span class="recall-target">若成績 ≥ 60 輸出「及格」，否則輸出「補考」；巢狀判斷需注意條件邊界互斥性與縮排階層</span></td></tr><tr><th scope="row">迴圈迭代結構 (Iteration)</th><td><span class="recall-target">計數型迴圈 (for) 針對已知次數或集合項目迭代；條件型迴圈 (while) 當條件滿足時持續重複執行</span></td><td><span class="recall-target">計算 1 到 100 累加和用 for 迴圈；提款機密碼驗證在未超過 3 次且密碼錯誤時用 while 迴圈反覆輸入</span></td></tr><tr><th scope="row">函式模組化 (Function)</th><td><span class="recall-target">將具有特定功能的程式碼區塊封裝成可重複呼叫的獨立函式，傳入參數並回傳 (return) 運算結果</span></td><td><span class="recall-target">大幅減少重複程式碼、提高維護可讀性、實現資訊隱藏與軟體工程元件重用價值</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- 03: Native Vector SVG Concept Diagram -->
+  <section class="note-diagram-card"><h2><span class="sec-num">03</span>視覺結構圖解</h2>
+    <div class="diagram-box">
+      <div class="diagram-header">
+        <span class="diagram-icon">📐</span>
+        <div class="diagram-title-group">
+          <strong>程式結構三大基石：循序、分支與迴圈</strong>
+          <span class="subtle">變數賦值、if-else 條件選擇、for / while 重複結構與變數追蹤</span>
+        </div>
+      </div>
+      <div class="diagram-svg-wrap">
+        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="程式三大控制結構" xmlns="http://www.w3.org/2000/svg">
+    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+
+      <!-- 1. Sequence -->
+      <g transform="translate(35, 30)">
+        <rect width="135" height="125" rx="8" fill="#e6f3eb" stroke="#45825b" stroke-width="1.6"/>
+        <text x="67" y="24" font-size="11.5" font-weight="800" fill="#2d5c48" text-anchor="middle">① 循序結構</text>
+        <rect x="25" y="40" width="85" height="20" rx="3" fill="#45825b"/>
+        <text x="67" y="54" font-size="8" fill="#ffffff" text-anchor="middle">步驟 A：輸入 x</text>
+        <line x1="67" y1="60" x2="67" y2="72" stroke="#2d5c48" stroke-width="1.5"/>
+        <rect x="25" y="72" width="85" height="20" rx="3" fill="#45825b"/>
+        <text x="67" y="86" font-size="8" fill="#ffffff" text-anchor="middle">步驟 B：y ＝ x ＋ 1</text>
+        <line x1="67" y1="92" x2="67" y2="104" stroke="#2d5c48" stroke-width="1.5"/>
+        <rect x="25" y="104" width="85" height="20" rx="3" fill="#45825b"/>
+        <text x="67" y="117" font-size="8" fill="#ffffff" text-anchor="middle">步驟 C：印出 y</text>
+      </g>
+      <!-- 2. Selection -->
+      <g transform="translate(190, 30)">
+        <rect width="150" height="125" rx="8" fill="#fdf4e3" stroke="#c4821a" stroke-width="1.6"/>
+        <text x="75" y="24" font-size="11.5" font-weight="800" fill="#c4821a" text-anchor="middle">② 分支結構 (if-else)</text>
+        <polygon points="75,40 120,55 75,70 30,55" fill="#c4821a"/>
+        <text x="75" y="58" font-size="8" font-weight="700" fill="#ffffff" text-anchor="middle">成績 ≥ 60？</text>
+        <line x1="30" y1="55" x2="15" y2="55" stroke="#c4821a" stroke-width="1.2"/>
+        <line x1="15" y1="55" x2="15" y2="85" stroke="#c4821a" stroke-width="1.2"/>
+        <text x="20" y="75" font-size="7" fill="#b84735">否</text>
+        <line x1="120" y1="55" x2="135" y2="55" stroke="#c4821a" stroke-width="1.2"/>
+        <line x1="135" y1="55" x2="135" y2="85" stroke="#c4821a" stroke-width="1.2"/>
+        <text x="125" y="75" font-size="7" fill="#2d5c48">是</text>
+        <rect x="8" y="85" width="55" height="22" rx="3" fill="#faece8" stroke="#b84735" stroke-width="1"/>
+        <text x="35" y="99" font-size="7.5" fill="#b84735" text-anchor="middle">待加強</text>
+        <rect x="88" y="85" width="55" height="22" rx="3" fill="#e6f3eb" stroke="#2d5c48" stroke-width="1"/>
+        <text x="115" y="99" font-size="7.5" fill="#2d5c48" text-anchor="middle">通過及格</text>
+      </g>
+      <!-- 3. Loop -->
+      <g transform="translate(360, 30)">
+        <rect width="145" height="125" rx="8" fill="#e8f3fa" stroke="#3b789e" stroke-width="1.6"/>
+        <text x="72" y="24" font-size="11.5" font-weight="800" fill="#3b789e" text-anchor="middle">③ 迴圈結構 (Loop)</text>
+        <rect x="25" y="42" width="95" height="22" rx="3" fill="#3b789e"/>
+        <text x="72" y="56" font-size="8" fill="#ffffff" text-anchor="middle">i ＝ 1; sum ＝ 0</text>
+        <path d="M 120 53 Q 135 75 120 98" fill="none" stroke="#3b789e" stroke-width="1.5"/>
+        <polygon points="120,53 125,58 118,60" fill="#3b789e"/>
+        <rect x="25" y="88" width="95" height="22" rx="3" fill="#e8f3fa" stroke="#3b789e" stroke-width="1.2"/>
+        <text x="72" y="102" font-size="8" fill="#3b789e" text-anchor="middle">sum＋＝i; i＋＝1</text>
+        <text x="72" y="122" font-size="8" font-weight="700" fill="#b84735" text-anchor="middle">防呆：需有終止條件!</text>
+      </g>
+      <text x="270" y="190" font-size="10.5" font-weight="700" fill="#2d5c48" text-anchor="middle">重要思維：避免無窮迴圈（Infinite Loop）；陣列與清單提供大量資料的批次迭代處理</text>
+
+  </svg>
+      </div>
+      <p class="diagram-caption">所有現代軟體程式皆由這三種控制結構組合而成。除錯關鍵在於使用表格逐步追蹤 (Trace) 變數值的改變。</p>
+    </div>
+  </section>
+
+  <!-- 04: Complete Deep Supplement Notes & Boundary Table (for core units) -->
+  <section class="full-section">
+    <h2><span class="sec-num">04</span>深度補充講義：結構化程式三大控制流程（循序、選擇、重複）、變數交換與迴圈邊界除錯</h2>
+    <p>所有結構化程式皆由「<strong>循序結構、選擇（條件分支）結構、重複（迴圈）結構</strong>」三種基本積木組合而成；程式中的賦值符號 <code class="supp-code">x = x + 2</code>（或 <code class="supp-code">x ← x + 2</code>）代表「把變數 x 目前的值取出加 2 後，存回 x 抽屜覆蓋舊值」；欲交換兩變數 <code class="supp-code">a, b</code> 內容，<strong>必須借用第三個暫存變數 <code class="supp-code">temp</code>（<code class="supp-code">temp = a; a = b; b = temp</code>）</strong>，否則直接互指會導致第一個變數原值被覆蓋消失！</p><p>追蹤迴圈（<code class="supp-code">for</code> 計數迴圈 / <code class="supp-code">while</code> 當型條件迴圈 / Scratch <code class="supp-code">重複直到...</code>）必畫「變數追蹤表」：特別注意 ① 多重條件 <code class="supp-code">if ... elif ... else</code> 由上往下遇到第一個成立條件執行完即整組跳出，<strong>較嚴格的高門檻條件（如 <code class="supp-code">score &gt;= 90</code>）必須寫在寬鬆條件（<code class="supp-code">score &gt;= 60</code>）前面</strong>！② 跳出 <code class="supp-code">while (i &lt;= 5)</code> 迴圈瞬間，計數變數 <code class="supp-code">i</code> 的值已經變成打破條件的 <strong><code class="supp-code">6</code></strong>（或超過門檻那一步）！</p>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">布林邏輯 AND / OR / NOT</th><td><span class="recall-target"><code class="supp-code">A and B</code>（兩者全真才真）／<code class="supp-code">A or B</code>（至少一真即真）／<code class="supp-code">not A</code>（真變假、假變真）</span></td><td><span class="recall-target">注意範圍寫法：數學 <code class="supp-code">60 ≤ x ＜ 80</code> 在多數程式中必須拆寫成 <code class="supp-code">(x &gt;= 60) and (x &lt; 80)</code>！</span></td></tr><tr><th scope="row">求餘數 mod（%）神妙應用</th><td><span class="recall-target"><code class="supp-code">n mod 2 == 0</code>（判斷偶數）／<code class="supp-code">n mod 7 == 0</code>（7的倍數）／<code class="supp-code">sec mod 60</code>（總秒數換算剩餘幾秒，整除商數為分鐘！）</span></td><td><span class="recall-target">時鐘週期循環與奇偶倍數篩選全靠 <code class="supp-code">mod</code> 取餘數運算</span></td></tr><tr><th scope="row">Scratch 重複直到 vs Python while</th><td><span class="recall-target">Python <code class="supp-code">while 條件:</code> 是「條件為<strong>真</strong>時繼續跑，變假停」；Scratch <code class="supp-code">重複直到 &lt;條件&gt;</code> 是「條件為<strong>假</strong>時繼續跑，條件變<strong>真</strong>立刻停」！</span></td><td><span class="recall-target">兩者終止邏輯剛好互補相反，審題必看清字眼是『當…繼續』還是『直到…停止』！</span></td></tr><tr><th scope="row">函式模組化（自訂積木）優點</th><td><span class="recall-target">將重複出現的長段程式碼包裝成「函式（Function）」，提升程式碼可讀性、重複使用性且未來修改只需改一處（好維護除錯）！</span></td><td><span class="recall-target">體現運算思維中的問題拆解與抽象化精神</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 05: School Midterm/Final & CAP Exam Archetypes -->
+  <section class="full-section archetype-section">
+    <h2><span class="sec-num">05</span>段考 × 會考 必考題型全覽</h2>
+    <p class="quiet sec-lead" style="margin-bottom:.35rem;">命題定位：國中資訊科技八年級定期評量 100% 必考程式追蹤題 · 會考跨科邏輯圖表常客</p>
+    <div class="archetype-grid">
+      <div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 I</span><span class="quiet">八上資訊科技期中評量必考基礎題</span></div>
+        <strong class="arch-title">變數重新賦值覆蓋（x ＝ x ＋ k）與兩變數值交換（Swap）三步驟</strong>
+        <p><strong>必備知識：</strong>回推必備知識：程式中的 <code class="supp-code">=</code>（或 <code class="supp-code">←</code>）代表「將右式算出的結果存入左方變數並覆蓋原值」，絕非數學對稱等號！執行 <code class="supp-code">a ← b</code> 瞬間，a 原本的 5 已被 8 覆蓋消失，下一行 <code class="supp-code">b ← a</code> 只是把 8 又存回 b；欲正確交換必先用暫存變數 <code class="supp-code">temp ← a</code> 備份！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步在紙上畫出各變數欄位寫下初始值 ➔ 第 2 步按行號由上而下先算右邊算式，再劃掉左邊變數舊值寫入新值 ➔ 第 3 步讀出最後一格保留的數值。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 II</span><span class="quiet">八上資訊科技核心邏輯題</span></div>
+        <strong class="arch-title">複合邏輯運算子（AND、OR、NOT）與多向選擇（if / else if / else）路徑判讀</strong>
+        <p><strong>必備知識：</strong>回推必備知識：<code class="supp-code">A AND B</code> 需兩者皆真才為真；<code class="supp-code">A OR B</code> 只要其一為真即為真；<code class="supp-code">NOT A</code> 真假反轉。在 <code class="supp-code">if ... else if ... else</code> 結構中，一旦某個條件成立執行完畢，就會直接「跳出整個選擇結構」，不再往下檢查後面的 <code class="supp-code">else if</code>；但若寫成多個獨立的 <code class="supp-code">if</code>，則每個 <code class="supp-code">if</code> 都會重新檢查執行！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步將每個子條件化為 True 或 False 再做括號內 AND/OR 運算 ➔ 第 2 步看清程式碼是「獨立 if 群」還是「互斥 else if 鏈」 ➔ 第 3 步鎖定實際執行的分支區塊。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 III</span><span class="quiet">八上資訊科技期末壓軸計算題</span></div>
+        <strong class="arch-title">計數迴圈與條件迴圈（while / repeat until）之累加值與執行次數追蹤</strong>
+        <p><strong>必備知識：</strong>回推必備知識：取餘數運算 <code class="supp-code">a mod b</code>（或 <code class="supp-code">a % b</code>）可用來判斷整除與奇偶（<code class="supp-code">n mod 2 == 0</code> 為偶數）；在條件迴圈 <code class="supp-code">當 (i ≤ 5) 重複執行：{ sum ← sum + i; i ← i + 2 }</code> 中，最後使條件不成立而跳出迴圈的那個 <code class="supp-code">i</code> 值（如 i 變成 7 ＞ 5 才跳出），變數 <code class="supp-code">i</code> 本身已經更新為 7 而非停在 5！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步畫出「輪次｜條件是否成立｜sum｜i」四欄追蹤表 ➔ 第 2 步老實逐輪填寫直到條件變 False 跳出 ➔ 第 3 步看清題目問的是累加器 <code class="supp-code">sum</code>、迴圈體執行次數，還是跳出瞬間的 <code class="supp-code">i</code> 值！</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06: Worked Reasoning + Pitfall Defense + Authentic 5-Step Exam Practice -->
+  <div class="dual-strip">
+    <section class="work-card">
+      <h2><span class="sec-num">06</span>示範與推理</h2>
+      <p class="ex-prompt">累加 1 到 5：sum＝0，i＝1；當 i≤5 時執行 sum＝sum＋i、i＝i＋1，最後 sum 為何？</p>
+      <ol class="steps"><li><span class="recall-target">依次追蹤 sum：1、3、6、10、15，i 每輪增加一。</span></li><li><span class="recall-target">完成 i＝5 那輪後 i 成為 6，條件 6≤5 不成立而停止。</span></li><li><span class="recall-target">輸出 15；若把條件誤寫 i＜5，就只加到 4，得到 10。</span></li></ol>
+    </section>
+    <section class="pitfall-card">
+      <h2><span class="sec-num">07</span>易錯避坑雷達</h2>
+      <p>賦值不是數學等式；x＝x＋1 在程式中表示把舊值加一再存回。</p>
+      <p class="supp-tip"><strong>防呆驗算檢查：</strong>如果忘記 i 更新，條件可能永遠成立；追蹤表要同時記錄 sum 與 i。</p>
+    </section>
+  </div>
+
+  <section class="full-section">
+    <h2><span class="sec-num">08</span>實戰典範例題與五步階梯詳解</h2>
+    <div class="exam-worked-box">
+      <p class="exam-worked-stem">【資訊科技素養評量精選】條件迴圈與餘數篩選之變數追蹤表實戰：閱讀以下虛擬碼程式片段（其中 <code class="supp-code">mod</code> 代表兩數相除取餘數，<code class="supp-code">←</code> 代表將右側運算結果存入左側變數）：
+1. <code class="supp-code">sum ← 0</code>
+2. <code class="supp-code">k ← 1</code>
+3. <code class="supp-code">當 (k ≤ 6) 成立時，重複執行第 4～6 行：</code>
+4. <code class="supp-code">    如果 (k mod 2 ≠ 0) 則：</code>
+5. <code class="supp-code">        sum ← sum + k</code>
+6. <code class="supp-code">    k ← k + 1</code>
+7. <code class="supp-code">輸出 sum 與 k</code>
+請問當上述程式執行完畢並到達第 7 行時，輸出的 <code class="supp-code">sum</code> 與 <code class="supp-code">k</code> 數值分別為何？</p>
+      <ul class="exam-worked-opts"><li><strong>(A)</strong> sum ＝ 9，k ＝ 6</li><li><strong>(B)</strong> sum ＝ 9，k ＝ 7</li><li><strong>(C)</strong> sum ＝ 12，k ＝ 7</li><li><strong>(D)</strong> sum ＝ 21，k ＝ 6</li></ul>
+      <details class="answer-panel">
+        <summary>展開正確答案（B）與五步詳解</summary>
+        <div class="answer-body">
+          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】初始值 <code class="supp-code">sum = 0</code>、<code class="supp-code">k = 1</code>；迴圈持續條件為 <code class="supp-code">k ≤ 6</code>；迴圈內篩選條件 <code class="supp-code">k mod 2 ≠ 0</code> 代表「k 除以 2 餘數不為 0（即 k 為奇數時才累加進 sum）」，且每輪結尾固定執行 <code class="supp-code">k ← k + 1</code>。最後需同時求出跳出迴圈後的 <code class="supp-code">sum</code> 與 <code class="supp-code">k</code>！</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱結構化程式追蹤（資P-IV-2、運t-IV-4）：
+1. 奇偶篩選：<code class="supp-code">k = 1, 3, 5</code> 時 <code class="supp-code">k mod 2 = 1 ≠ 0</code>（條件成立，加進 <code class="supp-code">sum</code>）；<code class="supp-code">k = 2, 4, 6</code> 時 <code class="supp-code">k mod 2 = 0</code>（條件不成立，<code class="supp-code">sum</code> 不變）。
+2. 迴圈終止邊界：第 6 輪當 <code class="supp-code">k = 6</code> 執行完第 6 行 <code class="supp-code">k ← 6 + 1</code> 後，<code class="supp-code">k</code> 變成 <code class="supp-code">7</code>，回到第 3 行檢查 <code class="supp-code">7 ≤ 6</code> 為假（False），此時才跳出迴圈！</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+建立逐輪變數追蹤表：
+• 初始：sum ＝ 0, k ＝ 1
+• k＝1（≤6 真）：1 mod 2＝1≠0（真）➔ sum＝0＋1＝1；k 變 2
+• k＝2（≤6 真）：2 mod 2＝0（假）➔ sum 維持 1；k 變 3
+• k＝3（≤6 真）：3 mod 2＝1≠0（真）➔ sum＝1＋3＝4；k 變 4
+• k＝4（≤6 真）：4 mod 2＝0（假）➔ sum 維持 4；k 變 5
+• k＝5（≤6 真）：5 mod 2＝1≠0（真）➔ sum＝4＋5＝9；k 變 6
+• k＝6（≤6 真）：6 mod 2＝0（假）➔ sum 維持 9；k 變 7
+• 回到第 3 行檢查 k＝7 ≤ 6 為「假」，跳出迴圈至第 7 行！故最終輸出 <code class="supp-code">sum ＝ 9，k ＝ 7</code>，選 (B)！</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+• 選項 (A) 錯誤：算對奇數和 1＋3＋5 ＝ 9，但掉入全場最大陷阱——誤以為迴圈寫 <code class="supp-code">k ≤ 6</code> 結束時 <code class="supp-code">k</code> 就停在 6，忘記正是因為 <code class="supp-code">k</code> 加到 <code class="supp-code">7</code> 才會打破 <code class="supp-code">k ≤ 6</code> 跳出迴圈！
+• 選項 (C) 錯誤：把 <code class="supp-code">k mod 2 ≠ 0</code> 看反成偶數相加（2＋4＋6 ＝ 12）。
+• 選項 (D) 錯誤：完全忽略第 4 行的 <code class="supp-code">if</code> 條件，把 1 到 6 全部加起來得 21 且 <code class="supp-code">k</code> 漏加 1。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】資訊科段考迴圈題必背防坑鐵律：「讓 <code class="supp-code">k ≤ N</code> 迴圈停下來的兇手，永遠是已經多跨一步變成 <code class="supp-code">N + 1</code>（或超過門檻那一步）的 <code class="supp-code">k</code>！」檢查最後一步 <code class="supp-code">k</code> 的值，瞬間贏過八成對手！</li></ol>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Active Recall Self-Test & 1/3/7/14-Day Spaced Repetition -->
+  <section class="recall-section">
+    <h2><span class="sec-num">09</span>闔上筆記，試著回想</h2>
+    <ol class="questions">
+      <li>x 初值 2，執行 x＝x＋3 兩次後為？<ul class="options"><li>A．5</li><li>B．6</li><li>C．8</li><li>D．10</li></ul></li><li>sum 初值 0，累加 1 到 4，最後為？<ul class="options"><li>A．4</li><li>B．6</li><li>C．10</li><li>D．24</li></ul></li>
+      <li><strong>費曼遷移任務：</strong>手動追蹤迴圈將 1 到 5 加總，每次記錄 sum。</li>
+    </ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+    <details class="answer-panel">
+      <summary>參考解答與自評</summary>
+      <div class="answer-body">
+        <p><strong>第 1 題：</strong>C（8）。第一次變 5，第二次變 8。</p><p><strong>第 2 題：</strong>C（10）。0＋1＋2＋3＋4＝10。</p>
+        <p><strong>進階自測參考：</strong>追蹤程式片段：初始 <code class="supp-code">total ← 0</code>、<code class="supp-code">n ← 2</code>；執行 <code class="supp-code">當 (n &lt;= 8) 重複執行：{ total ← total + n ; n ← n + 3 }</code>。請問迴圈結束跳出時，<code class="supp-code">total</code> 與 <code class="supp-code">n</code> 的最終數值各為多少？ ➔ 逐輪追蹤：第1輪 <code class="supp-code">n=2(≤8)</code> ➔ <code class="supp-code">total=0+2=2</code>, <code class="supp-code">n</code> 變 <code class="supp-code">5</code>；第2輪 <code class="supp-code">n=5(≤8)</code> ➔ <code class="supp-code">total=2+5=7</code>, <code class="supp-code">n</code> 變 <code class="supp-code">8</code>；第3輪 <code class="supp-code">n=8(≤8)</code> ➔ <code class="supp-code">total=7+8=15</code>, <code class="supp-code">n</code> 變 <code class="supp-code">11</code>；檢查 <code class="supp-code">11 &lt;= 8</code> 為假跳出迴圈！故最終 <strong><code class="supp-code">total ＝ 15</code></strong>，且 <strong><code class="supp-code">n ＝ 11</code></strong>（切勿誤寫 n＝8）！</p>
+        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
+      </div>
+    </details>
+    <div class="sr-bar">
+      <span><strong>科學間隔複習追蹤</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      </div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>課綱依據</strong>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf" target="_blank" rel="noopener">十二年國教科技課程綱要</a>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf#page=14" target="_blank" rel="noopener">資P-IV-2（PDF 14 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf#page=11" target="_blank" rel="noopener">運t-IV-4（PDF 11 頁）</a></p>
+
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/course-compare/ai-cs" target="_blank" rel="noopener">均一｜AI 與電腦科學</a> · 知行學院完整版 A4 講義</p>
+    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/computing-2">變數、條件與迴圈</a> ｜ <strong>相關課綱補強</strong>　<a href="./computing-data.html">數位資料、陣列與資料清理</a>、<a href="./computing-modular-ai-ethics.html">模組化函式設計、生成式 AI 素養與資安數位倫理</a></p>
+  </footer>
+</article>
+  <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">
+    <a class="button outline" href="./computing-1.html">← 上一章：演算法與問題拆解</a>
+    <a class="quiet" href="../index.html?subject=computing#catalog">共 5 章 · 第 2 章</a>
+    <a class="button outline" href="./computing-data.html">下一章：數位資料、陣列與資料清理 →</a>
+  </nav>
+</main>
+</body>
+</html>

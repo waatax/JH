@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
+  <title>二次函數與極值（A4 完整重點講義）｜知行學院重點筆記</title>
+  <link rel="stylesheet" href="../notes.css">
+  <script src="../notes.js" defer></script>
+</head>
+<body>
+<a class="skip screen-only" href="#main">跳到主要內容</a>
+<header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a href="../index.html#catalog">章節目錄</a>
+  <a href="../index.html#downloads">A4 / A3 整冊下載</a>
+  <a href="../index.html#sources">均一與課綱依據</a>
+  <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
+</nav></header>
+<main id="main" class="shell note-shell">
+  <div class="note-toolbar screen-only">
+    <div class="actions">
+      <a class="button" download href="../pdf/math-18.pdf">⬇ 下載完整 A4 PDF</a>
+      <a class="button outline" href="../a3/math-18.html">🗺️ 切換 A3 橫式全景版</a>
+      <a class="button outline" download href="../pdf-a3/math-18.pdf">⬇ 下載 A3 全景 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+    </div>
+    <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
+  </div>
+  <article class="note" data-note-id="math-18">
+  <header class="note-head">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
+
+        <line x1="12" y1="48" x2="52" y2="48" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="18" y1="12" x2="18" y2="54" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M22 44 Q34 12 48 42" fill="none" stroke="#ef6c00" stroke-width="2.8" stroke-linecap="round"/>
+        <circle cx="35" cy="27" r="3.5" fill="#ef6c00"/>
+        <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
+
+  </svg></div>
+    <div class="note-head-text">
+      <div class="note-head-meta">
+        <span class="metadata">數學 · 國三下學期</span>
+        <span class="pill">核心章節講義</span>
+        <span class="pill">108 課綱 F-9-1 · F-9-2 · f-IV-2</span>
+      </div>
+      <h1>二次函數與極值</h1>
+      <p class="core">y＝a(x−h)²＋k 的頂點是 (h,k)，對稱軸 x＝h。a&gt;0 開口向上，有最小值 k；a&lt;0 則有最大值 k。</p>
+    </div>
+  </header>
+
+  <!-- 01 & 02: Cornell Cue Rail + Complete Unabridged Comparison Table -->
+  <div class="cornell-grid">
+    <aside class="cue-rail" aria-label="康乃爾提取線索與三版教材焦點">
+      <h2><span class="sec-num">01</span>康乃爾提取線索</h2>
+      <div class="cue-block"><strong>考場題眼與判題線索</strong><p>題幹給出「二次函數標準頂點式 y＝a(x−h)²＋k」、「拋物線開口方向與寬窄比較」、「左右上下平移後之新函數式」、「對稱軸兩側等距點函數值相等」或「投籃／拱橋／噴水池拋物線軌跡最高點」。</p></div>
+      <div class="cue-block"><strong>破題核心策略</strong><p><span class="recall-target">嚴守 108 課綱頂點式核心 <code class="supp-code">y ＝ a(x − h)² ＋ k</code>：① 頂點為 <code class="supp-code">(h, k)</code>、對稱軸為鉛直線 <code class="supp-code">x ＝ h</code>（特別注意 <code class="supp-code">(x ＋ 3)² ＝ [x − (−3)]²</code>，頂點橫坐標是 <code class="supp-code">−3</code> 而非 <code class="supp-code">+3</code>！口訣：括號內左加右減、常數項上加下減）；② <code class="supp-code">a ＞ 0</code> 開口向上有最小值 <code class="supp-code">k</code>（離對稱軸越遠 y 越大），<code class="supp-code">a ＜ 0</code> 開口向下有最大值 <code class="supp-code">k</code>（離對稱軸越遠 y 越小）；③ 判讀與 x 軸交點個數直接看頂點在 x 軸上方或下方結合開口方向，無須硬背判別式！</span></p></div>
+      <div class="cue-block"><strong>記憶口訣錨點</strong><p><span class="recall-target">① 抓基準：頂點式看仔細（y＝a(x−h)²＋k，a≠0） ② 分左右：圖形極值對照限制後極值，關鍵就在「開口」 ③ 避陷阱：小心「(x＋2)² 的對稱軸是 x＝−2，不是 2」別中計 ④ 穩驗算：最後代回「只算頂點不夠，須確認邊長為正；面積答案應用平方單」拿滿分！</span></p></div>
+      <div class="cue-block"><strong>康軒 · 翰林 · 南一三版焦點</strong><ul class="cue-pub-list"><li><b>康軒（康軒 9年級下：1-1二次函數的圖形與最大值、最小值）：</b>頂點式：y＝a(x−h)²＋k，a≠0。</li><li><b>翰林（比較判準）：</b>a＞0 向上；a＜0 向下｜實例與界線：向上有最小值 k；向下有最大值 k</li><li><b>南一（動手推理）：</b>解題三步思維鏈：另一邊為 10−x，且 0＜x＜10。面積 A＝x(10−x)。 ➔ 配方 A＝−(x−5)²＋25，所以 A≤25。</li></ul></div>
+    </aside>
+
+    <section class="notes-main">
+      <h2><span class="sec-num">02</span>章節重點（完整結構對照表）</h2>
+      <div class="note-table-wrap">
+        <table class="note-table">
+          <thead><tr><th style="width:20%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:35%;">課本實例與應用</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">頂點式</th><td><span class="recall-target">y＝a(x−h)²＋k，a≠0</span></td><td><span class="recall-target">頂點 (h,k)，對稱軸 x＝h</span></td></tr><tr><th scope="row">開口</th><td><span class="recall-target">a＞0 向上；a＜0 向下</span></td><td><span class="recall-target">向上有最小值 k；向下有最大值 k</span></td></tr><tr><th scope="row">平移</th><td><span class="recall-target">括號內的正負要反向讀</span></td><td><span class="recall-target">y＝(x＋2)²−3 頂點是 (−2,−3)</span></td></tr><tr><th scope="row">情境限制</th><td><span class="recall-target">先確認 x 可取的範圍</span></td><td><span class="recall-target">若頂點不在允許範圍，須比較邊界</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- 03: Native Vector SVG Concept Diagram -->
+  <section class="note-diagram-card"><h2><span class="sec-num">03</span>視覺結構圖解</h2>
+    <div class="diagram-box">
+      <div class="diagram-header">
+        <span class="diagram-icon">📐</span>
+        <div class="diagram-title-group">
+          <strong>二次函數拋物線頂點式與極值</strong>
+          <span class="subtle">y ＝ a(x−h)² ＋ k（頂點 (h, k)，對稱軸 x ＝ h）</span>
+        </div>
+      </div>
+      <div class="diagram-svg-wrap">
+        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="二次函數頂點與極值" xmlns="http://www.w3.org/2000/svg">
+    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+
+      <!-- Left: a > 0 -->
+      <g transform="translate(60, 40)">
+        <line x1="30" y1="120" x2="170" y2="120" stroke="#d6dfd9" stroke-width="1"/>
+        <line x1="100" y1="20" x2="100" y2="130" stroke="#d6dfd9" stroke-width="1" stroke-dasharray="3,3"/>
+        <path d="M 40 40 Q 100 130 160 40" fill="none" stroke="#45825b" stroke-width="2.5"/>
+        <circle cx="100" cy="85" r="4" fill="#b84735"/>
+        <text x="100" y="105" font-size="10" font-weight="700" fill="#b84735" text-anchor="middle">頂點 (h, k)</text>
+        <text x="100" y="25" font-size="11" font-weight="800" fill="#2d5c48" text-anchor="middle">a ＞ 0 向上，最小值 k</text>
+      </g>
+      <!-- Right: a < 0 -->
+      <g transform="translate(290, 40)">
+        <line x1="30" y1="120" x2="170" y2="120" stroke="#d6dfd9" stroke-width="1"/>
+        <line x1="100" y1="20" x2="100" y2="130" stroke="#d6dfd9" stroke-width="1" stroke-dasharray="3,3"/>
+        <path d="M 40 110 Q 100 20 160 110" fill="none" stroke="#3b789e" stroke-width="2.5"/>
+        <circle cx="100" cy="65" r="4" fill="#b84735"/>
+        <text x="100" y="55" font-size="10" font-weight="700" fill="#b84735" text-anchor="middle">頂點 (h, k)</text>
+        <text x="100" y="138" font-size="11" font-weight="800" fill="#3b789e" text-anchor="middle">a ＜ 0 向下，最大值 k</text>
+      </g>
+
+  </svg>
+      </div>
+      <p class="diagram-caption">開口方向由 a 正負決定：a ＞ 0 開口向上有最小值 k；a ＜ 0 開口向下有最大值 k。頂點即極值所在點。</p>
+    </div>
+  </section>
+
+  <!-- 04: Complete Deep Supplement Notes & Boundary Table (for core units) -->
+  <section class="full-section">
+    <h2><span class="sec-num">04</span>深度補充講義：二次函數頂點式圖形平移、對稱軸函數值與 108 課綱邊界</h2>
+    <p>108 課綱（F-9-1）九年級核心聚焦於二次函數頂點式 y ＝ a(x − h)² ＋ k 的圖形特徵：頂點坐標為 (h, k)，對稱軸方程式為直線 x ＝ h；當 a＞0 時開口向上、頂點為最低點（最小值 k）；當 a＜0 時開口向下、頂點為最高點（最大值 k）；|a| 越大開口越窄。</p><p>拋物線平移口訣「左加右減括號內、上加下減常數項」：將 y＝ax² 向右移 m（m＞0）得 y＝a(x−m)²，向左移 m 得 y＝a(x＋m)²；且拋物線具左右對稱性，若相異兩點 x₁、x₂ 的函數值相等 f(x₁)＝f(x₂)，則對稱軸必在兩點正中央 h ＝ (x₁＋x₂)/2，離對稱軸越遠的點其 y 值變化越大！</p><p>【108 課綱重要邊界說明（F-9-2）】：將一般式 y＝ax²＋bx＋c 以配方法求極值，以及矩形鐵絲網圍籬最大面積、商品降價最大營收等二次函數最佳化應用問題，在 108 課綱已移列「十年級（高一）銜接延伸」；會考必給頂點式或對稱點資訊，校內段考若補充配方法應視為高中銜接延伸。</p>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">頂點式正負號防呆</th><td><span class="recall-target">y ＝ −3(x ＋ 2)² ＋ 5 改寫為 −3[x − (−2)]² ＋ 5</span></td><td><span class="recall-target">頂點為 (−2, 5)、對稱軸 x＝−2（不是 2！），開口向下有最大值 5</span></td></tr><tr><th scope="row">圖形平移不變開口</th><td><span class="recall-target">y＝2(x−1)²＋3 向左移 4、向下移 5 ⇒ y＝2(x＋3)²−2</span></td><td><span class="recall-target">平移只改變頂點 (1−4, 3−5)＝(−3, −2)，開口係數 a＝2 絕不改變</span></td></tr><tr><th scope="row">對稱點秒求對稱軸</th><td><span class="recall-target">若 f(−1) ＝ f(7)，則對稱軸必為 x ＝ (−1＋7)/2 ＝ 3</span></td><td><span class="recall-target">在開口向下 (a＜0) 時，|x−3| 越小則函數值 f(x) 越大</span></td></tr><tr><th scope="row">與兩坐標軸交點個數</th><td><span class="recall-target">頂點在 x 軸上方 (k＞0) 且開口向下 (a＜0) ⇒ 與 x 軸交於 2 點</span></td><td><span class="recall-target">開口方向朝向 x 軸交 2 點、頂點在 x 軸上交 1 點、背離 x 軸無交點</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 05: School Midterm/Final & CAP Exam Archetypes -->
+  <section class="full-section archetype-section">
+    <h2><span class="sec-num">05</span>段考 × 會考 必考題型全覽</h2>
+    <p class="quiet sec-lead" style="margin-bottom:.35rem;">命題定位：近七年會考（109～115）考查 7 次 · 九下第一次段考與會考函數壓軸必考核心</p>
+    <div class="archetype-grid">
+      <div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 I</span><span class="quiet">九下第一次段考 100% 必考核心讀圖題</span></div>
+        <strong class="arch-title">頂點式 y＝a(x−h)²＋k 平移法則、開口寬窄與 x 軸交點個數秒判</strong>
+        <p><strong>必備知識：</strong>回推必備知識（108 課綱核心 F-9-1、F-9-2）：平移不改變二次項係數 <code class="supp-code">a</code>（開口方向與大小完全不變！），最快做法是「先抓舊頂點 <code class="supp-code">(−1, 5)</code> 直接做點坐標加減：右移 4 得 <code class="supp-code">−1＋4＝3</code>，下移 3 得 <code class="supp-code">5−3＝2</code>，新頂點 <code class="supp-code">(3, 2)</code>，再套回頂點式 <code class="supp-code">y ＝ −2(x − 3)² ＋ 2</code>」！因新頂點 <code class="supp-code">(3, 2)</code> 在 x 軸上方（y＝2＞0）且 <code class="supp-code">a＝−2＜0</code> 開口向下，往左右必穿過 x 軸兩次，故與 x 軸有 <code class="supp-code">2</code> 個交點！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步先寫出原頂點 <code class="supp-code">(h, k)</code>（括號內變號、括號外照抄） ➔ 第 2 步對頂點坐標執行「右加左減、上加下減」得新頂點 <code class="supp-code">(h&#39;, k&#39;)</code> ➔ 第 3 步畫 2 秒鐘草圖看頂點高低與開口上下，秒判與 x 軸交於 2 點、1 點或 0 點！</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 II</span><span class="quiet">九下第一次段考與會考最高頻素養題</span></div>
+        <strong class="arch-title">拋物線對稱性（f(x₁)＝f(x₂) 反推對稱軸）與拱橋／噴水池軌跡建模</strong>
+        <p><strong>必備知識：</strong>回推必備知識：① 若拋物線上兩相異點高度相同 <code class="supp-code">f(x₁) ＝ f(x₂)</code>，則對稱軸必在兩點正中央 <code class="supp-code">x ＝ (x₁ ＋ x₂) ÷ 2</code>！接著只需比較各點橫坐標到對稱軸的距離 <code class="supp-code">|x − h|</code>：開口向下時，離對稱軸越近 y 值越大！② 拱橋建模將最高點設於 y 軸 <code class="supp-code">(0, 6)</code> 或原點 <code class="supp-code">(0, 0)</code>，直接列最簡式 <code class="supp-code">y ＝ ax² ＋ 6</code> 代入橋腳 <code class="supp-code">(6, 0)</code> 求 <code class="supp-code">a</code>！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步看到兩點 y 值相等，相加除以 2 秒得對稱軸 <code class="supp-code">x ＝ h</code> ➔ 第 2 步計算各比較點與 <code class="supp-code">h</code> 的絕對值距離 ➔ 第 3 步開口向上「遠大近小」、開口向下「近大遠小」。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 III</span><span class="quiet">九下第一次段考進階補充題（F-9-2 段考延伸／高中銜接）</span></div>
+        <strong class="arch-title">一般式 y＝ax²＋bx＋c 配方法化為頂點式與區間極值檢核</strong>
+        <p><strong>必備知識：</strong>回推必備知識（段考延伸／高中銜接 F-9-2）：與八上「解方程式兩邊同除以 a」不同！二次「函數」右邊不能同除以 a，只能「把二次項與一次項提出係數 a」：<code class="supp-code">y ＝ −2(x² − 6x) − 10 ＝ −2(x² − 6x ＋ 9) − 10 ＋ 18 ＝ −2(x − 3)² ＋ 8</code>（括號內加 9 乘上外面的 −2 實為減 18，故括號外必須「加 18」平衡！）。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步只對前兩項提出首項係數 a（常數項留在括號外） ➔ 第 2 步括號內補一次項係數一半之平方 <code class="supp-code">(m/2)²</code> ➔ 第 3 步括號外立刻減去 <code class="supp-code">a × (m/2)²</code> 維持函數恆等！</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06: Worked Reasoning + Pitfall Defense + Authentic 5-Step Exam Practice -->
+  <div class="dual-strip">
+    <section class="work-card">
+      <h2><span class="sec-num">06</span>示範與推理</h2>
+      <p class="ex-prompt">長方形周長 20 公分，設一邊長 x，求最大面積及當時的邊長。</p>
+      <ol class="steps"><li><span class="recall-target">另一邊為 10−x，且 0＜x＜10。面積 A＝x(10−x)。</span></li><li><span class="recall-target">配方 A＝−(x−5)²＋25，所以 A≤25。</span></li><li><span class="recall-target">x＝5 在允許範圍內，最大面積 25 平方公分，此時是邊長 5 的正方形。</span></li></ol>
+    </section>
+    <section class="pitfall-card">
+      <h2><span class="sec-num">07</span>易錯避坑雷達</h2>
+      <p>(x＋2)² 的對稱軸是 x＝−2，不是 2。</p>
+      <p class="supp-tip"><strong>防呆驗算檢查：</strong>只算頂點不夠，須確認邊長為正；面積答案應用平方單位。</p>
+    </section>
+  </div>
+
+  <section class="full-section">
+    <h2><span class="sec-num">08</span>實戰典範例題與五步階梯詳解</h2>
+    <div class="exam-worked-box">
+      <p class="exam-worked-stem">【112 會考數學 108 課綱題型改編】二次函數頂點式平移、對稱軸距離與函數值比大小：坐標平面上，將二次函數 y ＝ −3(x ＋ 2)² ＋ 1 的圖形向右平移 5 個單位長，再向上平移 4 個單位長，可得到新二次函數 y ＝ f(x) 的圖形。若點 A(1, y₁)、B(4, y₂)、C(−2, y₃) 皆在新二次函數 y ＝ f(x) 的圖形上，請問新頂點坐標以及 y₁、y₂、y₃ 三者的大小關係為何？</p>
+      <ul class="exam-worked-opts"><li><strong>(A)</strong> 新頂點為 (3, 5)，且 y₂ ＞ y₁ ＞ y₃</li><li><strong>(B)</strong> 新頂點為 (3, 5)，且 y₃ ＞ y₁ ＞ y₂</li><li><strong>(C)</strong> 新頂點為 (7, 5)，且 y₂ ＞ y₁ ＞ y₃</li><li><strong>(D)</strong> 新頂點為 (−7, 5)，且 y₁ ＞ y₂ ＞ y₃</li></ul>
+      <details class="answer-panel">
+        <summary>展開正確答案（A）與五步詳解</summary>
+        <div class="answer-body">
+          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】原函數為 108 課綱標準頂點式 <code class="supp-code">y ＝ −3(x ＋ 2)² ＋ 1 ＝ −3[x − (−2)]² ＋ 1</code>，故原頂點為 <code class="supp-code">(−2, 1)</code>，二次項係數 <code class="supp-code">a ＝ −3 ＜ 0</code>（開口向下）。平移操作為「右移 5、上移 4」，再比較新拋物線上橫坐標 <code class="supp-code">x ＝ 1, 4, −2</code> 三點的高度 <code class="supp-code">y₁, y₂, y₃</code>。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱二次函數圖形與極值（F-9-1、F-9-2）：
+1. 頂點平移法：原頂點 <code class="supp-code">(−2, 1)</code> 向右移 5（橫坐標 <code class="supp-code">+5</code>）、向上移 4（縱坐標 <code class="supp-code">+4</code>），開口係數 <code class="supp-code">a ＝ −3</code> 維持不變。
+2. 對稱軸距離比大小：當 <code class="supp-code">a ＜ 0</code>（開口向下，頂點最高）時，橫坐標離對稱軸 <code class="supp-code">x ＝ h</code> 越近（即 <code class="supp-code">|x − h|</code> 越小），對應的 y 值就越大！</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+1. 求新頂點坐標與對稱軸：<code class="supp-code">h&#39; ＝ −2 ＋ 5 ＝ 3</code>，<code class="supp-code">k&#39; ＝ 1 ＋ 4 ＝ 5</code>，故新頂點為 <code class="supp-code">(3, 5)</code>，新函數為 <code class="supp-code">f(x) ＝ −3(x − 3)² ＋ 5</code>，對稱軸為直線 <code class="supp-code">x ＝ 3</code>。
+2. 計算 A、B、C 三點橫坐標到對稱軸 <code class="supp-code">x ＝ 3</code> 的水平距離：
+   • B 點 <code class="supp-code">x ＝ 4</code>：距離 <code class="supp-code">|4 − 3| ＝ 1</code>（最近！）
+   • A 點 <code class="supp-code">x ＝ 1</code>：距離 <code class="supp-code">|1 − 3| ＝ 2</code>
+   • C 點 <code class="supp-code">x ＝ −2</code>：距離 <code class="supp-code">|−2 − 3| ＝ 5</code>（最遠！）
+3. 因 <code class="supp-code">a ＝ −3 ＜ 0</code> 開口向下，離對稱軸越近高度越高，故 <code class="supp-code">y₂ ＞ y₁ ＞ y₃</code>（亦可代入數字秒驗：<code class="supp-code">y₂＝2, y₁＝−7, y₃＝−70</code>），完全符合選項 (A)！</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+• 選項 (B) 錯誤：忘了首項係數 <code class="supp-code">a ＝ −3</code> 是負數（開口向下），誤套開口向上的「越遠越大」把大小順序排反！
+• 選項 (C) 錯誤：讀原頂點時把 <code class="supp-code">(x ＋ 2)²</code> 的橫坐標誤讀成 <code class="supp-code">+2</code>，右移 5 變成 <code class="supp-code">2 ＋ 5 ＝ 7</code>。
+• 選項 (D) 錯誤：向右平移 5 單位時誤用括號口訣對頂點坐標減 5 算成 <code class="supp-code">−2 − 5 ＝ −7</code>（記住：對『點坐標』平移永遠是直觀的右加左減！）。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版共同防錯祕訣：處理二次函數平移時，「永遠先把頂點 <code class="supp-code">(h, k)</code> 抓出來當一個普通坐標點（右加左減、上加下減），算完新頂點再裝回 <code class="supp-code">a(x − h&#39;)² ＋ k&#39;</code>」，保證 100% 不會被括號變號繞暈！</li></ol>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Active Recall Self-Test & 1/3/7/14-Day Spaced Repetition -->
+  <section class="recall-section">
+    <h2><span class="sec-num">09</span>闔上筆記，試著回想</h2>
+    <ol class="questions">
+      <li>y＝(x−3)²＋2 的頂點是？<ul class="options"><li>A．(−3,2)</li><li>B．(3,2)</li><li>C．(2,3)</li><li>D．(3,−2)</li></ul></li><li>y＝−(x＋1)²＋9 的最大值是？<ul class="options"><li>A．−1</li><li>B．1</li><li>C．9</li><li>D．不存在</li></ul></li>
+      <li><strong>費曼遷移任務：</strong>使用互動實驗室改變 a、h、k，先預測再觀察頂點。</li>
+    </ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+    <details class="answer-panel">
+      <summary>參考解答與自評</summary>
+      <div class="answer-body">
+        <p><strong>第 1 題：</strong>B（(3,2)）。比較頂點式，可讀出 h＝3、k＝2。</p><p><strong>第 2 題：</strong>C（9）。負平方項至多為 0，所以 y 至多 9，於 x＝−1 時達到。</p>
+        <p><strong>進階自測參考：</strong>已知二次函數 y ＝ −2(x ＋ 3)² ＋ 8 的圖形為一拋物線，請寫出其頂點坐標、對稱軸方程式、最大值或最小值，並求出圖形與 x 軸的兩個交點坐標。 ➔ 將式子對照頂點式 y ＝ −2[x − (−3)]² ＋ 8：① 頂點坐標為 (−3, 8)，對稱軸方程式為 x ＝ −3；② 因 a ＝ −2 ＜ 0 開口向下，當 x ＝ −3 時有最大值 y ＝ 8；③ 求與 x 軸交點令 y ＝ 0：−2(x＋3)² ＋ 8 ＝ 0 ⇒ (x＋3)² ＝ 4 ⇒ x＋3 ＝ ±2，解得 x ＝ −1 或 x ＝ −5，故與 x 軸交於 (−1, 0) 與 (−5, 0)（兩點中點恰在對稱軸 x＝−3 上！）。</p>
+        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
+      </div>
+    </details>
+    <div class="sr-bar">
+      <span><strong>科學間隔複習追蹤</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      </div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>課綱依據</strong>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=45" target="_blank" rel="noopener">F-9-1（PDF 45 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=45" target="_blank" rel="noopener">F-9-2（PDF 45 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=13" target="_blank" rel="noopener">f-IV-2（PDF 13 頁）</a></p>
+    <p><strong>國中課綱範圍</strong>　九年級重在由圖形與頂點式判讀極值；一般二次函數的配方法與應用問題列為高中銜接（F-9-2）。</p>
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/math-9" target="_blank" rel="noopener">均一｜9 年級數學</a> · 知行學院完整版 A4 講義</p>
+    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/math-18">二次函數與極值</a></p>
+  </footer>
+</article>
+  <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">
+    <a class="button outline" href="./math-arcs.html">← 上一章：圓弧長、扇形面積與弓形</a>
+    <a class="quiet" href="../index.html?subject=math#catalog">共 40 章 · 第 35 章</a>
+    <a class="button outline" href="./math-19.html">下一章：統計、機率與空間圖形 →</a>
+  </nav>
+</main>
+</body>
+</html>

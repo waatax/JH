@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
+  <title>因式分解（A4 完整重點講義）｜知行學院重點筆記</title>
+  <link rel="stylesheet" href="../notes.css">
+  <script src="../notes.js" defer></script>
+</head>
+<body>
+<a class="skip screen-only" href="#main">跳到主要內容</a>
+<header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a href="../index.html#catalog">章節目錄</a>
+  <a href="../index.html#downloads">A4 / A3 整冊下載</a>
+  <a href="../index.html#sources">均一與課綱依據</a>
+  <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
+</nav></header>
+<main id="main" class="shell note-shell">
+  <div class="note-toolbar screen-only">
+    <div class="actions">
+      <a class="button" download href="../pdf/math-11.pdf">⬇ 下載完整 A4 PDF</a>
+      <a class="button outline" href="../a3/math-11.html">🗺️ 切換 A3 橫式全景版</a>
+      <a class="button outline" download href="../pdf-a3/math-11.pdf">⬇ 下載 A3 全景 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+    </div>
+    <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
+  </div>
+  <article class="note" data-note-id="math-11">
+  <header class="note-head">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
+
+        <line x1="12" y1="48" x2="52" y2="48" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="18" y1="12" x2="18" y2="54" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M22 44 Q34 12 48 42" fill="none" stroke="#ef6c00" stroke-width="2.8" stroke-linecap="round"/>
+        <circle cx="35" cy="27" r="3.5" fill="#ef6c00"/>
+        <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
+
+  </svg></div>
+    <div class="note-head-text">
+      <div class="note-head-meta">
+        <span class="metadata">數學 · 國二上學期</span>
+        <span class="pill">核心章節講義</span>
+        <span class="pill">108 課綱 A-8-4 · A-8-5 · a-IV-6</span>
+      </div>
+      <h1>因式分解</h1>
+      <p class="core">因式分解是把和式寫成乘積，可先提公因式，再看平方差、完全平方或十字交乘。乘回原式可驗算。</p>
+    </div>
+  </header>
+
+  <!-- 01 & 02: Cornell Cue Rail + Complete Unabridged Comparison Table -->
+  <div class="cornell-grid">
+    <aside class="cue-rail" aria-label="康乃爾提取線索與三版教材焦點">
+      <h2><span class="sec-num">01</span>康乃爾提取線索</h2>
+      <div class="cue-block"><strong>考場題眼與判題線索</strong><p>題幹出現「多項式 A 為多項式 B 的因式（整除餘式為 0）」、「(x−3) 與 (3−x) 變號提公因式」、「平方差／完全平方式分解」或「二次三項式 ax²＋bx＋c 十字交乘」。</p></div>
+      <div class="cue-block"><strong>破題核心策略</strong><p><span class="recall-target">任何因式分解第一秒永遠檢查「有沒有共同因式（含數字最大公因數與最低次文字符號）可先提出」！注意括號變號鐵律：<code class="supp-code">y−x ＝ −(x−y)</code>（奇次方提負號），但 <code class="supp-code">(y−x)² ＝ (x−y)²</code>（偶次方直接相等不變號！）；十字交乘拆完後，務必花 3 秒乘回中間一次項驗算正負號，並檢查每個括號內是否已分解到不能再分解！</span></p></div>
+      <div class="cue-block"><strong>記憶口訣錨點</strong><p><span class="recall-target">① 抓基準：提公因式看仔細（觀察各項共有因數或多項式因式，提出後保留括號內剩餘） ② 分左右：分解恆等式對照求解方程式，關鍵就在「公式法分解」 ③ 避陷阱：小心「公因式要提乾淨，且每一項都要除以公因式」別中計 ④ 穩驗算：最後代回「分解式本身不是「答案為 3」；求解要先有等於零的」拿滿分！</span></p></div>
+      <div class="cue-block"><strong>康軒 · 翰林 · 南一三版焦點</strong><ul class="cue-pub-list"><li><b>康軒（康軒 8年級上：3-1利用提公因式或乘法公式做因式分解；康軒 8年級上：3-2利用十字交乘法做因式分解 【第二次評量週】；康軒 8年級上：4-1因式分解解一元二次方程式）：</b>提公因式：觀察各項共有因數或多項式因式，提出後保留括號內剩餘。</li><li><b>翰林（比較判準）：</b>辨識平方差 a² - b² 或完全平方 a² ± 2ab + b²｜實例與界線：4x² - 9 = (2x + 3)(2x - 3)</li><li><b>南一（南一 8年級上：乘法公式與多項式 平方根與畢氏定理 因式分解 一元二次方程式 統計資料處理與圖；南一 8年級上：利用十字交乘法因式分解；南一 8年級上：因式分解法解一元二次方程式）：</b>解題三步思維鏈：先提出共同因數 3：3(x²−9)。 ➔ x²−9 是平方差，因此原式＝3(x＋3)(x−3)。</li></ul></div>
+    </aside>
+
+    <section class="notes-main">
+      <h2><span class="sec-num">02</span>章節重點（完整結構對照表）</h2>
+      <div class="note-table-wrap">
+        <table class="note-table">
+          <thead><tr><th style="width:20%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:35%;">課本實例與應用</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">提公因式</th><td><span class="recall-target">觀察各項共有因數或多項式因式，提出後保留括號內剩餘</span></td><td><span class="recall-target">3x² - 6x = 3x(x - 2)</span></td></tr><tr><th scope="row">公式法分解</th><td><span class="recall-target">辨識平方差 a² - b² 或完全平方 a² ± 2ab + b²</span></td><td><span class="recall-target">4x² - 9 = (2x + 3)(2x - 3)</span></td></tr><tr><th scope="row">十字交乘法</th><td><span class="recall-target">二次項係數拆兩端，常數項拆兩端，交叉相乘和等於一次項係數</span></td><td><span class="recall-target">x² - 5x + 6 = (x - 2)(x - 3)，(-2)+(-3)=-5</span></td></tr><tr><th scope="row">分組分解法</th><td><span class="recall-target">四項式分兩兩一組或三一分組（製造完全平方差）</span></td><td><span class="recall-target">x² - y² + 2x + 1 = (x + 1)² - y² = (x + 1 + y)(x + 1 - y)</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- 03: Native Vector SVG Concept Diagram -->
+  <section class="note-diagram-card"><h2><span class="sec-num">03</span>視覺結構圖解</h2>
+    <div class="diagram-box">
+      <div class="diagram-header">
+        <span class="diagram-icon">📐</span>
+        <div class="diagram-title-group">
+          <strong>二元一次聯立方程式直線交點幾何模型</strong>
+          <span class="subtle">聯立方程式的解 (x, y)，即為兩條二元一次直線在坐標平面上的交點</span>
+        </div>
+      </div>
+      <div class="diagram-svg-wrap">
+        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="聯立方程式交點" xmlns="http://www.w3.org/2000/svg">
+    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+
+      <!-- Axes -->
+      <line x1="80" y1="110" x2="460" y2="110" stroke="#d6dfd9" stroke-width="2"/>
+      <line x1="240" y1="20" x2="240" y2="190" stroke="#d6dfd9" stroke-width="2"/>
+      <text x="455" y="105" font-size="12" fill="#687b74">x</text>
+      <text x="248" y="32" font-size="12" fill="#687b74">y</text>
+      <!-- Line 1: y = 2x - 1 (positive slope) -->
+      <line x1="140" y1="180" x2="380" y2="40" stroke="#3b789e" stroke-width="2.5"/>
+      <text x="390" y="48" font-size="12" font-weight="700" fill="#3b789e">L₁: 2x − y ＝ 1</text>
+      <!-- Line 2: y = -x + 5 (negative slope) -->
+      <line x1="150" y1="35" x2="370" y2="165" stroke="#c4821a" stroke-width="2.5"/>
+      <text x="380" y="168" font-size="12" font-weight="700" fill="#c4821a">L₂: x ＋ y ＝ 5</text>
+      <!-- Intersection Point (2, 3) -->
+      <circle cx="300" cy="85" r="6" fill="#b84735"/>
+      <text x="300" y="70" font-size="13" font-weight="800" fill="#b84735" text-anchor="middle">交點 P(2, 3)</text>
+      <!-- Box Callout -->
+      <rect x="50" y="35" width="130" height="60" rx="6" fill="#e6f3eb" stroke="#45825b"/>
+      <text x="115" y="58" font-size="12" font-weight="700" fill="#2d5c48" text-anchor="middle">代數解：</text>
+      <text x="115" y="80" font-size="14" font-weight="800" fill="#2d5c48" text-anchor="middle">x ＝ 2 , y ＝ 3</text>
+
+  </svg>
+      </div>
+      <p class="diagram-caption">相交於一點有唯一解；平行不相交為無解；兩直線重合為無限多組解。代入消去與加減消去為代數核心手法。</p>
+    </div>
+  </section>
+
+  <!-- 04: Complete Deep Supplement Notes & Boundary Table (for core units) -->
+  <section class="full-section">
+    <h2><span class="sec-num">04</span>深度補充講義：因式分解四步決策樹、變號提公因式與十字交乘驗算</h2>
+    <p>因式分解是把多項式的加減和差化為「整係數（或有理係數）因式的乘積」，必須分解到每一個括號內都不能再分解且不含公因數為止；黃金SOP依序為：① 優先提盡公因式 ➔ ② 二項式看平方差 ➔ ③ 三項式看完全平方或十字交乘 ➔ ④ 四項式分組分解。</p><p>提公因式兩大經典段考陷阱：第一，某項整個被提出後括號內必須留「1」佔位（如 3x²−3x＝3x(x−1) 而非 3x·x）；第二，遇到相反數括號 (b−a) 與 (a−b)² 時，牢記奇次方變號 (b−a)＝−(a−b)，偶次方不變號 (b−a)²＝(a−b)²！</p><p>十字交乘法分解 ax²＋bx＋c（A-8-5）時，若常數項 c＞0 則兩拆解數同號（與一次項 b 同正或同負）；若 c＜0 則兩拆解數異號，且絕對值較大的交叉乘積符號必與一次項 b 相同，寫橫排因式後務必花 3 秒展開核對中間項。</p>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">相反數括號變號提公因式</th><td><span class="recall-target">x(a−b) ＋ y(b−a) ＝ x(a−b) − y(a−b) ＝ (a−b)(x−y)</span></td><td><span class="recall-target">把 (b−a) 改寫為 −(a−b)，切勿漏改前方加號</span></td></tr><tr><th scope="row">提完公因式再套平方差</th><td><span class="recall-target">2x³ − 18x ＝ 2x(x² − 9) ＝ 2x(x＋3)(x−3)</span></td><td><span class="recall-target">若停在 2x(x²−9) 未繼續分解 x²−9，段考非選題會扣分</span></td></tr><tr><th scope="row">四項式 3＋1 分組平方差</th><td><span class="recall-target">x² − 6x ＋ 9 − y² ＝ (x−3)² − y² ＝ (x−3＋y)(x−3−y)</span></td><td><span class="recall-target">前三項湊成完全平方後，與第四項構成 A²−B² 平方差</span></td></tr><tr><th scope="row">十字交乘橫寫防錯</th><td><span class="recall-target">6x²−7x−3：拆 (2x−3)(3x＋1)，交叉 2x−9x＝−7x</span></td><td><span class="recall-target">直排配對算交叉和，寫答案時務必「橫排成括號」再乘回驗算</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 05: School Midterm/Final & CAP Exam Archetypes -->
+  <section class="full-section archetype-section">
+    <h2><span class="sec-num">05</span>段考 × 會考 必考題型全覽</h2>
+    <p class="quiet sec-lead" style="margin-bottom:.35rem;">命題定位：近七年會考（109～115）考查 6 次 · 八上第三次段考代數核心與解二次方程式基石</p>
+    <div class="archetype-grid">
+      <div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 I</span><span class="quiet">八上第三次段考必考基礎變號題</span></div>
+        <strong class="arch-title">奇偶次方相反括號（x−y vs y−x）提公因式與「提盡為 1 不可漏項」防呆</strong>
+        <p><strong>必備知識：</strong>回推必備知識：① <code class="supp-code">(3−x) ＝ −(x−3)</code>，故 <code class="supp-code">+5(3−x)</code> 改寫為 <code class="supp-code">−5(x−3)</code>；但平方項 <code class="supp-code">(4−x)² ＝ (x−4)²</code> 偶次方完全相等不必變負號！② 當某一整項剛好就是公因式本尊（如 <code class="supp-code">(x−2)(3x＋1) − (x−2)</code>），提出 <code class="supp-code">(x−2)</code> 後原位必須留下 <code class="supp-code">−1</code>（得 <code class="supp-code">(x−2)(3x)</code>），絕不能憑空消失變成 0！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步統一所有相反括號的字母順序（奇次提負、偶次照抄） ➔ 第 2 步提出最大公因式後點算剩餘括號內項數是否與原式項數一致 ➔ 第 3 步合併中括號內同類項並檢查能否再提常數。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 II</span><span class="quiet">八上第三次段考核心計算題</span></div>
+        <strong class="arch-title">乘法公式逆用（連用兩次平方差 a⁴−b⁴ 與整體代換完全平方式）</strong>
+        <p><strong>必備知識：</strong>回推必備知識：因式分解要求「分解到不能再分解為止」：<code class="supp-code">x⁴ − 16 ＝ (x²)² − 4² ＝ (x²＋4)(x²−4) ＝ (x²＋4)(x＋2)(x−2)</code>（注意實數範圍內平方和 <code class="supp-code">x²＋4</code> 不能再分解！）；三項式 <code class="supp-code">a² ± 2ab ＋ b² ＝ (a ± b)²</code> 須同時滿足首尾皆為正平方項且中間項絕對值等於 <code class="supp-code">2ab</code>。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步兩項相減優先試平方差 <code class="supp-code">A²−B²＝(A＋B)(A−B)</code> ➔ 第 2 步緊盯拆出的 <code class="supp-code">(A−B)</code> 是否仍為二次平方差需做第二次分解 ➔ 第 3 步三項式先驗首尾平方根乘積的 2 倍是否吻合中間項。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 III</span><span class="quiet">八上第三次段考與會考高頻題</span></div>
+        <strong class="arch-title">首項係數不為 1 之十字交乘法與長方形拼圖邊長建模</strong>
+        <p><strong>必備知識：</strong>回推必備知識：拼成大長方形的總面積 ＝ 2x² ＋ 7x ＋ 6 ＝ 長 × 寬；十字交乘常數項為正（+6）時兩數同號（視一次項正負同正或同負），常數項為負（−12）時兩數異號（絕對值大者跟隨一次項正負號）！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步列出總面積二次三項式並按降冪排列（若首項為負先提負號！） ➔ 第 2 步十字交乘配湊中間一次項係數 ➔ 第 3 步橫寫兩括號 <code class="supp-code">(2x＋3)(x＋2)</code> 並依題意算周長 <code class="supp-code">2×(長＋寬)</code>。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06: Worked Reasoning + Pitfall Defense + Authentic 5-Step Exam Practice -->
+  <div class="dual-strip">
+    <section class="work-card">
+      <h2><span class="sec-num">06</span>示範與推理</h2>
+      <p class="ex-prompt">分解 3x²−27，再求 3x²−27＝0 的解。</p>
+      <ol class="steps"><li><span class="recall-target">先提出共同因數 3：3(x²−9)。</span></li><li><span class="recall-target">x²−9 是平方差，因此原式＝3(x＋3)(x−3)。</span></li><li><span class="recall-target">令乘積為 0，得到 x＋3＝0 或 x−3＝0，所以 x＝−3 或 3。</span></li></ol>
+    </section>
+    <section class="pitfall-card">
+      <h2><span class="sec-num">07</span>易錯避坑雷達</h2>
+      <p>公因式要提乾淨，且每一項都要除以公因式。</p>
+      <p class="supp-tip"><strong>防呆驗算檢查：</strong>分解式本身不是「答案為 3」；求解要先有等於零的方程式條件。</p>
+    </section>
+  </div>
+
+  <section class="full-section">
+    <h2><span class="sec-num">08</span>實戰典範例題與五步階梯詳解</h2>
+    <div class="exam-worked-box">
+      <p class="exam-worked-stem">【110 會考補考精選改編】首項係數大於 1 之十字交乘法因式分解與係數求和：若將二次多項式 2x² − 5x − 12 因式分解成 (2x ＋ a)(x ＋ b)，其中 a、b 皆為整數，請問 a ＋ b 的值為何？</p>
+      <ul class="exam-worked-opts"><li><strong>(A)</strong> −1</li><li><strong>(B)</strong> 1</li><li><strong>(C)</strong> −5</li><li><strong>(D)</strong> 5</li></ul>
+      <details class="answer-panel">
+        <summary>展開正確答案（A）與五步詳解</summary>
+        <div class="answer-body">
+          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】目標將二次三項式 <code class="supp-code">2x² − 5x − 12</code> 分解為 <code class="supp-code">(2x ＋ a)(x ＋ b)</code>，其中二次項已拆定為 <code class="supp-code">2x</code> 與 <code class="supp-code">x</code>，常數項乘積 <code class="supp-code">a × b ＝ −12</code>（負數代表一正一負），且交叉相乘和須等於一次項係數 <code class="supp-code">−5</code>。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱十字交乘法（A-8-5）：展開 <code class="supp-code">(2x ＋ a)(x ＋ b) ＝ 2x² ＋ (2b ＋ a)x ＋ ab</code>，故整數對 <code class="supp-code">(a, b)</code> 必須同時滿足 <code class="supp-code">ab ＝ −12</code> 且 <code class="supp-code">a ＋ 2b ＝ −5</code>。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+1. 首項係數拆為 <code class="supp-code">2</code> 與 <code class="supp-code">1</code>。
+2. 常數項 <code class="supp-code">−12</code> 拆為異號整數對測試交叉和：
+   • 試配 <code class="supp-code">a ＝ ＋3</code>（對 1x）、<code class="supp-code">b ＝ −4</code>（對 2x）：交叉相乘和 ＝ <code class="supp-code">2 × (−4) ＋ 1 × 3 ＝ −8 ＋ 3 ＝ −5</code>，精準命中中間項 <code class="supp-code">−5x</code>！
+3. 橫寫因式分解結果：<code class="supp-code">2x² − 5x − 12 ＝ (2x ＋ 3)(x − 4)</code>。
+4. 對照 <code class="supp-code">(2x ＋ a)(x ＋ b)</code> 得 <code class="supp-code">a ＝ 3</code>、<code class="supp-code">b ＝ −4</code>，故所求 <code class="supp-code">a ＋ b ＝ 3 ＋ (−4) ＝ −1</code>，選 (A)！</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+• 選項 (B) 錯誤：正負號拆反成 <code class="supp-code">(2x − 3)(x ＋ 4)</code>，展開中間項變成 <code class="supp-code">＋5x</code> 而非 <code class="supp-code">−5x</code>。
+• 選項 (C) 錯誤：誤將原多項式一次項係數 <code class="supp-code">−5</code> 直接當成 <code class="supp-code">a ＋ b</code>（僅當首項係數為 1 時 <code class="supp-code">a＋b</code> 才會等於一次項係數！此題首項為 2，故 <code class="supp-code">a＋2b＝−5 ≠ a＋b</code>！）。
+• 選項 (D) 錯誤：誤取絕對值相加 <code class="supp-code">3 ＋ 4 ＝ 7</code> 或符號錯誤。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】十字交乘寫出橫式時切記「直拆、交叉驗、橫著寫」！寫完立刻心算展開 <code class="supp-code">(2x＋3)(x−4) ＝ 2x² − 8x ＋ 3x − 12 ＝ 2x² − 5x − 12</code>，3 秒鐘確保百分百得分！</li></ol>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Active Recall Self-Test & 1/3/7/14-Day Spaced Repetition -->
+  <section class="recall-section">
+    <h2><span class="sec-num">09</span>闔上筆記，試著回想</h2>
+    <ol class="questions">
+      <li>x²−16＝？<ul class="options"><li>A．(x−4)²</li><li>B．(x−8)(x＋2)</li><li>C．(x−4)(x＋4)</li><li>D．(x−16)(x＋1)</li></ul></li><li>x²＋7x＋12 的分解是？<ul class="options"><li>A．(x＋3)(x＋4)</li><li>B．(x＋2)(x＋6)</li><li>C．(x−3)(x−4)</li><li>D．(x＋1)(x＋12)</li></ul></li>
+      <li><strong>費曼遷移任務：</strong>比較 x²−9 與 x²＋9，何者可在實數範圍用平方差分解？</li>
+    </ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+    <details class="answer-panel">
+      <summary>參考解答與自評</summary>
+      <div class="answer-body">
+        <p><strong>第 1 題：</strong>C（(x−4)(x＋4)）。平方差公式：x²−4²＝(x−4)(x＋4)。</p><p><strong>第 2 題：</strong>A（(x＋3)(x＋4)）。3＋4＝7、3×4＝12，乘回得到原式。</p>
+        <p><strong>進階自測參考：</strong>在整數範圍內將多項式 3x²(x − 2) ＋ 12(2 − x) 徹底因式分解，並說明每一步使用的分解技巧。 ➔ 第 1 步（變號對齊公因式）：將 (2−x) 改寫為 −(x−2)，原式 ＝ 3x²(x−2) − 12(x−2)。第 2 步（提出公因式 3(x−2)）：＝ 3(x−2)(x² − 4)。第 3 步（平方差公式徹底分解）：x²−4 ＝ (x＋2)(x−2)，故原式 ＝ 3(x−2)(x＋2)(x−2) ＝ 3(x−2)²(x＋2)。</p>
+        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
+      </div>
+    </details>
+    <div class="sr-bar">
+      <span><strong>科學間隔複習追蹤</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      </div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>課綱依據</strong>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=43" target="_blank" rel="noopener">A-8-4（PDF 43 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=43" target="_blank" rel="noopener">A-8-5（PDF 43 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=13" target="_blank" rel="noopener">a-IV-6（PDF 13 頁）</a></p>
+
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/math-8" target="_blank" rel="noopener">均一｜8 年級數學</a> · 知行學院完整版 A4 講義</p>
+    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/math-11">因式分解</a> ｜ <strong>相關課綱補強</strong>　<a href="./math-polynomial.html">一元多項式的項、係數與次數</a></p>
+  </footer>
+</article>
+  <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">
+    <a class="button outline" href="./math-10.html">← 上一章：平方根與畢氏定理</a>
+    <a class="quiet" href="../index.html?subject=math#catalog">共 40 章 · 第 16 章</a>
+    <a class="button outline" href="./math-12.html">下一章：一元二次方程式 →</a>
+  </nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
+  <title>二元一次聯立方程式（A4 完整重點講義）｜知行學院重點筆記</title>
+  <link rel="stylesheet" href="../notes.css">
+  <script src="../notes.js" defer></script>
+</head>
+<body>
+<a class="skip screen-only" href="#main">跳到主要內容</a>
+<header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a href="../index.html#catalog">章節目錄</a>
+  <a href="../index.html#downloads">A4 / A3 整冊下載</a>
+  <a href="../index.html#sources">均一與課綱依據</a>
+  <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
+</nav></header>
+<main id="main" class="shell note-shell">
+  <div class="note-toolbar screen-only">
+    <div class="actions">
+      <a class="button" download href="../pdf/math-5.pdf">⬇ 下載完整 A4 PDF</a>
+      <a class="button outline" href="../a3/math-5.html">🗺️ 切換 A3 橫式全景版</a>
+      <a class="button outline" download href="../pdf-a3/math-5.pdf">⬇ 下載 A3 全景 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+    </div>
+    <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
+  </div>
+  <article class="note" data-note-id="math-5">
+  <header class="note-head">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
+
+        <line x1="12" y1="48" x2="52" y2="48" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="18" y1="12" x2="18" y2="54" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M22 44 Q34 12 48 42" fill="none" stroke="#ef6c00" stroke-width="2.8" stroke-linecap="round"/>
+        <circle cx="35" cy="27" r="3.5" fill="#ef6c00"/>
+        <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
+
+  </svg></div>
+    <div class="note-head-text">
+      <div class="note-head-meta">
+        <span class="metadata">數學 · 國一下學期</span>
+        <span class="pill">核心章節講義</span>
+        <span class="pill">108 課綱 A-7-4 · A-7-5 · a-IV-4</span>
+      </div>
+      <h1>二元一次聯立方程式</h1>
+      <p class="core">一條二元一次方程式通常有許多組解，聯立要求同時滿足兩式。可用代入或加減消去一個未知數。</p>
+    </div>
+  </header>
+
+  <!-- 01 & 02: Cornell Cue Rail + Complete Unabridged Comparison Table -->
+  <div class="cornell-grid">
+    <aside class="cue-rail" aria-label="康乃爾提取線索與三版教材焦點">
+      <h2><span class="sec-num">01</span>康乃爾提取線索</h2>
+      <div class="cue-block"><strong>考場題眼與判題線索</strong><p>題幹給出兩種商品／票種／容器的「總數量與總金額（或兩種組合包總價）」、坐標平面兩直線交點，或段考經典「看錯某係數求原正確解」。</p></div>
+      <div class="cue-block"><strong>破題核心策略</strong><p><span class="recall-target">係數有 ±1 用代入消去，一般整數係數用加減消去，對稱大係數先「兩式相加、相減」化簡；應用題明確寫出「設 x 為…、y 為…（含單位）」，解出後必同時回代兩條原式並檢查是否為合理正整數。</span></p></div>
+      <div class="cue-block"><strong>記憶口訣錨點</strong><p><span class="recall-target">① 抓基準：代入消去法看仔細（其中一式某一未知數係數為 1 或 -1 時最簡便） ② 分左右：代數解對照幾何解，關鍵就在「加減消去法」 ③ 避陷阱：小心「找到一式的解還不夠，必須代回兩式」別中計 ④ 穩驗算：最後代回「總張數與總價各提供一個條件；票數必須為非負整數。」拿滿分！</span></p></div>
+      <div class="cue-block"><strong>康軒 · 翰林 · 南一三版焦點</strong><ul class="cue-pub-list"><li><b>康軒（康軒 7年級下：1-1二元一次方程式；康軒 7年級下：1-2解二元一次聯立方程式；康軒 7年級下：1-3應用問題；康軒 7年級下：2-1直角坐標平面；康軒 7年級下：2-1直角坐標平面 【第一次評量週】；康軒 7年級下：2-2二元一次方程式的圖形）：</b>代入消去法：其中一式某一未知數係數為 1 或 -1 時最簡便。</li><li><b>翰林（比較判準）：</b>兩式中某未知數係數相同或相反時，利用相減或相加｜實例與界線：2x + 3y = 8 與 2x - y = 4 兩式相減直接消去 2x</li><li><b>南一（動手推理）：</b>解題三步思維鏈：設成人票 x 張、學生票 y 張：x＋y＝9，80x＋50y＝600。 ➔ 第一式乘 50，再用第二式減去，得到 30x＝150，所以 x＝5。</li></ul></div>
+    </aside>
+
+    <section class="notes-main">
+      <h2><span class="sec-num">02</span>章節重點（完整結構對照表）</h2>
+      <div class="note-table-wrap">
+        <table class="note-table">
+          <thead><tr><th style="width:20%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:35%;">課本實例與應用</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">代入消去法</th><td><span class="recall-target">其中一式某一未知數係數為 1 或 -1 時最簡便</span></td><td><span class="recall-target">x = 2y + 3 代入 3x - 4y = 11 消去 x</span></td></tr><tr><th scope="row">加減消去法</th><td><span class="recall-target">兩式中某未知數係數相同或相反時，利用相減或相加</span></td><td><span class="recall-target">2x + 3y = 8 與 2x - y = 4 兩式相減直接消去 2x</span></td></tr><tr><th scope="row">解的幾何意義</th><td><span class="recall-target">聯立方程式的解對應兩條直線在直角坐標上的交點</span></td><td><span class="recall-target">恰有一組解（相交）、無解（平行）、無限多組解（重合）</span></td></tr><tr><th scope="row">應用題假設</th><td><span class="recall-target">明確假設兩個未知數與單位，並列出兩個獨立等式</span></td><td><span class="recall-target">設雞 x 隻、兔 y 隻；x + y = 35 且 2x + 4y = 94</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- 03: Native Vector SVG Concept Diagram -->
+  <section class="note-diagram-card"><h2><span class="sec-num">03</span>視覺結構圖解</h2>
+    <div class="diagram-box">
+      <div class="diagram-header">
+        <span class="diagram-icon">📐</span>
+        <div class="diagram-title-group">
+          <strong>二元一次聯立方程式幾何交點與消元法</strong>
+          <span class="subtle">兩條直線在直角坐標系中的交點，即為聯立方程式的唯一解</span>
+        </div>
+      </div>
+      <div class="diagram-svg-wrap">
+        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="二元一次聯立方程式" xmlns="http://www.w3.org/2000/svg">
+    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+
+      <!-- Axes -->
+      <line x1="120" y1="30" x2="120" y2="170" stroke="#d6dfd9" stroke-width="1.5"/>
+      <line x1="50" y1="130" x2="230" y2="130" stroke="#d6dfd9" stroke-width="1.5"/>
+      <!-- Line 1 -->
+      <line x1="60" y1="160" x2="200" y2="50" stroke="#3b789e" stroke-width="2.5"/>
+      <text x="195" y="45" font-size="10" font-weight="700" fill="#3b789e">L₁: ax＋by＝c</text>
+      <!-- Line 2 -->
+      <line x1="60" y1="60" x2="200" y2="150" stroke="#c4821a" stroke-width="2.5"/>
+      <text x="195" y="165" font-size="10" font-weight="700" fill="#c4821a">L₂: dx＋ey＝f</text>
+      <!-- Intersection -->
+      <circle cx="137" cy="100" r="5" fill="#b84735"/>
+      <text x="145" y="95" font-size="11" font-weight="800" fill="#b84735">交點 P(x, y)</text>
+      <!-- Algebraic Box -->
+      <g transform="translate(250, 45)">
+        <rect x="0" y="0" width="240" height="120" rx="8" fill="#e6f3eb" stroke="#45825b" stroke-width="1.5"/>
+        <text x="20" y="30" font-size="12" font-weight="800" fill="#2d5c48">代數消元二大途徑：</text>
+        <text x="20" y="60" font-size="11" fill="#1e3831">① 代入消去法：將一未知數用另一表示</text>
+        <text x="20" y="85" font-size="11" fill="#1e3831">② 加減消去法：通分係數兩式相加減</text>
+        <text x="20" y="108" font-size="10" font-weight="700" fill="#687b74">➔ 將二元問題降維為一元一次方程式</text>
+      </g>
+
+  </svg>
+      </div>
+      <p class="diagram-caption">二元一次方程式圖形為直線。聯立解對應兩線交點 (x, y)；代數上使用加減消去法或代入消去法化簡求解。</p>
+    </div>
+  </section>
+
+  <!-- 04: Complete Deep Supplement Notes & Boundary Table (for core units) -->
+  <section class="full-section">
+    <h2><span class="sec-num">04</span>深度補充講義：二元一次聯立消去策略、對稱係數速算與解的幾何判別</h2>
+    <p>單一條二元一次方程式 ax＋by＝c 有無限多組解（在直角坐標平面上代表一條直線）；聯立方程式則是求同時滿足兩式的公共解，幾何意義即為兩直線的交點坐標。</p><p>遇到一個未知數係數為 ±1 時優先用「代入消去法」；遇到一般整數係數用「加減消去法」；若出現對稱型係數（如 17x＋23y＝97 與 23x＋17y＝103），應先「兩式相加、兩式相減」直接得出 x＋y 與 x−y，切忌暴力通分硬乘大數！</p><p>由係數比可直接判讀聯立解的個數（A-7-4、A-7-5）：當 a₁/a₂ ≠ b₁/b₂ 時恰有一組解（兩線相交一點）；當 a₁/a₂ ＝ b₁/b₂ ＝ c₁/c₂ 時有無限多組解（兩線重合）；當 a₁/a₂ ＝ b₁/b₂ ≠ c₁/c₂ 時無解（兩線平行不相交）。</p>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">加減消去法變號防呆</th><td><span class="recall-target">(3x＋2y＝16) − (3x−5y＝2) ⇒ 7y＝14</span></td><td><span class="recall-target">上式減下式時，2y − (−5y)＝7y，切勿誤算為 −3y</span></td></tr><tr><th scope="row">對稱係數整體加減</th><td><span class="recall-target">{ 13x＋17y＝64, 17x＋13y＝56 } 相加得 30(x＋y)＝120</span></td><td><span class="recall-target">秒得 x＋y＝4，相減得 −4(x−y)＝8 即 x−y＝−2，避開繁瑣乘法</span></td></tr><tr><th scope="row">無解與無限多解判準</th><td><span class="recall-target">2x−3y＝5 與 4x−6y＝k：k＝10 重合，k≠10 平行無解</span></td><td><span class="recall-target">先將 x、y 係數調成同倍率，再比對常數項是否同倍率</span></td></tr><tr><th scope="row">雙式回代終極驗算</th><td><span class="recall-target">解出 (x, y) 後必須「同時」代回 ① 式與 ② 式</span></td><td><span class="recall-target">若只代回變形後的一式，無法揪出第一步抄錯係數的失誤</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 05: School Midterm/Final & CAP Exam Archetypes -->
+  <section class="full-section archetype-section">
+    <h2><span class="sec-num">05</span>段考 × 會考 必考題型全覽</h2>
+    <p class="quiet sec-lead" style="margin-bottom:.35rem;">命題定位：近七年會考考查 6 次 · 七下第一次段考全卷靈魂、會考代數必考核心</p>
+    <div class="archetype-grid">
+      <div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 I</span><span class="quiet">七下第一次段考必考計算題</span></div>
+        <strong class="arch-title">含分數／小數與對稱大係數之聯立方程式巧算</strong>
+        <p><strong>必備知識：</strong>回推必備知識：先分別將第一式乘 10 化整數、第二式乘分母公倍數化為標準式 ax＋by＝c 再考慮消元；對稱係數兩式相加得 400(x＋y)＝1200 ⇒ x＋y＝3，相減得 −6(x−y)＝6 ⇒ x−y＝−1，秒解 x＝1, y＝2。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步去分母去小數整理為整係數標準式 ①、② ➔ 第 2 步觀察係數特徵選加減消去或對稱相加相減 ➔ 第 3 步將解同時代回最原始未化簡的兩式驗算。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 II</span><span class="quiet">七下第一次段考超高頻經典題</span></div>
+        <strong class="arch-title">甲乙兩人「看錯係數」逆推原聯立方程式正確解</strong>
+        <p><strong>必備知識：</strong>回推必備知識：「看錯第一式的 a，代表沒有看錯第二式！」因此甲生的錯解雖然不滿足原第一式，但「100% 滿足原第二式」，代回第二式即可求出正確的 c；同理乙生看錯第二式的 c，其解必滿足原第一式可求出 a。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步將甲解代入「沒看錯的第二式」求未知係數 ➔ 第 2 步將乙解代入「沒看錯的第一式」求另一未知係數 ➔ 第 3 步重組正確聯立方程式並用加減消去法求真解。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 III</span><span class="quiet">七下第一次段考與會考雙雙必考應用題</span></div>
+        <strong class="arch-title">雙組合套餐／雞兔同籠／二位數十位個位對調問題</strong>
+        <p><strong>必備知識：</strong>回推必備知識：二位數十位數字為 x、個位數字為 y 時，原數值必須寫成 10x＋y（絕不可寫成 xy！），對調後新數為 10y＋x，兩數差恆為 9(y−x)（9 的倍數）。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步精確假設兩個基本未知數（如單價 x, y 或十位 x, 個位 y） ➔ 第 2 步依題幹兩句獨立條件列出 ①、② 兩式 ➔ 第 3 步求解後看清題目問的是原數、新數還是兩數差。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06: Worked Reasoning + Pitfall Defense + Authentic 5-Step Exam Practice -->
+  <div class="dual-strip">
+    <section class="work-card">
+      <h2><span class="sec-num">06</span>示範與推理</h2>
+      <p class="ex-prompt">買成人票 80 元、學生票 50 元共 9 張，總共 600 元，兩種票各幾張？</p>
+      <ol class="steps"><li><span class="recall-target">設成人票 x 張、學生票 y 張：x＋y＝9，80x＋50y＝600。</span></li><li><span class="recall-target">第一式乘 50，再用第二式減去，得到 30x＝150，所以 x＝5。</span></li><li><span class="recall-target">y＝9−5＝4；總價 5×80＋4×50＝600 元。</span></li></ol>
+    </section>
+    <section class="pitfall-card">
+      <h2><span class="sec-num">07</span>易錯避坑雷達</h2>
+      <p>找到一式的解還不夠，必須代回兩式。</p>
+      <p class="supp-tip"><strong>防呆驗算檢查：</strong>總張數與總價各提供一個條件；票數必須為非負整數。</p>
+    </section>
+  </div>
+
+  <section class="full-section">
+    <h2><span class="sec-num">08</span>實戰典範例題與五步階梯詳解</h2>
+    <div class="exam-worked-box">
+      <p class="exam-worked-stem">【110 會考數學精選改編】園遊會雙商品總數與總營收之聯立方程式求解：某班在校慶園遊會販賣手工餅乾與水果茶。手工餅乾每包 40 元，水果茶每杯 30 元。已知班級總共賣出 85 份商品，結算收入恰好為 2950 元。請問手工餅乾與水果茶賣出的份數相差多少？且哪一種賣得比較多？</p>
+      <ul class="exam-worked-opts"><li><strong>(A)</strong> 手工餅乾比水果茶多賣出 5 份</li><li><strong>(B)</strong> 手工餅乾比水果茶少賣出 5 份</li><li><strong>(C)</strong> 手工餅乾比水果茶多賣出 15 份</li><li><strong>(D)</strong> 手工餅乾比水果茶少賣出 15 份</li></ul>
+      <details class="answer-panel">
+        <summary>展開正確答案（B）與五步詳解</summary>
+        <div class="answer-body">
+          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】設賣出手工餅乾 x 包、水果茶 y 杯。題幹給出兩個明確等量條件：①「總共賣出 85 份」⇒ x ＋ y ＝ 85；②「結算收入 2950 元」⇒ 40x ＋ 30y ＝ 2950。最後需比較 x 與 y 誰多誰少並求差額。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱二元一次聯立方程式加減消去法（A-7-5）：可先將金額式兩邊同除以 10 縮小係數為 4x ＋ 3y ＝ 295，再將數量式乘以 3 相減消去 y，迅速求得 x。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+1. 建立並化簡聯立方程式：
+   • ① 式：x ＋ y ＝ 85
+   • ② 式（原金額式同除以 10）：4x ＋ 3y ＝ 295
+2. 將 ① 式兩邊同乘以 3 得 ③ 式：3x ＋ 3y ＝ 255。
+3. 由 ② 式減去 ③ 式消去 y：(4x − 3x) ＝ 295 − 255 ⇒ x ＝ 40（包手工餅乾）。
+4. 將 x ＝ 40 代回 ① 式：40 ＋ y ＝ 85 ⇒ y ＝ 45（杯水果茶）。
+5. 比較兩者：40 ＜ 45，45 − 40 ＝ 5，即「手工餅乾比水果茶少賣出 5 份」，故選 (B)。</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+• 選項 (A) 錯誤：正確算出 x ＝ 40、y ＝ 45 後，沒有核對 x、y 各代表哪樣商品，把賣 40 包的手工餅乾誤說成比 45 杯的水果茶多。
+• 選項 (C)、(D) 錯誤：在計算 85 × 3 時心算錯成 245（295 − 245 ＝ 50）或相減算錯導致兩數差變成 15 份。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版在雞兔同籠與票券問題均提醒「先約掉金額末位的 0（同除以 10）能讓計算錯誤率減半」！雙式回代驗算：40 ＋ 45 ＝ 85 份，且 40×40 ＋ 30×45 ＝ 1600 ＋ 1350 ＝ 2950 元，兩式 100% 吻合！</li></ol>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Active Recall Self-Test & 1/3/7/14-Day Spaced Repetition -->
+  <section class="recall-section">
+    <h2><span class="sec-num">09</span>闔上筆記，試著回想</h2>
+    <ol class="questions">
+      <li>x＋y＝9，x−y＝3，x 等於？<ul class="options"><li>A．3</li><li>B．6</li><li>C．9</li><li>D．12</li></ul></li><li>全票 50 元、半票 30 元，共買 8 張花 320 元，全票幾張？<ul class="options"><li>A．2</li><li>B．3</li><li>C．4</li><li>D．5</li></ul></li>
+      <li><strong>費曼遷移任務：</strong>設雞有 x 隻、兔有 y 隻，利用頭數與腳數建立兩式。</li>
+    </ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+    <details class="answer-panel">
+      <summary>參考解答與自評</summary>
+      <div class="answer-body">
+        <p><strong>第 1 題：</strong>B（6）。兩式相加得 2x＝12，所以 x＝6，y＝3。</p><p><strong>第 2 題：</strong>C（4）。設全票 x 張：50x＋30(8−x)＝320，20x＝80，x＝4。</p>
+        <p><strong>進階自測參考：</strong>不直接通分消元，利用對稱係數加減法解聯立方程式：{ 23x ＋ 17y ＝ 126 , 17x ＋ 23y ＝ 114 }，求 x＋y、x−y 及 (x, y) 之值。 ➔ 兩式相加：40x ＋ 40y ＝ 240 ⇒ 同除以 40 得 x ＋ y ＝ 6；兩式相減：6x − 6y ＝ 12 ⇒ 同除以 6 得 x − y ＝ 2。將兩簡化式相加消去 y：2x ＝ 8 ⇒ x ＝ 4，代回得 y ＝ 2。雙式驗算：23(4)＋17(2)＝92＋34＝126，17(4)＋23(2)＝68＋46＝114，完全正確！</p>
+        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
+      </div>
+    </details>
+    <div class="sr-bar">
+      <span><strong>科學間隔複習追蹤</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      </div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>課綱依據</strong>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=39" target="_blank" rel="noopener">A-7-4（PDF 39 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=39" target="_blank" rel="noopener">A-7-5（PDF 39 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=13" target="_blank" rel="noopener">a-IV-4（PDF 13 頁）</a></p>
+
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/math-7" target="_blank" rel="noopener">均一｜7 年級數學</a> · 知行學院完整版 A4 講義</p>
+    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/math-5">二元一次聯立方程式</a></p>
+  </footer>
+</article>
+  <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">
+    <a class="button outline" href="./math-powers.html">← 上一章：整數指數與指數律</a>
+    <a class="quiet" href="../index.html?subject=math#catalog">共 40 章 · 第 7 章</a>
+    <a class="button outline" href="./math-6.html">下一章：比例、正比與反比 →</a>
+  </nav>
+</main>
+</body>
+</html>

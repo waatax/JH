@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
+  <title>電磁感應與發電機（A3 橫式全景總整理）｜知行學院重點筆記</title>
+  <link rel="stylesheet" href="../notes-a3.css">
+  <script src="../notes.js" defer></script>
+</head>
+<body>
+<a class="skip screen-only" href="#main">跳到主要內容</a>
+<header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a href="../index.html#catalog">章節目錄</a>
+  <a href="../index.html#downloads">A4 / A3 整冊下載</a>
+  <a href="../index.html#sources">均一與課綱依據</a>
+  <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
+</nav></header>
+<main id="main" class="a3-shell">
+  <div class="note-toolbar screen-only">
+    <div class="actions">
+      <a class="button" download href="../pdf-a3/physics-13.pdf">⬇ 下載 A3 橫式全景 PDF</a>
+      <a class="button outline" href="../chapters/physics-13.html">📄 切換 A4 閱讀版</a>
+      <a class="button outline" download href="../pdf/physics-13.pdf">⬇ 下載 A4 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A3 橫式</button>
+    </div>
+    <a href="../index.html?subject=physics#catalog" class="quiet">← 回理化・物理目錄</a>
+  </div>
+  <article class="a3-sheet" data-note-id="physics-13">
+  <header class="a3-banner">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="48" height="48" viewBox="0 0 64 64" role="img" aria-label="理化・物理學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#eff6ff" stroke="#1d4ed8" stroke-opacity="0.28" stroke-width="1.6"/>
+
+        <ellipse cx="32" cy="32" rx="20" ry="8" transform="rotate(-30 32 32)" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+        <ellipse cx="32" cy="32" rx="20" ry="8" transform="rotate(30 32 32)" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+        <ellipse cx="32" cy="32" rx="20" ry="8" transform="rotate(90 32 32)" fill="none" stroke="#d97706" stroke-width="1.8" stroke-dasharray="3,2"/>
+        <circle cx="32" cy="32" r="5.5" fill="#d97706"/>
+        <circle cx="46" cy="24" r="3" fill="#1d4ed8"/>
+
+  </svg></div>
+    <div class="a3-banner-title">
+      <div class="note-head-meta">
+        <span class="metadata">理化・物理 · 國三下學期 · A3 橫式全景複習講義</span>
+        <span class="pill">核心章節講義</span>
+        <span class="pill">108 課綱 Kc-IV-6 · tr-IV-1</span>
+      </div>
+      <h1>電磁感應與發電機</h1>
+      <p class="core">法拉第發現通過線圈的磁力線數目發生變化時，線圈會產生感應電流，稱為電磁感應。冷次定律指出感應電流產生的磁場總是反抗原磁場的變化。發電機利用力學能旋轉線圈切割磁力線產生交流電，是力學能轉電能；電動機（馬達）則是通電受磁力旋轉，是電能轉力學能。</p>
+    </div>
+    <aside class="a3-mnemonic-box">
+      <strong>記憶錨點與破題題眼</strong>
+      <p style="margin-bottom:.25rem;">① 抓基準：變化條件看仔細（穿過線圈的磁通量改變可產生感應電動勢） ② 分左右：穩定磁場對照磁場變化，關鍵就在「閉合通路」 ③ 避陷阱：小心「只有在磁場「發生變化（運動或變動）」的瞬間才會產」別中計 ④ 穩驗算：最後代回「發電需機械能等來源，不能把磁鐵靜放就視為可永久供」拿滿分！</p>
+      <p style="color:var(--muted);">題幹出現「磁鐵插入／靜置／抽離連接檢流計之無電源線圈」、「共軸甲乙雙線圈按下／穩定／切斷開關瞬間檢流計偏轉」、「交流發電機 60 Hz 電流方向改變次數」或「變壓器主副線圈匝數比與發電廠高壓輸電減少熱損耗原因」。</p>
+    </aside>
+  </header>
+
+  <div class="a3-bento">
+    <!-- COLUMN 1: Visual Diagram + Full Key-Points Table + 3-Publisher Focus -->
+    <div class="a3-col">
+      <section class="a3-card">
+        <h2><span class="sec-num">01</span>視覺結構圖解（SVG）</h2>
+        <div class="a3-diagram-wrap">
+    <div class="diagram-box">
+      <div class="diagram-header">
+        <span class="diagram-icon">📐</span>
+        <div class="diagram-title-group">
+          <strong>法拉第電磁感應與冷次定律（磁生電）</strong>
+          <span class="subtle">線圈內磁力線（磁通量）發生變化時產生感應電流；感應磁場恆反抗原始變化</span>
+        </div>
+      </div>
+      <div class="diagram-svg-wrap">
+        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="電磁感應與冷次定律" xmlns="http://www.w3.org/2000/svg">
+    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+
+      <!-- Magnet moving into coil -->
+      <g transform="translate(35, 45)">
+        <rect x="0" y="30" width="55" height="32" fill="#3b789e" stroke="#1e3831" stroke-width="1.5"/>
+        <text x="27" y="51" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">S</text>
+        <rect x="55" y="30" width="55" height="32" fill="#b84735" stroke="#1e3831" stroke-width="1.5"/>
+        <text x="82" y="51" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">N</text>
+        <!-- Motion arrow -->
+        <path d="M 120 46 L 155 46" stroke="#b84735" stroke-width="2.5"/>
+        <polygon points="160,46 152,42 152,50" fill="#b84735"/>
+        <text x="85" y="20" font-size="10" font-weight="800" fill="#b84735" text-anchor="middle">N極向右插入線圈 ➔</text>
+      </g>
+      <!-- Solenoid Coil -->
+      <g transform="translate(215, 40)">
+        <rect x="0" y="20" width="120" height="60" rx="8" fill="#fdf4e3" stroke="#c4821a" stroke-width="2"/>
+        <text x="22" y="55" font-size="13" font-weight="800" fill="#b84735" text-anchor="middle">N'</text>
+        <text x="98" y="55" font-size="13" font-weight="800" fill="#3b789e" text-anchor="middle">S'</text>
+        <text x="60" y="12" font-size="10" font-weight="800" fill="#2d5c48" text-anchor="middle">感應磁場左N右S（排斥靠近）</text>
+        <!-- Galvanometer -->
+        <circle cx="60" cy="112" r="18" fill="#ffffff" stroke="#2d5c48" stroke-width="2"/>
+        <text x="60" y="116" font-size="11" font-weight="800" fill="#2d5c48" text-anchor="middle">G</text>
+        <line x1="20" y1="80" x2="42" y2="112" stroke="#2d5c48" stroke-width="1.5"/>
+        <line x1="100" y1="80" x2="78" y2="112" stroke="#2d5c48" stroke-width="1.5"/>
+      </g>
+      <!-- Summary Box -->
+      <g transform="translate(355, 32)">
+        <rect width="155" height="128" rx="8" fill="#e6f3eb" stroke="#45825b" stroke-width="1.5"/>
+        <text x="77" y="22" font-size="11" font-weight="800" fill="#2d5c48" text-anchor="middle">冷次定律判別心法</text>
+        <line x1="12" y1="30" x2="143" y2="30" stroke="#45825b"/>
+        <text x="12" y="50" font-size="9" font-weight="700" fill="#1e3831">• N極逼近 ➔ 左端生N排斥</text>
+        <text x="12" y="70" font-size="9" font-weight="700" fill="#1e3831">• N極遠離 ➔ 左端生S挽留</text>
+        <text x="12" y="90" font-size="9" font-weight="700" fill="#b84735">• 相對靜止 ➔ 電流 ＝ 0</text>
+        <text x="12" y="112" font-size="8.5" fill="#687b74">發電機：力學能 ➔ 電能</text>
+      </g>
+      <text x="270" y="190" font-size="10" font-weight="700" fill="#2d5c48" text-anchor="middle">感應電流大小正比於「磁通量變化率」：加快移動速率、增加線圈匝數均可增大感應電流</text>
+
+  </svg>
+      </div>
+      <p class="diagram-caption">發電機利用外力轉動線圈切割磁力線，將「力學能轉化為電能」；磁鐵靜止在線圈內時，磁通量不變，感應電流為 0。</p>
+    </div>
+  </div>
+      </section>
+
+      <section class="a3-card">
+        <h2><span class="sec-num">02</span>章節核心重點完整比較表</h2>
+        <table class="a3-table">
+          <thead><tr><th style="width:22%;">辨識</th><th style="width:46%;">核心規則與定義</th><th style="width:32%;">實例核對</th></tr></thead>
+          <tbody>
+            <tr><td><strong>變化條件</strong></td><td><span class="recall-target">穿過線圈的磁通量改變可產生感應電動勢</span></td><td><span class="recall-target">磁鐵固定不動且磁場不變，不會一直產生同樣的感應電流</span></td></tr><tr><td><strong>閉合通路</strong></td><td><span class="recall-target">形成電流還需要可導通的閉合電路</span></td><td><span class="recall-target">線圈開路時不能只因磁鐵移動就說有持續電流</span></td></tr><tr><td><strong>觀察方向</strong></td><td><span class="recall-target">移入、移出或反轉磁極可能改變電流方向</span></td><td><span class="recall-target">先標清磁極、移動方向與電表接線，再比較偏轉</span></td></tr><tr><td><strong>能量轉換</strong></td><td><span class="recall-target">發電機把機械能轉成電能，並有損耗</span></td><td><span class="recall-target">電不是憑空產生；持續輸出需能量來源</span></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="a3-card accent-card">
+        <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材對照</h2>
+        <ul class="cue-pub-list" style="gap:.28rem;">
+          <li><b>康軒（從實例理解）：</b>變化條件：穿過線圈的磁通量改變可產生感應電動勢。</li><li><b>翰林（比較判準）：</b>形成電流還需要可導通的閉合電路｜實例與界線：線圈開路時不能只因磁鐵移動就說有持續電流</li><li><b>南一（動手推理）：</b>解題三步思維鏈：靜止且磁場條件不變時，通常沒有由此產生的持續感應電流。 ➔ 推入期間磁通量改變，可出現短暫感應電流，方向與移動方式相關。</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- COLUMN 2: School/CAP Exam Archetypes + Deep Supplement Table + Pitfall Defense -->
+    <div class="a3-col">
+      <section class="a3-card">
+        <h2><span class="sec-num">04</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
+        <p style="font-size:.79rem;margin-bottom:.38rem;"><strong>破題核心策略：</strong>判斷有無感應電流只看唯一鐵律：「穿過封閉線圈內的磁力線數目（磁通量）是否隨時間『正在改變』？」（再強的磁鐵只要相對靜止，感應電流必為 0！）；判斷感應磁極一律先用冷次定律四字真言「來拒去留」標出線圈近端感應 N 或 S 極，再用右手螺旋定則大拇指對準該感應 N 極讀出感應電流方向！</p>
+        <div class="a3-arch-list">
+          <div class="a3-arch-item">
+            <div class="a3-arch-head"><span class="pill">段考題型 I</span><strong>條形磁鐵插入、靜置與抽離螺線管之冷次定律「來拒去留」判讀</strong><span class="quiet">（九下第一次／第二次段考必考核心推理題）</span></div>
+            <div>回推必備知識：法拉第發現封閉線圈內磁場「發生變化」時產生感應電流；冷次定律指出感應電流產生的感應磁場恆「反抗原本磁力線數目的變化」——當磁鐵 N 極靠近時，線圈近端感應出 N 極排斥它（來拒）；當磁鐵 N 極遠離時，線圈近端感應出 S 極吸引它（去留）；當磁鐵與線圈相對靜止（或同向等速同步移動）時，磁力線數不變，感應電流為 0！</div>
+            <div class="a3-arch-sop">⚡ SOP：第 1 步先看磁鐵與線圈有無相對遠近變化（靜止直接選 I＝0 不偏轉） ➔ 第 2 步依「來拒（感應同名極）、去留（感應異名極）」標出線圈近端感應 N、S 極 ➔ 第 3 步右手大拇指指向感應 N 極，四指即為感應電流方向。</div>
+          </div><div class="a3-arch-item">
+            <div class="a3-arch-head"><span class="pill">段考題型 II</span><strong>法拉第共軸甲、乙雙線圈開關通斷與可變電阻滑動之互感電流</strong><span class="quiet">（九下段考進階雙線圈實驗探究題）</span></div>
+            <div>回推必備知識：甲線圈是「電磁鐵」，先用右手螺旋定則固定甲通電後的原磁場方向（如右端為 N 極）；① 按下開關或調小電阻（電流變大）相當於「甲的 N 極向右插入乙線圈（來拒，乙左端感應 N 極）」；② 穩定通電且電阻不動時，甲雖有強磁場但恆定不變，乙線圈感應電流為 0！③ 切斷開關或調大電阻（電流變小）相當於「甲的 N 極向左抽離乙線圈（去留，乙左端感應 S 極）」，與①偏轉方向相反！</div>
+            <div class="a3-arch-sop">⚡ SOP：第 1 步先用右手定出甲線圈通電時的固定 N、S 極方向 ➔ 第 2 步判斷操作使甲電流「變大（視同靠近來拒）」、「不變（I＝0）」或「變小（視同遠離去留）」 ➔ 第 3 步對乙線圈套用冷次定律與右手螺旋定則。</div>
+          </div><div class="a3-arch-item">
+            <div class="a3-arch-head"><span class="pill">段考題型 III</span><strong>60 Hz 交流發電機頻率特性、理想變壓器匝數比與高壓輸電減損原理</strong><span class="quiet">（九下段考與會考跨章能源整合計算題）</span></div>
+            <div>回推必備知識：交流發電機使用「兩個完整圓環形集電環」，線圈每轉半圈（180°）輸出電流方向反轉 1 次、每轉一圈反轉 2 次，故臺灣 60 Hz 交流電每秒轉 60 圈、每秒電流改變方向 120 次！變壓器利用電磁感應，因此「只能轉換交流電，接穩定直流電輸出電壓為 0」；理想變壓器 V₁/V₂ ＝ N₁/N₂ 且輸入功率 P₁ ＝ 輸出功率 P₂；高壓輸電在固定輸送功率 P＝IV 下提高 V 使電流 I 大幅降低，從而使輸電線熱損耗 P_損 ＝ I²R_線 呈平方倍劇減！</div>
+            <div class="a3-arch-sop">⚡ SOP：第 1 步先確認輸入電源必為「交流電 AC」（直流電變壓器輸出為 0） ➔ 第 2 步用 V₁/V₂ ＝ N₁/N₂ 求輸出電壓、P₁ ＝ P₂ 求電流反比 ➔ 第 3 步算輸電線熱消耗一律鎖定 P_損 ＝ I²R_線（絕不可把輸送總電壓代入 V²/R_線！）。</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="a3-card">
+        <h2><span class="sec-num">05</span>深度補充判準表：法拉第磁通量變化條件、冷次定律來拒去留與交流發電機頻率判讀</h2>
+        <p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">電磁感應產生感應電流的充要條件為「閉合迴路」且「穿過線圈的磁力線總數（磁通量）隨時間改變」！無論磁鐵磁場多強，只要磁鐵與線圈保持相對靜止（或以相同速度同向平移），磁通量變化率為零，感應電流必為 0。</p><p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">冷次定律判讀感應電流方向四字口訣「來拒去留」：① 當磁鐵 N 極插入線圈時，線圈近端立即感應出 N 極以排斥其靠近；② 當磁鐵 N 極抽離線圈時，線圈近端立即感應出 S 極以挽留其離開；定出線圈感應 N、S 極後，再用安培右手定則反推線圈感應電流方向。</p><p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">交流發電機線圈在均勻磁場中旋轉時：當線圈平面「平行」磁力線瞬間切割磁力線最快，感應電流最大；當線圈平面「垂直」磁力線瞬間磁通量雖最大但變化率為零，感應電流為 0 且隨即反轉方向！臺灣交流電頻率 60 Hz 代表每秒 60 週期、電流方向每秒改變 120 次。</p>
+        <table class="a3-table">
+          <thead><tr><th style="width:24%;">辨識</th><th style="width:42%;">做法與公式</th><th style="width:34%;">檢核防線</th></tr></thead>
+          <tbody>
+            <tr><td><strong>相對運動速度差</strong></td><td><span class="recall-target">條形磁鐵以 3 m/s 向右、線圈同時以 1 m/s 向左相向運動</span></td><td><span class="recall-target">相對接近速率為 3＋1＝4 m/s，磁通量變化率變大，檢流計指針偏轉幅度增大</span></td></tr><tr><td><strong>冷次定律能量觀</strong></td><td><span class="recall-target">手將磁鐵推入閉合線圈時感受到排斥阻力，抽出時感受到吸引阻力</span></td><td><span class="recall-target">外力必須克服磁阻力做正功，將「力學能」轉換為線圈的「電能」，遵守能量守恆</span></td></tr><tr><td><strong>檢流計指針方向</strong></td><td><span class="recall-target">已知電流由檢流計「右端（＋）」流入時指針向右偏轉</span></td><td><span class="recall-target">若將原實驗磁鐵 N 極插入改為「S 極抽出」，線圈近端同為感應 N 極，指針同向右偏！</span></td></tr><tr><td><strong>馬達 vs 發電機</strong></td><td><span class="recall-target">電動機（馬達）：外接電池通電受磁力轉動（電能 ➔ 力學能）</span></td><td><span class="recall-target">發電機：無電池而靠外力轉動線圈切割磁力線生電（力學能 ➔ 電能）</span></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="a3-card warn-card">
+        <h2><span class="sec-num">06</span>易錯避坑雷達與防呆驗算</h2>
+        <p style="font-size:.8rem;line-height:1.46;">只有在磁場「發生變化（運動或變動）」的瞬間才會產生感應電流；磁鐵靜止在線圈中無論磁性多強都不會產生感應電流。</p>
+        <p style="font-size:.78rem;margin-top:.32rem;padding-top:.28rem;border-top:1px dashed var(--warn-border);color:var(--muted);"><strong>防呆驗算：</strong>發電需機械能等來源，不能把磁鐵靜放就視為可永久供電。</p>
+      </section>
+    </div>
+
+    <!-- COLUMN 3: Worked Example + Full 5-Step Exam Solution + Active Recall & Spaced Repetition -->
+    <div class="a3-col">
+      <section class="a3-card">
+        <h2><span class="sec-num">07</span>實戰典範例題與完整五步詳解</h2>
+
+          <div class="a3-practice-stem">
+            <strong>【會考經典電磁感應原型改編】條形磁鐵插入、靜置與抽離螺線管之冷次定律三階段判讀：</strong>將一鉛直固定的空心螺線管兩端導線直接連接一個零刻度位於中央的檢流計 G，構成不含任何電池的封閉迴路。實驗者手持一根強力條形磁鐵（下端為 N 極、上端為 S 極），對準螺線管正上方開口依序進行三階段操作：
+• 階段一：將磁鐵 N 極朝下，由上方快速插入螺線管內；
+• 階段二：將磁鐵停留在螺線管正中央保持完全靜止 5 秒鐘；
+• 階段三：將磁鐵由螺線管內快速向上抽離回到原處。
+關於這三個階段中螺線管「上端」感應出的磁極性質以及檢流計指針偏轉情形，下列敘述何者完全正確？
+            <ul class="a3-practice-opts"><li><strong>(A)</strong> 階段一上端感應出 S 極；階段二因磁鐵位於管中央磁場最強，檢流計指針偏轉角度最大；階段三上端感應出 N 極</li><li><strong>(B)</strong> 階段一上端感應出 N 極；階段二檢流計指針歸零不偏轉；階段三上端感應出 S 極，且指針偏轉方向與階段一相反</li><li><strong>(C)</strong> 階段一上端感應出 N 極；階段二檢流計指針維持階段一的偏轉角度不動；階段三上端感應出 N 極且指針同向偏轉</li><li><strong>(D)</strong> 階段一上端感應出 S 極；階段二檢流計指針歸零不偏轉；階段三上端感應出 S 極，且指針偏轉方向與階段一相同</li></ul>
+          </div>
+          <p style="font-size:.78rem;color:var(--accent);font-weight:750;margin-bottom:.22rem;">正確答案：(B) · 五步階梯解析</p>
+          <ol class="a3-steps-5"><li><span class="recall-target">【第 1 步：審題定位 · 題眼與已知】確認裝置為「無電池之螺線管＋檢流計封閉迴路」，外加條形磁鐵「下端為 N 極」對準螺線管「上端」。分別檢視階段一（N 極向下靠近插入）、階段二（停在管中央相對靜止 5 秒）、階段三（N 極向上遠離抽離）的螺線管上端感應磁極與檢流計偏轉。</span></li><li><span class="recall-target">【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱法拉第電磁感應與冷次定律（Kc-IV-6）：
+1. 感應電流產生條件：唯有穿過線圈的磁力線數目隨時間「發生變化」時才有感應電流；相對靜止時磁力線數不變，感應電流必為 0！
+2. 冷次定律「來拒去留」：磁極靠近線圈時，線圈近端感應出「同名磁極」排斥抵抗它進入（來拒）；磁極遠離線圈時，線圈近端感應出「異名磁極」吸引挽留它離開（去留）。</span></li><li><span class="recall-target">【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+1. 分析階段一（N 極向下插入靠近上端）：向下穿入線圈的磁力線數目激增，依「來拒」原則，螺線管上端必感應出「N 極」（下端為 S 極）對磁鐵產生向上排斥阻力，此時產生感應電流使檢流計指針偏轉。
+2. 分析階段二（磁鐵停在螺線管中央靜止 5 秒）：雖然此時穿過線圈的磁場很強、磁力線條數很多，但 5 秒內條數「完全沒有增減變化」，不滿足法拉第電磁感應條件，故感應電流 I ＝ 0，檢流計指針回到中央零刻度「不偏轉」！
+3. 分析階段三（N 極向上抽離遠離上端）：向下穿過線圈的磁力線數目驟減，依「去留」原則，螺線管上端改感應出「S 極」（下端為 N 極）向下吸引挽留磁鐵；因感應磁極與階段一完全顛倒（上端由 N 變 S），右手螺旋定則對應之感應電流方向亦相反，檢流計指針向與階段一「相反的方向」偏轉，故選 (B)。</span></li><li><span class="recall-target">【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+• 選項 (A) 錯誤：同時犯下兩大經典迷思！既把冷次定律記反為「來吸去斥」（若來吸則輕推一下磁鐵就會自動加速吸入憑空生電，違反能量守恆定律！），又誤以為「磁場越強感應電流越大」而不知必須看「磁場變化率」。
+• 選項 (C) 錯誤：誤以為磁鐵插進去停住後，感應電流會像接電池一樣維持定值讓指針停在偏轉處，且階段三抽離未反轉磁極。
+• 選項 (D) 錯誤：階段一違背「來拒」誤判為 S 極，且忽略插入與抽離磁通量一增一減，感應電流方向必定相反。</span></li><li><span class="recall-target">【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版皆從「能量守恆定律」深化冷次定律：正是因為「來拒（手必須出力往下推克服斥力作功）」、「去留（手必須出力往上拉克服吸力作功）」，人手消耗的力學能才得以轉換成線圈中的電能！若段考改問「磁鐵 N 極從上端插入、直接從『下端』穿出掉落」，穿出下端瞬間是 S 極遠離下端，下端感應出 N 極（上端 S 極），指針仍與進入時反向偏轉！</span></li></ol>
+
+      </section>
+
+      <section class="a3-card">
+        <h2><span class="sec-num">08</span>闔上筆記，試著回想（主動提取自測）</h2>
+        <ol class="questions">
+          <li>關於法拉第電磁感應現象，下列何種情況下線圈中「不會」產生感應電流？<ul class="options"><li>A．將磁鐵快速插入線圈過程中</li><li>B．將磁鐵快速從線圈抽出的過程中</li><li>C．磁鐵靜止放置於線圈內部不動時</li><li>D．線圈在均勻磁場中快速轉動時</li></ul></li><li>水力發電廠利用水流帶動渦輪旋轉發電機產生電能，此過程主要的能量轉換形式為？<ul class="options"><li>A．力學能轉換為電能</li><li>B．電能轉換為熱能</li><li>C．化學能轉換為核能</li><li>D．光能轉換為力學能</li></ul></li>
+          <li><strong>遷移任務：</strong>搖晃手搖發電手電筒，觀察轉動速度越快時燈泡亮度如何變化，並說明能量形式的轉換過程。</li>
+        </ol>
+        <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+        <details class="answer-panel">
+          <summary>參考解答與自評</summary>
+          <div class="answer-body">
+            <p><strong>第 1 題：</strong>C（磁鐵靜止放置於線圈內部不動時）。電磁感應必須通過線圈的磁力線數目發生「時間上的變化」，磁鐵與線圈相對靜止時磁通量不變，不產生感應電流。</p><p><strong>第 2 題：</strong>A（力學能轉換為電能）。發電機利用外力旋轉線圈切割磁力線產生感應電流，是將力學能（動能/位能）轉換為電能的裝置。</p>
+          </div>
+        </details>
+        <div class="sr-bar">
+          <span><strong>1/3/7/14 天科學複習</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+          <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1</label>
+            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3</label>
+            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7</label>
+            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14</label>
+          </div>
+          <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <footer class="a3-footer">
+    <div><strong>課綱依據：</strong><a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf" target="_blank" rel="noopener">十二年國教自然科學課程綱要</a>（Kc-IV-6 p.32、tr-IV-1 p.25）</div>
+    <div><strong>延伸資源：</strong><a href="https://www.junyiacademy.org/topics/cooc" target="_blank" rel="noopener">均一｜酷課雲學科專區</a> · 知行學院 A3 橫式全景講義</div>
+  </footer>
+</article>
+  <nav class="chapter-seq-nav screen-only" aria-label="同科目 A3 上下章導覽">
+    <a class="button outline" href="./physics-12.html">← 上一章 A3：電流的磁效應與電磁鐵</a>
+    <a class="quiet" href="../index.html?subject=physics#catalog">共 17 章 · 第 17 章</a>
+    <span></span>
+  </nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
+  <title>乘法公式與多項式（A4 完整重點講義）｜知行學院重點筆記</title>
+  <link rel="stylesheet" href="../notes.css">
+  <script src="../notes.js" defer></script>
+</head>
+<body>
+<a class="skip screen-only" href="#main">跳到主要內容</a>
+<header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a href="../index.html#catalog">章節目錄</a>
+  <a href="../index.html#downloads">A4 / A3 整冊下載</a>
+  <a href="../index.html#sources">均一與課綱依據</a>
+  <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
+</nav></header>
+<main id="main" class="shell note-shell">
+  <div class="note-toolbar screen-only">
+    <div class="actions">
+      <a class="button" download href="../pdf/math-9.pdf">⬇ 下載完整 A4 PDF</a>
+      <a class="button outline" href="../a3/math-9.html">🗺️ 切換 A3 橫式全景版</a>
+      <a class="button outline" download href="../pdf-a3/math-9.pdf">⬇ 下載 A3 全景 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+    </div>
+    <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
+  </div>
+  <article class="note" data-note-id="math-9">
+  <header class="note-head">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
+
+        <line x1="12" y1="48" x2="52" y2="48" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="18" y1="12" x2="18" y2="54" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M22 44 Q34 12 48 42" fill="none" stroke="#ef6c00" stroke-width="2.8" stroke-linecap="round"/>
+        <circle cx="35" cy="27" r="3.5" fill="#ef6c00"/>
+        <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
+
+  </svg></div>
+    <div class="note-head-text">
+      <div class="note-head-meta">
+        <span class="metadata">數學 · 國二上學期</span>
+        <span class="pill">核心章節講義</span>
+        <span class="pill">108 課綱 A-8-1 · A-8-3 · a-IV-5</span>
+      </div>
+      <h1>乘法公式與多項式</h1>
+      <p class="core">(a＋b)²＝a²＋2ab＋b²；(a＋b)(a−b)＝a²−b²。多項式相加只合併同次方的同類項。</p>
+    </div>
+  </header>
+
+  <!-- 01 & 02: Cornell Cue Rail + Complete Unabridged Comparison Table -->
+  <div class="cornell-grid">
+    <aside class="cue-rail" aria-label="康乃爾提取線索與三版教材焦點">
+      <h2><span class="sec-num">01</span>康乃爾提取線索</h2>
+      <div class="cue-block"><strong>考場題眼與判題線索</strong><p>題幹出現大數接近整百之平方差／完全平方簡算、已知 a±b 與 ab 求 a²＋b²、多項式加減乘除展開，或「被除式 ＝ 除式 × 商式 ＋ 餘式」逆推。</p></div>
+      <div class="cue-block"><strong>破題核心策略</strong><p><span class="recall-target">大數計算先將數字改寫為「整百±小尾數」套乘法公式；展開 (a±b)² 必檢查中間交叉項 ±2ab 是否漏掉；多項式除法先按降冪排好並將缺項補 0xⁿ，遇到逆求除式一律用 B ＝ (A − R) ÷ Q！</span></p></div>
+      <div class="cue-block"><strong>記憶口訣錨點</strong><p><span class="recall-target">① 抓基準：和的平方公式看仔細（(a + b)² = a² + 2ab + b²，切） ② 分左右：整體平方對照分別平方，關鍵就在「差的平方公式」 ③ 避陷阱：小心「(a＋b)² 不等於 a²＋b²，中間的兩個 a」別中計 ④ 穩驗算：最後代回「可以估算答案應略大於 10000，再用展開式逐項」拿滿分！</span></p></div>
+      <div class="cue-block"><strong>康軒 · 翰林 · 南一三版焦點</strong><ul class="cue-pub-list"><li><b>康軒（康軒 8年級上：1-1乘法公式；康軒 8年級上：1-2多項式與其加減運算；康軒 8年級上：1-3多項式的乘除運算；康軒 8年級上：3-1利用提公因式或乘法公式做因式分解）：</b>和的平方公式：(a + b)² = a² + 2ab + b²，切勿漏寫中間項 2ab。</li><li><b>翰林（比較判準）：</b>(a - b)² = a² - 2ab + b²，平方項恆正，中間項帶負號｜實例與界線：(2x - 3)² = 4x² - 12x + 9</li><li><b>南一（南一 8年級上：乘法公式與多項式 平方根與畢氏定理 因式分解 一元二次方程式 統計資料處理與圖；南一 8年級上：乘法公式；南一 8年級上：多項式的加法與減法；南一 8年級上：多項式的乘法與除法；南一 8年級上：提公因式法與乘法公式因式）：</b>解題三步思維鏈：將 102 寫成 100＋2，套用 (a＋b)²＝a²＋2ab＋b²。 ➔ 得到 10000＋400＋4＝10404。</li></ul></div>
+    </aside>
+
+    <section class="notes-main">
+      <h2><span class="sec-num">02</span>章節重點（完整結構對照表）</h2>
+      <div class="note-table-wrap">
+        <table class="note-table">
+          <thead><tr><th style="width:20%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:35%;">課本實例與應用</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">和的平方公式</th><td><span class="recall-target">(a + b)² = a² + 2ab + b²，切勿漏寫中間項 2ab</span></td><td><span class="recall-target">(x + 5)² = x² + 10x + 25，非 x² + 25</span></td></tr><tr><th scope="row">差的平方公式</th><td><span class="recall-target">(a - b)² = a² - 2ab + b²，平方項恆正，中間項帶負號</span></td><td><span class="recall-target">(2x - 3)² = 4x² - 12x + 9</span></td></tr><tr><th scope="row">平方差公式</th><td><span class="recall-target">(a + b)(a - b) = a² - b²，無中間交叉項</span></td><td><span class="recall-target">(3x + 4)(3x - 4) = 9x² - 16</span></td></tr><tr><th scope="row">多項式除法</th><td><span class="recall-target">被除式 = 除式 × 商式 + 餘式，餘式次數必小於除式次數</span></td><td><span class="recall-target">一次除式之餘式必為常數；缺項必須補零對齊</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- 03: Native Vector SVG Concept Diagram -->
+  <section class="note-diagram-card"><h2><span class="sec-num">03</span>視覺結構圖解</h2>
+    <div class="diagram-box">
+      <div class="diagram-header">
+        <span class="diagram-icon">📐</span>
+        <div class="diagram-title-group">
+          <strong>乘法公式幾何面積分割模型</strong>
+          <span class="subtle">(a＋b)² ＝ a² ＋ 2ab ＋ b²</span>
+        </div>
+      </div>
+      <div class="diagram-svg-wrap">
+        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="乘法公式面積圖" xmlns="http://www.w3.org/2000/svg">
+    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+
+      <!-- Big Square -->
+      <g transform="translate(180, 25)">
+        <!-- a^2 -->
+        <rect x="0" y="0" width="105" height="105" fill="#e6f3eb" stroke="#45825b" stroke-width="2"/>
+        <text x="52" y="58" font-size="16" font-weight="700" fill="#2d5c48" text-anchor="middle">a²</text>
+        <!-- ab top-right -->
+        <rect x="105" y="0" width="55" height="105" fill="#fdf4e3" stroke="#c4821a" stroke-width="2"/>
+        <text x="132" y="58" font-size="14" font-weight="700" fill="#c4821a" text-anchor="middle">ab</text>
+        <!-- ab bottom-left -->
+        <rect x="0" y="105" width="105" height="55" fill="#fdf4e3" stroke="#c4821a" stroke-width="2"/>
+        <text x="52" y="137" font-size="14" font-weight="700" fill="#c4821a" text-anchor="middle">ab</text>
+        <!-- b^2 bottom-right -->
+        <rect x="105" y="105" width="55" height="55" fill="#f0ebf7" stroke="#6d528f" stroke-width="2"/>
+        <text x="132" y="137" font-size="14" font-weight="700" fill="#6d528f" text-anchor="middle">b²</text>
+
+        <!-- dimension labels -->
+        <text x="52" y="-8" font-size="13" font-weight="600" fill="#2d5c48" text-anchor="middle">a</text>
+        <text x="132" y="-8" font-size="13" font-weight="600" fill="#c4821a" text-anchor="middle">b</text>
+        <text x="-12" y="58" font-size="13" font-weight="600" fill="#2d5c48" text-anchor="middle">a</text>
+        <text x="-12" y="137" font-size="13" font-weight="600" fill="#c4821a" text-anchor="middle">b</text>
+      </g>
+      <text x="420" y="95" font-size="16" font-weight="700" fill="#1e3831">總面積 ＝</text>
+      <text x="420" y="125" font-size="15" font-weight="700" fill="#45825b">a² ＋ 2ab ＋ b²</text>
+
+  </svg>
+      </div>
+      <p class="diagram-caption">邊長為 (a＋b) 的大正方形，面積被分割為：一個 a² 正方形、兩個 ab 長方形、一個 b² 正方形。</p>
+    </div>
+  </section>
+
+  <!-- 04: Complete Deep Supplement Notes & Boundary Table (for core units) -->
+  <section class="full-section">
+    <h2><span class="sec-num">04</span>深度補充講義：乘法公式變形知二求二、多項式缺項補零長除法與除法原理</h2>
+    <p>三大乘法公式不僅用於展開，在段考與會考更常考「知二求二恆等變形」：已知 a＋b 與 ab（或 a−b 與 ab），不必硬解 a、b 個別值，直接利用 a²＋b²＝(a＋b)²−2ab＝(a−b)²＋2ab 及 (a＋b)²−(a−b)²＝4ab 即可秒求目標式。</p><p>多項式直式長除法鐵律：先將被除式與除式一律按「降冪排列」，遇到缺少的次方項務必「補 0xⁿ 佔位」對齊同類項；每次用目前餘式的最高次項除以除式最高次項求商項，乘回相減直到餘式為 0 或「餘式次數嚴格小於除式次數」。</p><p>多項式除法原理 A ＝ B × Q ＋ R（被除式 ＝ 除式 × 商式 ＋ 餘式，且 deg R ＜ deg B 或 R＝0）：當題幹問「A 減去餘式 R 後可被 B 整除」或逆推除式 B 時，移項得 B ＝ (A − R) ÷ Q 最為簡捷。</p>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">平方和變形橋樑</th><td><span class="recall-target">a²＋b² ＝ (a＋b)² − 2ab ＝ (a−b)² ＋ 2ab</span></td><td><span class="recall-target">注意移項後中間項係數是 −2ab 或 ＋2ab，不是 −ab</span></td></tr><tr><th scope="row">長除法第一輪對齊</th><td><span class="recall-target">(2x²＋3x−4) ÷ (x＋2)：首商取 2x</span></td><td><span class="recall-target">乘回 2x²＋4x，上減下得 (3x−4x)−4 ＝ −x−4</span></td></tr><tr><th scope="row">長除法第二輪與終止</th><td><span class="recall-target">次商取 −1，乘回 −x−2，相減得餘式 −2</span></td><td><span class="recall-target">常數餘式 −2 次數為 0 ＜ 一次除式次數 1，除法結束</span></td></tr><tr><th scope="row">除法原理乘回驗算</th><td><span class="recall-target">(x＋2)(2x−1) ＋ (−2) ＝ 2x²＋3x−4</span></td><td><span class="recall-target">若被除式如 x³−1 缺二次與一次項，必先寫成 x³＋0x²＋0x−1</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 05: School Midterm/Final & CAP Exam Archetypes -->
+  <section class="full-section archetype-section">
+    <h2><span class="sec-num">05</span>段考 × 會考 必考題型全覽</h2>
+    <p class="quiet sec-lead" style="margin-bottom:.35rem;">命題定位：近七年會考考查 7 次 · 八上第一次段考全卷基石、會考前五題必考送分與代數基石</p>
+    <div class="archetype-grid">
+      <div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 I</span><span class="quiet">八上第一次段考必考計算與選擇題</span></div>
+        <strong class="arch-title">乘法公式大數湊整簡算（如 199²、203×197、分數帶小數平方差）</strong>
+        <p><strong>必備知識：</strong>回推必備知識：和的平方 (a＋b)²＝a²＋2ab＋b²、差的平方 (a−b)²＝a²−2ab＋b²、平方差 (a＋b)(a−b)＝a²−b²；去括號減去平方差時注意 −(2025²−1)＝−2025²＋1，結果為 ＋1 而非 −1！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步觀察數字找對稱中心整數（如 200 或 2025）改寫為 (m＋d)(m−d) 或 (m−d)² ➔ 第 2 步套公式展開並保留保護括號 ➔ 第 3 步消去大數次方並檢查末位個位數正負號。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 II</span><span class="quiet">八上第一次段考核心必考題</span></div>
+        <strong class="arch-title">乘法公式「知二求二」恆等變形（a＋b、a−b、ab、a²＋b² 互推）</strong>
+        <p><strong>必備知識：</strong>回推必備知識：a²＋b² ＝ (a＋b)²−2ab ＝ (a−b)²＋2ab；(a＋b)² ＝ (a−b)²＋4ab；若題目問 a＋b（未平方）且未限制正負，開根號必有 ± 兩解！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步先把已知的和或差「兩邊平方」展開出現 2ab ➔ 第 2 步代入 ab 數值移項得出 a²＋b² ➔ 第 3 步若求另一組平方則加減 4ab，若開根號務必檢查正負號條件。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 III</span><span class="quiet">八上第一次段考計算與非選壓軸題</span></div>
+        <strong class="arch-title">多項式缺項補零直式除法與除法原理 A ＝ B·Q ＋ R 逆推</strong>
+        <p><strong>必備知識：</strong>回推必備知識：被除式 A ＝ 除式 B × 商式 Q ＋ 餘式 R，且餘式次數必嚴格小於除式次數（或 R＝0）；逆求除式 B 時，移項得 B ＝ (A − R) ÷ Q。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步先檢查被除式與除式是否降冪排列，缺項處顯式寫上 ＋0x² 或 ＋0x ➔ 第 2 步直式相除時特別注意「上式減下式」的負號變號 ➔ 第 3 步確認餘式次數小於除式並乘回驗算。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06: Worked Reasoning + Pitfall Defense + Authentic 5-Step Exam Practice -->
+  <div class="dual-strip">
+    <section class="work-card">
+      <h2><span class="sec-num">06</span>示範與推理</h2>
+      <p class="ex-prompt">不用直式，計算 102²，並說明為何不能算成 100²＋2²。</p>
+      <ol class="steps"><li><span class="recall-target">將 102 寫成 100＋2，套用 (a＋b)²＝a²＋2ab＋b²。</span></li><li><span class="recall-target">得到 10000＋400＋4＝10404。</span></li><li><span class="recall-target">若只算 100²＋2²，會漏掉 100×2 的兩個交叉項共 400。</span></li></ol>
+    </section>
+    <section class="pitfall-card">
+      <h2><span class="sec-num">07</span>易錯避坑雷達</h2>
+      <p>(a＋b)² 不等於 a²＋b²，中間的兩個 ab 不能漏掉。</p>
+      <p class="supp-tip"><strong>防呆驗算檢查：</strong>可以估算答案應略大於 10000，再用展開式逐項核對，不能省略中間項。</p>
+    </section>
+  </div>
+
+  <section class="full-section">
+    <h2><span class="sec-num">08</span>實戰典範例題與五步階梯詳解</h2>
+    <div class="exam-worked-box">
+      <p class="exam-worked-stem">【112 會考數學精選改編】平方差公式之小數平方相減簡捷運算：利用乘法公式計算算式 (100.5)² − (99.5)² 的值，其結果為何？</p>
+      <ul class="exam-worked-opts"><li><strong>(A)</strong> 100</li><li><strong>(B)</strong> 200</li><li><strong>(C)</strong> 400</li><li><strong>(D)</strong> 1000</li></ul>
+      <details class="answer-panel">
+        <summary>展開正確答案（B）與五步詳解</summary>
+        <div class="answer-body">
+          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】觀察算式結構為「兩數的平方相減：a² − b²」，其中 a ＝ 100.5、b ＝ 99.5。進一步發現 a ＋ b ＝ 200 為整百、a − b ＝ 1 為極簡整數，切忌將 100.5 × 100.5 列直式硬算！</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱二次式乘法公式（A-8-1）中之「平方差公式」逆用：a² − b² ＝ (a ＋ b)(a − b)，將複雜的二次方相減瞬間降維成一次加減後相乘。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+1. 令 a ＝ 100.5，b ＝ 99.5，套用平方差公式：
+   (100.5)² − (99.5)² ＝ (100.5 ＋ 99.5) × (100.5 − 99.5)。
+2. 分別計算兩括號內的和與差：
+   • 兩數之和：100.5 ＋ 99.5 ＝ 200
+   • 兩數之差：100.5 − 99.5 ＝ 1
+3. 相乘得最終結果：200 × 1 ＝ 200，故正確選項為 (B)。</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+• 選項 (A) 錯誤：誤以為 a² − b² ＝ (a − b)² 或漏乘一半，或將 100.5 ＋ 99.5 心算少進位成 199 或除以 2 得 100。
+• 選項 (C) 錯誤：把 100.5 − 99.5 誤看成 2（0.5 − (−0.5) 與 100.5 − 99.5 混淆），算成 200 × 2 ＝ 400。
+• 選項 (D) 錯誤：小數點位移估算錯誤，數量級膨脹 5 倍。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版皆可用另一套乘法公式互相驗算：把原式看成 (100＋0.5)² − (100−0.5)² ＝ (100²＋100＋0.25) − (100²−100＋0.25) ＝ 200（即 (x＋y)²−(x−y)²＝4xy＝4×100×0.5＝200），兩種公式殊途同歸！</li></ol>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Active Recall Self-Test & 1/3/7/14-Day Spaced Repetition -->
+  <section class="recall-section">
+    <h2><span class="sec-num">09</span>闔上筆記，試著回想</h2>
+    <ol class="questions">
+      <li>(x＋4)² 展開後是？<ul class="options"><li>A．x²＋16</li><li>B．x²＋4x＋16</li><li>C．x²＋8x＋16</li><li>D．2x＋8</li></ul></li><li>99×101 等於？<ul class="options"><li>A．9999</li><li>B．10001</li><li>C．9801</li><li>D．10201</li></ul></li>
+      <li><strong>費曼遷移任務：</strong>不直接相乘，用平方差算 101×99。</li>
+    </ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+    <details class="answer-panel">
+      <summary>參考解答與自評</summary>
+      <div class="answer-body">
+        <p><strong>第 1 題：</strong>C（x²＋8x＋16）。套公式 a²＋2ab＋b²，得到 x²＋8x＋16。</p><p><strong>第 2 題：</strong>A（9999）。(100−1)(100＋1)＝10000−1＝9999。</p>
+        <p><strong>進階自測參考：</strong>求多項式 (3x³ − 2x² ＋ 5) 除以 (x − 2) 的商式與餘式（注意缺項補 0），並利用被除式＝除式×商式＋餘式乘回驗算。 ➔ 將被除式補零寫為 3x³ − 2x² ＋ 0x ＋ 5 除以 (x − 2)：首商 3x²，減 (3x³−6x²) 得 4x²＋0x；次商 ＋4x，減 (4x²−8x) 得 8x＋5；末商 ＋8，減 (8x−16) 得餘式 21。故商式為 3x²＋4x＋8，餘式為 21。驗算：(x−2)(3x²＋4x＋8)＋21 ＝ 3x³−2x²−16＋21 ＝ 3x³−2x²＋5，完全正確！</p>
+        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
+      </div>
+    </details>
+    <div class="sr-bar">
+      <span><strong>科學間隔複習追蹤</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      </div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>課綱依據</strong>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=42" target="_blank" rel="noopener">A-8-1（PDF 42 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=42" target="_blank" rel="noopener">A-8-3（PDF 42 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=13" target="_blank" rel="noopener">a-IV-5（PDF 13 頁）</a></p>
+
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/math-8" target="_blank" rel="noopener">均一｜8 年級數學</a> · 知行學院完整版 A4 講義</p>
+    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/math-9">乘法公式與多項式</a> ｜ <strong>相關課綱補強</strong>　<a href="./math-polynomial.html">一元多項式的項、係數與次數</a></p>
+  </footer>
+</article>
+  <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">
+    <a class="button outline" href="./math-data-summary.html">← 上一章：統計數據、集中趨勢與極端值</a>
+    <a class="quiet" href="../index.html?subject=math#catalog">共 40 章 · 第 14 章</a>
+    <a class="button outline" href="./math-10.html">下一章：平方根與畢氏定理 →</a>
+  </nav>
+</main>
+</body>
+</html>

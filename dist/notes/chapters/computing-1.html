@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
+  <title>演算法與問題拆解（A4 完整重點講義）｜知行學院重點筆記</title>
+  <link rel="stylesheet" href="../notes.css">
+  <script src="../notes.js" defer></script>
+</head>
+<body>
+<a class="skip screen-only" href="#main">跳到主要內容</a>
+<header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a href="../index.html#catalog">章節目錄</a>
+  <a href="../index.html#downloads">A4 / A3 整冊下載</a>
+  <a href="../index.html#sources">均一與課綱依據</a>
+  <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
+</nav></header>
+<main id="main" class="shell note-shell">
+  <div class="note-toolbar screen-only">
+    <div class="actions">
+      <a class="button" download href="../pdf/computing-1.pdf">⬇ 下載完整 A4 PDF</a>
+      <a class="button outline" href="../a3/computing-1.html">🗺️ 切換 A3 橫式全景版</a>
+      <a class="button outline" download href="../pdf-a3/computing-1.pdf">⬇ 下載 A3 全景 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+    </div>
+    <a href="../index.html?subject=computing#catalog" class="quiet">← 回資訊科技目錄</a>
+  </div>
+  <article class="note" data-note-id="computing-1">
+  <header class="note-head">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="資訊科技學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#ecfeff" stroke="#0f766e" stroke-opacity="0.28" stroke-width="1.6"/>
+
+        <rect x="13" y="15" width="38" height="26" rx="4" fill="#fff" stroke="#0f766e" stroke-width="2.2"/>
+        <polyline points="24,23 19,28 24,33" fill="none" stroke="#4f46e5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <polyline points="40,23 45,28 40,33" fill="none" stroke="#4f46e5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="34" y1="21" x2="30" y2="35" stroke="#0f766e" stroke-width="2" stroke-linecap="round"/>
+        <line x1="24" y1="48" x2="40" y2="48" stroke="#0f766e" stroke-width="2.4" stroke-linecap="round"/>
+        <line x1="32" y1="41" x2="32" y2="48" stroke="#0f766e" stroke-width="2.4"/>
+
+  </svg></div>
+    <div class="note-head-text">
+      <div class="note-head-meta">
+        <span class="metadata">資訊科技 · 國一上學期</span>
+        <span class="pill">核心章節講義</span>
+        <span class="pill">108 課綱 資A-IV-1 · 運t-IV-4</span>
+      </div>
+      <h1>演算法與問題拆解</h1>
+      <p class="core">演算法是解決問題的明確步驟，應可執行、可檢驗並在合理條件下結束。可把大問題拆成輸入、處理、輸出與較小任務。</p>
+    </div>
+  </header>
+
+  <!-- 01 & 02: Cornell Cue Rail + Complete Unabridged Comparison Table -->
+  <div class="cornell-grid">
+    <aside class="cue-rail" aria-label="康乃爾提取線索與三版教材焦點">
+      <h2><span class="sec-num">01</span>康乃爾提取線索</h2>
+      <div class="cue-block"><strong>考場題眼與判題線索</strong><p>題幹出現「問題拆解／模式識別／抽象化／演算法設計配對」、「流程圖菱形判斷框與箭頭追蹤」、「演算法五大特性（有限性、明確性）」或「循序搜尋 vs 二分搜尋比較次數」。</p></div>
+      <div class="cue-block"><strong>破題核心策略</strong><p><span class="recall-target">辨識運算思維四基石看動作關鍵字：「大問題切小模組＝問題拆解」、「找重複共同規律＝模式識別」、「刪去無關細節留關鍵屬性＝抽象化（如捷運路線圖省略真實街道彎曲）」、「寫成一步步明確規則＝演算法設計」！遇到二分搜尋法必先檢查「資料是否已由小到大排序」，最大比較次數滿足 2ᵏ ≥ N！</span></p></div>
+      <div class="cue-block"><strong>記憶口訣錨點</strong><p><span class="recall-target">① 抓基準：問題拆解 (Decomposition)看仔細（將龐大複雜難解的整體問題，有條理地分解為若干個較小、） ② 分左右：演算法對照測試案例，關鍵就在「模式識別 (Pattern Recognition)」 ③ 避陷阱：小心「「做得更好」不夠明確，電腦需要可判斷的規則」別中計 ④ 穩驗算：最後代回「再測 95、80、99 與三數相等情況，確認每個」拿滿分！</span></p></div>
+      <div class="cue-block"><strong>康軒 · 翰林 · 南一三版焦點</strong><ul class="cue-pub-list"><li><b>康軒（從實例理解）：</b>問題拆解 (Decomposition)：將龐大複雜難解的整體問題，有條理地分解為若干個較小、獨立且易於處理的子問題。</li><li><b>翰林（比較判準）：</b>觀察不同子問題或過往經驗之間的相似規律、共同趨勢與重複特徵｜實例與界線：發現學生成績排名、圖書館圖書編目、購物網站價格排序，皆可共通套用「數值排序演算法」解決</li><li><b>南一（動手推理）：</b>解題三步思維鏈：先把第一個分數設為目前最大值。 ➔ 依序比較第二、第三個，若新分數更大才更新；相等時保留即可。</li></ul></div>
+    </aside>
+
+    <section class="notes-main">
+      <h2><span class="sec-num">02</span>章節重點（完整結構對照表）</h2>
+      <div class="note-table-wrap">
+        <table class="note-table">
+          <thead><tr><th style="width:20%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:35%;">課本實例與應用</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">問題拆解 (Decomposition)</th><td><span class="recall-target">將龐大複雜難解的整體問題，有條理地分解為若干個較小、獨立且易於處理的子問題</span></td><td><span class="recall-target">開發外送系統：拆解為地圖定位模組、菜單結帳模組、外送員派單系統、評分回饋模組分頭擊破</span></td></tr><tr><th scope="row">模式識別 (Pattern Recognition)</th><td><span class="recall-target">觀察不同子問題或過往經驗之間的相似規律、共同趨勢與重複特徵</span></td><td><span class="recall-target">發現學生成績排名、圖書館圖書編目、購物網站價格排序，皆可共通套用「數值排序演算法」解決</span></td></tr><tr><th scope="row">抽象化 (Abstraction)</th><td><span class="recall-target">過濾抽離掉不重要的枝節細節，僅聚焦保留與問題核心關聯最密切的關鍵屬性與規則</span></td><td><span class="recall-target">捷運路線圖省略真實曲折地理彎道與比例尺，僅抽象保留各站轉乘站點拓撲連通關係</span></td></tr><tr><th scope="row">演算法設計 (Algorithm Design)</th><td><span class="recall-target">擬定一套有限、明確、具體且按部就班可執行的邏輯步驟指令，確保能產出正確解答</span></td><td><span class="recall-target">食譜步驟、搜尋引擎排序規則；具備明確輸入、明確輸出、有限性、確定性與可行性</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- 03: Native Vector SVG Concept Diagram -->
+  <section class="note-diagram-card"><h2><span class="sec-num">03</span>視覺結構圖解</h2>
+    <div class="diagram-box">
+      <div class="diagram-header">
+        <span class="diagram-icon">📐</span>
+        <div class="diagram-title-group">
+          <strong>運算思維四核心與演算法流程圖</strong>
+          <span class="subtle">問題拆解、模式識別、抽象化、演算法設計與規範符號</span>
+        </div>
+      </div>
+      <div class="diagram-svg-wrap">
+        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="運算思維與流程圖" xmlns="http://www.w3.org/2000/svg">
+    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+
+      <!-- Left: 4 Pillars -->
+      <g transform="translate(35, 30)">
+        <rect width="210" height="135" rx="8" fill="#e6f3eb" stroke="#45825b" stroke-width="1.6"/>
+        <text x="105" y="22" font-size="12" font-weight="800" fill="#2d5c48" text-anchor="middle">【運算思維四核心能力】</text>
+        <text x="15" y="46" font-size="9" fill="#1e3831"><tspan font-weight="800" fill="#2d5c48">① 問題拆解 (Decomposition)：</tspan> 大化小</text>
+        <text x="15" y="68" font-size="9" fill="#1e3831"><tspan font-weight="800" fill="#3b789e">② 模式識別 (Pattern)：</tspan> 找重複規律</text>
+        <text x="15" y="90" font-size="9" fill="#1e3831"><tspan font-weight="800" fill="#c4821a">③ 抽象化 (Abstraction)：</tspan> 捨枝節抓本質</text>
+        <text x="15" y="112" font-size="9" fill="#1e3831"><tspan font-weight="800" fill="#b84735">④ 演算法 (Algorithm)：</tspan> 明確執行步驟</text>
+      </g>
+      <!-- Right: Flowchart Symbols -->
+      <g transform="translate(275, 30)">
+        <rect width="230" height="135" rx="8" fill="#e8f3fa" stroke="#3b789e" stroke-width="1.6"/>
+        <text x="115" y="22" font-size="12" font-weight="800" fill="#3b789e" text-anchor="middle">【流程圖標準規範符號】</text>
+        <!-- Oval Start -->
+        <rect x="20" y="38" width="55" height="18" rx="9" fill="#2d5c48"/>
+        <text x="47" y="51" font-size="8" font-weight="700" fill="#ffffff" text-anchor="middle">開始/結束</text>
+        <text x="90" y="51" font-size="8.5" fill="#1e3831">橢圓形 (Terminal)</text>
+        <!-- Parallelogram I/O -->
+        <polygon points="25,65 75,65 65,83 15,83" fill="#3b789e"/>
+        <text x="45" y="77" font-size="8" font-weight="700" fill="#ffffff" text-anchor="middle">輸入/輸出</text>
+        <text x="90" y="77" font-size="8.5" fill="#1e3831">平行四邊形 (I/O)</text>
+        <!-- Rect Process -->
+        <rect x="18" y="90" width="55" height="18" rx="2" fill="#c4821a"/>
+        <text x="45" y="103" font-size="8" font-weight="700" fill="#ffffff" text-anchor="middle">運算處理</text>
+        <text x="90" y="103" font-size="8.5" fill="#1e3831">矩形 (Process)</text>
+        <!-- Diamond Decision -->
+        <polygon points="45,112 68,124 45,136 22,124" fill="#b84735"/>
+        <text x="45" y="127" font-size="7.5" font-weight="700" fill="#ffffff" text-anchor="middle">條件判斷</text>
+        <text x="90" y="127" font-size="8.5" fill="#1e3831">菱形 (Decision：True/False)</text>
+      </g>
+      <text x="270" y="190" font-size="10.5" font-weight="700" fill="#2d5c48" text-anchor="middle">演算法三特性：明確性（無歧義）、有限性（必能結束）、有效性（步驟皆可執行）</text>
+
+  </svg>
+      </div>
+      <p class="diagram-caption">運算思維是解決複雜問題的通法。流程圖標準符號：起止橢圓、處理矩形、判斷菱形、輸入輸出平行四邊形。</p>
+    </div>
+  </section>
+
+  <!-- 04: Complete Deep Supplement Notes & Boundary Table (for core units) -->
+  <section class="full-section">
+    <h2><span class="sec-num">04</span>深度補充講義：運算思維四基石（拆解、模式識別、抽象化、演算法）與搜尋排序效率比較</h2>
+    <p>運算思維（Computational Thinking）解決複雜問題四大步驟（資A-IV-1、運t-IV-4）：① <strong>問題拆解</strong>（把大專題切成數個獨立易處理的小子問題）；② <strong>模式識別</strong>（觀察歷史資料或子問題間重複出現的共同規律趨勢）；③ <strong>抽象化</strong>（過濾刪除無關細節雜訊，只保留核心關鍵特徵建立模型，如捷運路線圖）；④ <strong>演算法設計</strong>（擬定明確、有限步驟、可執行的解決規則，以文字、流程圖或虛擬碼呈現）！</p><p>兩大經典搜尋演算法對決：<strong>循序搜尋法</strong>從頭逐筆比對，資料「不需事先排序」，最差需找 <code class="supp-code">N</code> 次；<strong>二分搜尋法</strong>每次取正中央數值比對砍半範圍，速度極快（<code class="supp-code">N</code> 筆最多只需找滿足 <code class="supp-code">2ᵏ ≥ N</code> 的 <code class="supp-code">k</code> 次，如 1,000 筆最多 10 次！），但<strong>致命前提是「資料必須已經事先由小到大（或由大到小）排序完成」</strong>！</p>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">演算法五大必備條件</th><td><span class="recall-target">輸入（0個以上）、輸出（至少1個結果）、<strong>明確性</strong>（指令無模糊歧義）、<strong>有限性</strong>（有限步驟內必終止不死機）、有效性（步驟切實可行）</span></td><td><span class="recall-target">食譜寫『加少許鹽巴、炸到差不多金黃』因違反『明確性』不能直接當電腦演算法！</span></td></tr><tr><th scope="row">標準流程圖四大圖框</th><td><span class="recall-target">起止框（橢圓／圓角矩形）→ 輸入輸出框（<strong>平行四邊形</strong>）→ 處理運算框（<strong>長方形</strong>）→ 條件決策判斷框（<strong>菱形</strong>，必有 True/False 雙出口！）</span></td><td><span class="recall-target">資訊筆試必考圖框配對：平行四邊形管進出、菱形管判斷！</span></td></tr><tr><th scope="row">二分搜尋法折半追蹤</th><td><span class="recall-target">在 <code class="supp-code">[10, 22, 35, 48, 60, 75, 90]</code> 找 <code class="supp-code">75</code>：第1次比正中央 <code class="supp-code">48</code>（75＞48 留右半 <code class="supp-code">[60, 75, 90]</code>）→ 第2次比右半中央 <code class="supp-code">75</code> 命中！</span></td><td><span class="recall-target">未排序亂數陣列 <code class="supp-code">[50, 12, 88, 75, 30]</code> 絕對不能直接套二分搜尋！</span></td></tr><tr><th scope="row">氣泡排序 vs 選擇排序概念</th><td><span class="recall-target">氣泡排序：相鄰兩兩比較大小逆序即交換，每輪把最大數如泡泡浮到最右端／選擇排序：每輪掃描未排序區挑出最小值直接換到最前端</span></td><td><span class="recall-target">n 筆資料排序最多需進行 <code class="supp-code">n − 1</code> 輪掃描</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 05: School Midterm/Final & CAP Exam Archetypes -->
+  <section class="full-section archetype-section">
+    <h2><span class="sec-num">05</span>段考 × 會考 必考題型全覽</h2>
+    <p class="quiet sec-lead" style="margin-bottom:.35rem;">命題定位：近七年資訊科技定期評量與跨領域素養題必考核心 · 七上資訊科第一大重點</p>
+    <div class="archetype-grid">
+      <div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 I</span><span class="quiet">七上資訊科技期中評量必考配對題</span></div>
+        <strong class="arch-title">運算思維四大基石（拆解、模式識別、抽象化、演算法）生活實例對號入座</strong>
+        <p><strong>必備知識：</strong>回推必備知識：① 問題拆解（Decomposition）：將籌辦園遊會拆成菜單、採購、宣傳、收銀四組；② 模式識別（Pattern Recognition）：發現歷年熱銷飲品都在氣溫＞28°C 時賣光；③ 抽象化（Abstraction）：過濾無關細節、只萃取核心特徵建立簡化模型（如捷運圖、地圖圖例）；④ 演算法設計（Algorithm）：制定明確可執行的找零或排序步驟。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步抓題幹動詞：「切分任務→拆解」、「找共同規律→模式識別」、「簡化去雜訊留重點→抽象化」、「列執行步驟→演算法」 ➔ 第 2 步核對演算法不可含模糊形容詞（如「加少許鹽、煮到差不多熟」違反明確性！）。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 II</span><span class="quiet">七上資訊科技核心圖表題</span></div>
+        <strong class="arch-title">標準流程圖幾何符號（起止橢圓、處理矩形、決策菱形、輸入輸出平行四邊形）判讀</strong>
+        <p><strong>必備知識：</strong>回推必備知識：圓角矩形／橢圓形＝開始與結束；平行四邊形＝輸入或輸出資料；矩形（長方形）＝計算處理步驟；菱形＝條件判斷（必有一條進入線與「是／否（True/False）」至少兩條流出分支線！）；箭頭＝流程方向。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步檢查菱形框是否有「是／否」雙出口（若只有單一出口必錯） ➔ 第 2 步順著箭頭逐步代入測試數值 ➔ 第 3 步確認迴圈條件最終能夠結束（滿足演算法「有限性」，不陷入無窮迴圈）。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 III</span><span class="quiet">七上／八上資訊科技進階推理題</span></div>
+        <strong class="arch-title">循序搜尋法 vs 二分搜尋法之前提條件與最多猜測次數計算</strong>
+        <p><strong>必備知識：</strong>回推必備知識：循序搜尋法不要求資料排序，最差需比 N 次；二分搜尋法（Binary Search）前提是「資料必須已經按大小排序好」！每次取中間值比對即可淘汰一半資料：2⁶＝64 ＜ 100 ≤ 2⁷＝128，故 100 筆已排序資料最多只需比對 7 次即可保證找到或確認不存在！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步先檢查資料是否「已排序」（未排序絕不可直接套二分搜尋！） ➔ 第 2 步計算每次取中位數折半範圍 ➔ 第 3 步找滿足 2ᵏ ≥ N 的最小整數 k 即為最壞情況比較次數。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06: Worked Reasoning + Pitfall Defense + Authentic 5-Step Exam Practice -->
+  <div class="dual-strip">
+    <section class="work-card">
+      <h2><span class="sec-num">06</span>示範與推理</h2>
+      <p class="ex-prompt">設計從三個分數找最大值的流程，為何不能只比較前兩個？</p>
+      <ol class="steps"><li><span class="recall-target">先把第一個分數設為目前最大值。</span></li><li><span class="recall-target">依序比較第二、第三個，若新分數更大才更新；相等時保留即可。</span></li><li><span class="recall-target">全部比較後輸出目前最大值，例如 72、91、85 會輸出 91。</span></li></ol>
+    </section>
+    <section class="pitfall-card">
+      <h2><span class="sec-num">07</span>易錯避坑雷達</h2>
+      <p>「做得更好」不夠明確，電腦需要可判斷的規則。</p>
+      <p class="supp-tip"><strong>防呆驗算檢查：</strong>再測 95、80、99 與三數相等情況，確認每個輸入都曾參與比較。</p>
+    </section>
+  </div>
+
+  <section class="full-section">
+    <h2><span class="sec-num">08</span>實戰典範例題與五步階梯詳解</h2>
+    <div class="exam-worked-box">
+      <p class="exam-worked-stem">【資訊科技素養評量精選】捷運路網圖抽象化思維與演算法明確性判讀：小睿與同學開發「校園智慧導航與自動找零系統」，過程中執行了以下四項工作：
+• 工作甲：繪製校園導覽簡圖時，刻意省略花圃裡每棵樹的形狀與走廊磁磚花紋，只保留大樓名稱、樓梯位置與無障礙坡道連線。
+• 工作乙：規定自動找零機收到百元鈔後，「依序先儘量找 50 元硬幣，不足 50 元的部分再找 10 元硬幣，最後找 5 元與 1 元硬幣直到找完為止」。
+關於工作甲運用的運算思維核心能力，以及工作乙是否符合演算法規範，下列敘述何者正確？</p>
+      <ul class="exam-worked-opts"><li><strong>(A)</strong> 工作甲屬於「模式識別」；工作乙因為沒有寫成英文程式碼，所以不屬於演算法</li><li><strong>(B)</strong> 工作甲屬於「抽象化」；工作乙步驟明確、可在有限步驟內結束並輸出正確找零結果，符合演算法定義</li><li><strong>(C)</strong> 工作甲屬於「問題拆解」；工作乙若改寫成「找給客人越少硬幣越好」會更符合演算法的明確性要求</li><li><strong>(D)</strong> 工作甲屬於「演算法設計」；演算法允許無窮無盡一直執行下去不需要停止條件</li></ul>
+      <details class="answer-panel">
+        <summary>展開正確答案（B）與五步詳解</summary>
+        <div class="answer-body">
+          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】題幹包含兩個核心判斷：工作甲「省略無關外觀細節（樹形、磁磚），僅萃取導航關鍵特徵（大樓、樓梯、坡道連線）」；工作乙「按 50→10→5→1 元面額明確順序計算找零張數並結束」。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱運算思維與演算法（資A-IV-1、運t-IV-4）：
+1. 抽象化（Abstraction）：捨棄與當前問題無關的枝節資訊，保留解決問題所需的關鍵結構與屬性。
+2. 演算法必須具備「明確性（每一步毫無歧義）」與「有限性（必在有限步驟內終止）」，表達形式可用文字、流程圖、虛擬碼，不限於特定程式語言。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+1. 判定工作甲：過濾掉樹木外型與磁磚花紋等非導航必要細節，建立簡潔節點路網模型 ➔ 典型「抽象化」。
+2. 判定工作乙：清楚定義每個面額的除法與取餘數順序，輸入任意應找金額皆能明確執行並在 4 個步驟內結束輸出硬幣組合 ➔ 完全符合演算法之明確性與有限性，故選 (B)！</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+• 選項 (A) 錯誤：演算法是解題邏輯步驟，可用自然語言、流程圖或虛擬碼表示，未寫成程式碼依然是演算法；且甲並非找重複規律的模式識別。
+• 選項 (C) 錯誤：「找越少硬幣越好」只是「目標願望」而非電腦可直接執行的「明確步驟規則」，反而違反演算法明確性！
+• 選項 (D) 錯誤：違反演算法的「有限性（Finiteness）」鐵律——永遠停不下來的無窮迴圈不是合法演算法。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版都不約而同採用「倫敦／臺北捷運路線圖」作為「抽象化」第一代表範例！記住「留重點、去雜訊＝抽象化」，考場一秒得分！</li></ol>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Active Recall Self-Test & 1/3/7/14-Day Spaced Repetition -->
+  <section class="recall-section">
+    <h2><span class="sec-num">09</span>闔上筆記，試著回想</h2>
+    <ol class="questions">
+      <li>演算法最需要哪項特性？<ul class="options"><li>A．步驟模糊</li><li>B．規則明確可執行</li><li>C．永不結束</li><li>D．只能寫英文</li></ul></li><li>判斷整數 n 是否偶數，合適條件是？<ul class="options"><li>A．n 大於 10</li><li>B．n 除以 2 的餘數為 0</li><li>C．n 是正數</li><li>D．n 有兩位數</li></ul></li>
+      <li><strong>費曼遷移任務：</strong>用流程圖畫出判斷奇偶的演算法，包含輸入與兩種輸出。</li>
+    </ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+    <details class="answer-panel">
+      <summary>參考解答與自評</summary>
+      <div class="answer-body">
+        <p><strong>第 1 題：</strong>B（規則明確可執行）。明確步驟才能被執行和驗證。</p><p><strong>第 2 題：</strong>B（n 除以 2 的餘數為 0）。整數能被 2 整除，即餘數為 0，是偶數。</p>
+        <p><strong>進階自測參考：</strong>在一個已經由小到大排好序、包含 <code class="supp-code">500</code> 個不重複正整數的名單中，若電腦使用「二分搜尋法」查找某個特定學號是否存在，在最壞（運氣最差）的情況下，最多需要比對幾次就能確定結果？ ➔ 因為 <code class="supp-code">2⁸ ＝ 256 ＜ 500 ≤ 2⁹ ＝ 512</code>，每次比對淘汰一半範圍，最多只需要比對 <strong><code class="supp-code">9</code> 次</strong>即可百分百確定找到或確認名單中無此學號！</p>
+        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
+      </div>
+    </details>
+    <div class="sr-bar">
+      <span><strong>科學間隔複習追蹤</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      </div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>課綱依據</strong>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf" target="_blank" rel="noopener">十二年國教科技課程綱要</a>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf#page=14" target="_blank" rel="noopener">資A-IV-1（PDF 14 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf#page=11" target="_blank" rel="noopener">運t-IV-4（PDF 11 頁）</a></p>
+
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/course-compare/ai-cs" target="_blank" rel="noopener">均一｜AI 與電腦科學</a> · 知行學院完整版 A4 講義</p>
+    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/computing-1">演算法與問題拆解</a> ｜ <strong>相關課綱補強</strong>　<a href="./computing-data.html">數位資料、陣列與資料清理</a></p>
+  </footer>
+</article>
+  <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">
+    <span></span>
+    <a class="quiet" href="../index.html?subject=computing#catalog">共 5 章 · 第 1 章</a>
+    <a class="button outline" href="./computing-2.html">下一章：變數、條件與迴圈 →</a>
+  </nav>
+</main>
+</body>
+</html>

@@ -1,10 +1,11 @@
 // Service Worker for Zhixing Junior Academy (知行學院)
-const CACHE_NAME = 'zhixing-cache-v37';
+const CACHE_NAME = 'zhixing-cache-v40';
 
 const STATIC_ASSETS = [
   './',
   './index.html',
   './style.css',
+  './lesson-interface.css',
   './ultralearning.css',
   './ultralearning.js',
   './ultralearning-data.js',
@@ -14,6 +15,10 @@ const STATIC_ASSETS = [
   './app.js',
   './lesson-illustrations.js',
   './exam-types-data.js',
+  './exam-drills.js',
+  './exam-drills-data.js',
+  './assessment-evidence.js',
+  './transfer-practice.js',
   './workshop-checks-social-life.js',
   './workshop-checks.js',
   './workshop-repairs.js',
@@ -78,7 +83,11 @@ const STATIC_ASSETS = [
   './quest/placement.mjs',
   './quest/course/index.json',
   './quest/course/s1.json',
-  './quest/course/stories.json'
+  './quest/course/stories.json',
+  './notes/index.html',
+  './notes/notes.css',
+  './notes/notes-a3.css',
+  './notes/notes.js'
 ];
 
 self.addEventListener('install', event => {

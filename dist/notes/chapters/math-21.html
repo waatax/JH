@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
+  <title>連比與比例式的應用（A4 完整重點講義）｜知行學院重點筆記</title>
+  <link rel="stylesheet" href="../notes.css">
+  <script src="../notes.js" defer></script>
+</head>
+<body>
+<a class="skip screen-only" href="#main">跳到主要內容</a>
+<header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a href="../index.html#catalog">章節目錄</a>
+  <a href="../index.html#downloads">A4 / A3 整冊下載</a>
+  <a href="../index.html#sources">均一與課綱依據</a>
+  <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
+</nav></header>
+<main id="main" class="shell note-shell">
+  <div class="note-toolbar screen-only">
+    <div class="actions">
+      <a class="button" download href="../pdf/math-21.pdf">⬇ 下載完整 A4 PDF</a>
+      <a class="button outline" href="../a3/math-21.html">🗺️ 切換 A3 橫式全景版</a>
+      <a class="button outline" download href="../pdf-a3/math-21.pdf">⬇ 下載 A3 全景 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+    </div>
+    <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
+  </div>
+  <article class="note" data-note-id="math-21">
+  <header class="note-head">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
+
+        <line x1="12" y1="48" x2="52" y2="48" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="18" y1="12" x2="18" y2="54" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M22 44 Q34 12 48 42" fill="none" stroke="#ef6c00" stroke-width="2.8" stroke-linecap="round"/>
+        <circle cx="35" cy="27" r="3.5" fill="#ef6c00"/>
+        <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
+
+  </svg></div>
+    <div class="note-head-text">
+      <div class="note-head-meta">
+        <span class="metadata">數學 · 國一下學期</span>
+        <span class="pill">核心章節講義</span>
+        <span class="pill">108 課綱 N-9-1 · n-IV-4</span>
+      </div>
+      <h1>連比與比例式的應用</h1>
+      <p class="core">連比表示三個或三個以上同類數量的比例關係。若 a:b＝m:n 且 b:c＝p:q，可將中間項 b 化為公倍數求出 a:b:c。當 a:b:c＝x:y:z 且各項非零時，可設 a＝xr, b＝yr, c＝zr（r≠0）進行代入求解。</p>
+    </div>
+  </header>
+
+  <!-- 01 & 02: Cornell Cue Rail + Complete Unabridged Comparison Table -->
+  <div class="cornell-grid">
+    <aside class="cue-rail" aria-label="康乃爾提取線索與三版教材焦點">
+      <h2><span class="sec-num">01</span>康乃爾提取線索</h2>
+      <div class="cue-block"><strong>考場題眼與判題線索</strong><p>題幹出現「已知 a：b 與 b：c 求連比 a：b：c」、「2x ＝ 3y ＝ 4z 求 x：y：z（倒數比！）」、「三角形三內角比 2：3：4」或「甲乙丙三人合夥出資／調配果汁按連比例分配」。</p></div>
+      <div class="cue-block"><strong>破題核心策略</strong><p><span class="recall-target">連比破題兩大必殺技：① 串聯兩組單比（如甲：乙、乙：丙）必鎖定重複出現的中間橋樑「乙」，利用最小公倍數統一乙的份數；② 看到連等乘積式 <code class="supp-code">2x ＝ 3y ＝ 4z（xyz ≠ 0）</code>，令全式等於 <code class="supp-code">12r</code>（係數最小公倍數），立刻看出 <code class="supp-code">x：y：z ＝ 6：4：3</code>（倒數比 <code class="supp-code">1/2：1/3：1/4</code>，絕不是 <code class="supp-code">2：3：4</code>！）；算出連比後一律設 <code class="supp-code">ar, br, cr</code> 代回實際總量或差額求 <code class="supp-code">r</code>！</span></p></div>
+      <div class="cue-block"><strong>記憶口訣錨點</strong><p><span class="recall-target">① 抓基準：共同中介量看仔細（合併兩個比例時先確認同一個量） ② 分左右：同一中介量對照比值與總量，關鍵就在「擴比」 ③ 避陷阱：小心「不能將 a:b＝2:3 與 b:c＝4:5 直接」別中計 ④ 穩驗算：最後代回「驗算 80/120＝2/3、120/150＝4/」拿滿分！</span></p></div>
+      <div class="cue-block"><strong>康軒 · 翰林 · 南一三版焦點</strong><ul class="cue-pub-list"><li><b>康軒（從實例理解）：</b>共同中介量：合併兩個比例時先確認同一個量。</li><li><b>翰林（比較判準）：</b>把共同量調整成相同份數，不改變各自比值｜實例與界線：b 取 12，兩比分別成 8:12 與 12:15</li><li><b>南一（動手推理）：</b>解題三步思維鏈：把乙的份數化為 12：甲乙比乘 4 得 8：12，乙丙比乘 3 得 12：15。 ➔ 連比為 8：12：15，共 35 份，每份 350÷35＝10 元。</li></ul></div>
+    </aside>
+
+    <section class="notes-main">
+      <h2><span class="sec-num">02</span>章節重點（完整結構對照表）</h2>
+      <div class="note-table-wrap">
+        <table class="note-table">
+          <thead><tr><th style="width:20%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:35%;">課本實例與應用</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">共同中介量</th><td><span class="recall-target">合併兩個比例時先確認同一個量</span></td><td><span class="recall-target">a:b=2:3 與 b:c=4:5 的共同量是 b</span></td></tr><tr><th scope="row">擴比</th><td><span class="recall-target">把共同量調整成相同份數，不改變各自比值</span></td><td><span class="recall-target">b 取 12，兩比分別成 8:12 與 12:15</span></td></tr><tr><th scope="row">合併連比</th><td><span class="recall-target">按照相同變量順序列出整數份數</span></td><td><span class="recall-target">a:b:c=8:12:15，不能寫 2:3:5</span></td></tr><tr><th scope="row">換回實量</th><td><span class="recall-target">比只提供相對份數，需總量或某項數值求實量</span></td><td><span class="recall-target">若 a+b+c=70，總份數 35，每份 2，故 a=16、b=24、c=30</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- 03: Native Vector SVG Concept Diagram -->
+  <section class="note-diagram-card"><h2><span class="sec-num">03</span>視覺結構圖解</h2>
+    <div class="diagram-box">
+      <div class="diagram-header">
+        <span class="diagram-icon">📐</span>
+        <div class="diagram-title-group">
+          <strong>連比 a : b : c 與比例式應用轉換</strong>
+          <span class="subtle">尋找中間共同項的最小公倍數作為橋樑，串接為最簡整數比</span>
+        </div>
+      </div>
+      <div class="diagram-svg-wrap">
+        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="連比橋樑模型" xmlns="http://www.w3.org/2000/svg">
+    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+
+      <rect x="70" y="45" width="160" height="60" rx="6" fill="#e8f3fa" stroke="#3b789e" stroke-width="1.5"/>
+      <text x="150" y="72" font-size="13" font-weight="800" fill="#3b789e" text-anchor="middle">a : b ＝ 2 : 3</text>
+      <text x="150" y="92" font-size="10" fill="#687b74" text-anchor="middle">乘 4 ➔ 8 : 12</text>
+
+      <rect x="310" y="45" width="160" height="60" rx="6" fill="#fdf4e3" stroke="#c4821a" stroke-width="1.5"/>
+      <text x="390" y="72" font-size="13" font-weight="800" fill="#c4821a" text-anchor="middle">b : c ＝ 4 : 5</text>
+      <text x="390" y="92" font-size="10" fill="#687b74" text-anchor="middle">乘 3 ➔ 12 : 15</text>
+
+      <path d="M 230 75 Q 270 50 310 75" fill="none" stroke="#2d5c48" stroke-width="2.5"/>
+      <text x="270" y="42" font-size="11" font-weight="800" fill="#2d5c48" text-anchor="middle">b 橋樑公倍數 12</text>
+
+      <rect x="120" y="135" width="300" height="45" rx="8" fill="#e6f3eb" stroke="#45825b" stroke-width="2"/>
+      <text x="270" y="163" font-size="14" font-weight="800" fill="#2d5c48" text-anchor="middle">連比串接：a : b : c ＝ 8 : 12 : 15</text>
+
+  </svg>
+      </div>
+      <p class="diagram-caption">若 a:b＝2:3，b:c＝4:5，藉由通分 b 的公倍數 12，得出 a:b:c＝8:12:15。設未知數時可令 a＝8r, b＝12r, c＝15r (r≠0)。</p>
+    </div>
+  </section>
+
+  <!-- 04: Complete Deep Supplement Notes & Boundary Table (for core units) -->
+  <section class="full-section">
+    <h2><span class="sec-num">04</span>深度補充講義：連比例共同項通分對齊、倒數比轉換與三元參數代入法</h2>
+    <p>將兩組比 a：b 與 b：c 串接為連比 a：b：c（N-9-1）時，嚴禁直接把數字頭尾硬湊！必須先鎖定兩組比例共有的「中介橋樑項 b」，利用擴分將兩個比當中的 b 化為兩數的最小公倍數，使每一份的基準單位完全一致後才能合併。</p><p>段考超高頻陷阱「乘積相等轉連比」：若非零三數滿足 2a ＝ 3b ＝ 4c，絕不是 a：b：c ＝ 2：3：4！應令 2a＝3b＝4c＝k（或同除以最小公倍數 12），得 a：b：c ＝ (1/2)：(1/3)：(1/4) ＝ 6：4：3（係數成倒數比）。</p><p>一旦確立連比 x：y：z ＝ m：n：p（xyz≠0），萬用破題法是立即設參數 x＝mr、y＝nr、z＝pr（r≠0）：代入齊次分式（如 (2x＋y)/(x＋z)）時 r 可直接約分消去求得定值；代入線性總和式（如 x＋y＋z＝S）可解出 r 還原各實際量。</p>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">中介量最小公倍數對齊</th><td><span class="recall-target">a：b＝2：3（乘 4 得 8：12），b：c＝4：5（乘 3 得 12：15）</span></td><td><span class="recall-target">共有項 b 統一為 lcm(3,4)＝12，合併得 a：b：c＝8：12：15</span></td></tr><tr><th scope="row">乘積等式轉倒數連比</th><td><span class="recall-target">若 3x ＝ 4y ＝ 6z（xyz≠0），同除以 lcm(3,4,6)＝12</span></td><td><span class="recall-target">得 x/4 ＝ y/3 ＝ z/2，故 x：y：z ＝ 4：3：2（非 3：4：6！）</span></td></tr><tr><th scope="row">分式等式直接設 r</th><td><span class="recall-target">若 x/3 ＝ y/5 ＝ z/7 ＝ r（r≠0）</span></td><td><span class="recall-target">直接得 x＝3r, y＝5r, z＝7r，即 x：y：z ＝ 3：5：7</span></td></tr><tr><th scope="row">比例變動後重列新比</th><td><span class="recall-target">甲、乙、丙原比 5：4：3，各加 10 後連比改變</span></td><td><span class="recall-target">設原量 5r, 4r, 3r，變動後必重列為 (5r＋10)：(4r＋10)：(3r＋10)</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 05: School Midterm/Final & CAP Exam Archetypes -->
+  <section class="full-section archetype-section">
+    <h2><span class="sec-num">05</span>段考 × 會考 必考題型全覽</h2>
+    <p class="quiet sec-lead" style="margin-bottom:.35rem;">命題定位：近七年會考（109～115）考查 5 次 · 七下比例延伸與九上相似比例先備核心（N-9-1）</p>
+    <div class="archetype-grid">
+      <div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 I</span><span class="quiet">段考必考基礎陷阱題</span></div>
+        <strong class="arch-title">兩兩單比串接連比與「2x ＝ 3y ＝ 4z ⇔ x：y：z ＝ 1/2：1/3：1/4」倒數比防呆</strong>
+        <p><strong>必備知識：</strong>回推必備知識：只有分數形式 <code class="supp-code">a/3 ＝ b/4 ＝ c/6</code> 才是 <code class="supp-code">a：b：c ＝ 3：4：6</code>！當寫成乘積相等 <code class="supp-code">3a ＝ 4b ＝ 6c</code> 時，直接將三項同除以 <code class="supp-code">lcm(3, 4, 6) ＝ 12</code> 化為 <code class="supp-code">a/4 ＝ b/3 ＝ c/2</code>，即得 <code class="supp-code">a：b：c ＝ 4：3：2</code>！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步看清是「除號連等 <code class="supp-code">x/a ＝ y/b</code>」還是「乘積連等 <code class="supp-code">ax ＝ by</code>」 ➔ 第 2 步乘積連等直接令其等於係數最小公倍數 <code class="supp-code">12r</code>，分別除回去秒得 <code class="supp-code">a＝4r, b＝3r, c＝2r</code> ➔ 第 3 步約為最簡整數連比。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 II</span><span class="quiet">段考與會考核心應用題</span></div>
+        <strong class="arch-title">三方合夥出資／投票得票數之連比參數 r 代入差額求總量</strong>
+        <p><strong>必備知識：</strong>回推必備知識：先統一共同項乙 <code class="supp-code">lcm(4, 6) ＝ 12</code>，將兩比擴分為 <code class="supp-code">15：12</code> 與 <code class="supp-code">12：10</code>，合併連比 <code class="supp-code">15：12：10</code>；設實際金額為 <code class="supp-code">15r、12r、10r</code>，由甲減丙差額 <code class="supp-code">5r ＝ 20</code> 解出每份價值 <code class="supp-code">r ＝ 4</code>，再乘總份數 <code class="supp-code">37</code>。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步通分共同未知數合併為最簡連比 <code class="supp-code">p：q：s</code> ➔ 第 2 步設三實量為 <code class="supp-code">pr, qr, sr</code>（r≠0） ➔ 第 3 步代入題幹給定的差額或局部和解出 r，最後核對題目問總和還是單項。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 III</span><span class="quiet">段考進階幾何與代數跨章題</span></div>
+        <strong class="arch-title">三角形三邊高之比反推三邊長連比（等面積反比模型 ahₐ ＝ bhᵦ ＝ ch𝒸）</strong>
+        <p><strong>必備知識：</strong>回推必備知識：同一個三角形面積固定為 Δ，故 <code class="supp-code">AB × h₁ ＝ BC × h₂ ＝ CA × h₃ ＝ 2Δ</code>！代入高的連比得 <code class="supp-code">2 AB ＝ 3 BC ＝ 4 CA</code>，瞬間轉化為乘積連等倒數比：<code class="supp-code">AB：BC：CA ＝ (1/2)：(1/3)：(1/4) ＝ 6：4：3</code>！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步利用同一三角形面積相等列出 <code class="supp-code">底₁×高₁ ＝ 底₂×高₂ ＝ 底₃×高₃</code> ➔ 第 2 步取高的最小公倍數反除求出三底邊連比 ➔ 第 3 步結合周長設 <code class="supp-code">6r, 4r, 3r</code> 求實際邊長。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06: Worked Reasoning + Pitfall Defense + Authentic 5-Step Exam Practice -->
+  <div class="dual-strip">
+    <section class="work-card">
+      <h2><span class="sec-num">06</span>示範與推理</h2>
+      <p class="ex-prompt">甲：乙＝2：3，乙：丙＝4：5，三人共有 350 元，求各有多少。</p>
+      <ol class="steps"><li><span class="recall-target">把乙的份數化為 12：甲乙比乘 4 得 8：12，乙丙比乘 3 得 12：15。</span></li><li><span class="recall-target">連比為 8：12：15，共 35 份，每份 350÷35＝10 元。</span></li><li><span class="recall-target">甲 80 元、乙 120 元、丙 150 元。</span></li></ol>
+    </section>
+    <section class="pitfall-card">
+      <h2><span class="sec-num">07</span>易錯避坑雷達</h2>
+      <p>不能將 a:b＝2:3 與 b:c＝4:5 直接合併為 2:3:5，必須先將共有的項通分為相同數值；a:b:c＝2:3:4 並不等於 a×2＝b×3＝c×4。</p>
+      <p class="supp-tip"><strong>防呆驗算檢查：</strong>驗算 80/120＝2/3、120/150＝4/5；不能直接接成 2：3：5。</p>
+    </section>
+  </div>
+
+  <section class="full-section">
+    <h2><span class="sec-num">08</span>實戰典範例題與五步階梯詳解</h2>
+    <div class="exam-worked-box">
+      <p class="exam-worked-stem">【110 會考補考精選改編】連比例共同項通分串聯與合夥資金分配計算：甲、乙、丙三人合夥創業，出資金額的比例為甲：乙 ＝ 5：4，且乙：丙 ＝ 6：5。若已知甲比丙多出資 20 萬元，請問甲、乙、丙三人總共出資多少萬元？</p>
+      <ul class="exam-worked-opts"><li><strong>(A)</strong> 120 萬元</li><li><strong>(B)</strong> 148 萬元</li><li><strong>(C)</strong> 156 萬元</li><li><strong>(D)</strong> 160 萬元</li></ul>
+      <details class="answer-panel">
+        <summary>展開正確答案（B）與五步詳解</summary>
+        <div class="answer-body">
+          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】給定兩組單比：<code class="supp-code">甲：乙 ＝ 5：4</code> 與 <code class="supp-code">乙：丙 ＝ 6：5</code>，共同中介人物為「乙」（在兩式中份數分別為 4 與 6）。已知實際金額條件為 <code class="supp-code">甲 − 丙 ＝ 20 萬元</code>，求三人出資總和 <code class="supp-code">甲 ＋ 乙 ＋ 丙</code>。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱連比運算性質（N-9-1）：
+1. 取共同項「乙」份數的最小公倍數 <code class="supp-code">lcm(4, 6) ＝ 12</code> 擴比統一份數。
+2. 設參數 <code class="supp-code">r（r ＞ 0）</code> 將比例份數轉為實際金額計算。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+1. 通分共同項乙串聯連比：
+   • <code class="supp-code">甲：乙 ＝ 5：4 ＝ (5×3)：(4×3) ＝ 15：12</code>
+   • <code class="supp-code">乙：丙 ＝ 6：5 ＝ (6×2)：(5×2) ＝ 12：10</code>
+   合併得連比 <code class="supp-code">甲：乙：丙 ＝ 15：12：10</code>。
+2. 設甲出資 <code class="supp-code">15r</code> 萬元、乙出資 <code class="supp-code">12r</code> 萬元、丙出資 <code class="supp-code">10r</code> 萬元。
+3. 代入「甲比丙多 20 萬元」：<code class="supp-code">15r − 10r ＝ 20</code> ⇒ <code class="supp-code">5r ＝ 20</code> ⇒ <code class="supp-code">r ＝ 4</code>（每份代表 4 萬元）。
+4. 計算三人總出資額：<code class="supp-code">(15 ＋ 12 ＋ 10) × 4 ＝ 37 × 4 ＝ 148</code> 萬元，完全符合選項 (B)！</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+• 選項 (A) 錯誤：未通分乙就直接硬湊連比或總份數加錯。
+• 選項 (C) 錯誤：乘法進位筆誤將 <code class="supp-code">37 × 4</code> 算成 156。
+• 選項 (D) 錯誤：在擴比 <code class="supp-code">乙：丙 ＝ 6：5</code> 時只把 6 乘 2 變 12，忘記把丙的 5 也乘 2（誤寫成 <code class="supp-code">15：12：5</code>）。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】三大版本皆教「直式雙排對齊法」：把甲、乙、丙分三欄寫好，中間乙對齊寫上最小公倍數 12，左右各自同乘對應倍率，最後還原甲＝60 萬、乙＝48 萬、丙＝40 萬（60:48＝5:4、48:40＝6:5、60−40＝20、總和 148 萬）雙重驗算零失誤！</li></ol>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Active Recall Self-Test & 1/3/7/14-Day Spaced Repetition -->
+  <section class="recall-section">
+    <h2><span class="sec-num">09</span>闔上筆記，試著回想</h2>
+    <ol class="questions">
+      <li>若 x:y＝3:4，y:z＝2:5，則連比 x:y:z 為何？<ul class="options"><li>A．3:4:5</li><li>B．3:4:10</li><li>C．6:8:15</li><li>D．3:2:5</li></ul></li><li>三角形三內角度數比為 1:2:3，則此三角形的最大內角為幾度？<ul class="options"><li>A．30°</li><li>B．60°</li><li>C．90°</li><li>D．120°</li></ul></li>
+      <li><strong>費曼遷移任務：</strong>三角形三內角比為 2:3:4，設三角度數為 2r、3r、4r，利用三角形內角和 180 度求出最大角並說明驗算步驟。</li>
+    </ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+    <details class="answer-panel">
+      <summary>參考解答與自評</summary>
+      <div class="answer-body">
+        <p><strong>第 1 題：</strong>B（3:4:10）。將中間項 y 通分：x:y＝3:4，y:z＝4:10，故連比 x:y:z＝3:4:10。</p><p><strong>第 2 題：</strong>C（90°）。設三內角為 r、2r、3r，r＋2r＋3r＝180°，得 6r＝180°，r＝30°。最大角 3r＝90°，為直角三角形。</p>
+        <p><strong>進階自測參考：</strong>已知非零三數 x、y、z 滿足 2x ＝ 3y ＝ 4z，且 2x ＋ y − z ＝ 52，求連比 x：y：z 以及 x、y、z 的實際值。 ➔ 將 2x ＝ 3y ＝ 4z 同除以最小公倍數 12，得 x/6 ＝ y/4 ＝ z/3，故連比 x：y：z ＝ 6：4：3。設 x＝6r、y＝4r、z＝3r（r≠0），代入 2(6r) ＋ 4r − 3r ＝ 52 ⇒ 13r ＝ 52 ⇒ r ＝ 4。還原得 x ＝ 24、y ＝ 16、z ＝ 12（驗算：2×24＝3×16＝4×12＝48，且 48＋16−12＝52）。</p>
+        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
+      </div>
+    </details>
+    <div class="sr-bar">
+      <span><strong>科學間隔複習追蹤</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      </div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>課綱依據</strong>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=43" target="_blank" rel="noopener">N-9-1（PDF 43 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=12" target="_blank" rel="noopener">n-IV-4（PDF 12 頁）</a></p>
+
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/math-7" target="_blank" rel="noopener">均一｜7 年級數學</a> · 知行學院完整版 A4 講義</p>
+    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/math-21">連比與比例式的應用</a></p>
+  </footer>
+</article>
+  <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">
+    <a class="button outline" href="./math-8.html">← 上一章：坐標與資料圖表</a>
+    <a class="quiet" href="../index.html?subject=math#catalog">共 40 章 · 第 11 章</a>
+    <a class="button outline" href="./math-mirror.html">下一章：幾何符號、垂直與線對稱 →</a>
+  </nav>
+</main>
+</body>
+</html>

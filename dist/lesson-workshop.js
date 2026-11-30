@@ -79,7 +79,7 @@ export const schoolExamples = {
 const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const lists = items => '<ol>'+items.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ol>';
 const paperLabels = {math:'數學',social:'社會',science:'自然',chinese:'國文',english:'英語'};
-function sources(id, base) {
+export function renderWorkshopSources(id, base='./', { wrapped = true } = {}) {
   const {exams, plans} = workshopSources[id];
   const example = schoolExamples[id];
   let school = '';
@@ -90,13 +90,12 @@ function sources(id, base) {
   }
   const examList = exams.map(q => `<li><a href="${base}#/cap-exam/${q.year}-${q.subject}?mode=practice&amp;q=${q.number}">${q.year} 年會考${paperLabels[q.subject]}第 ${q.number} 題</a>　${esc(q.objective)} <a href="${base}downloads/cap/${q.year}-${q.subject}.pdf#page=${q.page}" target="_blank" rel="noopener">對照題本</a></li>`).join('');
   const chapters = plans.map(p => `<li><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.publisher)}・${p.year} 學年 ${p.grade} 年級${p.term===1?'上':'下'}・${esc(p.title)}</a>　${p.school?esc(p.school)+'課程計畫列此關鍵詞，PDF 第 '+p.page+' 頁':p.direct?'既有章節對照':'課程計畫共用指標 '+esc(p.codes.join('、'))}</li>`).join('');
-  return `<details><summary>題型依據與教材查找</summary>
-    ${school || examList ? '<ul>'+school+examList+'</ul>' : '<p>本題組依本課學習任務編寫。尚無逐題核對的校卷或會考題號。</p>'}
-    ${chapters ? '<h4>版本課程計畫</h4><ul>'+chapters+'</ul><small>共用指標可用來查找教材，實際範圍請核對該學年章節。</small>' : '<p>本課使用跨版本原創例題，個別版本章次待核對。</p>'}
-  </details>`;
+  const body = `${school || examList ? '<h4>章末工作坊參考題</h4><ul>'+school+examList+'</ul>' : '<p>章末工作坊依本課學習任務編寫。</p>'}
+    ${chapters ? '<h4>版本課程計畫</h4><ul>'+chapters+'</ul><small>共用指標可用來查找教材，實際範圍請核對該學年章節。</small>' : '<p>本課使用跨版本原創例題，個別版本章次待核對。</p>'}`;
+  return wrapped ? `<details><summary>題型依據與教材查找</summary>${body}</details>` : body;
 }
 
-export function renderWorkshop(id, base='./') {
+export function renderWorkshop(id, base='./', { showSources = true } = {}) {
   const w = workshops[id];
   if (!w) return '';
   const openTasks = w.tasks.map((t,i) => `<form data-workshop-task="${i}">
@@ -105,10 +104,10 @@ export function renderWorkshop(id, base='./') {
     </label><button class="button small secondary" type="submit">核對解題步驟</button>
     <div class="workshop-feedback" hidden><strong>參考解法</strong>${lists(t.steps)}<small>對照自己的理由，找出第一個不同的步驟。開放作答採自行核對。</small></div>
   </form>`).join('');
-  return `<section class="lesson-step chapter-workshop" data-workshop="${esc(id)}">
+  return `<section class="lesson-step chapter-workshop${showSources ? '' : ' chapter-workshop-inline'}" data-workshop="${esc(id)}">
     <h2>章末練習・${esc(w.type)}</h2><h3>先學會這一步</h3><p>${esc(w.teaching)}</p>
     ${officialAlignment[id]?.scope ? '<p><strong>課綱範圍　</strong>'+esc(officialAlignment[id].scope)+'</p>' : ''}
-    ${sources(id,base)}${openTasks}
+    ${showSources ? renderWorkshopSources(id,base) : ''}${openTasks}
     <form data-workshop-task="check"><fieldset><legend><strong>觀念辨正　</strong>${esc(w.check.prompt)}</legend>
     ${['對','錯'].map(a=>`<label><input type="radio" required name="choice" value="${a}"> ${a==='對'?'正確':'錯誤'}</label>`).join(' ')}
     </fieldset><button class="button small secondary" type="submit">檢查判斷</button>

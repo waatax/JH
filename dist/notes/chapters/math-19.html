@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="sage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
+  <title>統計、機率與空間圖形（A4 完整重點講義）｜知行學院重點筆記</title>
+  <link rel="stylesheet" href="../notes.css">
+  <script src="../notes.js" defer></script>
+</head>
+<body>
+<a class="skip screen-only" href="#main">跳到主要內容</a>
+<header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a href="../index.html#catalog">章節目錄</a>
+  <a href="../index.html#downloads">A4 / A3 整冊下載</a>
+  <a href="../index.html#sources">均一與課綱依據</a>
+  <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
+</nav></header>
+<main id="main" class="shell note-shell">
+  <div class="note-toolbar screen-only">
+    <div class="actions">
+      <a class="button" download href="../pdf/math-19.pdf">⬇ 下載完整 A4 PDF</a>
+      <a class="button outline" href="../a3/math-19.html">🗺️ 切換 A3 橫式全景版</a>
+      <a class="button outline" download href="../pdf-a3/math-19.pdf">⬇ 下載 A3 全景 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+    </div>
+    <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
+  </div>
+  <article class="note" data-note-id="math-19">
+  <header class="note-head">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
+
+        <line x1="12" y1="48" x2="52" y2="48" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="18" y1="12" x2="18" y2="54" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M22 44 Q34 12 48 42" fill="none" stroke="#ef6c00" stroke-width="2.8" stroke-linecap="round"/>
+        <circle cx="35" cy="27" r="3.5" fill="#ef6c00"/>
+        <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
+
+  </svg></div>
+    <div class="note-head-text">
+      <div class="note-head-meta">
+        <span class="metadata">數學 · 國三下學期</span>
+        <span class="pill">核心章節講義</span>
+        <span class="pill">108 課綱 D-9-2 · S-9-13 · d-IV-2</span>
+      </div>
+      <h1>統計、機率與空間圖形</h1>
+      <p class="core">在等可能情況下，事件機率＝有利結果數÷所有結果數。立體表面積計算外露的面，體積衡量所占空間。</p>
+    </div>
+  </header>
+
+  <!-- 01 & 02: Cornell Cue Rail + Complete Unabridged Comparison Table -->
+  <div class="cornell-grid">
+    <aside class="cue-rail" aria-label="康乃爾提取線索與三版教材焦點">
+      <h2><span class="sec-num">01</span>康乃爾提取線索</h2>
+      <div class="cue-block"><strong>考場題眼與判題線索</strong><p>題幹出現「同時擲兩顆公正骰子／連擲三次硬幣」、「袋中抽兩球（取後放回 vs 取後不放回）」、「相對次數極限接近理論機率」或「角柱／圓柱／圓錐側面展開扇形圓心角」。</p></div>
+      <div class="cue-block"><strong>破題核心策略</strong><p><span class="recall-target">解古典機率題先立下兩條鐵律：① 只要袋中有「同色球（如 2 紅 1 白）」，列樹狀圖時必須強制編號為 <code class="supp-code">紅₁、紅₂、白</code>，才能確保每個基本結果等可能（絕不能當成只有紅、白兩種等可能結果！）！② 連抽兩次必圈出「取後放回（對角線自己配自己存在）」還是「取後不放回（同時取兩球，對角線自己配自己畫叉刪除！）」！</span></p></div>
+      <div class="cue-block"><strong>記憶口訣錨點</strong><p><span class="recall-target">① 抓基準：算術平均數看仔細（所有數值總和除以資料總筆數，極易受極端值拉偏） ② 分左右：等可能結果對照結果分類，關鍵就在「中位數 (Me)」 ③ 避陷阱：小心「抽樣次數少時，實際頻率不一定等於理論機率；無放回」別中計 ④ 穩驗算：最後代回「不能說平均數「算錯」；要說明描述目的與極端值如何」拿滿分！</span></p></div>
+      <div class="cue-block"><strong>康軒 · 翰林 · 南一三版焦點</strong><ul class="cue-pub-list"><li><b>康軒（康軒 8年級上：5-1資料整理與統計圖表 【第三次評量週】；康軒 7年級下：5-1統計圖表與資料分析；康軒 9年級下：2-1資料的分析；康軒 9年級下：2-2機率；康軒 9年級下：2-2機率 【第一次評量週】）：</b>算術平均數：所有數值總和除以資料總筆數，極易受極端值拉偏。</li><li><b>翰林（比較判準）：</b>資料由小到大排序後正中央的數值，不受極端值影響｜實例與界線：奇數筆取第 (n+1)/2 筆；偶數筆取第 n/2 筆與第 n/2+1 筆之算術平均數</li><li><b>南一（南一 8年級上：乘法公式與多項式 平方根與畢氏定理 因式分解 一元二次方程式 統計資料處理與圖）：</b>解題三步思維鏈：總和 35，平均數為 35÷5＝7。 ➔ 資料已排序，中央第三筆是 4，所以中位數為 4，眾數也是 4。</li></ul></div>
+    </aside>
+
+    <section class="notes-main">
+      <h2><span class="sec-num">02</span>章節重點（完整結構對照表）</h2>
+      <div class="note-table-wrap">
+        <table class="note-table">
+          <thead><tr><th style="width:20%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:35%;">課本實例與應用</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">算術平均數</th><td><span class="recall-target">所有數值總和除以資料總筆數，極易受極端值拉偏</span></td><td><span class="recall-target">資料：2, 3, 4, 5, 100；平均數 22.8 無法代表多數群體特徵</span></td></tr><tr><th scope="row">中位數 (Me)</th><td><span class="recall-target">資料由小到大排序後正中央的數值，不受極端值影響</span></td><td><span class="recall-target">奇數筆取第 (n+1)/2 筆；偶數筆取第 n/2 筆與第 n/2+1 筆之算術平均數</span></td></tr><tr><th scope="row">眾數 (Mo)</th><td><span class="recall-target">資料中出現次數最頻繁的數值，適用於類別資料或離散數值</span></td><td><span class="recall-target">可能無眾數（出現次數皆同），也可能有多個眾數（雙峰分配）</span></td></tr><tr><th scope="row">次數分配折線圖</th><td><span class="recall-target">橫軸為各組組中點，縱軸為次數，兩端需延伸閉合至相鄰組中點（次數為 0）</span></td><td><span class="recall-target">累積次數折線圖之累積相對次數達 50% 處對應之橫軸坐標即為中位數估計值</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- 03: Native Vector SVG Concept Diagram -->
+  <section class="note-diagram-card"><h2><span class="sec-num">03</span>視覺結構圖解</h2>
+    <div class="diagram-box">
+      <div class="diagram-header">
+        <span class="diagram-icon">📐</span>
+        <div class="diagram-title-group">
+          <strong>統計盒狀圖五數綜合指標 (Box Plot)</strong>
+          <span class="subtle">最小值、第一四分位數 Q1、中位數 Q2、第三四分位數 Q3、最大值</span>
+        </div>
+      </div>
+      <div class="diagram-svg-wrap">
+        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="盒狀圖五數指標" xmlns="http://www.w3.org/2000/svg">
+    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+
+      <!-- Axis -->
+      <line x1="60" y1="140" x2="480" y2="140" stroke="#d6dfd9" stroke-width="1.5"/>
+      <!-- Box Plot Elements -->
+      <!-- Whiskers -->
+      <line x1="100" y1="85" x2="190" y2="85" stroke="#2d5c48" stroke-width="2"/>
+      <line x1="100" y1="70" x2="100" y2="100" stroke="#2d5c48" stroke-width="2"/>
+      <line x1="370" y1="85" x2="450" y2="85" stroke="#2d5c48" stroke-width="2"/>
+      <line x1="450" y1="70" x2="450" y2="100" stroke="#2d5c48" stroke-width="2"/>
+      <!-- Box -->
+      <rect x="190" y="55" width="180" height="60" rx="4" fill="#e6f3eb" stroke="#45825b" stroke-width="2"/>
+      <!-- Median -->
+      <line x1="270" y1="55" x2="270" y2="115" stroke="#b84735" stroke-width="2.5"/>
+      <!-- Labels -->
+      <text x="100" y="125" font-size="10" font-weight="700" fill="#687b74" text-anchor="middle">最小值</text>
+      <text x="190" y="45" font-size="10" font-weight="700" fill="#2d5c48" text-anchor="middle">Q1 (前25%)</text>
+      <text x="270" y="45" font-size="11" font-weight="800" fill="#b84735" text-anchor="middle">中位數 Q2</text>
+      <text x="370" y="45" font-size="10" font-weight="700" fill="#2d5c48" text-anchor="middle">Q3 (前75%)</text>
+      <text x="450" y="125" font-size="10" font-weight="700" fill="#687b74" text-anchor="middle">最大值</text>
+      <text x="280" y="165" font-size="11" font-weight="700" fill="#1e3831" text-anchor="middle">四分位距 IQR ＝ Q3 − Q1（箱體代表中間 50% 數據散布）</text>
+
+  </svg>
+      </div>
+      <p class="diagram-caption">盒狀圖呈現資料分散情形。箱體涵蓋中間 50% 資料量，長度為四分位距 IQR＝Q3−Q1，不受極端值干擾。</p>
+    </div>
+  </section>
+
+  <!-- 04: Complete Deep Supplement Notes & Boundary Table (for core units) -->
+  <section class="full-section">
+    <h2><span class="sec-num">04</span>深度補充講義：等可能樣本空間列舉、取後放回 vs 不放回與立體展開表面積</h2>
+    <p>古典機率定義 P(A) ＝ n(A)/n(S) 的唯一鐵律是「樣本空間 S 中每一個基本結果發生的機會必須均等（等可能）」（D-9-2）：例如同時擲兩枚硬幣，基本結果是 (正,正)、(正,反)、(反,正)、(反,反) 共 4 種等可能，絕不可把「兩正、一正一反、兩反」當成各 1/3！</p><p>兩步驟抽取問題必用樹狀圖或二維方格表看清「取後放回」與「取後不放回（或同時取兩顆）」：從 n 球取後放回連抽兩次共 n×n 種；取後不放回連抽兩次則對角線「自己配自己」不存在，共 n×(n−1) 種有序結果。</p><p>空間立體圖形（S-9-13）計算表面積時須確認「有蓋、無蓋或挖空凹槽」：在正方體角落挖掉一個小正方體，因露出的三個新內壁面恰好抵銷原本被挖掉的三個外表面，總表面積不變；但若在正方體某面正中央挖凹槽，則會多出四周側壁使表面積增加！</p>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">獨立兩袋二維表</th><td><span class="recall-target">甲袋 {1, 2}、乙袋 {2, 3} 各抽一球共 2×2＝4 種</span></td><td><span class="recall-target">有序數對為 (1,2)、(1,3)、(2,2)、(2,3)，每格機率皆為 1/4</span></td></tr><tr><th scope="row">取後不放回扣對角線</th><td><span class="recall-target">同袋 {1, 2, 3} 取後不放回連抽兩球共 3×2＝6 種</span></td><td><span class="recall-target">(1,1)、(2,2)、(3,3) 不可能發生，列舉為 (1,2),(1,3),(2,1),(2,3),(3,1),(3,2)</span></td></tr><tr><th scope="row">總和分布非等可能</th><td><span class="recall-target">兩顆骰子點數和範圍 2～12，但機率完全不同</span></td><td><span class="recall-target">點數和為 7 有 6/36＝1/6 最高；點數和為 2 或 12 各僅 1/36</span></td></tr><tr><th scope="row">圓錐展開扇形關鍵</th><td><span class="recall-target">底面半徑 r、母線長 R ⇒ 展開扇形圓心角 θ＝(r/R)×360°</span></td><td><span class="recall-target">扇形弧長必等於底圓周長 2πr，側面積＝πrR，切勿誤代入垂直高 h</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 05: School Midterm/Final & CAP Exam Archetypes -->
+  <section class="full-section archetype-section">
+    <h2><span class="sec-num">05</span>段考 × 會考 必考題型全覽</h2>
+    <p class="quiet sec-lead" style="margin-bottom:.35rem;">命題定位：近七年會考（109～115）考查 7 次 · 九下第二次段考與會考前中段必拿核心題</p>
+    <div class="archetype-grid">
+      <div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 I</span><span class="quiet">九下第二次段考與會考必考基礎題</span></div>
+        <strong class="arch-title">兩顆公正骰子 6×6 二維表與「有序數對 (a, b) ≠ (b, a)」計數防漏</strong>
+        <p><strong>必備知識：</strong>回推必備知識：就算兩顆骰子外觀一模一樣「同時投擲」，樣本空間總數依然是 <code class="supp-code">6 × 6 ＝ 36</code> 種（<code class="supp-code">(4, 6)</code> 與 <code class="supp-code">(6, 4)</code> 是兩種獨立的等可能基本結果，只有 <code class="supp-code">(5, 5)</code> 這種相同點數才僅算 1 種！）；求「乘積為偶數」用反面扣除「兩顆皆為奇數（3×3＝9 種）」最快：<code class="supp-code">1 − 9/36 ＝ 3/4</code>！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步固定分母 <code class="supp-code">36</code> ➔ 第 2 步按第一顆點數 <code class="supp-code">1～6</code> 有序列舉合格數對（注意 <code class="supp-code">(a, b)</code> 與 <code class="supp-code">(b, a)</code> 成對出現，<code class="supp-code">(a, a)</code> 只算 1 次） ➔ 第 3 步約分為最簡分數。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 II</span><span class="quiet">九下第二次段考核心陷阱題</span></div>
+        <strong class="arch-title">袋中多顆同色球編號列舉法與「取後放回 vs 取後不放回（同時取兩球）」機率對比</strong>
+        <p><strong>必備知識：</strong>回推必備知識：將 5 顆球編號為 <code class="supp-code">R₁, R₂, R₃, W₁, W₂</code>。若「取後不放回（或同時取 2 球）」，有序抽法總數為 <code class="supp-code">5 × 4 ＝ 20</code> 種，兩顆皆紅為 <code class="supp-code">3 × 2 ＝ 6</code> 種，機率為 <code class="supp-code">6/20 ＝ 3/10</code>；若改為「取後放回再抽第 2 球」，總數變為 <code class="supp-code">5 × 5 ＝ 25</code> 種，兩顆皆紅為 <code class="supp-code">3 × 3 ＝ 9</code> 種，機率變為 <code class="supp-code">9/25</code>！</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步把同色球標上編號 <code class="supp-code">R₁, R₂...</code> ➔ 第 2 步畫 N×N 棋盤表，若為「不放回／同時取」直接把主對角線 N 格打叉刪掉（分母剩 <code class="supp-code">N(N−1)</code>） ➔ 第 3 步圈出符合條件格數除以總格數。</p>
+      </div><div class="archetype-card">
+        <div class="arch-meta"><span class="pill">段考題型 III</span><span class="quiet">九下段考空間幾何必考題</span></div>
+        <strong class="arch-title">直圓錐側面展開扇形圓心角公式（底圓半徑 r ÷ 母線長 R ＝ θ ÷ 360°）與總表面積</strong>
+        <p><strong>必備知識：</strong>回推必備知識：圓錐側面扇形的「弧長」剛好捲起來包住「底圓周長」！由 <code class="supp-code">2πR × (θ / 360°) ＝ 2πr</code> 約掉 <code class="supp-code">2π</code> 得秒殺公式：<code class="supp-code">r / R ＝ θ / 360°</code>！圓錐側面積 <code class="supp-code">＝ π R r</code>，圓錐總表面積 <code class="supp-code">＝ 底圓 πr² ＋ 側面 πRr</code>。</p>
+        <p class="arch-sop">⚡ 破題 SOP：第 1 步分清底圓半徑 <code class="supp-code">r</code>、垂直高 <code class="supp-code">h</code> 與斜邊母線長 <code class="supp-code">R</code>（滿足畢氏 <code class="supp-code">R² ＝ r² ＋ h²</code>） ➔ 第 2 步套 <code class="supp-code">θ ＝ (r / R) × 360°</code> 求展開扇形圓心角 ➔ 第 3 步加總底面積與側面積。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06: Worked Reasoning + Pitfall Defense + Authentic 5-Step Exam Practice -->
+  <div class="dual-strip">
+    <section class="work-card">
+      <h2><span class="sec-num">06</span>示範與推理</h2>
+      <p class="ex-prompt">五次得分是 2、4、4、5、20。求平均數、中位數，並說明哪個較能描述多數得分。</p>
+      <ol class="steps"><li><span class="recall-target">總和 35，平均數為 35÷5＝7。</span></li><li><span class="recall-target">資料已排序，中央第三筆是 4，所以中位數為 4，眾數也是 4。</span></li><li><span class="recall-target">大多數資料落在 2 到 5，極端值 20 拉高平均數，中位數較接近本組常見水準。</span></li></ol>
+    </section>
+    <section class="pitfall-card">
+      <h2><span class="sec-num">07</span>易錯避坑雷達</h2>
+      <p>抽樣次數少時，實際頻率不一定等於理論機率；無放回抽取會改變後續條件。</p>
+      <p class="supp-tip"><strong>防呆驗算檢查：</strong>不能說平均數「算錯」；要說明描述目的與極端值如何影響它。</p>
+    </section>
+  </div>
+
+  <section class="full-section">
+    <h2><span class="sec-num">08</span>實戰典範例題與五步階梯詳解</h2>
+    <div class="exam-worked-box">
+      <p class="exam-worked-stem">【109 會考數學第 2 題原型改編】同時投擲兩顆公正骰子之等可能樣本空間列舉：同時投擲甲、乙兩顆公正的六面骰子（點數分別為 1 至 6 點），已知每顆骰子出現各點數的機會均等。請問兩顆骰子出現的「點數之和大於 9」的機率為何？</p>
+      <ul class="exam-worked-opts"><li><strong>(A)</strong> 1/12</li><li><strong>(B)</strong> 1/9</li><li><strong>(C)</strong> 1/6</li><li><strong>(D)</strong> 5/36</li></ul>
+      <details class="answer-panel">
+        <summary>展開正確答案（C）與五步詳解</summary>
+        <div class="answer-body">
+          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】同時投擲兩顆公正六面骰子，有序基本結果 <code class="supp-code">(甲點數, 乙點數)</code> 共有 <code class="supp-code">6 × 6 ＝ 36</code> 種且每種機會均等。注意審題字眼：「大於 9」不含 9 本身，意即點數和為 <code class="supp-code">10、11 或 12</code>！</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱古典機率定義（D-9-2）：<code class="supp-code">P(A) ＝ 符合事件 A 的等可能結果數 ÷ 全部等可能基本結果總數 36</code>。按點數和分類有序列舉。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+1. 全部基本事件數 <code class="supp-code">n(S) ＝ 6 × 6 ＝ 36</code>。
+2. 分類列舉點數和大於 9 的有序數對 <code class="supp-code">(甲, 乙)</code>：
+   • 點數和 ＝ 10：<code class="supp-code">(4, 6)、(5, 5)、(6, 4)</code>，共 3 種。
+   • 點數和 ＝ 11：<code class="supp-code">(5, 6)、(6, 5)</code>，共 2 種。
+   • 點數和 ＝ 12：<code class="supp-code">(6, 6)</code>，共 1 種。
+3. 合計有利結果數 <code class="supp-code">n(A) ＝ 3 ＋ 2 ＋ 1 ＝ 6</code> 種；所求機率 <code class="supp-code">P ＝ 6 / 36 ＝ 1 / 6</code>，故選 (C)！</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+• 選項 (A) 錯誤：把 <code class="supp-code">(4, 6)</code> 與 <code class="supp-code">(6, 4)</code> 誤當成同一種、把 <code class="supp-code">(5, 5)</code> 算 1 種，誤以為點數和 2～12 共 11 種或漏計對稱數對。
+• 選項 (B) 錯誤：只數出 4 種算成 <code class="supp-code">4/36 ＝ 1/9</code>。
+• 選項 (D) 錯誤：漏掉 <code class="supp-code">(6, 6)</code> 或把 <code class="supp-code">(5, 5)</code> 漏數導致算成 <code class="supp-code">5/36</code>。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】記住兩顆骰子點數和出現次數的金字塔對稱口訣：「和為 2..12，次數依序為 <code class="supp-code">1, 2, 3, 4, 5, 6（和為7最多！）, 5, 4, 3, 2, 1</code>（總和 36）！」看到大於 9 直接抓尾巴 <code class="supp-code">3 ＋ 2 ＋ 1 ＝ 6</code>，5 秒收工！</li></ol>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Active Recall Self-Test & 1/3/7/14-Day Spaced Repetition -->
+  <section class="recall-section">
+    <h2><span class="sec-num">09</span>闔上筆記，試著回想</h2>
+    <ol class="questions">
+      <li>擲兩枚公平硬幣，恰好一枚正面的機率？<ul class="options"><li>A．1/4</li><li>B．1/3</li><li>C．1/2</li><li>D．3/4</li></ul></li><li>半徑 3、高 4 的圓柱體積是？<ul class="options"><li>A．12π</li><li>B．24π</li><li>C．36π</li><li>D．48π</li></ul></li>
+      <li><strong>費曼遷移任務：</strong>列出擲兩枚公平硬幣的全部有序結果，計算恰一正面機率。</li>
+    </ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+    <details class="answer-panel">
+      <summary>參考解答與自評</summary>
+      <div class="answer-body">
+        <p><strong>第 1 題：</strong>C（1/2）。正正、正反、反正、反反四種等可能結果，有利兩種，所以 1/2。</p><p><strong>第 2 題：</strong>C（36π）。底面積 π×3²＝9π，乘高 4 得 36π。</p>
+        <p><strong>進階自測參考：</strong>甲袋裝有標號 1、2、3 的三顆球，乙袋裝有標號 1、2 的兩顆球；若每顆球被抽中的機會均等，從甲、乙兩袋各抽出一球，求兩球號碼之和為 3 的機率；若改為只從甲袋「取後不放回」連抽兩球，兩球號碼之和為 3 的機率又是多少？ ➔ ① 甲、乙兩袋各抽一球共 3×2＝6 種等可能結果：(1,1),(1,2),(2,1),(2,2),(3,1),(3,2)，其中和為 3 的有 (1,2)、(2,1) 共 2 種，機率 ＝ 2/6 ＝ 1/3；② 甲袋取後不放回連抽兩球共 3×2＝6 種有序結果：(1,2),(1,3),(2,1),(2,3),(3,1),(3,2)，和為 3 的同樣是 (1,2)、(2,1) 共 2 種，機率亦為 2/6 ＝ 1/3。</p>
+        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
+      </div>
+    </details>
+    <div class="sr-bar">
+      <span><strong>科學間隔複習追蹤</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      </div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>課綱依據</strong>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=46" target="_blank" rel="noopener">D-9-2（PDF 46 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=34" target="_blank" rel="noopener">S-9-13（PDF 34 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=14" target="_blank" rel="noopener">d-IV-2（PDF 14 頁）</a></p>
+
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/math-9" target="_blank" rel="noopener">均一｜9 年級數學</a> · 知行學院完整版 A4 講義</p>
+    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/math-19">統計、機率與空間圖形</a> ｜ <strong>相關課綱補強</strong>　<a href="./math-chance.html">等可能結果與實驗相對頻率</a></p>
+  </footer>
+</article>
+  <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">
+    <a class="button outline" href="./math-18.html">← 上一章：二次函數與極值</a>
+    <a class="quiet" href="../index.html?subject=math#catalog">共 40 章 · 第 36 章</a>
+    <a class="button outline" href="./math-26.html">下一章：立體圖形、三視圖與表面積體積 →</a>
+  </nav>
+</main>
+</body>
+</html>
