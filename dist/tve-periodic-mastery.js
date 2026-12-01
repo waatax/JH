@@ -7,6 +7,7 @@
 import { units, subjects, unitById, subjectById } from './curriculum.js';
 import { TVE_CLUSTERS, tvePeriodicUnitData } from './tve-periodic-data.js';
 import { examDrills } from './exam-drills-data.js';
+import { launchConfetti } from './mastery-2026.js';
 
 export { TVE_CLUSTERS, tvePeriodicUnitData };
 
@@ -427,18 +428,36 @@ export function buildGamifiedSprintPool({ mode = 'periodic', examId = '7-1-1', c
     }
     const ed = examDrills[u.id];
     if (ed?.qs?.length) {
-      const q0 = ed.qs[0];
-      pool.push({
-        id: `drill-${u.id}-0`,
-        unitId: u.id,
-        unitTitle: u.title,
-        subjectName: subjectById[u.subject]?.name || u.subject,
-        badge: `${q0.s}實戰 · ${q0.t}`,
-        stem: q0.q,
-        options: q0.o,
-        answer: q0.a,
-        explanation: q0.x.join('\n')
-      });
+      const preferred = mode === 'cluster'
+        ? (ed.qs.filter(q => q.s === '統測')[0] || ed.qs[0])
+        : (ed.qs.filter(q => q.s === '段考')[0] || ed.qs[0]);
+      if (preferred) {
+        pool.push({
+          id: `drill-${u.id}-${preferred.s}`,
+          unitId: u.id,
+          unitTitle: u.title,
+          subjectName: subjectById[u.subject]?.name || u.subject,
+          badge: `${preferred.s}實戰 · ${preferred.t}`,
+          stem: preferred.q,
+          options: preferred.o,
+          answer: preferred.a,
+          explanation: preferred.x.join('\n')
+        });
+      }
+      const second = ed.qs.find(q => q !== preferred && (q.s === '統測' || q.s === '段考'));
+      if (second) {
+        pool.push({
+          id: `drill-${u.id}-2`,
+          unitId: u.id,
+          unitTitle: u.title,
+          subjectName: subjectById[u.subject]?.name || u.subject,
+          badge: `${second.s}進階 · ${second.t}`,
+          stem: second.q,
+          options: second.o,
+          answer: second.a,
+          explanation: second.x.join('\n')
+        });
+      }
     }
   }
 
@@ -450,6 +469,16 @@ export function buildGamifiedSprintPool({ mode = 'periodic', examId = '7-1-1', c
 // Standalone #/tve Command Hub Page
 export function renderTveCommandHub(state = {}) {
   const ts = loadTveState();
+  if (typeof location !== 'undefined' && location.hash?.includes('exam=')) {
+    const qp = new URLSearchParams(location.hash.split('?')[1] || '');
+    const ex = qp.get('exam');
+    if (ex) {
+      const [g, t, n] = ex.split('-').map(Number);
+      if ([7, 8, 9].includes(g)) ts.selectedGrade = g;
+      if ([1, 2].includes(t)) ts.selectedTerm = t;
+      if ([1, 2, 3].includes(n)) ts.selectedExam = n;
+    }
+  }
   const maxExam = (ts.selectedGrade === 9 && ts.selectedTerm === 2) ? 2 : 3;
   const activeExamNum = Math.min(ts.selectedExam || 1, maxExam);
   const activeExamId = `${ts.selectedGrade || 7}-${ts.selectedTerm || 1}-${activeExamNum}`;
@@ -461,6 +490,14 @@ export function renderTveCommandHub(state = {}) {
     activeCluster.coreSubjects.includes(u.subject)
   );
   const solvedTotal = Object.values(ts.solvedChallenges || {}).filter(Boolean).length;
+  const sim = ts.simScores || { ch: 86, en: 88, ma: 92, p1: 90, p2: 92 };
+  const simWeighted = sim.ch + sim.en + sim.ma + sim.p1 * 2 + sim.p2 * 2;
+  const simPct = Math.round((simWeighted / 700) * 100);
+  const simTier = simWeighted >= 620
+    ? '🏆 國立頂尖科大頂標區間（臺科大・北科大・北商大・國北護第一志願潛力！）'
+    : simWeighted >= 560
+    ? '🌟 國立優質科大前標區間（雲科・高科・虎科等國立熱門系所穩健衝刺！）'
+    : '🚀 基礎扎根衝刺期：優先把國中「國英數共同科＋專一基礎」拉上 85 分，總分立刻暴漲！';
 
   return `<div class="tve-hub-page">
     <header class="tve-hero-card">
@@ -497,6 +534,10 @@ export function renderTveCommandHub(state = {}) {
           </div>
         </div>
         <div class="tve-sec-actions">
+          <label class="tve-timer-toggle" title="開啟 25 秒限時答題，答對 XP ×1.5 倍！">
+            <input type="checkbox" id="tve-arena-timed-toggle">
+            <span>⏱️ 限時衝刺 (XP ×1.5)</span>
+          </label>
           <button type="button" class="button" id="launch-periodic-arena-btn" data-exam-id="${esc(activeExamId)}">🎮 啟動「${esc(activeExamId)} 段考」8 題連擊闖關賽 →</button>
           <a class="button secondary" href="#/periodic-exams?target=${esc(activeExamId)}-math">🖨️ 開啟本回段考重點講義</a>
         </div>
@@ -587,6 +628,40 @@ export function renderTveCommandHub(state = {}) {
             </tr>
           </tbody>
         </table>
+      </div>
+    </section>
+
+    <!-- SECTION 2.5: Interactive TVE 700-Point Weighted Goal Simulator -->
+    <section class="panel tve-section-card" id="tve-score-simulator" aria-label="四技二專統測 700 分加權頂標試算器">
+      <div class="tve-sec-title-row">
+        ${renderTveVectorIcon('trophy', 44)}
+        <div>
+          <span class="tag accent">🎯 互動式統測頂標策略儀表板</span>
+          <h2>四技二專統測「滿分 700 分加權制」目標試算器（國×1＋英×1＋數×1＋專一×2＋專二×2）</h2>
+        </div>
+      </div>
+      <p class="muted" style="margin:8px 0 14px;">拖動下方滑桿模擬五科目標分數，立刻看見為什麼「國中先把國英數與自然社會底盤打穩」就能讓總分直衝國立頂尖科大！</p>
+      <div class="tve-sim-grid">
+        <div class="tve-sim-sliders">
+          ${[
+            ['ch', '📜 共同國文 (×1)', sim.ch],
+            ['en', '🔤 共同英文 (×1)', sim.en],
+            ['ma', '📐 共同數學 A/B/C (×1)', sim.ma],
+            ['p1', '⚡ 專業科目一 (×2 加權)', sim.p1],
+            ['p2', '🚀 專業科目二 (×2 加權)', sim.p2]
+          ].map(([key, lbl, val]) => `
+            <label class="tve-sim-row">
+              <div class="tve-sim-row-head"><span>${lbl}</span><strong data-sim-val="${key}">${val} 分</strong></div>
+              <input type="range" min="40" max="100" step="2" value="${val}" data-sim-key="${key}">
+            </label>
+          `).join('')}
+        </div>
+        <div class="tve-sim-output">
+          <div class="tve-sim-score-big"><strong id="tve-sim-total">${simWeighted}</strong><small> / 700 分（<span id="tve-sim-pct">${simPct}</span>%）</small></div>
+          <div class="tve-bar-track" style="height:12px;margin:10px 0;"><div id="tve-sim-bar" class="tve-bar-fill tve-bar-amber" style="width:${simPct}%"></div></div>
+          <p id="tve-sim-tier" class="tve-sim-tier">${simTier}</p>
+          <p class="subtle" style="margin:6px 0 0;">※ 說明：四技二專統一入學測驗各科滿分 100 分，多數招生管道採「共同三科 ×1 ＋ 專一專二 ×2（總分 700）」計分；實際錄取標準依當年度招聯會簡章與各校加權為準。</p>
+        </div>
       </div>
     </section>
 
@@ -690,15 +765,56 @@ export function wireTveCommandHub(root, state = {}, hooks = {}) {
     };
   });
 
-  // Launch Gamified Sprint Arena
+  // Interactive TVE 700-point Weighted Score Simulator
+  const simInputs = [...root.querySelectorAll('[data-sim-key]')];
+  if (simInputs.length) {
+    const recalcSim = () => {
+      const vals = {};
+      simInputs.forEach(inp => {
+        const k = inp.dataset.simKey;
+        const v = Number(inp.value) || 80;
+        vals[k] = v;
+        const lbl = root.querySelector(`[data-sim-val="${k}"]`);
+        if (lbl) lbl.textContent = `${v} 分`;
+      });
+      const total = (vals.ch || 0) + (vals.en || 0) + (vals.ma || 0) + (vals.p1 || 0) * 2 + (vals.p2 || 0) * 2;
+      const pct = Math.round((total / 700) * 100);
+      const totalEl = root.querySelector('#tve-sim-total');
+      const pctEl = root.querySelector('#tve-sim-pct');
+      const barEl = root.querySelector('#tve-sim-bar');
+      const tierEl = root.querySelector('#tve-sim-tier');
+      if (totalEl) totalEl.textContent = String(total);
+      if (pctEl) pctEl.textContent = String(pct);
+      if (barEl) barEl.style.width = `${pct}%`;
+      if (tierEl) {
+        tierEl.textContent = total >= 620
+          ? '🏆 國立頂尖科大頂標區間（臺科大・北科大・北商大・國北護第一志願潛力！）'
+          : total >= 560
+          ? '🌟 國立優質科大前標區間（雲科・高科・虎科等國立熱門系所穩健衝刺！）'
+          : '🚀 基礎扎根衝刺期：優先把國中「國英數共同科＋專一基礎」拉上 85 分，總分立刻暴漲！';
+      }
+      const ts = loadTveState();
+      ts.simScores = vals;
+      saveTveState(ts);
+    };
+    simInputs.forEach(inp => { inp.oninput = recalcSim; });
+  }
+
+  // Launch Gamified Sprint Arena (with optional 25s Timed Sprint Mode + Fever Combo + Confetti)
   const arenaEl = root.querySelector('#tve-live-arena');
+  let qTimer = null;
+  function clearArenaTimer() {
+    if (qTimer) { clearInterval(qTimer); qTimer = null; }
+  }
   function launchArena(config) {
     if (!arenaEl) return;
+    clearArenaTimer();
     const questions = buildGamifiedSprintPool(config);
     if (!questions.length) {
       hooks.toast?.('目前此範圍暫無題目，請切換其他範圍！');
       return;
     }
+    const timedMode = Boolean(config.timed);
     let idx = 0;
     let score = 0;
     let combo = 0;
@@ -711,9 +827,11 @@ export function wireTveCommandHub(root, state = {}, hooks = {}) {
     arenaEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
 
     function drawArena() {
+      clearArenaTimer();
       if (idx >= questions.length || shields <= 0) {
         const pct = Math.round((score / questions.length) * 100);
-        const bonusXP = score * 15 + maxCombo * 5;
+        const mult = timedMode ? 1.5 : 1;
+        const bonusXP = Math.round((score * 15 + maxCombo * 5) * mult);
         const ts = loadTveState();
         ts.arenaBestStreak = Math.max(ts.arenaBestStreak || 0, maxCombo);
         ts.arenaCompleted = (ts.arenaCompleted || 0) + 1;
@@ -721,10 +839,11 @@ export function wireTveCommandHub(root, state = {}, hooks = {}) {
         saveTveState(ts);
         hooks.activity?.();
         hooks.playChimeTone?.('success');
+        if (shields > 0 && pct >= 80) launchConfetti(2200);
         window.dispatchEvent(new CustomEvent('zhixing:joyful-update'));
 
         arenaEl.innerHTML = `<div class="tve-arena-finish">
-          <span class="tve-pill gold">🏆 闖關結算報告</span>
+          <span class="tve-pill gold">🏆 闖關結算報告${timedMode ? ' · ⏱️ 限時衝刺加成 ×1.5' : ''}</span>
           <h2>${shields <= 0 ? '🛡️ 護盾耗盡！雖敗猶榮，觀念補起來下次必勝！' : (pct >= 85 ? '🌟 頂標大滿貫！你的觀念已經具備考場壓制力！' : '🎉 闖關完成！繼續累積連擊直衝頂標！')}</h2>
           <div class="tve-finish-stats">
             <div><strong>${score} / ${questions.length}</strong><span>答對題數 (${pct}%)</span></div>
@@ -745,6 +864,7 @@ export function wireTveCommandHub(root, state = {}, hooks = {}) {
       }
 
       const q = questions[idx];
+      let secsLeft = 25;
       arenaEl.innerHTML = `<div class="tve-arena-box">
         <div class="tve-arena-topbar">
           <div>
@@ -752,8 +872,9 @@ export function wireTveCommandHub(root, state = {}, hooks = {}) {
             <span class="tve-pill blue">${esc(q.subjectName)} · ${esc(q.unitTitle)}</span>
           </div>
           <div class="tve-arena-hud">
+            ${timedMode ? `<span class="tve-hud-pill" data-arena-timer>⏱️ ${secsLeft}s</span>` : ''}
             <span class="tve-hud-pill" data-arena-shields title="護盾生命值">${'🛡️'.repeat(shields)}${'⚪'.repeat(Math.max(0, 3 - shields))}</span>
-            <span class="tve-hud-pill combo" data-arena-combo>🔥 連擊 x${combo}</span>
+            <span class="tve-hud-pill combo" data-arena-combo>${combo >= 3 ? `🔥 狂熱 x${combo}` : `🔥 連擊 x${combo}`}</span>
             <span class="tve-hud-pill">第 ${idx + 1} / ${questions.length} 題</span>
             <button type="button" class="button small ghost" id="tve-arena-exit">✕ 結束</button>
           </div>
@@ -775,7 +896,56 @@ export function wireTveCommandHub(root, state = {}, hooks = {}) {
         <div id="tve-arena-fb" class="tve-challenge-feedback" hidden></div>
       </div>`;
 
-      arenaEl.querySelector('#tve-arena-exit')?.addEventListener('click', () => { arenaEl.hidden = true; });
+      function resolveAnswer(pick, timedOut = false) {
+        if (answered) return;
+        answered = true;
+        clearArenaTimer();
+        const right = !timedOut && pick === q.answer;
+        if (right) {
+          score++;
+          combo++;
+          maxCombo = Math.max(maxCombo, combo);
+          hooks.playChimeTone?.('success');
+        } else {
+          combo = 0;
+          shields--;
+        }
+        const shieldsPill = arenaEl.querySelector('[data-arena-shields]');
+        if (shieldsPill) shieldsPill.textContent = `${'🛡️'.repeat(Math.max(0, shields))}${'⚪'.repeat(Math.max(0, 3 - shields))}`;
+        const comboPill = arenaEl.querySelector('[data-arena-combo]');
+        if (comboPill) comboPill.textContent = combo >= 3 ? `🔥 狂熱 x${combo}` : `🔥 連擊 x${combo}`;
+        arenaEl.querySelectorAll('[data-arena-opt]').forEach((b, i) => {
+          b.disabled = true;
+          if (i === q.answer) b.classList.add('is-picked-right');
+          else if (!timedOut && i === pick && !right) b.classList.add('is-picked-wrong');
+        });
+        const fb = arenaEl.querySelector('#tve-arena-fb');
+        if (fb) {
+          fb.hidden = false;
+          const xpGain = timedMode ? 22 : 15;
+          fb.innerHTML = `<div class="tve-fb-banner ${right ? 'ok' : 'ng'}">
+            <strong>${right ? `✓ 答對了！${combo >= 3 ? '🔥 狂熱連擊' : '🔥 連擊'} x${combo}（+${xpGain} XP）` : (timedOut ? `⏱️ 時間到！正解為 (${'ABCD'[q.answer]}) · 護盾 -1` : `○ 這題選了 (${'ABCD'[pick]})，正解為 (${'ABCD'[q.answer]}) · 護盾 -1`)}</strong>
+          </div>
+          <p style="white-space:pre-line;margin:8px 0 12px;line-height:1.7;">${esc(q.explanation)}</p>
+          <button type="button" class="button" id="tve-arena-next">${idx + 1 < questions.length && shields > 0 ? '下一題挑戰 →' : '查看闖關結算 🏆'}</button>`;
+          fb.querySelector('#tve-arena-next')?.addEventListener('click', () => {
+            idx++;
+            answered = false;
+            drawArena();
+          });
+        }
+      }
+
+      if (timedMode) {
+        qTimer = setInterval(() => {
+          secsLeft--;
+          const tEl = arenaEl.querySelector('[data-arena-timer]');
+          if (tEl) tEl.textContent = `⏱️ ${Math.max(0, secsLeft)}s`;
+          if (secsLeft <= 0) resolveAnswer(-1, true);
+        }, 1000);
+      }
+
+      arenaEl.querySelector('#tve-arena-exit')?.addEventListener('click', () => { clearArenaTimer(); arenaEl.hidden = true; });
       arenaEl.querySelector('#tve-arena-5050')?.addEventListener('click', (e) => {
         if (used5050 || answered) return;
         used5050 = true;
@@ -785,49 +955,14 @@ export function wireTveCommandHub(root, state = {}, hooks = {}) {
       });
 
       arenaEl.querySelectorAll('[data-arena-opt]').forEach(btn => {
-        btn.onclick = () => {
-          if (answered) return;
-          answered = true;
-          const pick = Number(btn.dataset.arenaOpt);
-          const right = pick === q.answer;
-          if (right) {
-            score++;
-            combo++;
-            maxCombo = Math.max(maxCombo, combo);
-            hooks.playChimeTone?.('success');
-          } else {
-            combo = 0;
-            shields--;
-          }
-          const shieldsPill = arenaEl.querySelector('[data-arena-shields]');
-          if (shieldsPill) shieldsPill.textContent = `${'🛡️'.repeat(Math.max(0, shields))}${'⚪'.repeat(Math.max(0, 3 - shields))}`;
-          const comboPill = arenaEl.querySelector('[data-arena-combo]');
-          if (comboPill) comboPill.textContent = `🔥 連擊 x${combo}`;
-          arenaEl.querySelectorAll('[data-arena-opt]').forEach((b, i) => {
-            b.disabled = true;
-            if (i === q.answer) b.classList.add('is-picked-right');
-            else if (i === pick && !right) b.classList.add('is-picked-wrong');
-          });
-          const fb = arenaEl.querySelector('#tve-arena-fb');
-          if (fb) {
-            fb.hidden = false;
-            fb.innerHTML = `<div class="tve-fb-banner ${right ? 'ok' : 'ng'}">
-              <strong>${right ? `✓ 答對了！🔥 連擊 x${combo}（+15 XP）` : `○ 這題選了 (${'ABCD'[pick]})，正解為 (${'ABCD'[q.answer]}) · 護盾 -1`}</strong>
-            </div>
-            <p style="white-space:pre-line;margin:8px 0 12px;line-height:1.7;">${esc(q.explanation)}</p>
-            <button type="button" class="button" id="tve-arena-next">${idx + 1 < questions.length && shields > 0 ? '下一題挑戰 →' : '查看闖關結算 🏆'}</button>`;
-            fb.querySelector('#tve-arena-next')?.addEventListener('click', () => {
-              idx++;
-              answered = false;
-              drawArena();
-            });
-          }
-        };
+        btn.onclick = () => resolveAnswer(Number(btn.dataset.arenaOpt), false);
       });
     }
 
     drawArena();
   }
+
+  const isTimedChecked = () => Boolean(root.querySelector('#tve-arena-timed-toggle')?.checked);
 
   const pBtn = root.querySelector('#launch-periodic-arena-btn');
   if (pBtn) {
@@ -835,6 +970,7 @@ export function wireTveCommandHub(root, state = {}, hooks = {}) {
       mode: 'periodic',
       examId: pBtn.dataset.examId,
       count: 8,
+      timed: isTimedChecked(),
       title: `📅 ${pBtn.dataset.examId} 段考連擊闖關`
     });
   }
@@ -847,6 +983,7 @@ export function wireTveCommandHub(root, state = {}, hooks = {}) {
         mode: 'cluster',
         clusterId: cl.id,
         count: 8,
+        timed: isTimedChecked(),
         title: `🏆 ${cl.name.split('（')[0]}・統測頂標闖關`
       });
     };

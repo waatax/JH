@@ -6,12 +6,28 @@
 // 4. 188 題全原創「統測頂標 × 段考壓軸」遊戲化雙棲挑戰題（零重複題幹、真實同科概念誘答、四步詳解）
 
 import fs from 'node:fs';
+import path from 'node:path';
 import { subjects, units, subjectById } from '../dist/curriculum.js';
 import { teachingFor } from '../dist/teaching.js';
 import { workedCases } from '../dist/worked-cases.js';
 import { supplements } from '../dist/supplements.js';
 import { lessonDeepening } from '../dist/lesson-deepening.js';
 import { officialAlignment } from '../dist/official-alignment-data.js';
+
+// Load domain-authentic TVE drills from scripts/mastery-2026-sources/*.json to upgrade all 188 TVE BOSS challenges!
+const authoredTveChallenges = {};
+const m26Dir = 'scripts/mastery-2026-sources';
+if (fs.existsSync(m26Dir)) {
+  for (const f of fs.readdirSync(m26Dir).filter(x => x.endsWith('.json')).sort()) {
+    try {
+      const data = JSON.parse(fs.readFileSync(path.join(m26Dir, f), 'utf8'));
+      for (const [uid, entry] of Object.entries(data)) {
+        const tveQ = (entry.drills || []).find(q => q.s === '統測') || entry.drills?.[0];
+        if (tveQ) authoredTveChallenges[uid] = tveQ;
+      }
+    } catch (_) {}
+  }
+}
 
 function hashStr(str) {
   let h = 2166136261;
@@ -401,10 +417,33 @@ for (const u of units) {
   const ansLetter = 'ABCD'[ansIdx];
 
   const stem = `【${pWin.shortTag} × 統測頂標雙棲實戰｜${u.title}】在準備學校段考與未來技高「${tveMeta.tveSubject.split('（')[0]}」銜接題時，若題幹出現「${firstSent(u.example).replace(/。$/, '')}」並要求辨析「${r0[0]}」與「${r1[0]}」，下列哪一項破題判斷完全正確？`;
-  if (usedChallengeStems.has(stem)) {
+  const authoredQ = authoredTveChallenges[u.id];
+  const challengeObj = authoredQ ? {
+    badge: `${pWin.shortTag} × 統測頂標實戰 · ${authoredQ.t}`,
+    stem: authoredQ.q,
+    options: authoredQ.o,
+    answer: authoredQ.a,
+    steps: authoredQ.x,
+    diagnostics: authoredQ.d,
+    xpReward: 25
+  } : {
+    badge: `${pWin.shortTag} × 統測頂標挑戰`,
+    stem,
+    options: orderedOpts.map(o => o.text),
+    answer: ansIdx,
+    steps: [
+      `第 1 步【鎖定題眼】：題幹聚焦於「${u.title}」之實例「${firstSent(u.example).replace(/。$/, '')}」，要求精準區別「${r0[0]}」與「${r1[0]}」。`,
+      `第 2 步【喚醒判準】：依 108 課綱跨版本核心規則，「${r0[0]}」必須滿足「${r0[1]}」，且對應檢驗標準為「${r0[2]}」。`,
+      `第 3 步【排除陷阱】：檢視常見迷思「${firstSent(u.pitfall)}」，凡是套用其他單元規則或混淆概念邊界者皆不成立。`,
+      `第 4 步【確認正解】：唯有選項 (${ansLetter}) 完整符合判準與實證邊界，故選 (${ansLetter})。`
+    ],
+    diagnostics: orderedOpts.map(o => o.diag),
+    xpReward: 25
+  };
+  if (usedChallengeStems.has(challengeObj.stem)) {
     throw new Error(`Duplicate TVE challenge stem on ${u.id}`);
   }
-  usedChallengeStems.add(stem);
+  usedChallengeStems.add(challengeObj.stem);
 
   tvePeriodicUnitData[u.id] = {
     unitId: u.id,
@@ -452,20 +491,7 @@ for (const u of units) {
       vhsBridge: tveMeta.vhsBridge,
       topTierKey: tveMeta.topTierKey
     },
-    challenge: {
-      badge: `${pWin.shortTag} × 統測頂標挑戰`,
-      stem,
-      options: orderedOpts.map(o => o.text),
-      answer: ansIdx,
-      steps: [
-        `第 1 步【鎖定題眼】：題幹聚焦於「${u.title}」之實例「${firstSent(u.example).replace(/。$/, '')}」，要求精準區別「${r0[0]}」與「${r1[0]}」。`,
-        `第 2 步【喚醒判準】：依 108 課綱跨版本核心規則，「${r0[0]}」必須滿足「${r0[1]}」，且對應檢驗標準為「${r0[2]}」。`,
-        `第 3 步【排除陷阱】：檢視常見迷思「${firstSent(u.pitfall)}」，凡是套用其他單元規則或混淆概念邊界者皆不成立。`,
-        `第 4 步【確認正解】：唯有選項 (${ansLetter}) 完整符合判準與實證邊界，故選 (${ansLetter})。`
-      ],
-      diagnostics: orderedOpts.map(o => o.diag),
-      xpReward: 25
-    }
+    challenge: challengeObj
   };
 }
 

@@ -18,6 +18,7 @@ import { renderExamDrills } from '../dist/exam-drills.js';
 import { assessmentCases } from '../dist/assessment-evidence.js';
 import { transferPractice } from '../dist/transfer-practice.js';
 import { tvePeriodicUnitData, renderLessonTvePeriodicSection } from '../dist/tve-periodic-mastery.js';
+import { mastery2026Data, renderMasteryUpgradeSection } from '../dist/mastery-2026.js';
 
 const baseline = JSON.parse(fs.readFileSync('docs/expansion-baseline.json', 'utf8'));
 const preOptBaselinePath = 'docs/expansion-pre-opt-baseline.json';
@@ -33,6 +34,12 @@ const pre1127Path = 'docs/expansion-pre-2026-11-27-baseline.json';
 const pre1127Baseline = JSON.parse(fs.readFileSync(pre1127Path, 'utf8'));
 const pre1127BeforeById = Object.fromEntries(pre1127Baseline.units.map(u => [u.id, u.after]));
 assert.deepEqual(Object.keys(pre1127BeforeById).sort(), units.map(u => u.id).sort());
+
+// 5. Pre-2026-12-01 baseline（統測頂標×全版本×段考三階攻略深度升級前）：每個單元再成長 ≥ 25%
+const pre1201Path = 'docs/expansion-pre-2026-12-01-baseline.json';
+const pre1201Baseline = JSON.parse(fs.readFileSync(pre1201Path, 'utf8'));
+const pre1201BeforeById = Object.fromEntries(pre1201Baseline.units.map(u => [u.id, u.after]));
+assert.deepEqual(Object.keys(pre1201BeforeById).sort(), units.map(u => u.id).sort());
 
 const count = text => [...text.replace(/\s/g, '')].length;
 
@@ -118,7 +125,9 @@ const rows = units.map(u => {
   const baselineCount = count([...existing, ...additions].join(''));
   const d = examDrills[u.id];
   const tp = tvePeriodicUnitData[u.id];
+  const m26 = mastery2026Data[u.id];
   assert(tp && renderLessonTvePeriodicSection(u).includes('step-tve-periodic'), `TVE & Periodic Exam mastery section not rendered: ${u.id}`);
+  assert(m26 && renderMasteryUpgradeSection(u).includes('step-mastery-2026'), `Mastery-2026 section not rendered: ${u.id}`);
   const latest = [
     ...(d ? [
       d.focus,
@@ -137,6 +146,19 @@ const rows = units.map(u => {
       ...tp.challenge.steps,
       ...tp.challenge.diagnostics
     ] : []),
+    ...(m26 ? [
+      m26.joyfulStory,
+      m26.memoryHook,
+      ...(m26.publisherTranslation || []).flatMap(r => [r[1], r[2]]),
+      ...(m26.midtermFinalLadder || []).flatMap(lv => [lv.pattern, lv.sop, lv.check3s]),
+      m26.tveTopTierDeepDive?.targetExam,
+      m26.tveTopTierDeepDive?.bridgeConcept,
+      m26.tveTopTierDeepDive?.workedProblem,
+      ...(m26.tveTopTierDeepDive?.expertSteps || []),
+      m26.tveTopTierDeepDive?.speedHack,
+      ...(m26.lightningChecks || []).flatMap(lc => [lc.stmt, lc.explain]),
+      ...(m26.flipCards || []).flatMap(fc => [fc.front, fc.backRule, fc.backExample, fc.examAlert])
+    ].filter(Boolean) : []),
     ...(assessmentCases[u.id] || []).flatMap(([, , type, reasoning, prompt, steps]) => [type, reasoning, prompt, ...steps]),
     ...(transferPractice[u.id] || [])
   ];
@@ -171,6 +193,11 @@ const rows = units.map(u => {
   const pre1127Before = pre1127BeforeById[u.id];
   const cycle1127GrowthPercent = Number(((current - pre1127Before) / pre1127Before * 100).toFixed(2));
   const remainingTo20Percent = Math.max(0, Math.ceil(pre1127Before * 6 / 5) - current);
+
+  // 5. 2026-12-01 v2 cycle: EVERY unit MUST grow >= 25% over the pre-2026-12-01 baseline
+  const pre1201Before = pre1201BeforeById[u.id];
+  const cycle1201GrowthPercent = Number(((current - pre1201Before) / pre1201Before * 100).toFixed(2));
+  const remainingTo25Percent = Math.max(0, Math.ceil(pre1201Before * 1.25) - current);
   assert(uniqueLatest.length > 0, `Missing new lesson practice for ${u.id}`);
   if (d) {
     assert(d.qs.length >= 5 && d.types.length >= 4 && d.patch.length >= 2, `Incomplete multiple-choice drills: ${u.id}`);
@@ -199,6 +226,9 @@ const rows = units.map(u => {
     pre1127Before,
     cycle1127GrowthPercent,
     remainingTo20Percent,
+    pre1201Before,
+    cycle1201GrowthPercent,
+    remainingTo25Percent,
     drillQuestions: d?.qs.length ?? 0,
     writtenQuestions: (assessmentCases[u.id]?.length ?? 0) + Number(Boolean(transferPractice[u.id]))
   };
@@ -228,6 +258,11 @@ const cycle1127Added = after - pre1127Total;
 const cycle1127GrowthPercent = pre1127Total ? Number((cycle1127Added / pre1127Total * 100).toFixed(2)) : 0;
 const cycle1127MinUnitGrowth = Math.min(...rows.map(u => u.cycle1127GrowthPercent));
 
+const pre1201Total = pre1201Baseline.afterCharacters;
+const cycle1201Added = after - pre1201Total;
+const cycle1201GrowthPercent = pre1201Total ? Number((cycle1201Added / pre1201Total * 100).toFixed(2)) : 0;
+const cycle1201MinUnitGrowth = Math.min(...rows.map(u => u.cycle1201GrowthPercent));
+
 const report = {
   baselineCommit: baseline.commit,
   method: baseline.method,
@@ -250,6 +285,11 @@ const report = {
   cycle1127GrowthPercent,
   cycle1127MinimumUnitGrowthPercent: cycle1127MinUnitGrowth,
   cycle1127UnitsAtTarget: rows.filter(u => u.remainingTo20Percent === 0).length,
+  pre1201BaselineCharacters: pre1201Total,
+  cycle1201AddedCharacters: cycle1201Added,
+  cycle1201GrowthPercent,
+  cycle1201MinimumUnitGrowthPercent: cycle1201MinUnitGrowth,
+  cycle1201UnitsAtTarget25: rows.filter(u => u.remainingTo25Percent === 0).length,
   examDrillQuestions: rows.reduce((n, u) => n + u.drillQuestions, 0),
   writtenQuestions: rows.reduce((n, u) => n + u.writtenQuestions, 0),
   growthPercent: Number((added / baseline.total * 100).toFixed(2)),
@@ -263,7 +303,12 @@ const report = {
 fs.writeFileSync('docs/expansion-report.json', JSON.stringify(report, null, 2));
 console.log(JSON.stringify({ ...report, units: undefined }, null, 2));
 const belowTarget = rows.filter(u => u.remainingTo20Percent > 0);
+const belowTarget25 = rows.filter(u => u.remainingTo25Percent > 0);
 if (belowTarget.length) {
-  console.error(`${belowTarget.length} units are below 20% growth. See remainingTo20Percent in docs/expansion-report.json.`);
+  console.error(`${belowTarget.length} units are below 20% growth (1127 cycle). See remainingTo20Percent in docs/expansion-report.json.`);
+  if (!process.argv.includes('--report-only')) process.exitCode = 1;
+}
+if (belowTarget25.length) {
+  console.error(`${belowTarget25.length} units are below 25% growth (1201 cycle). See remainingTo25Percent in docs/expansion-report.json.`);
   if (!process.argv.includes('--report-only')) process.exitCode = 1;
 }

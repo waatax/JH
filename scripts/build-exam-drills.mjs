@@ -16,6 +16,7 @@ import { examTypesData } from '../dist/exam-types-data.js';
 import { supplements } from '../dist/supplements.js';
 
 const SRC_DIR = 'scripts/exam-drill-sources';
+const MASTERY_DIR = 'scripts/mastery-2026-sources';
 const files = fs.readdirSync(SRC_DIR).filter(f => f.endsWith('.mjs')).sort();
 const all = {};
 for (const f of files) {
@@ -24,7 +25,20 @@ for (const f of files) {
     if (all[id]) {
       // 同一單元可分檔補充（top-up）：合併題型、補強與題目
       all[id] = { focus: all[id].focus || v.focus, types: [...(all[id].types || []), ...(v.types || [])], patch: [...(all[id].patch || []), ...(v.patch || [])], qs: [...(all[id].qs || []), ...(v.qs || [])] };
-    } else all[id] = v;
+    } else all[id] = { ...v, types: [...(v.types || [])], patch: [...(v.patch || [])], qs: [...(v.qs || [])] };
+  }
+}
+if (fs.existsSync(MASTERY_DIR)) {
+  const mFiles = fs.readdirSync(MASTERY_DIR).filter(f => f.endsWith('.json')).sort();
+  for (const mf of mFiles) {
+    const parsed = JSON.parse(fs.readFileSync(path.join(MASTERY_DIR, mf), 'utf8'));
+    for (const [id, mv] of Object.entries(parsed)) {
+      if (!all[id]) continue;
+      if (Array.isArray(mv.extraPatch)) all[id].patch.push(...mv.extraPatch);
+      if (Array.isArray(mv.drills)) {
+        all[id].qs.push(...mv.drills.map(q => ({ ...q, _source: 'mastery-2026' })));
+      }
+    }
   }
 }
 
@@ -54,7 +68,7 @@ for (const u of units) {
 
   const qs = (d.qs || []).map((q, i) => {
     const tag = `${u.id} q${i + 1}`;
-    if (!['段考', '會考'].includes(q.s)) errors.push(`${tag}: s must be 段考/會考`);
+    if (!['段考', '會考', '統測'].includes(q.s)) errors.push(`${tag}: s must be 段考/會考/統測`);
     if (!q.t || !q.q || q.q.length < 8) errors.push(`${tag}: stem/type missing`);
     if (!Array.isArray(q.o) || q.o.length !== 4 || new Set(q.o).size !== 4) errors.push(`${tag}: need 4 distinct options`);
     if (!Number.isInteger(q.a) || q.a < 0 || q.a > 3) errors.push(`${tag}: bad answer index`);

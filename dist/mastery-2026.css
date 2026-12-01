@@ -1,0 +1,749 @@
+/* ==========================================================================
+   dist/mastery-2026.css
+   2026-12-01 全站視覺美學、4 主題護眼色票、遊戲化評量與全裝置 RWD 升級樣式
+   ========================================================================== */
+
+:root,
+html[data-theme="sage"],
+html[data-theme="day"] {
+  --bg-surface: var(--surface);
+  --bg-card: var(--surface-alt);
+  --text-color: var(--text);
+  --border-color: var(--border);
+  --svg-purple: #6d28d9;
+  --svg-tint-purple: #f3ecff;
+  --m26-story-bg: linear-gradient(135deg, #f3faf6 0%, #eaf5ef 100%);
+  --m26-hook-bg: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+  --m26-tve-bg: linear-gradient(135deg, #fffdf5 0%, #fff7e2 100%);
+  --m26-card-elev: 0 4px 16px rgba(15, 58, 47, 0.06);
+}
+
+html[data-theme="paper"] {
+  --bg-surface: var(--surface);
+  --bg-card: var(--surface-alt);
+  --text-color: var(--text);
+  --border-color: var(--border);
+  --svg-purple: #6b21a8;
+  --svg-tint-purple: #f3ebf8;
+  --m26-story-bg: linear-gradient(135deg, #f6f3e6 0%, #ece7d5 100%);
+  --m26-hook-bg: linear-gradient(135deg, #fcf4dc 0%, #f6e7bd 100%);
+  --m26-tve-bg: linear-gradient(135deg, #fdf8ea 0%, #f5ebd1 100%);
+  --m26-card-elev: 0 4px 14px rgba(59, 44, 28, 0.07);
+}
+
+html[data-theme="dark"] {
+  --bg-surface: var(--surface);
+  --bg-card: var(--surface-alt);
+  --text-color: var(--text);
+  --border-color: var(--border);
+  --svg-purple: #c4b5fd;
+  --svg-tint-purple: #271e3d;
+  --m26-story-bg: linear-gradient(135deg, #162922 0%, #1c342b 100%);
+  --m26-hook-bg: linear-gradient(135deg, #2d2412 0%, #3a2d15 100%);
+  --m26-tve-bg: linear-gradient(135deg, #241f14 0%, #2f2616 100%);
+  --m26-card-elev: 0 6px 20px rgba(0, 0, 0, 0.36);
+}
+
+/* Home Entrance & Periodic Exams — Full 4-Theme Harmony */
+html[data-theme="dark"] .study-note {
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--border);
+  box-shadow: 0 14px 0 -6px #182b24, 0 25px 40px -22px rgba(0, 0, 0, 0.65);
+}
+html[data-theme="dark"] .study-note-header,
+html[data-theme="dark"] .study-note-footer {
+  border-color: var(--border);
+}
+html[data-theme="dark"] .note-label,
+html[data-theme="dark"] .study-note > p {
+  color: var(--text-muted);
+}
+html[data-theme="dark"] .entrance-sticker {
+  background: var(--joy-gold-bg);
+  color: var(--joy-gold-ink);
+  border-color: var(--bg);
+}
+html[data-theme="dark"] .door-symbol {
+  background: var(--joy-teal-bg);
+  color: var(--joy-teal-ink);
+}
+html[data-theme="dark"] .entrance-actions .button {
+  background: var(--brand);
+  color: var(--brand-contrast);
+}
+html[data-theme="dark"] .subject-tab-btn.active {
+  background: var(--joy-teal-bg);
+  border-color: var(--accent);
+  color: var(--joy-teal-ink);
+}
+html[data-theme="dark"] .periodic-question-card.answered-correct {
+  background: var(--joy-ok-bg);
+  border-color: var(--joy-ok-border);
+}
+html[data-theme="dark"] .periodic-question-card.answered-wrong {
+  background: var(--joy-ng-bg);
+  border-color: var(--joy-ng-border);
+}
+html[data-theme="dark"] .school-source-badge {
+  background: var(--surface-alt);
+  color: var(--text-muted);
+}
+html[data-theme="dark"] .option-btn:hover {
+  background: var(--surface-hover);
+  border-color: var(--accent);
+}
+html[data-theme="dark"] .option-btn.option-correct {
+  background: var(--joy-ok-bg) !important;
+  border-color: var(--joy-ok-border) !important;
+  color: var(--joy-ok-ink) !important;
+}
+html[data-theme="dark"] .option-btn.option-wrong {
+  background: var(--joy-ng-bg) !important;
+  border-color: var(--joy-ng-border) !important;
+  color: var(--joy-ng-ink) !important;
+}
+html[data-theme="dark"] .knowledge-card,
+html[data-theme="dark"] .pitfall-card,
+html[data-theme="dark"] .competency-scenario-card,
+html[data-theme="dark"] .checklist-card,
+html[data-theme="dark"] .periodic-nav-box,
+html[data-theme="dark"] .alignment-card {
+  background: var(--surface) !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+}
+html[data-theme="dark"] .knowledge-takeaway,
+html[data-theme="dark"] .knowledge-details,
+html[data-theme="dark"] .knowledge-rule,
+html[data-theme="dark"] .question-explanation-box,
+html[data-theme="dark"] .thinking-trap-alert,
+html[data-theme="dark"] .pitfall-warning,
+html[data-theme="dark"] .pitfall-fix,
+html[data-theme="dark"] .scenario-context,
+html[data-theme="dark"] .scenario-challenge,
+html[data-theme="dark"] .scenario-analysis {
+  background: var(--surface-alt) !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+}
+
+/* Mobile Portrait & Landscape Ergonomics for Periodic Exams & Subject Tabs */
+@media (max-width: 640px) {
+  .periodic-subject-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0.45rem !important;
+  }
+  .subject-tab-btn {
+    padding: 0.6rem 0.55rem !important;
+    font-size: 0.84rem !important;
+    min-height: 44px;
+  }
+  .periodic-exam-info-card,
+  .periodic-question-card,
+  .knowledge-card,
+  .pitfall-card,
+  .competency-scenario-card {
+    padding: 0.9rem !important;
+  }
+  .periodic-actions-bar {
+    flex-direction: column;
+    align-items: stretch !important;
+  }
+  .periodic-actions-bar .button {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+.m26-confetti-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.m26-mastery-section {
+  display: grid;
+  gap: 1.25rem;
+  min-width: 0;
+}
+
+.m26-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+.m26-header h2 {
+  margin: 0.25rem 0 0;
+  font-size: clamp(1.22rem, 2.4vw, 1.6rem);
+  line-height: 1.38;
+}
+.m26-mini-hud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.m26-hud-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.32rem 0.72rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+/* 1. Story + Memory Hook Cards */
+.m26-story-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.m26-story-card {
+  padding: 1.05rem 1.2rem;
+  border-radius: 14px;
+  border: 1.5px solid var(--border);
+  box-shadow: var(--m26-card-elev);
+}
+.m26-story-card.is-story {
+  background: var(--m26-story-bg);
+  border-color: var(--joy-teal-border);
+}
+.m26-story-card.is-hook {
+  background: var(--m26-hook-bg);
+  border-color: var(--joy-gold-border);
+}
+.m26-card-tag {
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: var(--accent);
+  margin-bottom: 0.45rem;
+}
+.m26-story-card.is-hook .m26-card-tag {
+  color: var(--joy-gold-ink);
+}
+.m26-story-card p {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.78;
+  color: var(--text);
+}
+
+/* 2. Upgrade Path Infographic */
+.m26-infograph-card {
+  margin: 0;
+  padding: 0.9rem 1rem 1rem;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--m26-card-elev);
+}
+.m26-infograph-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+.m26-kicker-pill {
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  color: var(--accent);
+}
+.m26-svg-wrap svg {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 3. Blocks & Ladder */
+.m26-block {
+  min-width: 0;
+}
+.m26-block-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+  margin-bottom: 0.75rem;
+}
+.m26-block-head h3 {
+  margin: 0;
+  font-size: 1.08rem;
+}
+.m26-ladder-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+.m26-ladder-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 1.05rem;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  box-shadow: var(--m26-card-elev);
+}
+.m26-ladder-card.tier-green { border-top: 4px solid var(--svg-green, #15803d); }
+.m26-ladder-card.tier-blue { border-top: 4px solid var(--svg-blue, #0369a1); }
+.m26-ladder-card.tier-amber { border-top: 4px solid var(--svg-amber, #b45309); }
+.m26-ladder-top {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  margin-bottom: 0.55rem;
+}
+.m26-tier-badge {
+  display: inline-block;
+  width: fit-content;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 0.14rem 0.52rem;
+  border-radius: 999px;
+  background: var(--surface-alt);
+  color: var(--text-muted);
+}
+.m26-ladder-meter {
+  height: 7px;
+  border-radius: 999px;
+  background: var(--surface-alt);
+  overflow: hidden;
+  margin-bottom: 0.7rem;
+}
+.m26-ladder-card.tier-green .m26-ladder-fill { height: 100%; background: var(--svg-green, #15803d); }
+.m26-ladder-card.tier-blue .m26-ladder-fill { height: 100%; background: var(--svg-blue, #0369a1); }
+.m26-ladder-card.tier-amber .m26-ladder-fill { height: 100%; background: var(--svg-amber, #b45309); }
+.m26-ladder-dl {
+  margin: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+.m26-ladder-dl dt {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--accent);
+  margin-top: 0.3rem;
+}
+.m26-ladder-dl dd {
+  margin: 0;
+  font-size: 0.89rem;
+  line-height: 1.65;
+  color: var(--text);
+}
+
+/* 4. TVE Top-Tier Worked Deep Dive Lab */
+.m26-tve-lab {
+  padding: 1.15rem 1.25rem;
+  border-radius: 16px;
+  background: var(--m26-tve-bg);
+  border: 1.5px solid var(--joy-gold-border);
+  box-shadow: var(--m26-card-elev);
+}
+.m26-tve-lab-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  margin-bottom: 0.7rem;
+}
+.m26-tve-lab-head h3 {
+  margin: 0.3rem 0 0;
+  font-size: 1.06rem;
+}
+.m26-bridge-lead {
+  margin: 0 0 0.85rem;
+  line-height: 1.75;
+  font-size: 0.94rem;
+}
+.m26-worked-box {
+  padding: 1rem 1.1rem;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.m26-worked-label {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--joy-gold-ink);
+  margin-bottom: 0.4rem;
+}
+.m26-worked-stem {
+  margin: 0 0 0.85rem;
+  font-size: 0.98rem;
+  font-weight: 600;
+  line-height: 1.75;
+  color: var(--text);
+}
+.m26-steps-wrap {
+  display: grid;
+  gap: 0.45rem;
+  margin-bottom: 0.85rem;
+}
+.m26-step-item {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-alt);
+  padding: 0.5rem 0.85rem;
+}
+.m26-step-item summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 0.9rem;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.m26-step-item summary::-webkit-details-marker { display: none; }
+.m26-step-num {
+  display: inline-block;
+  padding: 0.1rem 0.48rem;
+  border-radius: 6px;
+  background: var(--brand);
+  color: var(--brand-contrast);
+  font-size: 0.74rem;
+  font-weight: 800;
+}
+.m26-step-item p {
+  margin: 0.55rem 0 0.25rem;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--text);
+}
+.m26-speed-hack {
+  padding: 0.75rem 0.95rem;
+  border-radius: 10px;
+  background: var(--joy-teal-bg);
+  border: 1px solid var(--joy-teal-border);
+  color: var(--joy-teal-ink);
+  font-size: 0.92rem;
+  line-height: 1.68;
+}
+
+/* 5. Gamified Lightning True/False Check */
+.m26-lightning-arena,
+.m26-flip-section {
+  padding: 1.15rem 1.25rem;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  box-shadow: var(--m26-card-elev);
+}
+.m26-game-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 0.85rem;
+}
+.m26-game-head h3 {
+  margin: 0.25rem 0 0;
+  font-size: 1.06rem;
+}
+.m26-game-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+.m26-combo-badge,
+.m26-xp-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+.m26-combo-badge {
+  background: var(--joy-gold-bg);
+  border: 1px solid var(--joy-gold-border);
+  color: var(--joy-gold-ink);
+}
+.m26-xp-badge {
+  background: var(--joy-teal-bg);
+  border: 1px solid var(--joy-teal-border);
+  color: var(--joy-teal-ink);
+}
+.m26-lightning-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+.m26-lc-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  background: var(--surface-alt);
+  border: 1.5px solid var(--border);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+.m26-lc-card.is-ok {
+  border-color: var(--joy-ok-border);
+  background: var(--joy-ok-bg);
+}
+.m26-lc-card.is-ng {
+  border-color: var(--joy-ng-border);
+  background: var(--joy-ng-bg);
+}
+.m26-lc-num {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 0.12rem 0.5rem;
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+}
+.m26-lc-stmt {
+  margin: 0;
+  font-size: 0.93rem;
+  font-weight: 650;
+  line-height: 1.65;
+  color: var(--text);
+}
+.m26-lc-btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+.m26-tf-btn {
+  min-height: 44px;
+  padding: 0.5rem 0.65rem;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.86rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.12s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+.m26-tf-btn:hover:not(:disabled) {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+.m26-tf-btn.is-right-ans {
+  border-color: var(--joy-ok-border);
+  background: var(--joy-ok-bg);
+  color: var(--joy-ok-ink);
+}
+.m26-tf-btn.is-wrong-ans {
+  border-color: var(--joy-ng-border);
+  background: var(--joy-ng-bg);
+  color: var(--joy-ng-ink);
+}
+.m26-lc-fb {
+  padding-top: 0.55rem;
+  border-top: 1px dashed var(--border);
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+.m26-lc-fb p { margin: 0.35rem 0 0; color: var(--text); }
+.m26-lc-verdict .ok { color: var(--joy-ok-ink); }
+.m26-lc-verdict .ng { color: var(--joy-ng-ink); }
+.m26-lc-summary {
+  margin-top: 0.85rem;
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  background: var(--joy-blue-bg);
+  border: 1.5px solid var(--joy-blue-border);
+  color: var(--joy-blue-ink);
+  font-size: 0.94rem;
+}
+.m26-lc-summary.is-perfect {
+  background: var(--joy-gold-bg);
+  border-color: var(--joy-gold-border);
+  color: var(--joy-gold-ink);
+}
+
+/* 6. Interactive 3D Flip Cards */
+.m26-flip-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+.m26-flip-card {
+  border-radius: 14px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-alt);
+  padding: 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.m26-flip-card.is-mastered {
+  border-color: var(--joy-ok-border);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--joy-ok-border) 35%, transparent);
+}
+.m26-flip-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+.m26-flip-badge {
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 0.16rem 0.55rem;
+  border-radius: 999px;
+  background: var(--joy-blue-bg);
+  color: var(--joy-blue-ink);
+}
+.m26-flip-badge.is-back {
+  background: var(--joy-gold-bg);
+  color: var(--joy-gold-ink);
+}
+.m26-flip-state {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+.m26-flip-q {
+  margin: 0 0 0.85rem;
+  font-size: 0.96rem;
+  font-weight: 700;
+  line-height: 1.65;
+  color: var(--text);
+}
+.m26-flip-back p {
+  margin: 0 0 0.45rem;
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--text);
+}
+.m26-flip-alert {
+  padding: 0.45rem 0.65rem;
+  border-radius: 8px;
+  background: var(--warning-bg);
+  color: var(--warning-text) !important;
+  margin-bottom: 0.65rem !important;
+}
+
+/* Drill TVE Gold Badge & Periodic Exam Scoreboard */
+.drill-src-tve {
+  background: var(--joy-gold-bg) !important;
+  border-color: var(--joy-gold-border) !important;
+  color: var(--joy-gold-ink) !important;
+}
+.periodic-scoreboard {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.95rem 1.15rem;
+  border-radius: 14px;
+  margin: 0.85rem 0 1.15rem;
+  background: var(--surface);
+  border: 1.5px solid var(--joy-teal-border);
+  box-shadow: var(--m26-card-elev);
+}
+.periodic-score-ring {
+  width: 66px;
+  height: 66px;
+  flex-shrink: 0;
+}
+.periodic-score-info strong {
+  display: block;
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+.periodic-score-info p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.periodic-exams-container.is-blindfolded .is-card-revealed .knowledge-details p,
+.periodic-exams-container.is-blindfolded .is-card-revealed .knowledge-rule span,
+.periodic-exams-container.is-blindfolded .is-card-revealed .pitfall-fix p {
+  filter: none !important;
+  user-select: text !important;
+}
+
+/* Home Bento Rhythm Optimization */
+.home-command-deck {
+  display: grid;
+  gap: 1rem;
+}
+
+/* ==========================================================================
+   MULTI-DEVICE RESPONSIVE BREAKPOINTS (Mobile Portrait / Tablet / Landscape / Wide)
+   ========================================================================== */
+@media (max-width: 960px) {
+  .m26-ladder-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .m26-story-grid,
+  .m26-lightning-list,
+  .m26-flip-grid {
+    grid-template-columns: 1fr;
+  }
+  .periodic-scoreboard {
+    grid-template-columns: 1fr;
+    text-align: center;
+    justify-items: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .m26-mastery-section {
+    gap: 1rem;
+  }
+  .m26-story-card,
+  .m26-tve-lab,
+  .m26-lightning-arena,
+  .m26-flip-section,
+  .m26-ladder-card {
+    padding: 0.85rem 0.9rem;
+  }
+  .m26-tf-btn {
+    font-size: 0.82rem;
+    padding: 0.45rem 0.4rem;
+  }
+  .m26-tve-lab-head .button,
+  .m26-flip-toggle-btn,
+  .m26-flip-master-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 540px) {
+  .m26-story-grid,
+  .m26-lightning-list,
+  .m26-flip-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media print {
+  .m26-svg-zoom-btn,
+  .m26-game-stats button,
+  .m26-flip-toggle-btn,
+  .m26-flip-master-btn,
+  .m26-confetti-canvas {
+    display: none !important;
+  }
+  .m26-flip-back {
+    display: block !important;
+  }
+}

@@ -33,26 +33,26 @@ export function rowDiagram(row, theme, index) {
     [modeMeta.tag2, row[2], 'var(--svg-tint-amber, #fff7ea)', '#b45309']
   ];
 
-  let y = 62;
+  let y = 66;
   const blocks = sections.map(([label, text, boxFill, barColor], i) => {
-    const lines = wrapDiagramText(text, 492, 15.5);
-    const height = 50 + lines.length * 24;
+    const lines = wrapDiagramText(text, 480, 16.5);
+    const height = 54 + lines.length * 26;
     const connector = i > 0
-      ? `<path d="M46 ${y - 14} V${y - 2}" stroke="${theme.accent}" stroke-width="2" stroke-dasharray="3,2"/><circle cx="46" cy="${y - 2}" r="3" fill="${theme.accent}"/>`
+      ? `<path d="M46 ${y - 16} V${y - 2}" stroke="${theme.accent}" stroke-width="2.2" stroke-dasharray="3,2"/><circle cx="46" cy="${y - 2}" r="3.5" fill="${theme.accent}"/>`
       : '';
     const block = `${connector}<g>
-      <rect x="20" y="${y}" width="560" height="${height}" rx="12" fill="${boxFill}" stroke="var(--svg-border, ${theme.primary})" stroke-opacity=".45" stroke-width="1.2"/>
-      <rect x="20" y="${y}" width="6" height="${height}" rx="3" fill="${barColor}"/>
-      <rect x="36" y="${y + 10}" width="${Math.min(220, label.length * 11 + 24)}" height="22" rx="6" fill="var(--svg-card, #ffffff)" fill-opacity=".85" stroke="${barColor}" stroke-opacity=".35"/>
-      <text x="46" y="${y + 25}" font-size="11.5" font-weight="800" fill="var(--svg-ink, ${theme.accent})">${esc(label)}</text>
-      <text x="38" y="${y + 53}" font-size="15.5" font-weight="${i === 0 ? '700' : '500'}" fill="var(--svg-ink, ${theme.text})">${lines.map((line, n) => `<tspan x="38" dy="${n ? 24 : 0}">${esc(line)}</tspan>`).join('')}</text>
+      <rect x="20" y="${y}" width="560" height="${height}" rx="13" fill="${boxFill}" stroke="var(--svg-border, ${theme.primary})" stroke-opacity=".5" stroke-width="1.3"/>
+      <rect x="20" y="${y}" width="7" height="${height}" rx="3.5" fill="${barColor}"/>
+      <rect x="36" y="${y + 10}" width="${Math.min(235, label.length * 12 + 26)}" height="24" rx="7" fill="var(--svg-card, #ffffff)" fill-opacity=".92" stroke="${barColor}" stroke-opacity=".4"/>
+      <text x="46" y="${y + 26.5}" font-size="12.5" font-weight="800" fill="var(--svg-ink, ${theme.accent})">${esc(label)}</text>
+      <text x="38" y="${y + 56}" font-size="16.5" font-weight="${i === 0 ? '700' : '500'}" fill="var(--svg-ink, ${theme.text})">${lines.map((line, n) => `<tspan x="38" dy="${n ? 26 : 0}">${esc(line)}</tspan>`).join('')}</text>
     </g>`;
-    y += height + 14;
+    y += height + 16;
     return block;
   }).join('');
 
-  const height = y + 28;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 ${height}" class="kp-svg-infograph" role="img" aria-label="${esc(row[0])}：概念、規則與實例"><title>${esc(row[0])}</title><desc>依同一筆原創比較表整理。依序閱讀，不表示因果循環或數值比例。</desc><rect x="1" y="1" width="598" height="${height - 2}" rx="16" fill="var(--svg-bg, ${theme.bg})" stroke="var(--svg-border, ${theme.primary})" stroke-opacity=".45" stroke-width="1.4"/><rect x="20" y="14" width="560" height="36" rx="10" fill="var(--svg-card, #ffffff)" stroke="var(--svg-border, ${theme.primary})" stroke-opacity=".3"/><g transform="translate(30, 20) scale(0.95)"><path d="${modeMeta.glyph}" fill="${theme.primary}" fill-opacity=".2" stroke="${theme.accent}" stroke-width="1.8"/></g><text x="60" y="37" font-size="14" font-weight="800" fill="var(--svg-ink, ${theme.accent})">${esc(theme.label || '核心圖解')}｜${esc(modeMeta.badge)}</text>${blocks}<text x="24" y="${height - 12}" font-size="11" fill="var(--svg-muted, ${theme.text})">108 課綱結構化閱讀圖卡 · 段考／會考／統測檢核對照（閱讀順序示意，不代表數值比例）</text></svg>`;
+  const height = y + 30;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 ${height}" class="kp-svg-infograph" role="img" aria-label="${esc(row[0])}：概念、規則與實例"><title>${esc(row[0])}</title><desc>依同一筆原創比較表整理。依序閱讀，不表示因果循環或數值比例。</desc><rect x="1" y="1" width="598" height="${height - 2}" rx="16" fill="var(--svg-bg, ${theme.bg})" stroke="var(--svg-border, ${theme.primary})" stroke-opacity=".5" stroke-width="1.5"/><rect x="20" y="14" width="560" height="40" rx="11" fill="var(--svg-card, #ffffff)" stroke="var(--svg-border, ${theme.primary})" stroke-opacity=".35"/><g transform="translate(30, 22) scale(1)"><path d="${modeMeta.glyph}" fill="${theme.primary}" fill-opacity=".22" stroke="${theme.accent}" stroke-width="1.9"/></g><text x="62" y="39" font-size="15" font-weight="800" fill="var(--svg-ink, ${theme.accent})">${esc(theme.label || '核心圖解')}｜${esc(modeMeta.badge)}</text>${blocks}<text x="24" y="${height - 12}" font-size="11.5" fill="var(--svg-muted, ${theme.text})">108 課綱結構化閱讀圖卡 · 段考／會考／統測檢核對照（閱讀順序示意，不代表數值比例）</text></svg>`;
 }
 
 function numberLine(theme) {

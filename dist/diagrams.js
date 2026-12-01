@@ -2,24 +2,24 @@
 // Original study illustrations; not affiliated with any learning platform
 
 const c = {
-  dark: '#1e3831',
-  forest: '#2d5c48',
-  green: '#45825b',
-  lightGreen: '#e6f3eb',
-  lime: '#d6fa77',
-  gold: '#c4821a',
-  lightGold: '#fdf4e3',
-  red: '#b84735',
-  lightRed: '#faece8',
-  blue: '#3b789e',
-  lightBlue: '#e8f3fa',
-  purple: '#6d528f',
-  lightPurple: '#f0ebf7',
-  border: '#d6dfd9',
-  bg: '#fbfcfb',
-  text: '#223832',
-  muted: '#687b74',
-  white: '#ffffff'
+  dark: 'var(--svg-ink, #1e3831)',
+  forest: 'var(--svg-teal, #2d5c48)',
+  green: 'var(--svg-green, #45825b)',
+  lightGreen: 'var(--svg-tint-green, #e6f3eb)',
+  lime: 'var(--lime, #d6fa77)',
+  gold: 'var(--svg-amber, #c4821a)',
+  lightGold: 'var(--svg-tint-amber, #fdf4e3)',
+  red: 'var(--svg-red, #b84735)',
+  lightRed: 'var(--svg-tint-red, #faece8)',
+  blue: 'var(--svg-blue, #3b789e)',
+  lightBlue: 'var(--svg-tint-blue, #e8f3fa)',
+  purple: 'var(--svg-purple, #6d528f)',
+  lightPurple: 'var(--svg-tint-purple, #f0ebf7)',
+  border: 'var(--svg-border, #d6dfd9)',
+  bg: 'var(--svg-bg, #fbfcfb)',
+  text: 'var(--svg-ink, #223832)',
+  muted: 'var(--svg-muted, #687b74)',
+  white: 'var(--svg-card, #ffffff)'
 };
 
 function frame(title, svgContent, width = 540, height = 210) {

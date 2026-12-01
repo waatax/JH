@@ -1,5 +1,8 @@
 // periodic-exams.js - Junior High School Periodic Exam Preparation Handouts & Cross-Reference System
 import { periodicExams, periodicExamById } from './periodic-exam-data.js';
+import { units, subjectById } from './curriculum.js';
+import { tvePeriodicUnitData } from './tve-periodic-data.js';
+import { launchConfetti } from './mastery-2026.js';
 
 let activeGrade = 7;
 let activeTerm = 1;
@@ -77,6 +80,7 @@ export function renderPeriodicExamsPage(container, targetId) {
     currentExam = periodicExamById['7-1-1'];
   }
 
+  const isExtTab = activeSubject === 'ext';
   const subjectData = currentExam.subjects[activeSubject] || currentExam.subjects.chinese;
   const checklistState = loadChecklistState();
   const answersState = loadAnswersState();
@@ -86,8 +90,28 @@ export function renderPeriodicExamsPage(container, targetId) {
     { id: 'english', name: '英語文', icon: '🔤' },
     { id: 'math', name: '數學', icon: '📐' },
     { id: 'science', name: '自然科學', icon: '🔬' },
-    { id: 'social', name: '社會領域', icon: '🌏' }
+    { id: 'social', name: '社會領域', icon: '🌏' },
+    { id: 'ext', name: '藝能・科技・健體・綜合・本土', icon: '🎨' }
   ];
+
+  // Live scoreboard stats for current subject's real exam questions
+  const qList = subjectData.examPaperQuestions || [];
+  let qAnswered = 0, qCorrect = 0;
+  qList.forEach((q, qIdx) => {
+    const ak = `${q.id || `${examId}-${activeSubject}-q${qIdx}`}`;
+    if (typeof answersState[ak] === 'number') {
+      qAnswered++;
+      if (answersState[ak] === q.answer) qCorrect++;
+    }
+  });
+  const accPct = qList.length ? Math.round((qCorrect / qList.length) * 100) : 0;
+  const ringDash = Math.round((accPct / 100) * 163.4);
+
+  const CORE_SUBJECTS = new Set(['chinese', 'english', 'math', 'biology', 'physics', 'chemistry', 'earth', 'history', 'geography', 'civics']);
+  const extUnits = units.filter(u =>
+    !CORE_SUBJECTS.has(u.subject) &&
+    (tvePeriodicUnitData[u.id]?.periodicWindow?.examId === examId || (u.grade === activeGrade && u.term === activeTerm))
+  );
 
   // Calculate checklist progress for current subject
   const currentChecklistKeys = (subjectData.countdownChecklist || []).map((_, i) => `${examId}-${activeSubject}-${i}`);
@@ -113,7 +137,7 @@ export function renderPeriodicExamsPage(container, targetId) {
           <button class="button print-btn" type="button" id="btn-print-handout">
             🖨️ 一鍵列印本單元段考講義
           </button>
-          <a class="button secondary" href="#/tve" id="btn-periodic-arena" title="進入遊戲化段考連擊闖關與統測頂標總部">
+          <a class="button secondary" href="#/tve?exam=${escapeHtml(examId)}" id="btn-periodic-arena" title="進入遊戲化段考連擊闖關與統測頂標總部">
             🎮 本回段考連擊闖關 × 統測頂標 →
           </a>
           <button class="button ghost" type="button" id="btn-periodic-blindfold" aria-pressed="false">
@@ -185,18 +209,62 @@ export function renderPeriodicExamsPage(container, targetId) {
         `).join('')}
       </div>
 
+      ${!isExtTab ? `
+      <!-- Live Gamified Scoreboard -->
+      <div class="periodic-scoreboard no-print" aria-label="本回段考真題實戰戰績">
+        <svg class="periodic-score-ring" viewBox="0 0 64 64" role="img" aria-label="本回段考答對率 ${accPct}%">
+          <circle cx="32" cy="32" r="26" fill="none" stroke="var(--border, #dbe4df)" stroke-width="6"/>
+          <circle cx="32" cy="32" r="26" fill="none" stroke="var(--accent, #3d7957)" stroke-width="6" stroke-linecap="round" stroke-dasharray="${ringDash} 164" transform="rotate(-90 32 32)"/>
+          <text x="32" y="36" text-anchor="middle" font-size="13" font-weight="800" fill="var(--text, #19332a)">${accPct}%</text>
+        </svg>
+        <div class="periodic-score-info">
+          <strong>🏆 ${escapeHtml(currentExam.title)} · ${escapeHtml(subjectData.subjectName)} 實戰戰績</strong>
+          <p>名校真題已答對 <b>${qCorrect} / ${qList.length}</b> 題（已作答 ${qAnswered} 題）· 考前檢核完成 <b>${checklistPct}%</b>。行動裝置開啟「遮蔽自我回想」時，點擊卡片即可單張揭曉！</p>
+        </div>
+        <a class="button small" href="#/tve?exam=${escapeHtml(examId)}">🔥 本回 8 題連擊賽 →</a>
+      </div>
+      ` : `
+      <section class="periodic-section" aria-label="藝能、科技、健體、綜合與本土語多元評量預備">
+        <div class="section-badge-title">
+          <span class="section-icon">🎨</span>
+          <h3>【108 課綱多元領域期中／期末評量預備】藝能・科技・健體・綜合・本土語（共 ${extUnits.length} 課）</h3>
+        </div>
+        <p class="muted" style="margin:0 0 14px;">國中各學期段考與期末考除五大學科外，資訊科技、生活科技、視覺藝術、音樂、表藝、健教、體育、家政、童軍、輔導與本土語／臺灣手語皆計入學期總成績，且直接對接高職設計群、資電群、機械群、餐旅家政群與衛護類統測專科！</p>
+        <div class="tve-unit-cards-grid">
+          ${extUnits.map(u => {
+            const s = subjectById[u.subject];
+            const td = tvePeriodicUnitData[u.id];
+            return `<article class="tve-unit-mini-card">
+              <div class="row">
+                <span class="tag">${escapeHtml(s?.name || u.subject)} · ${u.grade}${u.term === 1 ? '上' : '下'}</span>
+                <span class="subtle">${escapeHtml(td?.periodicWindow?.shortTag || '')}</span>
+              </div>
+              <h3><a href="#/lesson/${escapeHtml(u.id)}">${escapeHtml(u.title)}</a></h3>
+              <p class="muted">${escapeHtml(u.concept.split('。')[0])}。</p>
+              <p style="font-size:0.82rem;color:var(--accent);margin:0 0 8px;">🏆 統測對接：${escapeHtml(td?.tveBridge?.tveSubject?.split('・')[0] || '多元素養')}</p>
+              <div class="tve-mini-card-links">
+                <a class="button small secondary" href="#/lesson/${escapeHtml(u.id)}">📖 完整教學頁＋題庫</a>
+                <a class="button small ghost" href="./quest/#unit/${escapeHtml(u.id)}">🎮 闖關挑戰</a>
+              </div>
+            </article>`;
+          }).join('')}
+        </div>
+      </section>
+      `}
+
       <!-- PRINT-ONLY HEADER -->
       <div class="print-header-only">
         <div class="print-header-top">
           <h2 style="margin:0 0 4px 0;font-size:18pt;text-align:center;">知行學院 · 國中段考知識點預備講義</h2>
           <div style="display:flex;justify-content:space-between;border-bottom:2px solid #000;padding-bottom:6px;font-size:10pt;">
             <span><strong>年級/考別：</strong>${currentExam.title}</span>
-            <span><strong>考查科目：</strong>${subjectData.subjectName}</span>
+            <span><strong>考查科目：</strong>${isExtTab ? '藝能・科技・健體・綜合・本土語' : subjectData.subjectName}</span>
             <span><strong>班級：</strong>__________ <strong>座號：</strong>____ <strong>姓名：</strong>__________</span>
           </div>
         </div>
       </div>
 
+      ${isExtTab ? '' : `
       <!-- Active Exam Info Card -->
       <div class="periodic-exam-info-card">
         <div class="exam-title-row">
@@ -421,6 +489,7 @@ export function renderPeriodicExamsPage(container, targetId) {
           </div>
         </div>
       </section>
+      `}
 
       <!-- PRINT-ONLY FOOTER -->
       <div class="print-footer-only">
@@ -478,7 +547,7 @@ function wirePeriodicEvents(container) {
     };
   }
 
-  // Active Recall Blindfold Toggle
+  // Active Recall Blindfold Toggle + Mobile Tap-to-Reveal
   const blindBtn = container.querySelector('#btn-periodic-blindfold');
   if (blindBtn) {
     blindBtn.onclick = () => {
@@ -487,8 +556,19 @@ function wirePeriodicEvents(container) {
       const on = rootWrap.classList.toggle('is-blindfolded');
       blindBtn.setAttribute('aria-pressed', String(on));
       blindBtn.textContent = on ? '👁️ 顯示全部考點解析' : '🙈 遮蔽重點自我回想';
+      if (!on) {
+        container.querySelectorAll('.is-card-revealed').forEach(el => el.classList.remove('is-card-revealed'));
+      }
     };
   }
+  container.querySelectorAll('.knowledge-card, .pitfall-card').forEach(card => {
+    card.addEventListener('click', () => {
+      const rootWrap = container.querySelector('.periodic-exams-container');
+      if (rootWrap?.classList.contains('is-blindfolded')) {
+        card.classList.toggle('is-card-revealed');
+      }
+    });
+  });
 
   // Search filter input
   const searchInput = container.querySelector('#periodic-search-input');

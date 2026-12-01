@@ -23,8 +23,18 @@ export function calculateXP(state) {
   const checklistPoints = Object.values(state.masteryChecklist || {}).reduce((acc, arr) => acc + (Array.isArray(arr) ? arr.filter(Boolean).length * 5 : 0), 0);
   let joyfulBonus = Number(state.joyfulXP || 0);
   try {
-    const raw = typeof localStorage !== 'undefined' ? localStorage.getItem('zhixing-joyful-mastery-v1') : null;
-    if (raw) joyfulBonus += Number(JSON.parse(raw).bonusXP || 0);
+    if (typeof localStorage !== 'undefined') {
+      const raw = localStorage.getItem('zhixing-joyful-mastery-v1');
+      if (raw) joyfulBonus += Number(JSON.parse(raw).bonusXP || 0);
+      const tveRaw = localStorage.getItem('zhixing_tve_periodic_v1');
+      if (tveRaw) {
+        const tveObj = JSON.parse(tveRaw);
+        joyfulBonus += Number(tveObj.arenaXP || 0);
+        joyfulBonus += Object.values(tveObj.checks || {}).filter(Boolean).length * 5;
+      }
+      const m26Raw = localStorage.getItem('zhixing_mastery_2026_v1');
+      if (m26Raw) joyfulBonus += Number(JSON.parse(m26Raw).xpTotal || 0);
+    }
   } catch {}
   return readUnits + correctCount + retainedCount + feynmanNotes + examsFinished + activeDays + focusTime + checklistPoints + joyfulBonus;
 }

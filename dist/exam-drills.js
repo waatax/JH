@@ -3,6 +3,7 @@ import { assessmentCases, assessmentPaper } from './assessment-evidence.js';
 import { transferPractice } from './transfer-practice.js';
 import { renderWorkshop, renderWorkshopSources } from './lesson-workshop.js';
 import { renderOfficialAlignment } from './lesson-deepening.js';
+import { launchConfetti } from './mastery-2026.js';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const letters = ['A', 'B', 'C', 'D'];
@@ -36,10 +37,12 @@ function renderSourceCases(id) {
 }
 
 function renderQuestion(q, index, studio) {
+  const srcCls = q.s === '會考' ? 'drill-src-cap' : (q.s === '統測' ? 'drill-src-tve' : '');
+  const srcLabel = q.s === '統測' ? '🏆 統測型' : `${q.s}型`;
   return `<article class="drill-card" data-drill data-drill-idx="${index}" data-kind="${esc(q.s)}" data-answer="${q.a}" hidden>
     <div class="drill-head">
       <div class="drill-head-left">
-        <span class="drill-src ${q.s === '會考' ? 'drill-src-cap' : ''}">${esc(q.s)}型</span>
+        <span class="drill-src ${srcCls}">${esc(srcLabel)}</span>
         <h4>${esc(q.t)}</h4>
       </div>
       <button type="button" class="drill-hint-5050" data-drill-5050 title="排除兩個錯誤誘答選項">🎯 50/50 排除誘答</button>
@@ -71,6 +74,7 @@ export function renderExamDrills(u, { studio = false, practical = false } = {}) 
     <h4>${esc(name)}</h4><span class="drill-src">${esc(kind)}</span>
     <dl><dt>識別線索</dt><dd>${esc(clue)}</dd><dt>必備觀念</dt><dd>${esc(knowledge)}</dd><dt>解題方法</dt><dd>${esc(method)}</dd></dl>
   </article>`).join('');
+  const tveCount = data?.qs?.filter(q => q.s === '統測').length || 0;
   const exercise = data ? `<details class="drill-disclosure"><summary>題型索引與必備觀念（${data.types.length} 類高頻題型＋微觀補強）</summary>
     <p>${esc(data.focus)}</p>
     <div class="drill-type-grid">${types}</div>
@@ -80,7 +84,7 @@ export function renderExamDrills(u, { studio = false, practical = false } = {}) 
   </details>
   <section class="drill-session" aria-label="選擇題練習">
     <div class="drill-session-bar">
-      <label>題型 <select data-drill-filter><option value="">全部題型 (${data.qs.length})</option><option value="段考">段考期中期末</option><option value="會考">會考素養大考</option></select></label>
+      <label>題型 <select data-drill-filter><option value="">全部題型 (${data.qs.length})</option><option value="段考">段考期中期末</option>${tveCount ? `<option value="統測">🏆 統測頂標銜接 (${tveCount})</option>` : ''}<option value="會考">會考素養大考</option></select></label>
       <div class="drill-gamify-hud">
         <span class="drill-hud-chip combo" data-drill-combo>🔥 連擊 x0</span>
         <span class="drill-hud-chip xp" data-drill-xp>⭐ +0 XP</span>
@@ -176,13 +180,17 @@ export function wireExamDrills(container) {
     progress.max = visible.length;
     progress.value = answered;
     position.textContent = `第 ${current + 1} / ${visible.length} 題・已答對 ${correctCount} / ${answered} 題`;
-    if (comboEl) comboEl.textContent = `🔥 連擊 x${combo}`;
+    if (comboEl) comboEl.textContent = combo >= 3 ? `🔥 狂熱連擊 x${combo}` : `🔥 連擊 x${combo}`;
     if (xpEl) xpEl.textContent = `⭐ +${sessionXP} XP`;
     if (celebrateEl) {
       if (answered === visible.length && visible.length > 0) {
         const pct = Math.round((correctCount / visible.length) * 100);
         celebrateEl.hidden = false;
         celebrateEl.innerHTML = `🏆 <strong>本回 ${visible.length} 題全數作答完成！</strong> 答對率 <strong>${pct}%</strong>（${correctCount}/${visible.length}）· 累積獲得 <strong>+${sessionXP} XP</strong>！${pct === 100 ? ' 🌟 滿貫全對制霸！' : ' 點擊紅點題號可重做錯題衝刺 100%！'}`;
+        if (pct === 100 && !celebrateEl.dataset.confettiFired) {
+          celebrateEl.dataset.confettiFired = '1';
+          launchConfetti(2000);
+        }
       } else {
         celebrateEl.hidden = true;
       }

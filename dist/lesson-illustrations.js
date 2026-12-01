@@ -65,6 +65,7 @@ const SUBJECT_PALETTES = {
   civics:     { bg: '#fdf2f8', stroke: '#9d174d', accent: '#1d4ed8', soft: '#fbcfe8' },
   computing:  { bg: '#ecfeff', stroke: '#0f766e', accent: '#4f46e5', soft: '#99f6e4' },
   tech:       { bg: '#fff7ed', stroke: '#c2410c', accent: '#334155', soft: '#fed7aa' },
+  technology: { bg: '#fff7ed', stroke: '#c2410c', accent: '#334155', soft: '#fed7aa' },
   visual:     { bg: '#fdf4ff', stroke: '#a21caf', accent: '#e11d48', soft: '#f5d0fe' },
   music:      { bg: '#eef2ff', stroke: '#4338ca', accent: '#db2777', soft: '#c7d2fe' },
   performing: { bg: '#fff1f2', stroke: '#be123c', accent: '#d97706', soft: '#fecdd3' },
@@ -169,6 +170,7 @@ function subjectGlyphPaths(id, p) {
         <line x1="32" y1="41" x2="32" y2="48" stroke="${p.stroke}" stroke-width="2.4"/>
       `;
     case 'tech':
+    case 'technology':
       return `
         <circle cx="25" cy="34" r="11" fill="${p.soft}" stroke="${p.stroke}" stroke-width="2.4" stroke-dasharray="5,3"/>
         <circle cx="25" cy="34" r="4" fill="#fff" stroke="${p.stroke}" stroke-width="2"/>
@@ -336,14 +338,14 @@ export function renderConceptVisualMap(u) {
 
         <!-- PANEL 1 (LEFT): Core Principle & Mechanism -->
         <g transform="translate(18, 18)">
-          <rect width="206" height="218" rx="12" fill="var(--svg-card, #ffffff)" stroke="${p.stroke}" stroke-width="1.8"/>
-          <rect width="206" height="36" rx="12" fill="${p.bg}"/>
-          <rect y="24" width="206" height="12" fill="${p.bg}"/>
+          <rect width="206" height="218" rx="12" fill="var(--svg-card, #ffffff)" stroke="var(--svg-green, ${p.stroke})" stroke-width="1.8"/>
+          <rect width="206" height="36" rx="12" fill="var(--svg-tint-green, ${p.bg})"/>
+          <rect y="24" width="206" height="12" fill="var(--svg-tint-green, ${p.bg})"/>
           <!-- Lightbulb Vector Icon -->
-          <circle cx="24" cy="18" r="11" fill="${p.stroke}"/>
+          <circle cx="24" cy="18" r="11" fill="var(--svg-green, ${p.stroke})"/>
           <path d="M24 12 C21 12 19 14 19 16.5 C19 18.2 20.2 19.3 21 20.5 H27 C27.8 19.3 29 18.2 29 16.5 C29 14 27 12 24 12 Z" fill="#fff"/>
           <line x1="21.5" y1="22.8" x2="26.5" y2="22.8" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
-          <text x="42" y="22.5" font-size="12" font-weight="800" fill="${p.stroke}">① 核心觀念錨點</text>
+          <text x="42" y="22.5" font-size="12" font-weight="800" fill="var(--svg-green, ${p.stroke})">① 核心觀念錨點</text>
 
           <text x="14" y="60" font-size="12" font-weight="800" fill="var(--svg-ink, #19332a)">${esc(coreTitle)}</text>
           <text x="14" y="82" font-size="10.2" fill="var(--svg-muted, #475d54)">
