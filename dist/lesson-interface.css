@@ -267,7 +267,7 @@ html[data-theme="dark"] .exam-drills {
     text-overflow: ellipsis;
   }
   .topbar .search-trigger kbd { display: none; }
-  .topbar #grade { min-width: 0; max-width: 6.5rem; padding-inline: .4rem; }
+  .topbar #grade, .topbar #edu-stage-select { min-width: 0; max-width: 5.8rem; padding-inline: .35rem; font-size: .78rem; }
   .reading-tools-panel { position: fixed; inset: calc(100% + .35rem) .75rem auto auto; }
   .lesson .lesson-journey-nav { top: 102px; }
   .lesson .landscape-studio-entry-banner { padding: .8rem; }

@@ -97,6 +97,8 @@ await import('../dist/tve-periodic-data.js');
 await import('../dist/tve-periodic-mastery.js');
 await import('../dist/mastery-2026-data.js');
 await import('../dist/mastery-2026.js');
+await import('../dist/three-engine-data.js');
+await import('../dist/three-engine-os.js');
 console.log('✔ All ESM modules load and evaluate cleanly.');
 
 await import('./check-curriculum-notes.mjs');

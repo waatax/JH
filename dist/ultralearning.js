@@ -755,16 +755,17 @@ export function wireUltralearningCommandCenter(root, state, units, subjects, all
 
 export function renderLessonCognitiveModeBar(currentMode = 'full') {
   const modes = [
-    { id: 'full', icon: '🧭', label: '全覽深研', desc: '顯示所有模組' },
-    { id: 'see', icon: '👁️', label: '1. SEE 看懂示範', desc: '只看元學習地圖、觀念、圖解與範例' },
-    { id: 'do', icon: '⚡', label: '2. DO 補全與回想', desc: '聚焦挖空補全、白紙回想、問題本與闖關' },
-    { id: 'feedback', icon: '🎯', label: '3. FEEDBACK 真題避坑', desc: '聚焦會考題型、迷思防線與學測銜接' }
+    { id: 'full', icon: '🧭', label: '全覽深研', desc: '依三引擎最佳認知次序顯示所有模組' },
+    { id: 'prune', icon: '✂️', label: '0. M1 減法與前測', desc: '先看底層公理、白痴指數、課前前向測試與三欄地圖' },
+    { id: 'see', icon: '👁️', label: '1. SEE 看懂示範', desc: '聚焦概念直覺、研經板書、圖解對照與版本矩陣' },
+    { id: 'do', icon: '⚡', label: '2. DO 實戰與鑽研', desc: '聚焦挖空補全、5 大瓶頸鑽研、白紙回想與問題本' },
+    { id: 'feedback', icon: '🎯', label: '3. FEEDBACK 遙測費曼', desc: '聚焦真題遷移、迷思避坑、遙測除錯與費曼直覺驗收' }
   ];
   return `
-  <div class="ultra-mode-bar" role="tablist" aria-label="認知負荷聚焦模式切換（See / Do / Feedback）">
+  <div class="ultra-mode-bar" role="tablist" aria-label="三引擎認知負荷聚焦模式切換（Prune / See / Do / Feedback）">
     <div class="ultra-mode-title">
-      <strong>🧠 認知負荷聚焦模式</strong>
-      <small>《Get Better at Anything》See ➔ Do ➔ Feedback 分階專注，一次只做一件事！</small>
+      <strong>🧠 三引擎認知聚焦模式（拒絕資訊過載）</strong>
+      <small>先減法與前測（M1）➔ 看懂示範（SEE）➔ 實戰鑽研（DO）➔ 遙測與費曼（FEEDBACK）</small>
     </div>
     <div class="ultra-mode-pills">
       ${modes.map(m => `
@@ -881,19 +882,20 @@ export function renderLessonUltralearningDo(u, state = {}) {
       </div>
     </div>
 
-    <!-- B. Struggle Timer (Ultralearning P8: Don't give up on hard problems easily) -->
+    <!-- B. Struggle Timer (Ultralearning P8: Don't give up on hard problems easily — 2m / 5m / 10m First-Principles Guard) -->
     <div class="ultra-card ultra-struggle-card">
       <div class="row">
         <div>
-          <span class="tag">⏳ Ultralearning P8 · 深度直覺掙扎計時器</span>
-          <h3>遇見難題別秒看解答！讓大腦深度搜尋 2–5 分鐘</h3>
-          <p class="subtle">Scott H. Young 強調：真正建立數理與閱讀直覺的瞬間，發生在你卡住卻堅持推演的那幾分鐘。</p>
+          <span class="tag">⏳ Ultralearning P8 × 馬斯克第一性原理 · 掙扎計時保護鎖</span>
+          <h3>遇見難題別秒看詳解！讓大腦從底層公理自行推導 2–10 分鐘</h3>
+          <p class="subtle">破除「看懂詳解就以為自己會了」的解釋深度錯覺：國中建議 2–5 分鐘，高中／大學建議啟用 10 分鐘深度掙扎！</p>
         </div>
         <div class="struggle-timer-box">
-          <div class="struggle-clock" id="ultra-struggle-clock">02:00</div>
+          <div class="struggle-clock" id="ultra-struggle-clock">${['senior', 'university'].includes(state.threeEngine?.stage) ? '10:00' : '02:00'}</div>
           <div class="struggle-btns">
-            <button type="button" class="button small" id="ultra-struggle-start" data-sec="120">開始 2 分鐘深思</button>
-            <button type="button" class="button small secondary" id="ultra-struggle-5m" data-sec="300">5 分鐘壓軸挑戰</button>
+            <button type="button" class="button small" id="ultra-struggle-start" data-sec="120">2 分鐘深思</button>
+            <button type="button" class="button small secondary" id="ultra-struggle-5m" data-sec="300">5 分鐘壓軸</button>
+            <button type="button" class="button small secondary" id="ultra-struggle-10m" data-sec="600">🔒 10 分鐘第一性原理</button>
             <button type="button" class="button small ghost" id="ultra-struggle-stop">重設</button>
           </div>
         </div>
@@ -1028,10 +1030,12 @@ export function wireLessonUltralearningSuite(root, u, state, callbacks = {}) {
   };
   const s2Btn = root.querySelector('#ultra-struggle-start');
   const s5Btn = root.querySelector('#ultra-struggle-5m');
+  const s10Btn = root.querySelector('#ultra-struggle-10m');
   const stopBtn = root.querySelector('#ultra-struggle-stop');
   if (s2Btn) s2Btn.onclick = () => { startTimer(120); if (toast) toast('⏳ 2 分鐘深度掙扎計時開始：先別偷看解答，試著自己寫出推導！'); };
   if (s5Btn) s5Btn.onclick = () => { startTimer(300); if (toast) toast('⏳ 5 分鐘壓軸挑戰計時開始：畫圖、舉特例、檢驗邊界！'); };
-  if (stopBtn) stopBtn.onclick = () => { clearInterval(activeStruggleInterval); if (clockEl) clockEl.textContent = '02:00'; };
+  if (s10Btn) s10Btn.onclick = () => { startTimer(600); if (toast) toast('🔒 10 分鐘第一性原理掙扎鎖啟動：從底層公理反推，徹底破除解釋深度錯覺！'); };
+  if (stopBtn) stopBtn.onclick = () => { clearInterval(activeStruggleInterval); if (clockEl) clockEl.textContent = ['senior', 'university'].includes(state.threeEngine?.stage) ? '10:00' : '02:00'; };
 
   // 4. Blank-Sheet Free Recall + Blindfold Lesson Toggle
   const blindBtn = root.querySelector('#ultra-blind-toggle');

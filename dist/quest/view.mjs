@@ -34,10 +34,11 @@ const OFFSETS = [0, 1, 1.6, 1, 0, -1, -1.6, -1];
 
 const COMPANION_MESSAGES = [
   '《超速學習》5 分鐘法則：先啟動 1 小關，專注就會自動接手！',
-  '《Get Better at Anything》85% 甜蜜點：偶爾答錯正是大腦重塑神經迴路的黃金信號！',
-  '108 課綱重在理解與素養，把國中 188 單元練成自動化直覺，未來學測就能穩奪頂頂標！',
-  '做錯了沒關係！「課內修復」＋「交錯變異練習」能把弱點徹底轉化為考場強項！',
-  '遇見難題先停 2 分鐘自主推演，再看三步思維鏈，長期記憶效果提升三倍！'
+  '《馬斯克第一性原理》先抓 3 條底層公理，刪掉無效死背，把時間貨幣花在刀口上！',
+  '《八角框架》白帽探索 ➔ 適度挑戰 ➔ 白帽回歸：分數只是遙測數據，掌控感才是你的！',
+  '《Get Better at Anything》85% 甜蜜點：偶爾答錯正是星艦試飛遙測數據，幫你鎖定瓶頸！',
+  '108 課綱重在理解與素養，把國中 188 單元練成自動化直覺，未來會考／統測／學測就能穩奪頂標！',
+  '遇見難題先停 2–10 分鐘從公理自主推演，再用費曼白話說一遍，長期記憶效果提升三倍！'
 ];
 
 const QUEST_THEMES = [
@@ -657,9 +658,41 @@ function popover(n, status, u) {
 // -------------------------------------------------------------
 // Views: #leaderboard (Duolingo Weekly League)
 // -------------------------------------------------------------
+function getSyncedEduStage() {
+  try {
+    const raw = storage?.getItem('zhixing-academy-v1');
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      const st = parsed?.threeEngine?.stage;
+      if (['elementary', 'junior', 'senior', 'university', 'certification'].includes(st)) return st;
+    }
+  } catch {}
+  return 'junior';
+}
+
 function leaderboardPage() {
+  const eduStage = getSyncedEduStage();
   const l = game.getLeagueData();
+  if (eduStage === 'elementary') {
+    const userEntry = l.entries.find(e => e.isUser);
+    return `
+      <section class="league-hero">
+        <div class="league-badge"><span>🌱</span><b>國小純白帽成長軌跡（紅線 02 保護中）</b></div>
+        <h1 style="font-size:1.55rem;font-weight:800;margin:0.25rem 0;">只和昨天的自己比較！</h1>
+        <p class="small muted">依三引擎架構防錯紅線 02：國小階段已自動隱藏競爭排名與降級壓力，專注點燃好奇心與動手玩懂的樂趣！</p>
+      </section>
+      <div class="card">
+        <h3>✨ 我的探索里程碑</h3>
+        <p class="muted" style="margin:0.5rem 0 1rem;">本週已累積 <b>${userEntry?.weeklyXp || 0}</b> 點探索能量，連續探索 <b>${userEntry?.streak || 0}</b> 天！每一次動手試錯都在讓大腦長出新連結。</p>
+        <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
+          <a class="btn primary" href="#learn">🧭 回到探索地圖</a>
+          <a class="btn ghost" href="../#/three-engine">⚙️ 切換跨階段模式</a>
+        </div>
+      </div>`;
+  }
   const top3 = l.entries.slice(0, 3);
+  const myIdx = l.entries.findIndex(e => e.isUser);
+  const nearPeers = myIdx >= 0 ? l.entries.slice(Math.max(0, myIdx - 2), Math.min(l.entries.length, myIdx + 3)) : [];
 
   return `
     <section class="league-hero">
@@ -667,10 +700,28 @@ function leaderboardPage() {
         <span>${l.icon}</span>
         <b>${l.tierName}</b>
       </div>
-      <h1 style="font-size:1.6rem;font-weight:800;margin:0.25rem 0;">每週練習聯賽</h1>
-      <p class="small muted">這是本機模擬排行榜，其他角色是練習夥伴，並非真人即時排名。以自己的理解進步為目標。</p>
+      <h1 style="font-size:1.6rem;font-weight:800;margin:0.25rem 0;">每週練習聯賽 · 急迫的樂觀對標</h1>
+      <p class="small muted">這是本機模擬排行榜，其他角色是練習夥伴，並非真人即時排名。以「超越前方一小步」為健康催化，完賽後回到白帽知識資產！</p>
       <p class="league-countdown">⏳ 本週聯賽剩餘 ${l.daysLeft} 天 · 前 7 名升級至更高階聯賽</p>
     </section>
+
+    ${nearPeers.length ? `
+      <div class="card" style="margin-bottom:1rem;border-left:4px solid var(--accent,#236348);">
+        <h3 style="margin-bottom:0.4rem;">⚔️ 八角「急迫的樂觀」置中 ±2 步幅視角</h3>
+        <p class="small muted" style="margin-bottom:0.65rem;">不被頂端遙遠數字嚇退，專注追過前方 1–2 個同級步幅即可！</p>
+        <div class="league-table">
+          ${nearPeers.map(e => `
+            <div class="league-row ${e.isUser ? 'current-user' : ''}">
+              <span class="league-rank">#${e.rank}</span>
+              <span class="league-avatar">${e.avatar}</span>
+              <span class="league-name">${esc(e.name)} ${e.isUser ? '🌟 (你)' : ''}</span>
+              <span class="league-streak">🔥 ${e.streak}</span>
+              <span class="league-xp">${e.weeklyXp} XP</span>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    ` : ''}
 
     <!-- Podium for Top 3 -->
     <div class="podium-wrap">

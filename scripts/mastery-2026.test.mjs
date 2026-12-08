@@ -86,5 +86,5 @@ test('4. Visual icons (21 subjects incl. technology), theme-adaptive 188 diagram
   assert.ok(css.includes('html[data-theme="dark"] .study-note') && css.includes('html[data-theme="dark"] .periodic-question-card'), 'mastery-2026.css must harmonize dark mode for home & periodic exams');
 
   const sw = fs.readFileSync('dist/sw.js', 'utf8');
-  assert.ok(sw.includes('zhixing-cache-v42') && sw.includes('./mastery-2026.js') && sw.includes('./mastery-2026-data.js') && sw.includes('./mastery-2026.css'));
+  assert.ok(Number(sw.match(/const CACHE_NAME = 'zhixing-cache-v(\d+)'/)?.[1]) >= 42 && sw.includes('./mastery-2026.js') && sw.includes('./mastery-2026-data.js') && sw.includes('./mastery-2026.css'));
 });

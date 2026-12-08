@@ -289,3 +289,46 @@ export function readConceptAloud(text, lang = 'zh-TW') {
   window.speechSynthesis.speak(utterance);
   return true;
 }
+
+// ============================================================================
+// THREE-ENGINE MOTIVATIONAL HEALTH & CD7 EASTER EGGS (Overjustification Guard)
+// ============================================================================
+export const EASTER_EGG_INSIGHTS = [
+  { id: 'egg_feynman', title: '🥚 費曼黃金角落彩蛋（CD3×CD7）', text: '能把複雜概念用白話講給 10 歲小孩聽，代表你的大腦已真正打通底層物理公理！' },
+  { id: 'egg_musk_prune', title: '🥚 馬斯克五步減法彩蛋（CD2×CD7）', text: '刪除不該存在的學習步驟，比把錯誤步驟優化 10 倍更節省你的時間貨幣！' },
+  { id: 'egg_sn8_telemetry', title: '🥚 星艦遙測思維彩蛋（CD3×CD7）', text: '答錯不是扣分羞辱，而是高價值的「SN8 飛行遙測數據」——幫你在正式大考前鎖定故障碼！' },
+  { id: 'egg_transfer', title: '🥚 跨章遷移覺醒彩蛋（CD1×CD7）', text: '當你不再依賴章節標題就能認出解題模型，知識就真正屬於你了！' }
+];
+
+export function getMotivationalHealth(state = {}) {
+  const readCount = (state.read || []).length;
+  const activeCount =
+    Object.values(state.records || {}).filter(r => r.latestCorrect).length +
+    Object.values(state.notes || {}).filter(n => typeof n === 'string' && n.trim().length >= 20).length * 2 +
+    (state.questionBook || []).length * 2 +
+    Object.keys(state.freeRecallDone || {}).length * 2 +
+    Object.keys(state.completionDone || {}).length;
+  const goldenRatio = readCount + activeCount > 0
+    ? Math.round((activeCount / (readCount + activeCount)) * 100)
+    : 100;
+  const overjustificationWarning = readCount >= 4 && goldenRatio < 35;
+  return {
+    readCount,
+    activeCount,
+    goldenRatio,
+    overjustificationWarning,
+    summary: overjustificationWarning
+      ? '⚠️ 防過度辯證提醒：近期偏重被動閱讀累積點數，建議轉做「白紙自由回想」或「費曼筆記」啟動 CD3 內在賦權！'
+      : '🌟 內在動機健康：能力進展（CD2）與主動創造輸出（CD3）維持良性正循環。'
+  };
+}
+
+export function maybeClaimEasterEgg(state, triggerKey) {
+  if (!state) return null;
+  if (!state.threeEngine) state.threeEngine = {};
+  if (!Array.isArray(state.threeEngine.easterEggs)) state.threeEngine.easterEggs = [];
+  const egg = EASTER_EGG_INSIGHTS.find(e => e.id === triggerKey) || EASTER_EGG_INSIGHTS[state.threeEngine.easterEggs.length % EASTER_EGG_INSIGHTS.length];
+  if (state.threeEngine.easterEggs.includes(egg.id)) return null;
+  state.threeEngine.easterEggs.push(egg.id);
+  return egg;
+}
