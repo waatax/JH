@@ -1,7 +1,7 @@
 // scripts/build-ultralearning.mjs
-// Generates dist/ultralearning-data.js covering all 188 108-Curriculum units & 21 subjects
-// Synthesizes insights from Scott H. Young's "Ultralearning" & "Get Better at Anything"
-// with a complete Junior High -> CAP 5A++ -> GSAT 頂頂標 (14-15 級分) Vertical Mastery Bridge.
+// Generates dist/ultralearning-data.js covering all 188 Junior High 108-Curriculum units & 21 subjects
+// Synthesizes Scott H. Young's "Ultralearning" & "Get Better at Anything"
+// with a complete Junior High 7-9th Grade -> Periodic Exams -> CAP 5A++ (國中教育會考頂標) Mastery Blueprint.
 
 import fs from 'node:fs';
 import { subjects, units, subjectById } from '../dist/curriculum.js';
@@ -9,8 +9,8 @@ import { teachingFor } from '../dist/teaching.js';
 import { workedCases } from '../dist/worked-cases.js';
 import { exegesisData } from '../dist/exegesis-data.js';
 
-const gsatDb = JSON.parse(fs.readFileSync('dist/gsat-database.json', 'utf8'));
-const validGsatExamIds = new Set(gsatDb.exams.map(e => e.exam_id));
+const capBank = JSON.parse(fs.readFileSync('dist/cap-bank.json', 'utf8'));
+const validCapExamIds = new Set(capBank.questions.map(q => `${q.year}-${q.subject}`));
 
 function hashStr(str) {
   let h = 2166136261;
@@ -42,239 +42,235 @@ function firstSentence(s) {
   return idx > 0 ? t.slice(0, idx + 1) : t;
 }
 
-// Subject -> GSAT Vertical Mapping
-const SUBJECT_TO_GSAT = {
+// Subject -> Junior High CAP (國中教育會考) Mastery Mapping
+const SUBJECT_TO_CAP = {
   math: {
-    code: 'math_a',
-    name: '學測數學A / 數學B',
+    code: 'math',
+    name: '會考數學（選擇 85%＋非選 15%）',
     tier: 'core',
-    examId: '115-math_a',
-    examLabel: '115 學測 數學A',
-    altExamId: '115-math_b',
-    altExamLabel: '115 學測 數學B',
+    examId: '115-math',
+    examLabel: '115 會考 數學',
     evolutionMap: [
-      [/正負|絕對值|因數|分數|科學記號/, '銜接高中「實數與指對數、絕對值不等式與科學數量級估算」，為學測數A/數B 第一題群穩拿滿分基石。'],
-      [/方程式|不等式|比例|正比|反比/, '升維至高中「多項式函數、線性規劃、聯立方程矩陣消去法與參數條件討論」，學測多選題與混合題超高頻必考。'],
-      [/坐標|統計|機率|資料/, '直接演進為高中「數據分析（標準差、迴歸直線）、條件機率與期望值」，學測數A/數B 幾乎年年壓軸必出。'],
-      [/乘法公式|多項式|因式分解|平方根|畢氏/, '擴展為高中「多項式除法原理、餘式定理、根與係數關係與三角比幾何距離」，是代數流暢度（Automaticity）的核心引擎。'],
-      [/數列|一次函數/, '延伸為高中「等比數列、遞迴關係、數學歸納法與斜率直線方程式」，學測情境建模題必備工具。'],
-      [/全等|平行|四邊形|相似|圓|切線/, '升級為高中「三角函數（正餘弦定理）、平面向量、圓與直線方程式」，是學測數A 頂標拉開差距的關鍵戰場。'],
-      [/二次函數|極值/, '直通高中「三次函數圖形特徵、配方法極值與微積分斜率極值直覺」，學測多選與選填題必考核心。']
+      [/正負|絕對值|因數|分數|科學記號/, '對應會考數學第 1–10 題數與量核心得分區：熟練正負號運算、質因數分解與科學記號數量級估算，穩守基礎滿分。'],
+      [/方程式|不等式|比例|正比|反比/, '對應會考數學生活情境列式與不等式應用題：能快速將長題幹文字轉成代數式，並用邊界條件篩選合理答案。'],
+      [/坐標|統計|機率|資料/, '對應會考數學必考的盒狀圖、四分位數、折線圖判讀與等可能古典機率題組，幾乎年年穩定出題。'],
+      [/乘法公式|多項式|因式分解|平方根|畢氏/, '對應會考數學代數變形與直角三角形斜邊測距題，練到運算自動化可為後半段壓軸題省下大量時間。'],
+      [/數列|一次函數/, '對應會考數學規律推理、等差數列應用與平面直線坐標圖形題，能從圖形快速讀出斜率與交點意義。'],
+      [/全等|平行|四邊形|相似|圓|切線/, '對應會考數學第 20–25 題幾何壓軸與非選證明題，掌握輔助線添畫與定理條件是衝刺 A++ 的核心勝負手。'],
+      [/二次函數|極值/, '對應會考數學壓軸圖形平移、對稱軸與開口極值判讀，搭配頂點式圖象直覺一秒鎖定答案。']
     ],
-    defaultEvolution: '直接奠定高中數學抽象建模、代數運算自動化與幾何圖形轉譯基礎，決定學測數A/數B 能否突破頂標。',
-    topTierTactic: '運用「多表徵切換（代數式 ⇄ 圖形 ⇄ 數值特例）」與「無標題交錯盲測」，練到一眼辨識題型模型並在 90 秒內寫出關鍵式。'
+    defaultEvolution: '全面紮穩國中數學 108 課綱概念建模、圖形推理與非選擇題完整書寫，直衝會考數學 A++ 精熟頂標。',
+    topTierTactic: '運用「多表徵切換（代數式 ⇄ 圖形 ⇄ 數值特例）」與「無標題交錯盲測」，非選 2 題務必寫清假設、定理與推導步驟穩拿 5–6 分。'
   },
   chinese: {
-    code: 'chinese_comp',
-    name: '學測國綜 & 國寫',
+    code: 'chinese',
+    name: '會考國文（42 題）＆ 寫作測驗',
     tier: 'core',
-    examId: '115-chinese_comp',
-    examLabel: '115 學測 國綜',
-    altExamId: '115-writing',
-    altExamLabel: '115 學測 國寫',
+    examId: '115-chinese',
+    examLabel: '115 會考 國文',
     evolutionMap: [
-      [/文言|虛字|古文|韻文|詩詞/, '直通學測「15 篇核心古文與課外文言對讀」，精準判讀主詞省略、實虛詞多義與作者立場轉折。'],
-      [/說明|圖表|論證|議論文|媒體/, '直通學測國綜「長篇跨文本資訊整合」與國寫第一題「知性統整判斷」，鍛鍊證據鏈與立場權衡。'],
-      [/敘事|小說|人物|修辭|語境/, '直通學測國綜「文學賞析雙文對讀」與國寫第二題「情意感受抒發」，將細節觀察轉化為高分敘事張力。']
+      [/文言|虛字|古文|韻文|詩詞/, '對應會考國文文言文單題與題組：精準還原古文省略主詞、辨識實虛詞語境義與作者情感轉折。'],
+      [/說明|圖表|論證|議論文|媒體/, '對應會考國文超高頻「跨領域圖表資訊整合」與論點證據判讀，並轉化為寫作測驗的嚴謹立論架構。'],
+      [/敘事|小說|人物|修辭|語境/, '對應會考國文長篇白話閱讀題組與人物心境推論，同步累積寫作測驗 5–6 級分的細膩敘事素材。']
     ],
-    defaultEvolution: '升級為學測國綜「長篇跨文本對讀、古今文互證」與國寫「知性思辨＋情意敘寫」雙軸頂標核心能力。',
-    topTierTactic: '實踐「證據鎖定法（Every inference must cite a textual anchor）」與「國寫雙向度臨摹➔補全➔原創（Copy-Complete-Create）」。'
+    defaultEvolution: '全面強化會考國文長篇白話推論、古文對讀與圖表資訊轉譯，並兼顧 50 分鐘寫作測驗 5–6 級分高分結構。',
+    topTierTactic: '實踐「證據鎖定法（每個選項必回原文找對應句子）」與「先看題幹鎖關鍵詞 ➔ 刪除過度推論或偷換主詞選項」。'
   },
   english: {
     code: 'english',
-    name: '學測英文',
+    name: '會考英語（閱讀 80%＋聽力 20%）',
     tier: 'core',
     examId: '115-english',
-    examLabel: '115 學測 英文',
+    examLabel: '115 會考 英語閱讀',
     evolutionMap: [
-      [/句型|現在式|過去|未來|完成式|時態/, '升級為學測英文「綜合測驗時態一致性、分詞構句與中譯英零文法失誤」的自動化神經迴路。'],
-      [/子句|關係|被動|假設|連接/, '直通學測「長難句拆解（閱讀測驗/篇章結構）」與「高分英文作文複雜句型運用」，是衝刺 14–15 級分分水嶺。'],
-      [/閱讀|字彙|推論|聽力|對話/, '擴展為學測 4,500–7,000 字彙語境推敲、文意選填詞性鎖定與混合題摘要寫作核心實力。']
+      [/句型|現在式|過去|未來|完成式|時態/, '對應會考英語單題文法與克漏字時態題組：從時間線索與語境瞬間鎖定正確動詞型態與主詞動詞一致。'],
+      [/子句|關係|被動|假設|連接/, '對應會考英語長文題組中的複合長句拆解，快速抓出主詞核心、被動語態與連接詞因果邏輯。'],
+      [/閱讀|字彙|推論|聽力|對話/, '對應會考 1,200 基礎核心字彙語境猜字、雙文本公告比對與官方原音聽力 21 題全對策略。']
     ],
-    defaultEvolution: '直接累積至學測英文「長篇閱讀推論、篇章結構邏輯、中譯英與 18 分以上頂標英文作文」的核心語感。',
-    topTierTactic: '以「直接浸泡閱讀（Directness）＋語境句構盲測」取代死背單字表，每週寫 1 段仿寫並即時核對時態與主詞動詞一致。'
+    defaultEvolution: '全面打通國中英語 1,200 基礎字彙、文法句構、長文細節掃描與英語聽力辨識，雙軌加權穩奪 A++。',
+    topTierTactic: '以「英聽 21 題力拚全對守住 20% 滿分底盤」搭配「閱讀先掃問題再回文定位細節與指代對象」，輕鬆突破 A++。'
   },
   physics: {
     code: 'science',
-    name: '學測自然（物理）',
+    name: '會考自然（物理）',
     tier: 'core',
     examId: '115-science',
-    examLabel: '115 學測 自然',
+    examLabel: '115 會考 自然',
     evolutionMap: [
-      [/運動|速度|加速度|力|牛頓|功|能/, '直通學測自然「力學圖表分析（v-t / F-t / 位能動能轉換）與實驗誤差探究」，為學測物理必考大題。'],
-      [/電|磁|電流|歐姆|電功率/, '銜接高中「電與磁統一、電磁感應與生活能源轉換」，學測自然跨科混合題最愛命題核心。'],
-      [/光|波|聲|熱/, '銜接高中「波動干涉、光電效應量子現象與熱力學能量守恆」，重視圖形判讀與量綱檢核。']
+      [/運動|速度|加速度|力|牛頓|功|能/, '對應會考自然物理力學核心：精熟 v-t 圖斜率與面積意義、自由體受力分析與功和能量轉換實驗題。'],
+      [/電|磁|電流|歐姆|電功率/, '對應會考自然高頻壓軸電學題組：貫通串並聯分壓分流、歐姆定律、耗電度數計算與電磁感應判斷。'],
+      [/光|波|聲|熱/, '對應會考自然光學成像、聲波介質傳播與比熱熱平衡圖表題，重觀念圖像判讀與單位統一。']
     ],
-    defaultEvolution: '奠定高中物理「模型抽象、圖表斜率面積意義與實驗探究實作」核心底蘊，直取學測自然 15 級分。',
-    topTierTactic: '永遠先畫「受力/能量/光路圖」再列式，並用「極端值代入法（如質量趨近 0 或無窮大）」驗證直覺（Ultralearning P8）。'
+    defaultEvolution: '紮穩國中理化「物理圖像建模、實驗圖表判讀與守恆比例推論」，直取會考自然科 A++ 頂標。',
+    topTierTactic: '永遠先畫「受力／電路／光路簡圖」再列式，並用「極端條件檢驗與 SI 單位核對」避開粗心陷阱。'
   },
   chemistry: {
     code: 'science',
-    name: '學測自然（化學）',
+    name: '會考自然（化學）',
     tier: 'core',
     examId: '115-science',
-    examLabel: '115 學測 自然',
+    examLabel: '115 會考 自然',
     evolutionMap: [
-      [/原子|分子|元素|週期表|粒子/, '直通高中「電子組態、週期性趨勢與化學鍵結構」，讓所有物質性質都能從微觀結構推導而非死背。'],
-      [/莫耳|反應|化學計量|質量守恆/, '直通學測自然「限量試劑計量、濃度換算與綠色化學產率分析」，考場精準計算的必拿分區。'],
-      [/酸鹼|電解質|氧化還原|有機/, '直接升維為高中「pH 滴定曲線、氧化數電化學電池與有機官能基反應」，學測自然混合題超高頻題組。']
+      [/原子|分子|元素|週期表|粒子/, '對應會考自然微觀粒子模型題：用原子重組與週期表同族性質規律直接推導物質特性，不靠死背。'],
+      [/莫耳|反應|化學計量|質量守恆/, '對應會考自然定量表格與化學計量題：掌握反應前後原子數守恆與「質量 ⇄ 莫耳數 ⇄ 係數比」轉換。'],
+      [/酸鹼|電解質|氧化還原|有機/, '對應會考自然實驗操作與生活化學題組：精準判讀 pH 值稀釋中和、金屬活性大小與常見有機聚合物。']
     ],
-    defaultEvolution: '貫通高中化學「巨觀現象 ⇄ 微觀粒子 ⇄ 化學符號」三重表徵，是學測自然探究與實作題組致勝關鍵。',
-    topTierTactic: '強制落實「微觀粒子圖像化＋反應前後原子與電荷守恆驗算」，拒絕背誦無理解的反應口訣。'
+    defaultEvolution: '貫通國中化學「巨觀實驗現象 ⇄ 微觀粒子模型 ⇄ 化學反應式」三重表徵，穩拿會考自然高分。',
+    topTierTactic: '落實「粒子示意圖化＋反應前後質量與原子數守恆雙重驗算」，一眼識破限量試劑與飽和度陷阱。'
   },
   biology: {
     code: 'science',
-    name: '學測自然（生物）',
+    name: '會考自然（生物）',
     tier: 'core',
     examId: '115-science',
-    examLabel: '115 學測 自然',
+    examLabel: '115 會考 自然',
     evolutionMap: [
-      [/細胞|酵素|代謝|光合|呼吸/, '直通高中「細胞胞器協作、ATP 能量流動與酵素活性實驗數據判讀」，學測自然年年必考。'],
-      [/遺傳|DNA|染色體|生殖|演化/, '直通學測自然「分子遺傳中心法則、孟德爾機率與天擇演化證據鏈」，是頂標關鍵推理區。'],
-      [/神經|內分泌|恆定|循環|免疫|生態/, '銜接高中「免疫防線、生理回饋調控與碳氮循環生態系變遷」，最常以跨科素養題組呈現。']
+      [/細胞|酵素|代謝|光合|呼吸/, '對應會考自然高頻生物實驗題組：精準判別顯微鏡操作成像、酵素活性折線圖與光合／呼吸氣體變化。'],
+      [/遺傳|DNA|染色體|生殖|演化/, '對應會考自然染色體套數變化、減數分裂、棋盤格遺傳機率與達爾文天擇演化題組。'],
+      [/神經|內分泌|恆定|循環|免疫|生態/, '對應會考自然人體器官血管箭頭圖、血糖體溫負回饋恆定與食物網能量流向判讀。']
     ],
-    defaultEvolution: '建立高中生物「結構決定功能、因果調控鏈與對照組實驗設計」核心思維，穩拿學測自然高分。',
-    topTierTactic: '用「空白紙因果流程圖自由回想（Free Recall）」重繪生理調控或實驗變因控制，一眼抓出對照組漏洞。'
+    defaultEvolution: '建立國中生物「構造決定功能、對照實驗單一操縱變因與生理恆定因果鏈」，守住自然科 A++ 基本盤。',
+    topTierTactic: '用「白紙重繪流程箭頭圖（Free Recall）」檢驗循環與調控路徑，遇到實驗表格第一秒先找唯一操縱變因。'
   },
   earth: {
     code: 'science',
-    name: '學測自然（地球科學）',
+    name: '會考自然（地球科學）',
     tier: 'core',
     examId: '115-science',
-    examLabel: '115 學測 自然',
+    examLabel: '115 會考 自然',
     evolutionMap: [
-      [/板塊|地層|地震|岩石/, '直通學測地科「地質事件先後定年、震波時距與板塊隱沒帶災害分析」，圖表判讀投資報酬率最高。'],
-      [/天氣|大氣|氣候|洋流|水循環/, '直通學測地科「等壓線風向判讀、聖嬰現象與全球氣候變遷跨科題組」，極度重視空間與尺度感。'],
-      [/天文|月相|日食|四季|宇宙/, '直通學測地科「天球視運動、星等光譜與宇宙膨脹」，透過空間建模徹底消除死背盲點。']
+      [/板塊|地層|地震|岩石/, '對應會考自然地質剖面與臺灣板塊題組：精準判讀地層截切先後順序、正逆斷層受力與地震規模強度。'],
+      [/天氣|大氣|氣候|洋流|水循環/, '對應會考自然地面天氣圖與臺灣季風鋒面題：快速判斷北半球高低氣壓風向與冷暖鋒過境變化。'],
+      [/天文|月相|日食|四季|宇宙/, '對應會考自然日地月空間幾何題：靠平面俯視簡圖秒解初一朔／十五望、日月食、潮汐與四季晝夜長短。']
     ],
-    defaultEvolution: '強化學測自然地科「跨尺度空間視覺化、多圖表疊合判讀與系統回饋推理」的穩定拿分優勢。',
-    topTierTactic: '每題強制畫出「空間相對位置簡圖（俯視／側視）」或「地質時間軸」，把抽象文字轉為秒殺幾何直覺。'
+    defaultEvolution: '強化國中地科「立體空間平面化、多圖表疊合判讀與臺灣在地防災素養」，是自然科投資報酬率最高的搶分區。',
+    topTierTactic: '每題強制畫出「俯視相對位置簡圖（先標太陽光方向）」或「老層在下新層切穿」地質軸，徹底消滅空間錯覺。'
   },
   history: {
     code: 'social',
-    name: '學測社會（歷史）',
+    name: '會考社會（歷史）',
     tier: 'core',
     examId: '115-social',
-    examLabel: '115 學測 社會',
-    defaultEvolution: '升級為學測社會「長時段歷史變遷、多史料立場互證與跨科（史地公）混合論述題」頂標分析力。',
-    topTierTactic: '以「時間軸 × 因果鏈 × 史料作者立場」三維表格進行交錯對比練習，絕不孤立背誦年代事件。'
+    examLabel: '115 會考 社會',
+    defaultEvolution: '建立國中歷史「臺灣史、東亞史與世界史時空因果網」，用一手史料關鍵詞精準定位時代與制度變遷。',
+    topTierTactic: '以「時代背景 ➔ 關鍵制度轉折 ➔ 社會文化影響」因果鏈進行交錯對比練習，絕不死背零碎年份。'
   },
   geography: {
     code: 'social',
-    name: '學測社會（地理）',
+    name: '會考社會（地理）',
     tier: 'core',
     examId: '115-social',
-    examLabel: '115 學測 社會',
-    defaultEvolution: '直通學測社會「GIS 空間分析、氣候地形人地互動與全球化產業鏈圖表混合題」，穩拿社會頂標。',
-    topTierTactic: '養成「先讀圖例、坐標軸、比例尺與經緯度，再看題幹」的專家級 PARI 讀圖反射動作。'
+    examLabel: '115 會考 社會',
+    defaultEvolution: '精熟會考社會「地圖比例尺、等高線地形、氣候圖七月定半球與區域產業人地互動」高頻圖表題組。',
+    topTierTactic: '養成「先查指北針、圖例、比例尺與 7 月均溫，再由自然環境推導人文產業」的標準讀圖反射動作。'
   },
   civics: {
     code: 'social',
-    name: '學測社會（公民）',
+    name: '會考社會（公民）',
     tier: 'core',
     examId: '115-social',
-    examLabel: '115 學測 社會',
-    defaultEvolution: '直通學測社會「憲政權力分立、法律位階權利救濟、經濟供需外部性與全球治理」核心思辨題組。',
-    topTierTactic: '用真實新聞時事進行「概念遷移測試（Transfer Practice）」，對每個案例精準區分法律責任或供需曲線移動方向。'
+    examLabel: '115 會考 社會',
+    defaultEvolution: '貫通國中公民「民主憲政五權分立、現行最新法制（18 歲成年／國民法官 23 歲）與市場供需機會成本」核心考點。',
+    topTierTactic: '用真實生活新聞進行遷移自測，對每個案例精準切分民刑行政責任或需求量點移動 vs 需求線整條移動。'
   },
   computing: {
-    code: 'math_a',
-    name: '學測數A / 自然探究（運算思維）',
+    code: 'math',
+    name: '國中資訊科技評量 × 會考邏輯運算素養',
     tier: 'literacy',
-    examId: '115-math_a',
-    examLabel: '115 學測 數學A',
-    defaultEvolution: '強化高中「演算法邏輯、遞迴拆解、資料結構與數位素養」，直接賦能學測數學建模與自然數據處理題。',
-    topTierTactic: '把每個流程畫成「輸入 ➔ 條件判斷 ➔ 迴圈 ➔ 輸出」追蹤表（Trace Table），零失誤掌握邏輯推理題。'
+    examId: '115-math',
+    examLabel: '115 會考 數學',
+    defaultEvolution: '紮穩國中 108 課綱運算思維、流程圖判讀、迴圈變數追蹤與數位資安版權，並強化會考邏輯步驟推理力。',
+    topTierTactic: '把每個程式流程畫成「輸入 ➔ 條件判斷 ➔ 變數追蹤表（Trace Table）➔ 輸出」，迴圈與邏輯題 100% 零失誤。'
   },
   technology: {
     code: 'science',
-    name: '學測自然（探究實作與工程思維）',
+    name: '國中生活科技評量 × 會考空間與力學素養',
     tier: 'literacy',
     examId: '115-science',
-    examLabel: '115 學測 自然',
-    defaultEvolution: '對應學測自然「科學探究與實作」之控制變因、機構力學與系統優化思維，提升跨領域實境解題力。',
-    topTierTactic: '從「限制條件 ➔ 結構功能 ➔ 測試回饋迭代」分析真實工程情境，打通物理與生活應用的最後一哩路。'
+    examLabel: '115 會考 自然',
+    defaultEvolution: '掌握國中 108 課綱工程設計循環、第三角法三視圖、結構受力與機構傳動，並與會考數學立體視圖、理化力學互通。',
+    topTierTactic: '熟記三視圖「長對正、高平齊、寬相等」與「限制條件 ➔ 原型測試修正」流程，旋轉機具安全紅線絕不混淆。'
   },
   visual: {
-    code: 'writing',
-    name: '學測國寫 / 國綜（美感與圖像詮釋）',
+    code: 'chinese',
+    name: '國中視覺藝術評量 × 會考圖像閱讀素養',
     tier: 'literacy',
-    examId: '115-writing',
-    examLabel: '115 學測 國寫',
-    defaultEvolution: '培養學測國綜圖像符號判讀、社會文化美學與國寫情意題「細膩感官描寫」的差異化頂標亮點。',
-    topTierTactic: '練習「形式觀察 ➔ 象徵脈絡 ➔ 觀點闡述」三步賞析，將視覺語言轉化為精準文字論述。'
+    examId: '115-chinese',
+    examLabel: '115 會考 國文',
+    defaultEvolution: '建立色彩三要素、構圖留白與透視空間概念，兼顧校內段考實作評量與會考非連續圖像文本判讀敏感度。',
+    topTierTactic: '練習「形式觀察 ➔ 色彩構圖原則 ➔ 文化脈絡詮釋」三步賞析，輕鬆拿下視覺藝術評量與跨域圖表題。'
   },
   music: {
-    code: 'chinese_comp',
-    name: '學測國綜 / 社會（藝術文化素養）',
+    code: 'chinese',
+    name: '國中音樂評量 × 跨文化藝文素養',
     tier: 'literacy',
-    examId: '115-chinese_comp',
-    examLabel: '115 學測 國綜',
-    defaultEvolution: '厚植跨文化藝術史脈絡與聲學結構理解，支援學測國綜、社會跨領域文化題組與國寫人文素材。',
-    topTierTactic: '結合「聽覺特徵辨識＋歷史文化脈絡對照」，建立跨領域文化圖式記憶。'
+    examId: '115-chinese',
+    examLabel: '115 會考 國文',
+    defaultEvolution: '精通國中拍號節奏、管弦樂器家族發聲原理、曲式結構與臺灣多元音樂文化，紮穩校內多元評量與文化閱讀素養。',
+    topTierTactic: '記牢「拍號分母定單位音符、分子定小節拍數」並結合聲音三要素（音高／音量／音色）與文化脈絡記憶。'
   },
   performing: {
-    code: 'writing',
-    name: '學測國寫 / 國綜（敘事張力與共情）',
+    code: 'chinese',
+    name: '國中表演藝術評量 × 敘事表達素養',
     tier: 'literacy',
-    examId: '115-writing',
-    examLabel: '115 學測 國寫',
-    defaultEvolution: '強化敘事衝突結構、角色動機分析與公開表達自信，直接轉化為學測國綜戲劇小說分析與國寫敘事深度。',
-    topTierTactic: '以「角色目標 ➔ 阻礙衝突 ➔ 轉折行動」拆解任何文本或生活故事，快速看懂敘事核心。'
+    examId: '115-chinese',
+    examLabel: '115 會考 國文',
+    defaultEvolution: '掌握舞臺演員視角方位、腹式發聲、即興「Yes, and...」與戲劇衝突弧線，同步強化閱讀敘事理解與寫作張力。',
+    topTierTactic: '以「角色目標 ➔ 阻礙衝突 ➔ 轉折行動」拆解劇本與生活故事，舞台方位一律以演員面向觀眾為基準。'
   },
   health: {
     code: 'science',
-    name: '學測自然 / 國寫（健康決策與科學實證）',
+    name: '國中健康教育評量 × 會考生活科學素養',
     tier: 'literacy',
     examId: '115-science',
-    examLabel: '115 學測 自然',
-    defaultEvolution: '連結學測自然生醫公衛題組與國寫知性議題評析，養成以實證資料評估健康風險的科學判斷力。',
-    topTierTactic: '辨識「實證數據 vs 商業宣稱」，以因果機制與風險權衡框架剖析生活健康議題。'
+    examLabel: '115 會考 自然',
+    defaultEvolution: '掌握營養標示換算、最新《菸害防制法》（未滿 20 歲禁菸與全面禁電子煙）與 CPR+AED 急救數據，校內與跨域評量雙贏。',
+    topTierTactic: '牢記精準數據（熱量 4-4-9、整包乘份數、CPR 壓深 5–6cm 每分 100–120 下），辨識科學證據與誇大宣稱。'
   },
   pe: {
     code: 'science',
-    name: '學測自然 / 自我調控（身心能量管理）',
+    name: '國中體育評量 × 備考身心能量管理',
     tier: 'literacy',
     examId: '115-science',
-    examLabel: '115 學測 自然',
-    defaultEvolution: '結合運動力學、心肺代謝與考前壓力調節（GBAA Ch.12），維持高強度備考期間的大腦專注與抗壓體能。',
-    topTierTactic: '落實動作分解特訓（Drill）與節奏呼吸調控，將運動場上的專注儀式遷移到大考考場。'
+    examLabel: '115 會考 自然',
+    defaultEvolution: '熟練 FITT 運動處方、最大心率估算、球類攻防站位與急性運動傷害處置，並維持國中會考衝刺期的體能與專注力。',
+    topTierTactic: '落實熱身 ➔ 主運動 ➔ 收操與動作分解特訓，把規律運動化為考前減壓與穩固記憶的秘密武器。'
   },
   home: {
     code: 'social',
-    name: '學測社會 / 國寫（消費決策與永續生活）',
+    name: '國中家政評量 × 食安消費素養',
     tier: 'literacy',
     examId: '115-social',
-    examLabel: '115 學測 社會',
-    defaultEvolution: '銜接學測社會理財消費、資源永續與生活倫理素養題組，將日常決策轉化為公民經濟與國寫實例。',
-    topTierTactic: '以「需求評估 ➔ 資源預算 ➔ 永續影響」決策表檢視生活選擇，強化情境題系統思考。'
+    examLabel: '115 會考 社會',
+    defaultEvolution: '掌握食品危險溫度帶（7°C–60°C）、纖維洗標、家庭記帳與《消費者保護法》網購七日猶豫期，直接呼應會考生活題。',
+    topTierTactic: '用「需要 vs 想要、食安溫度紅線、消保法通訊交易例外」三把尺檢視生活情境，校內段考與素養題全對。'
   },
   scout: {
     code: 'social',
-    name: '學測社會 / 自然（環境安全與系統規劃）',
+    name: '國中童軍評量 × 戶外安全與定向素養',
     tier: 'literacy',
     examId: '115-social',
-    examLabel: '115 學測 社會',
-    defaultEvolution: '鍛鍊學測地理空間定位、防災氣候應變與團隊專案規劃素養，對應跨科環境永續題組。',
-    topTierTactic: '在情境題中優先檢查「風險因子 ➔ 預備方案 ➔ 環境倫理邊界」，培養實務解決問題能力。'
+    examLabel: '115 會考 社會',
+    defaultEvolution: '精通基本繩結用途、指北針與等高線定向判讀、風險評估與無痕山林 LNT，並與國中地理地形判讀深度整合。',
+    topTierTactic: '在戶外情境題永遠優先「事前風險評估 ➔ 人員撤離安全 ➔ 無痕山林垃圾帶下山」，繩結對照受力防滑原則。'
   },
   guidance: {
     code: 'writing',
-    name: '學測國寫 / 超學習後設認知（情緒與生涯）',
+    name: '國中輔導評量 × 自學策略與生涯探索',
     tier: 'literacy',
-    examId: '115-writing',
-    examLabel: '115 學測 國寫',
-    defaultEvolution: '強化超學習核心（專注抗拖延、情緒暴露調適、生涯目標規劃），並成為學測國寫情意反思與學習歷程的深度泉源。',
-    topTierTactic: '結合「5 分鐘啟動法則（Ultralearning P2）」與「漸進暴露階梯（GBAA Ch.12）」，把焦慮轉化為可執行的微小行動。'
+    examId: '115-chinese',
+    examLabel: '115 會考 國文',
+    defaultEvolution: '實踐我訊息正向溝通、重要不緊急時間管理、主動提取與間隔複習策略，並善用 RIASEC 探索國中自我特質。',
+    topTierTactic: '結合「5 分鐘微啟動法則」與「漸進暴露階梯」，把考前緊張轉化為穩定的每日複習節奏。'
   },
   local: {
     code: 'social',
-    name: '學測社會 / 國綜（多元文化與在地語言）',
+    name: '國中本土語文部定評量 × 多元文化素養',
     tier: 'literacy',
     examId: '115-social',
-    examLabel: '115 學測 社會',
-    defaultEvolution: '深化學測社會臺灣多元文化史觀與國綜語言變遷素養，理解語言背後的族群記憶與社會結構。',
-    topTierTactic: '透過「語境對照＋文化脈絡聯結」記憶在地詞彙與文化意涵，避免斷章取義。'
+    examLabel: '115 會考 社會',
+    defaultEvolution: '依據 111 學年度國家語言部定課程，涵蓋閩南、客語、原住民族語、閩東語與臺灣手語五大要素，厚植在地文化理解。',
+    topTierTactic: '結合語境與文化脈絡記憶詞彙，臺灣手語必背「手形、位置、動向、掌向、非手控表情語法」五大構成要素。'
   }
 };
 
@@ -285,12 +281,10 @@ const GENERIC_KW = new Set([
 ]);
 function extractKeywords(u, tableRows) {
   const raw = [];
-  // From unit title segments
   u.title.split(/[、，,與及／\/\s・()（）]+/).forEach(tok => {
     const t = tok.trim();
     if (t.length >= 2 && t.length <= 10 && !GENERIC_KW.has(t)) raw.push(t);
   });
-  // From teaching table row col[0] (the key concept labels!)
   for (const row of tableRows) {
     const head = cleanText(row[0]).replace(/[（(][^）)]*[）)]/g, '').trim();
     head.split(/[、，,與及／\/\s]+/).forEach(tok => {
@@ -298,7 +292,6 @@ function extractKeywords(u, tableRows) {
       if (t.length >= 2 && t.length <= 10 && !GENERIC_KW.has(t) && !t.startsWith('本課')) raw.push(t);
     });
   }
-  // Supplement from concept core terms if fewer than 4 domain keywords
   if (raw.length < 4) {
     const matches = cleanText(u.concept).match(/[\u4e00-\u9fff]{2,5}/g) || [];
     for (const m of matches) {
@@ -312,7 +305,6 @@ function extractKeywords(u, tableRows) {
   return unique.slice(0, 6);
 }
 
-// Build unit-specific distractors from same-subject sibling units' step[1] or concept/pitfall
 const unitsBySubject = {};
 for (const u of units) {
   if (!unitsBySubject[u.subject]) unitsBySubject[u.subject] = [];
@@ -325,13 +317,11 @@ function buildCompletionProblem(u, wc, siblings) {
   const step3 = cleanText(wc.steps[2] || wc.check);
 
   const distractorPool = [];
-  // 1. Misconception-derived distractor directly from this unit's pitfall (flipped into a tempting wrong action)
   const pitfallFirst = firstSentence(u.pitfall);
   if (pitfallFirst && pitfallFirst !== correctStep2) {
     distractorPool.push(`忽略邊界條件直接跳步：誤落入「${pitfallFirst.replace(/。$/, '')}」的常見迷思而直接套答案。`);
   }
 
-  // 2. Sibling units' real step[1] (domain-authentic same-subject procedures that belong to a DIFFERENT concept!)
   const otherSiblings = siblings.filter(s => s.id !== u.id);
   const rotated = seededShuffle(otherSiblings, u.id + ':siblings');
   for (const sib of rotated) {
@@ -345,7 +335,6 @@ function buildCompletionProblem(u, wc, siblings) {
     if (distractorPool.length >= 3) break;
   }
 
-  // Fallback from other units in same domain if subject has < 4 units
   if (distractorPool.length < 3) {
     const dom = subjectById[u.subject].domain;
     const domUnits = seededShuffle(units.filter(x => x.id !== u.id && subjectById[x.subject].domain === dom), u.id + ':dom');
@@ -379,7 +368,7 @@ function buildCompletionProblem(u, wc, siblings) {
   };
 }
 
-function resolveSeniorEvolution(u, cfg) {
+function resolveCapEvolution(u, cfg) {
   if (cfg.evolutionMap) {
     for (const [regex, text] of cfg.evolutionMap) {
       if (regex.test(u.title + ' ' + u.concept)) return text;
@@ -394,10 +383,10 @@ for (const u of units) {
   const table = teachingFor(u);
   const wc = workedCases[u.id];
   const ex = exegesisData[u.id];
-  const gsatCfg = SUBJECT_TO_GSAT[u.subject];
+  const capCfg = SUBJECT_TO_CAP[u.subject];
 
-  if (!validGsatExamIds.has(gsatCfg.examId)) {
-    throw new Error(`Invalid GSAT examId ${gsatCfg.examId} for subject ${u.subject}`);
+  if (!validCapExamIds.has(capCfg.examId)) {
+    throw new Error(`Invalid CAP examId ${capCfg.examId} for subject ${u.subject}`);
   }
 
   const concepts = [
@@ -425,7 +414,7 @@ for (const u of units) {
     unitId: u.id,
     subject: u.subject,
     metalearning: {
-      why: `掌握「${u.title}」不僅是${s.name}（${u.grade}年級${u.term === 1 ? '上' : '下'}）必考基石，更是進階銜接【${gsatCfg.name}】頂標推理的關鍵先備模組。`,
+      why: `掌握「${u.title}」是國中${s.name}（${u.grade}年級${u.term === 1 ? '上' : '下'}）段考必考基石，也是攻克【${capCfg.name}】A++ 精熟推理的核心模組。`,
       concepts,
       facts,
       procedures,
@@ -434,101 +423,102 @@ for (const u of units) {
     pari,
     completionProblem,
     gsatBridge: {
-      gsatSubjectCode: gsatCfg.code,
-      gsatSubjectName: gsatCfg.name,
-      tier: gsatCfg.tier,
-      seniorEvolution: resolveSeniorEvolution(u, gsatCfg),
-      topTierTactic: gsatCfg.topTierTactic,
-      recommendedGsatExamId: gsatCfg.examId,
-      recommendedGsatLabel: gsatCfg.examLabel
+      gsatSubjectCode: capCfg.code,
+      gsatSubjectName: capCfg.name,
+      tier: capCfg.tier,
+      seniorEvolution: resolveCapEvolution(u, capCfg),
+      topTierTactic: capCfg.topTierTactic,
+      recommendedGsatExamId: capCfg.examId,
+      recommendedGsatLabel: capCfg.examLabel
     }
   };
 }
 
-// Comprehensive 7-Subject GSAT 頂頂標 (Top 12% -> 14-15 級分) Vertical Blueprint
+// Comprehensive 7-Track Junior High CAP 5A++ (國中教育會考精熟頂標) Mastery Blueprint
 const gsatTopTierBlueprint = [
   {
-    code: 'chinese_comp',
-    name: '學測國綜',
-    target: '頂標 13 級 ➔ 頂頂標 14–15 級',
-    jhSubjects: ['chinese', 'history', 'performing', 'music'],
-    coreSkills: ['15 篇核心古文與課外文言對讀', '長篇跨文本資訊整合與論證辨析', '語境實虛詞精準鎖定'],
-    ultraProtocol: '【直接實戰＋問題本】每讀完一篇古文或長文，闔上講義用白紙寫出「作者主張＋轉折點＋2 個文本證據」，並將易混虛詞做成自測問題本。',
-    overkillExams: ['115-chinese_comp', '114-chinese_comp', '113-chinese_comp']
+    code: 'chinese',
+    name: '會考國文（42 題）',
+    target: '精熟 A++（容錯約 2–3 題）',
+    jhSubjects: ['chinese', 'local', 'music'],
+    coreSkills: ['白話長文語意推論與轉折定位', '文言文省略主詞還原與虛詞語境判讀', '跨領域圖表與應用文資訊轉譯'],
+    ultraProtocol: '【直接實戰＋問題本】每讀完一篇古文或長文，闔上講義用白紙寫出「作者主張＋轉折點＋2 個文本證據」，並將易混虛詞收入問題本。',
+    overkillExams: ['115-chinese', '114-chinese', '113-chinese']
   },
   {
     code: 'writing',
-    name: '學測國寫',
-    target: '雙題皆達 A / A+（36+ 分）',
-    jhSubjects: ['chinese', 'visual', 'guidance', 'performing'],
-    coreSkills: ['知性題：精準摘錄立場、提出正反權衡與具體論據', '情意題：具體感官細節＋轉折頓悟＋真摯反思'],
-    ultraProtocol: '【臨摹➔補全➔原創 (GBAA Ch.2)】拆解大考中心佳作結構 ➔ 遮住轉折段自行補全 ➔ 50 分鐘限時原創＋四向度校正。',
-    overkillExams: ['115-writing', '114-writing', '113-writing']
+    name: '會考寫作測驗（50 分鐘）',
+    target: '5～6 級分高分寫作',
+    jhSubjects: ['chinese', 'visual', 'performing', 'guidance'],
+    coreSkills: ['精準審題立意、避免偏題與空泛套句', '具體生活經驗細節＋深層個人反思觀點', '起承轉合結構嚴密與流暢修辭標點'],
+    ultraProtocol: '【臨摹➔補全➔原創 (GBAA Ch.2)】先花 5 分鐘列三段大綱鎖定主旨，再進行 50 分鐘限時寫作並依立意、結構、遣詞自評修正。',
+    overkillExams: ['115-chinese', '114-chinese', '113-chinese']
   },
   {
     code: 'english',
-    name: '學測英文',
-    target: '頂標 13 級 ➔ 頂頂標 14–15 級',
+    name: '會考英語閱讀（占 80%）',
+    target: '精熟 A++（閱讀與聽力加權 96+）',
     jhSubjects: ['english'],
-    coreSkills: ['長難句結構秒解（子句/分詞/倒裝）', '文意選填與篇章結構邏輯鎖定', '中譯英零文法錯誤＋18+ 分高階英文寫作'],
-    ultraProtocol: '【直接浸泡＋自動化量變 (GBAA Ch.8)】國中五大句型與時態練到零思考反射，再直接跨入 111–115 學測真題閱讀與翻譯精修。',
+    coreSkills: ['教育部 1,200 基礎單字與上下文猜字推論', '五大句型、時態語態與關係子句結構秒解', '雙文本公告圖表比對與長文細節掃描'],
+    ultraProtocol: '【直接浸泡＋自動化量變 (GBAA Ch.8)】把國中核心句型與時態練到零思考反射，閱讀題組先掃題目再回文定位證據句。',
     overkillExams: ['115-english', '114-english', '113-english']
   },
   {
-    code: 'math_a',
-    name: '學測數學A',
-    target: '頂標 11–12 級 ➔ 頂頂標 14–15 級',
-    jhSubjects: ['math', 'computing'],
-    coreSkills: ['代數／幾何／函數多表徵自由轉換', '多選題反例構造與極端值檢核', '混合題非選嚴謹推論表達'],
-    ultraProtocol: '【85% 甜蜜點＋交錯盲測＋掙扎計時器】關掉章節標題做跨單元混考；遇壓軸題開啟 5 分鐘掙扎計時器，絕不秒看詳解！',
-    overkillExams: ['115-math_a', '114-math_a', '113-math_a']
+    code: 'listening',
+    name: '會考英語聽力（占 20%）',
+    target: '21 題全對（守住 20% 滿分底盤）',
+    jhSubjects: ['english'],
+    coreSkills: ['辨識圖片、基本問答與言談理解三大題型', '播放前先瀏覽選項預測 5W1H 關鍵資訊', '精準捕捉轉折詞 but / however 與否定語氣'],
+    ultraProtocol: '【真實原音直接實戰】直接使用 110–115 會考官方原音 MP3 演練，答錯必對照逐字稿定位連音或關鍵字盲點。',
+    overkillExams: ['115-listening', '114-listening', '113-listening']
   },
   {
-    code: 'math_b',
-    name: '學測數學B',
-    target: '頂標 12 級 ➔ 頂頂標 14–15 級',
-    jhSubjects: ['math'],
-    coreSkills: ['生活情境數學建模（比例、週期、利率、經緯度）', '統計數據判讀與機率期望值', '空間透視與幾何直覺'],
-    ultraProtocol: '【情境轉譯特訓 (Direct-Then-Drill)】專練把 200 字生活題幹在 30 秒內抽象為數學公式，並用日常合理性反向驗算。',
-    overkillExams: ['115-math_b', '114-math_b', '113-math_b']
+    code: 'math',
+    name: '會考數學（選擇 85%＋非選 15%）',
+    target: '選擇錯 1 題內＋非選 5–6 分（A++）',
+    jhSubjects: ['math', 'computing'],
+    coreSkills: ['代數／幾何／函數多表徵自由轉換與輔助線', '盒狀圖統計與古典機率樣本空間列舉', '非選 2 題嚴謹寫清假設、定理與推導步驟'],
+    ultraProtocol: '【85% 甜蜜點＋交錯盲測＋2 分鐘自主破題】關掉章節標題做跨單元混考；遇壓軸題先自己畫圖嘗試 2 分鐘，絕不秒看詳解！',
+    overkillExams: ['115-math', '114-math', '113-math']
   },
   {
     code: 'science',
-    name: '學測自然',
-    target: '頂標 13 級 ➔ 頂頂標 14–15 級',
-    jhSubjects: ['physics', 'chemistry', 'biology', 'earth', 'technology', 'health'],
-    coreSkills: ['跨科（物化生地）圖表數據與實驗變因探究', '守恆律與微觀粒子因果推導', '非選簡答精準關鍵詞作答'],
-    ultraProtocol: '【PARI 專家讀圖法＋變異練習 (GBAA Ch.4 & Ch.7)】每見實驗題必先鎖定「操縱/應變/控制變因」，混合四科輪流演練消除單科慣性。',
+    name: '會考自然（50 題探究）',
+    target: '全卷錯 2 題以內（精熟 A++）',
+    jhSubjects: ['physics', 'chemistry', 'biology', 'earth', 'technology', 'health', 'pe'],
+    coreSkills: ['物化生地跨章實驗設計與單一操縱變因判別', '受力圖／電路圖／莫耳係數比／俯視天文簡圖', '圖表數據趨勢推論與粒子微觀模型解釋'],
+    ultraProtocol: '【PARI 專家讀圖法＋變異練習 (GBAA Ch.4 & Ch.7)】每見實驗題必先鎖定操縱／應變／控制變因，四科交錯演練消除單科慣性。',
     overkillExams: ['115-science', '114-science', '113-science']
   },
   {
     code: 'social',
-    name: '學測社會',
-    target: '頂標 13 級 ➔ 頂頂標 14–15 級',
-    jhSubjects: ['history', 'geography', 'civics', 'home', 'scout', 'local'],
-    coreSkills: ['史地公三科跨領域混合題組解讀', '地圖／統計圖／史料立場交叉驗證', '公民法律與經濟供需精準判準'],
+    name: '會考社會（54 題跨科）',
+    target: '全卷錯 3 題以內（精熟 A++）',
+    jhSubjects: ['history', 'geography', 'civics', 'home', 'scout'],
+    coreSkills: ['歷史時空因果脈絡與一手史料立場辨析', '地理氣候圖七月定半球、等高線與區域產業', '公民現行法制（18 歲成年／國民法官）與市場供需'],
     ultraProtocol: '【信心校準＋跨科交錯特訓 (GBAA Ch.9)】答題前先標註信心度，優先針對「高信心卻答錯」的混淆概念進行反轉重學（Unlearning）。',
     overkillExams: ['115-social', '114-social', '113-social']
   }
 ];
 
-// Verify all overkillExams exist in gsat-database.json
+// Verify all overkillExams exist in cap-bank.json
 for (const b of gsatTopTierBlueprint) {
   for (const eid of b.overkillExams) {
-    if (!validGsatExamIds.has(eid)) {
-      throw new Error(`Invalid overkillExam ${eid} in GSAT blueprint ${b.code}`);
+    if (!validCapExamIds.has(eid)) {
+      throw new Error(`Invalid CAP exam ${eid} in blueprint ${b.code}`);
     }
   }
 }
 
 const outContent = `// Auto-generated by scripts/build-ultralearning.mjs
 // Synthesizes Scott H. Young's "Ultralearning" (9 Principles) & "Get Better at Anything" (See · Do · Feedback, 12 Maxims)
-// across all 188 Junior High 108-Curriculum units -> CAP 5A++ -> GSAT 頂頂標 (14-15 級分).
+// across all 188 Junior High 108-Curriculum units -> Periodic Exams -> CAP 5A++ (國中教育會考頂標).
 
 export const gsatTopTierBlueprint = ${JSON.stringify(gsatTopTierBlueprint, null, 2)};
+export const capTopTierBlueprint = gsatTopTierBlueprint;
 
 export const unitUltraData = ${JSON.stringify(unitUltraData, null, 2)};
 `;
 
 fs.writeFileSync('dist/ultralearning-data.js', outContent, 'utf8');
-console.log(`✔ Generated dist/ultralearning-data.js for ${Object.keys(unitUltraData).length} units & ${gsatTopTierBlueprint.length} GSAT subjects (${(outContent.length / 1024).toFixed(1)} KB).`);
+console.log(`✔ Generated dist/ultralearning-data.js for ${Object.keys(unitUltraData).length} units & ${gsatTopTierBlueprint.length} CAP tracks (${(outContent.length / 1024).toFixed(1)} KB).`);

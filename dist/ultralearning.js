@@ -1,10 +1,10 @@
 // dist/ultralearning.js
 // Zhixing Ultralearning OS: Synthesizing Scott H. Young's "Ultralearning" (9 Principles)
-// & "Get Better at Anything" (See · Do · Feedback, 12 Maxims) for Junior High Mastery -> GSAT 頂頂標.
+// & "Get Better at Anything" (See · Do · Feedback, 12 Maxims) for Taiwan Junior High 108-Curriculum & CAP 5A++ Mastery.
 
-import { unitUltraData, gsatTopTierBlueprint } from './ultralearning-data.js';
+import { unitUltraData, gsatTopTierBlueprint, capTopTierBlueprint } from './ultralearning-data.js';
 
-export { unitUltraData, gsatTopTierBlueprint };
+export { unitUltraData, gsatTopTierBlueprint, capTopTierBlueprint };
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
@@ -65,7 +65,7 @@ export function computeSweetSpotMetrics(state = {}, units = [], allQuestions = [
     } else {
       zone = 'overkill';
       zoneLabel = '🏆 熟練自動化區（> 88%）';
-      zoneAdvice = '基礎題已趨近自動化！避免陷入假性流暢（Autopilot），立即升級挑戰「無提示跨科盲測」或直接切入「學測頂標 Overkill」真題！';
+      zoneAdvice = '基礎題已趨近自動化！避免陷入假性流暢（Autopilot），立即升級挑戰「無提示跨科盲測」或直接切入「會考 5A++ 歷屆壓軸」真題！';
       zoneColor = 'top';
     }
   }
@@ -224,7 +224,7 @@ export function evaluateFreeRecall(text = '', keywords = []) {
   if (normalized.length < 10) {
     verdict = '先不看講義，多寫出至少 1–2 句你記得的核心規則與例子，大腦提取越費力，記憶就越牢固！';
   } else if (coveragePercent >= 80) {
-    verdict = '🌟 極佳提取品質！你已能脫離講義獨立重構本課核心概念骨架，可直接挑戰交錯盲測或學測延伸題。';
+    verdict = '🌟 極佳提取品質！你已能脫離講義獨立重構本課核心概念骨架，可直接挑戰交錯盲測或近七年會考歷屆真題。';
   } else if (coveragePercent >= 50) {
     verdict = '👍 掌握一半以上核心脈絡！請重點補齊下方漏掉的關鍵詞，明天再做一次 60 秒快回想。';
   } else {
@@ -283,11 +283,11 @@ export function getExposureStage(state = {}, units = [], allQuestions = []) {
   const history = Array.isArray(state.history) ? state.history : [];
   const hasInterleaved = history.some(h => String(h.title || '').includes('交錯') || String(h.title || '').includes('盲測'));
   const hasTimed = history.some(h => h.mode === 'exam');
-  let hasGsat = false;
+  let hasCapMastery = false;
   try {
     if (typeof localStorage !== 'undefined') {
-      const gsatHist = JSON.parse(localStorage.getItem('gsat-practice-history-v1') || '[]');
-      hasGsat = Array.isArray(gsatHist) && gsatHist.length > 0;
+      const capHist = JSON.parse(localStorage.getItem('cap-practice-history-v1') || '[]');
+      hasCapMastery = Array.isArray(capHist) && capHist.length >= 2;
     }
   } catch {}
 
@@ -330,12 +330,12 @@ export function getExposureStage(state = {}, units = [], allQuestions = []) {
     },
     {
       level: 5,
-      title: 'Lv.5 學測頂頂標 Overkill 超載突破',
-      bookRef: '《超速學習》P3 超載法 (Overkill) × P9 跨界實驗',
-      desc: '以「降維打擊」心態挑戰 111–115 學測歷屆真題（國綜/國寫/英/數A/數B/自然/社會），站穩頂標！',
-      done: hasGsat,
-      actionHref: '#/gsat',
-      actionLabel: '直闖學測歷屆模考 →'
+      title: 'Lv.5 會考 5A++ 頂標壓軸與寫作突破',
+      bookRef: '《超速學習》P3 直接實戰 × P9 跨界實驗',
+      desc: '系統整合 109–115 近七年會考 41 卷（國文・寫作・英讀・英聽・數學・自然・社會）與 17 次段考壓軸，穩站 5A++！',
+      done: hasCapMastery,
+      actionHref: '#/cap-hub',
+      actionLabel: '直闖會考頂標總部 →'
     }
   ];
 
@@ -399,14 +399,14 @@ export function renderHomeUltralearningBanner(state, units, subjects, allQuestio
   const topWeak = bottlenecks[0]?.unit || units[0];
 
   return `
-  <section class="ultra-home-strip" aria-label="超學習與學測頂標指揮列">
+  <section class="ultra-home-strip" aria-label="超學習與會考頂標指揮列">
     <div class="ultra-home-head">
       <div>
         <span class="ultra-pill">🚀 Ultralearning × Get Better at Anything 學習引擎</span>
-        <h2>國中全科 188 單元 ➔ 會考 5A++ ➔ 學測頂頂標</h2>
+        <h2>國中全科 21 科 188 單元 ➔ 17 次段考 ➔ 會考 5A++ 頂標</h2>
         <p class="ultra-sub">融合 Scott H. Young 雙書科學方法：<strong>先看示範（See）➔ 85% 甜蜜點與交錯盲測（Do）➔ 信心校準與瓶頸修復（Feedback）</strong>。</p>
       </div>
-      <a class="button" href="#/ultralearning">開啟超學習·頂標總部 →</a>
+      <a class="button" href="#/ultralearning">開啟超學習·會考總部 →</a>
     </div>
 
     <div class="ultra-home-metrics">
@@ -421,9 +421,9 @@ export function renderHomeUltralearningBanner(state, units, subjects, allQuestio
         <small>已閱讀 ${sweet.readCount} 課 · 挖空補全 ${sweet.completionsCount} 課 · 白紙回想 ${sweet.freeRecallsCount} 課</small>
       </div>
       <div class="ultra-metric-card">
-        <span class="ultra-metric-label">學測頂頂標先備奠基度</span>
-        <strong>${gsat.overallFoundation}% 七科聯動</strong>
-        <small>直通 108–115 學測 53 卷 · 2,216 題真題實戰</small>
+        <span class="ultra-metric-label">會考 5A++ 七大軌道奠基度</span>
+        <strong>${gsat.overallFoundation}% 七軌聯動</strong>
+        <small>直通 109–115 會考 41 卷 · 1,674 題官方真題實戰</small>
       </div>
     </div>
 
@@ -440,9 +440,9 @@ export function renderHomeUltralearningBanner(state, units, subjects, allQuestio
         <span>🎯 狙擊最弱瓶頸特訓</span>
         <small>Direct-Then-Drill 精準回練</small>
       </button>
-      <a class="ultra-action-btn" href="#/gsat">
-        <span>🎓 學測頂標 Overkill 挑戰</span>
-        <small>國綜・國寫・英・數A/B・自然・社會</small>
+      <a class="ultra-action-btn" href="#/pastpapers">
+        <span>🎯 近七年會考歷屆全真挑戰</span>
+        <small>國文・寫作・英讀・英聽・數學・自然・社會</small>
       </a>
     </div>
   </section>`;
@@ -494,14 +494,14 @@ export function renderUltralearningCommandCenter(state, units, subjects, allQues
   <div class="ultra-hub">
     <header class="ultra-hero">
       <div class="eyebrow">ULTRALEARNING × GET BETTER AT ANYTHING OS</div>
-      <h1>知行超學習總部｜掌握國中全科 ➔ 衝刺學測頂頂標</h1>
+      <h1>知行超學習總部｜精通國中 21 科學程 ➔ 衝刺會考 5A++</h1>
       <p class="ultra-hero-lead">
-        任何背景的學習者，只要按照 <strong>See（看懂專家隱性思維）➔ Do（85% 甜蜜點＋交錯盲測＋挖空補全）➔ Feedback（信心校準＋瓶頸特訓）</strong> 閉環迭代，都能徹底精通 108 課綱 21 科 188 單元，並穩步拿下會考 5A++ 與學測 14–15 級分頂頂標。
+        任何程度的國中同學，只要按照 <strong>See（看懂專家隱性思維）➔ Do（85% 甜蜜點＋交錯盲測＋挖空補全）➔ Feedback（信心校準＋瓶頸特訓）</strong> 閉環迭代，都能徹底精通 108 課綱八大領域 21 科 188 單元，穩步拿下每次段考滿分與國中教育會考 5A++ 頂標。
       </p>
       <div class="ultra-hero-actions">
         <button type="button" class="button" id="ultra-btn-interleaved-core">🔀 啟動 10 題無提示交錯盲測</button>
         <button type="button" class="button secondary" id="ultra-btn-drill-weak">🎯 啟動最弱瓶頸特訓 (Drill)</button>
-        <a class="button ghost" href="#/gsat">🎓 挑戰 115 學測真題 (Overkill) →</a>
+        <a class="button ghost" href="#/pastpapers">▤ 挑戰 109–115 會考官方真題 →</a>
       </div>
     </header>
 
@@ -520,7 +520,7 @@ export function renderUltralearningCommandCenter(state, units, subjects, allQues
         <div class="ultra-gauge-zones">
           <span class="g-overload">0–64% 負荷過高（回看示範）</span>
           <span class="g-sweet">65–88% ★ 85% 黃金甜蜜點</span>
-          <span class="g-overkill">89–100% 升級學測 Overkill</span>
+          <span class="g-overkill">89–100% 挑戰會考壓軸全真卷</span>
         </div>
         <div class="ultra-gauge-bar">
           <div class="ultra-gauge-marker" style="left:${sweet.accuracy !== null ? sweet.accuracy : 5}%;" title="目前答對率 ${sweet.accuracy ?? 0}%">
@@ -542,7 +542,7 @@ export function renderUltralearningCommandCenter(state, units, subjects, allQues
       <span class="tag accent">《GBAA》Ch.7 變異勝於重複 × Ch.10 練習必須貼近現實</span>
       <h2>🔀 無提示交錯變異特訓引擎（Blind-Context Interleaved Trainer）</h2>
       <p class="muted">
-        為什麼平時分章節寫講義都會，段考、會考與學測卻突然卡住？因為課本標題先「暴雷」了公式！
+        為什麼平時分章節寫講義都會，段考與國中會考卻突然卡住？因為課本標題先「暴雷」了公式！
         本模式在作答過程中<strong>自動隱藏單元名稱與章節提示</strong>，跨單元隨機交錯出題，逼迫大腦像真實考場一樣先辨識模型（Problem Search）再破題。
       </p>
       <div class="ultra-interleave-grid">
@@ -604,11 +604,11 @@ export function renderUltralearningCommandCenter(state, units, subjects, allQues
       </div>
     </section>
 
-    <!-- 4. Vertical Mastery Blueprint: 國中全科 ➔ 學測頂頂標 (14-15 級分) -->
+    <!-- 4. Vertical Mastery Blueprint: 國中全科 ➔ 會考 5A++ 頂標 -->
     <section class="panel ultra-panel">
-      <span class="tag accent">終極目標：國中 188 單元全掌握 ➔ 學測頂頂標（14–15 級分）</span>
-      <h2>🎓 七大學測考科 × 國中先備基石垂直升維藍圖</h2>
-      <p class="muted">學測頂標不是高三才開始衝刺，而是把國中 188 單元的「概念本質、解題程序自動化、交錯辨識能力」打成鋼骨，再透過高階真題超載（Overkill）降維打擊！</p>
+      <span class="tag accent">終極目標：國中 8 領域 21 科 188 單元全掌握 ➔ 國中教育會考 5A++ 頂標</span>
+      <h2>🏆 國中教育會考七大軌道 × 188 單元精熟作戰藍圖</h2>
+      <p class="muted">會考 5A++ 不是九下才開始衝刺，而是從七年級起把 188 單元的「概念本質、解題程序自動化、無提示交錯辨識能力」打成鋼骨，再透過近七年官方真題實戰全面制霸！</p>
       <div class="ultra-gsat-grid">
         ${gsat.rows.map(r => `
           <article class="ultra-gsat-card">
@@ -617,7 +617,7 @@ export function renderUltralearningCommandCenter(state, units, subjects, allQues
               <span class="tag accent">${esc(r.target)}</span>
             </div>
             <div class="ultra-gsat-progress">
-              <div class="row"><small>國中先備奠基度（${r.masteredUnitCount}/${r.relatedUnitCount} 單元精熟）</small><strong>${r.foundationPercent}%</strong></div>
+              <div class="row"><small>國中對應單元精熟度（${r.masteredUnitCount}/${r.relatedUnitCount} 單元精熟）</small><strong>${r.foundationPercent}%</strong></div>
               <progress value="${r.foundationPercent}" max="100"></progress>
             </div>
             <ul class="ultra-skill-list">
@@ -625,12 +625,13 @@ export function renderUltralearningCommandCenter(state, units, subjects, allQues
             </ul>
             <p class="ultra-protocol"><strong>🧠 超學習頂標協議：</strong>${esc(r.ultraProtocol)}</p>
             <div class="ultra-gsat-links">
-              <span class="subtle">國中核心先備入口：</span>
+              <span class="subtle">國中核心課程入口：</span>
               ${r.jhSubjects.slice(0, 4).map(sid => `<a class="chip" href="#/subject/${esc(sid)}">${esc(subjectMap[sid]?.name || sid)}</a>`).join('')}
             </div>
             <div class="actions" style="margin-top:10px;">
-              <a class="button small" href="#/gsat-exam/${esc(r.overkillExams[0])}?mode=practice">🚀 挑戰 ${esc(r.overkillExams[0].split('-')[0])} 學測逐題練習</a>
-              <a class="button small secondary" href="#/gsat-exam/${esc(r.overkillExams[0])}?mode=exam">⏱️ 限時全真模擬</a>
+              ${r.id === 'cap-writing'
+                ? `<a class="button small" href="#/writing">✍️ 進入 50 分鐘會考寫作工坊</a><a class="button small secondary" href="#/cap-hub">🏆 會考評分規準</a>`
+                : `<a class="button small" href="#/cap-exam/${esc(r.overkillExams[0])}?mode=practice">🚀 挑戰 ${esc(r.overkillExams[0].split('-')[0])} 會考逐題練習</a><a class="button small secondary" href="#/cap-exam/${esc(r.overkillExams[0])}?mode=exam">⏱️ 限時全真模擬</a>`}
             </div>
           </article>
         `).join('')}
@@ -670,17 +671,17 @@ export function renderUltralearningCommandCenter(state, units, subjects, allQues
       <div class="table-wrap">
         <table>
           <thead>
-            <tr><th>認知科學原則（書中出處）</th><th>為什麼影響國中精熟與學測頂標</th><th>知行學院落地功能（點擊直達）</th></tr>
+            <tr><th>認知科學原則（書中出處）</th><th>為什麼影響國中段考與會考 5A++</th><th>知行學院落地功能（點擊直達）</th></tr>
           </thead>
           <tbody>
             <tr><td><strong>1. 元學習地圖（Ultralearning P1）</strong></td><td>先分清「概念 / 事實 / 程序」，減少 50% 無效死背。</td><td>每課頂部「元學習藍圖」＋<a href="#/courses">全科地圖</a></td></tr>
             <tr><td><strong>2. 臨摹➔補全➔原創（GBAA Ch.2/5）</strong></td><td>挖空補全題（Completion Problem）大幅降低工作記憶負荷並加速圖式內化。</td><td>全 188 課「🧩 挖空補全演練」＋「SEE / DO / FEEDBACK 聚焦模式」</td></tr>
             <tr><td><strong>3. 專家隱性知識顯性化（GBAA Ch.4）</strong></td><td>用 PARI 模型把高手瞬間「看穿題眼」的反射拆成 4 個可學步驟。</td><td>全 188 課「🔬 PARI 專家思維透視卡」</td></tr>
-            <tr><td><strong>4. 變異勝於重複 × 貼近實戰（GBAA Ch.7/10）</strong></td><td>無章節提示的交錯混考能真正遷移到陌生會考／學測素養題。</td><td>上方「🔀 無提示交錯變異特訓」＋<a href="#/pastpapers">近七年會考</a></td></tr>
+            <tr><td><strong>4. 變異勝於重複 × 貼近實戰（GBAA Ch.7/10）</strong></td><td>無章節提示的交錯混考能真正遷移到陌生段考與會考素養題。</td><td>上方「🔀 無提示交錯變異特訓」＋<a href="#/pastpapers">近七年會考</a></td></tr>
             <tr><td><strong>5. 主動提取：白紙回想＋問題本（Ultralearning P5）</strong></td><td>提取練習比重複畫重點強 2–3 倍，問題本把筆記變成考前武器。</td><td>每課「📄 白紙自由回想」＋「❓ 個人問題本」＋<a href="#/review">間隔複習</a></td></tr>
-            <tr><td><strong>6. 掙扎計時器與深度直覺（Ultralearning P8）</strong></td><td>遇難題不立刻看解答，給大腦 2–5 分鐘搜尋空間，建立真數學物理直覺。</td><td>每課與考場內建「⏳ 深度思考掙扎計時器」</td></tr>
+            <tr><td><strong>6. 掙扎計時器與深度直覺（Ultralearning P8）</strong></td><td>遇難題不立刻看解答，給大腦 2–5 分鐘搜尋空間，建立真數理直覺。</td><td>每課與考場內建「⏳ 深度思考掙扎計時器」</td></tr>
             <tr><td><strong>7. 信心校準與反轉重學（GBAA Ch.9/11）</strong></td><td>「高信心卻答錯」是最危險的失分元凶，必須優先標定並徹底 Unlearn。</td><td>測驗「🎯 信心校準」＋<a href="#/review">高信心盲區優先消滅</a></td></tr>
-            <tr><td><strong>8. 直接超載法 Overkill（Ultralearning P3）</strong></td><td>用更高維度（學測真題）訓練，回頭解國中會考與段考便游刃有餘。</td><td><a href="#/gsat">學測 8 年 53 卷 2,216 題全科模考</a></td></tr>
+            <tr><td><strong>8. 直接實戰與全真壓力適應（Ultralearning P3）</strong></td><td>直接練近七年官方會考真題與 17 次段考高頻考點，進正式考場游刃有餘。</td><td><a href="#/pastpapers">109–115 會考 41 卷 1,674 題</a>＋<a href="#/cap-hub">會考×段考總部</a></td></tr>
           </tbody>
         </table>
       </div>
@@ -786,9 +787,9 @@ export function renderLessonUltralearningTop(u, state = {}) {
 
   return `
   <section class="lesson-step ultra-meta-section" id="step-ultralearning" data-phase="see">
-    <div class="step-label">ULTRALEARNING P1 · METALEARNING & GSAT BRIDGE</div>
+    <div class="step-label">ULTRALEARNING P1 · METALEARNING & CAP 5A++ BRIDGE</div>
     <div class="row">
-      <h2>🧭 超學習元認知地圖 × 學測頂標垂直銜接</h2>
+      <h2>🧭 超學習元認知地圖 × 國中教育會考 A++ 精熟對接</h2>
       <div class="ultra-status-badges">
         <span class="tag ${isCompDone ? 'success' : ''}">${isCompDone ? '✓ 挖空補全完成' : '🧩 待做挖空補全'}</span>
         <span class="tag ${isRecallDone ? 'success' : ''}">${isRecallDone ? '✓ 白紙回想完成' : '📄 待做白紙回想'}</span>
@@ -827,13 +828,13 @@ export function renderLessonUltralearningTop(u, state = {}) {
     <div class="ultra-gsat-bridge-box">
       <div class="row">
         <div>
-          <span class="tag accent">🎓 國中 ➔ 高中 ➔ ${esc(gb.gsatSubjectName)} 頂頂標銜接</span>
-          <p style="margin:8px 0 4px;"><strong>高階演化：</strong>${esc(gb.seniorEvolution)}</p>
+          <span class="tag accent">🏆 國中段考 ➔ ${esc(gb.gsatSubjectName)} 5A++ 精熟對接</span>
+          <p style="margin:8px 0 4px;"><strong>會考跨章演進：</strong>${esc(gb.seniorEvolution)}</p>
           <p style="margin:0;"><strong>頂標突破心法：</strong>${esc(gb.topTierTactic)}</p>
         </div>
         <div class="ultra-gsat-cta">
-          <a class="button small" href="#/gsat-exam/${esc(gb.recommendedGsatExamId)}?mode=practice">🚀 體驗 ${esc(gb.recommendedGsatLabel)} →</a>
-          <a class="button small secondary" href="#/ultralearning">查看七科頂標藍圖</a>
+          <a class="button small" href="#/cap-exam/${esc(gb.recommendedGsatExamId)}?mode=practice">🚀 挑戰 ${esc(gb.recommendedGsatLabel)} →</a>
+          <a class="button small secondary" href="#/ultralearning">查看會考七軌藍圖</a>
         </div>
       </div>
     </div>
@@ -888,10 +889,10 @@ export function renderLessonUltralearningDo(u, state = {}) {
         <div>
           <span class="tag">⏳ Ultralearning P8 × 馬斯克第一性原理 · 掙扎計時保護鎖</span>
           <h3>遇見難題別秒看詳解！讓大腦從底層公理自行推導 2–10 分鐘</h3>
-          <p class="subtle">破除「看懂詳解就以為自己會了」的解釋深度錯覺：國中建議 2–5 分鐘，高中／大學建議啟用 10 分鐘深度掙扎！</p>
+          <p class="subtle">破除「看懂詳解就以為自己會了」的解釋深度錯覺：一般段考題建議 2 分鐘深思，會考壓軸與數學非選建議啟用 5–10 分鐘深度思考！</p>
         </div>
         <div class="struggle-timer-box">
-          <div class="struggle-clock" id="ultra-struggle-clock">${['senior', 'university'].includes(state.threeEngine?.stage) ? '10:00' : '02:00'}</div>
+          <div class="struggle-clock" id="ultra-struggle-clock">02:00</div>
           <div class="struggle-btns">
             <button type="button" class="button small" id="ultra-struggle-start" data-sec="120">2 分鐘深思</button>
             <button type="button" class="button small secondary" id="ultra-struggle-5m" data-sec="300">5 分鐘壓軸</button>
@@ -1035,7 +1036,7 @@ export function wireLessonUltralearningSuite(root, u, state, callbacks = {}) {
   if (s2Btn) s2Btn.onclick = () => { startTimer(120); if (toast) toast('⏳ 2 分鐘深度掙扎計時開始：先別偷看解答，試著自己寫出推導！'); };
   if (s5Btn) s5Btn.onclick = () => { startTimer(300); if (toast) toast('⏳ 5 分鐘壓軸挑戰計時開始：畫圖、舉特例、檢驗邊界！'); };
   if (s10Btn) s10Btn.onclick = () => { startTimer(600); if (toast) toast('🔒 10 分鐘第一性原理掙扎鎖啟動：從底層公理反推，徹底破除解釋深度錯覺！'); };
-  if (stopBtn) stopBtn.onclick = () => { clearInterval(activeStruggleInterval); if (clockEl) clockEl.textContent = ['senior', 'university'].includes(state.threeEngine?.stage) ? '10:00' : '02:00'; };
+  if (stopBtn) stopBtn.onclick = () => { clearInterval(activeStruggleInterval); if (clockEl) clockEl.textContent = '02:00'; };
 
   // 4. Blank-Sheet Free Recall + Blindfold Lesson Toggle
   const blindBtn = root.querySelector('#ultra-blind-toggle');
@@ -1134,41 +1135,44 @@ export function wireLessonUltralearningSuite(root, u, state, callbacks = {}) {
 }
 
 // ---------------------------------------------------------------------------
-// 5. GSAT Landing Page Bridge (#/gsat): 國中基礎 ➔ 學測頂頂標導航儀表板
+// 5. CAP 5A++ Landing Page Bridge: 國中全科 ➔ 會考 5A++ 頂標導航儀表板
 // ---------------------------------------------------------------------------
 
 export function renderGsatTopTierBridge(state = {}, units = [], allQuestions = []) {
-  const gsat = getGsatReadinessMetrics(state, units, allQuestions);
+  const cap = getGsatReadinessMetrics(state, units, allQuestions);
   return `
-  <section class="panel ultra-gsat-bridge-panel" aria-label="國中全科到學測頂頂標超學習導航">
+  <section class="panel ultra-gsat-bridge-panel" aria-label="國中全科到會考 5A++ 超學習導航">
     <div class="row">
       <div>
-        <span class="tag accent">🚀 Ultralearning Overkill × 國中 ➔ 學測頂頂標雙軌引擎</span>
-        <h2>國中全科奠基 ➔ 學測 14–15 級分頂頂標作戰藍圖</h2>
+        <span class="tag accent">🚀 Ultralearning × 國中 21 科 188 單元 ➔ 會考 5A++ 雙軌引擎</span>
+        <h2>國中全科奠基 ➔ 國中教育會考 5A++ 頂標作戰藍圖</h2>
       </div>
       <a class="button small secondary" href="#/ultralearning">開啟超學習指揮總部 →</a>
     </div>
     <p class="muted">
-      別等高三才準備學測！依《超速學習》<strong>直接超載法（Overkill）</strong>與《Get Better at Anything》<strong>領域特定圖式累積（Ch.6）</strong>，現在就看清每一科「國中先備基石（整體已奠基 <strong>${gsat.overallFoundation}%</strong>）➔ 學測頂標真題」的對應路徑：
+      從七年級起穩紮穩打！依《超速學習》<strong>直接實戰法</strong>與《Get Better at Anything》<strong>領域特定圖式累積（Ch.6）</strong>，看清每一科「國中課程單元（整體已奠基 <strong>${cap.overallFoundation}%</strong>）➔ 會考官方歷屆真題」的完整對應路徑：
     </p>
     <div class="ultra-gsat-mini-grid">
-      ${gsat.rows.map(r => `
+      ${cap.rows.map(r => `
         <div class="ultra-gsat-mini-card">
           <div class="row">
             <strong>${esc(r.name)}</strong>
             <span class="tag">${esc(r.target)}</span>
           </div>
           <div class="ultra-gsat-progress">
-            <div class="row"><small>國中先備精熟 ${r.masteredUnitCount}/${r.relatedUnitCount} 課</small><strong>${r.foundationPercent}%</strong></div>
+            <div class="row"><small>國中單元精熟 ${r.masteredUnitCount}/${r.relatedUnitCount} 課</small><strong>${r.foundationPercent}%</strong></div>
             <progress value="${r.foundationPercent}" max="100"></progress>
           </div>
           <p class="subtle" style="margin:6px 0 8px;">${esc(r.ultraProtocol)}</p>
           <div class="actions" style="margin:0;">
-            <a class="button small" href="#/gsat-exam/${esc(r.overkillExams[0])}?mode=practice">逐題練習 ${esc(r.overkillExams[0].split('-')[0])} 卷</a>
-            <a class="button small ghost" href="#/subject/${esc(r.jhSubjects[0])}">補強國中基石</a>
+            ${r.id === 'cap-writing'
+              ? `<a class="button small" href="#/writing">進入寫作工坊</a>`
+              : `<a class="button small" href="#/cap-exam/${esc(r.overkillExams[0])}?mode=practice">逐題練習 ${esc(r.overkillExams[0].split('-')[0])} 卷</a>`}
+            <a class="button small ghost" href="#/subject/${esc(r.jhSubjects[0])}">補強國中單元</a>
           </div>
         </div>
       `).join('')}
     </div>
   </section>`;
 }
+export const renderCapTopTierBridge = renderGsatTopTierBridge;

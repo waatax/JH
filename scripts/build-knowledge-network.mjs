@@ -854,7 +854,7 @@ function generateDefaultNode(unit) {
       { unitId: 'chinese-4', reason: `掌握文本關鍵字詞、長篇資訊與多文本圖表分析`, badge: '語文理解' }
     ],
     tags: [s.name, `${unit.grade}年級核心`, `${domain}素養`, '生活情境遷移'],
-    senior: `銜接高中${s.name}深化課程與大考學測跨科素養題組整合思考`
+    senior: `國中 108 課綱${s.name}核心素養：串聯校內段考實作與跨領域生活情境應用`
   };
 }
 
@@ -873,7 +873,7 @@ for (const u of units) {
           { unitId: 'civics-3', reason: '現代民主制度起源於歷史上政制演進、革命與人權法治抗爭', badge: '歷史法政' }
         ],
         tags: ['時序因果', '史料批判', '歷史變遷', '多元觀點'],
-        senior: '高中歷史：專題式歷史探究、跨區域史料比對與歷史解釋建構'
+        senior: '會考社會 A++ 歷史核心：跨時代因果脈絡、一手史料比對與歷史詮釋題組'
       };
     } else if (u.subject === 'geography') {
       fullNetwork[u.id] = {
@@ -883,7 +883,7 @@ for (const u of units) {
           { unitId: 'earth-3', reason: '氣候要素、鋒面雨與洋流循環直接塑造區域自然景觀', badge: '地科氣候' }
         ],
         tags: ['人地關係', '空間分佈', '地圖判讀', '區域差異'],
-        senior: '高中地理：地理資訊系統GIS、地表系統空間分析與全球化區域整合'
+        senior: '會考社會 A++ 地理核心：比例尺、等高線地形、氣候圖判讀與全球產業互動'
       };
     } else if (u.subject === 'civics') {
       fullNetwork[u.id] = {
@@ -893,7 +893,7 @@ for (const u of units) {
           { unitId: 'math-7', reason: '經濟學機會成本、市場供需曲線與有限資源不等式配置', badge: '數理經濟' }
         ],
         tags: ['權利義務', '民主制度', '市場經濟', '公共參與'],
-        senior: '高中公民：憲法法治原則、總體經濟學模型與國際政治地緣賽局'
+        senior: '會考社會 A++ 公民核心：民主憲政、現行法制案例與機會成本供需經濟題組'
       };
     } else if (u.subject === 'chinese') {
       fullNetwork[u.id] = {
@@ -903,7 +903,7 @@ for (const u of units) {
           { unitId: 'civics-1', reason: '多元文化文本閱讀增進對不同族群生活哲學之理解', badge: '文化涵養' }
         ],
         tags: ['閱讀理解', '篇章結構', '修辭意象', '思維表達'],
-        senior: '高中國文：學測國寫知性情意雙題、文言深層意涵與批判論辯'
+        senior: '會考國文 A++ 核心：白話長文題組、古今雙文對讀與會考寫作測驗 5–6 級分'
       };
     } else if (u.subject === 'english') {
       fullNetwork[u.id] = {
@@ -913,12 +913,34 @@ for (const u of units) {
           { unitId: 'geography-6', reason: '英語為國際溝通共通語，連結全球文化地景與跨國交流', badge: '國際視野' }
         ],
         tags: ['句型文法', '語境溝通', '閱讀素養', '跨文化理解'],
-        senior: '高中英文：學測英文長篇題組、大考英作圖表與論說文佈局'
+        senior: '會考英語 A++ 核心：1,200 基礎字彙、長篇閱讀克漏字與原音聽力 21 題滿分'
       };
     } else {
       fullNetwork[u.id] = generateDefaultNode(u);
     }
   }
+  // Ensure every single unit's horizon focuses strictly on Taiwan 108 Junior High Curriculum & CAP 5A++
+  const subjMeta = subjectById[u.subject] || { name: '國中學科' };
+  const capTrackBySubject = {
+    math: '會考數學 A++（選擇壓軸＋非選證明）',
+    chinese: '會考國文 A++（長文素養＋寫作 5–6 級分）',
+    english: '會考英語 A++（閱讀 80%＋聽力 20%）',
+    physics: '會考自然 A++（物理實驗與圖表推論）',
+    chemistry: '會考自然 A++（粒子觀與化學計量）',
+    biology: '會考自然 A++（對照實驗與恆定遺傳）',
+    earth: '會考自然 A++（天文板塊與氣象圖表）',
+    history: '會考社會 A++（時空因果與史料判讀）',
+    geography: '會考社會 A++（地圖等高線與氣候圖）',
+    civics: '會考社會 A++（現行法制與生活經濟）'
+  };
+  const node = fullNetwork[u.id];
+  const tagSummary = (node.tags || []).slice(0, 3).join('、') || u.title;
+  const linkHint = (node.crossLinks || []).slice(0, 2).map(c => c.badge).filter(Boolean).join('與');
+  const capLabel = capTrackBySubject[u.subject] || `國中 108 課綱${subjMeta.name}多元評量與跨域素養`;
+  fullNetwork[u.id] = {
+    ...node,
+    senior: `${capLabel}：以「${tagSummary}」為核心${linkHint ? `，串聯${linkHint}跨科情境與九年級總複習綜合應用` : '，深化段考與九年級跨單元綜合應用'}`
+  };
 }
 
 // Generate the output JavaScript file
@@ -933,7 +955,7 @@ export function getKnowledgeNode(unitId) {
     prerequisites: [],
     crossLinks: [],
     tags: ['觀念核心', '課綱必修'],
-    senior: '銜接高中升學必備素養'
+    senior: '銜接國中段考與教育會考 5A++ 核心素養'
   };
 }
 
@@ -1010,12 +1032,12 @@ export function renderKnowledgeMesh(u) {
             <text x="75" y="55" font-size="8.5" fill="#755a30" text-anchor="middle">\${crossLinks[0]?.badge || '跨科整合'}</text>
           </g>
 
-          <!-- Right Bottom Node: Senior Horizon -->
+          <!-- Right Bottom Node: CAP Horizon -->
           <g transform="translate(480, 96)">
             <rect width="150" height="64" rx="8" fill="#edf4fa" stroke="#3b789e" stroke-width="1.4"/>
-            <text x="75" y="22" font-size="10" font-weight="700" fill="#2b5977" text-anchor="middle">🎓 高中學測遠眺</text>
+            <text x="75" y="22" font-size="10" font-weight="700" fill="#2b5977" text-anchor="middle">🏆 國中會考展望</text>
             <text x="75" y="42" font-size="9" fill="#1e322d" text-anchor="middle">\${node.senior.slice(0, 11)}…</text>
-            <text x="75" y="55" font-size="8.5" fill="#4f6e62" text-anchor="middle">會考 × 學測連貫視野</text>
+            <text x="75" y="55" font-size="8.5" fill="#4f6e62" text-anchor="middle">段考 × 會考連貫視野</text>
           </g>
         </svg>
       </div>
@@ -1071,10 +1093,10 @@ export function renderKnowledgeMesh(u) {
         </div>
       </div>
 
-      <!-- Senior Horizon & Concept Tags Footer -->
+      <!-- CAP Horizon & Concept Tags Footer -->
       <div class="mesh-footer-box">
         <div class="mesh-senior-row">
-          <span class="mesh-senior-badge">🎓 高中學測視野延伸</span>
+          <span class="mesh-senior-badge">🏆 國中會考延伸視野</span>
           <p class="mesh-senior-desc">\${node.senior}</p>
         </div>
         <div class="mesh-tags-row">

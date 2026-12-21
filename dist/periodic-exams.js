@@ -229,7 +229,7 @@ export function renderPeriodicExamsPage(container, targetId) {
           <span class="section-icon">🎨</span>
           <h3>【108 課綱多元領域期中／期末評量預備】藝能・科技・健體・綜合・本土語（共 ${extUnits.length} 課）</h3>
         </div>
-        <p class="muted" style="margin:0 0 14px;">國中各學期段考與期末考除五大學科外，資訊科技、生活科技、視覺藝術、音樂、表藝、健教、體育、家政、童軍、輔導與本土語／臺灣手語皆計入學期總成績，並深化會考跨領域素養情境與高中職多元選修的重要先備能力！</p>
+        <p class="muted" style="margin:0 0 14px;">國中各學期段考與期末考除五大學科外，資訊科技、生活科技、視覺藝術、音樂、表藝、健教、體育、家政、童軍、輔導與本土語／臺灣手語皆計入學期總成績，並深化會考跨領域素養情境與全人多元發展的核心能力！</p>
         <div class="tve-unit-cards-grid">
           ${extUnits.map(u => {
             const s = subjectById[u.subject];

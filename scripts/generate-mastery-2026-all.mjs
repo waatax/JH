@@ -300,15 +300,15 @@ const SUBJ_DNA = {
     rhymeCue: '平結接繩稱人圈，雙套緊綁木樁間，溪水變濁快上岸，無痕山林垃圾還！'
   },
   guidance: {
-    teenScene: '段考前壓力爆表穩住心態、跟爸媽或朋友吵架用我訊息和好、測出自己的 RIASEC 興趣規劃會考與高中職志願',
+    teenScene: '段考前壓力爆表穩住心態、跟爸媽或朋友吵架用我訊息和好、測出自己的 RIASEC 興趣規劃國中學習與會考衝刺目標',
     kangStyle: '引導青春期自我覺察、情緒 ABC 認知轉念與同理心傾聽，學習以「我訊息」清楚表達感受與需求。',
     kangTip: '輔導評量必考「我訊息結構：當（客觀事件）＋我覺得（真實情緒）＋我希望（具體請求）」，絕不帶人身指責（「你每次都…」）！',
     hanStyle: '結合理性時間管理（重要緊急四象限）、番茄鐘專注法、主動提取與間隔複習，將學習策略化為日常習慣。',
     hanTip: '時間管理四象限中，段考預習、運動與長遠規劃屬於「重要但不緊急（第二象限）」，提早安排就能避免考前熬夜崩潰！',
-    nanStyle: '導入 Holland 生涯興趣六型（RIASEC：實用、研究、藝術、社會、企業、事務）與國中畢業多元升學進路（普高／技高／綜高／五專）決策矩陣。',
+    nanStyle: '導入 Holland 生涯興趣六型（RIASEC：實用、研究、藝術、社會、企業、事務）與國中個人優勢盤點及理性決策平衡單。',
     nanTip: '生涯決策題強調「沒有單一完美標準答案」，須綜合考量個人興趣、能力優勢、價值觀與會考免試入學資訊後做出負責任選擇。',
     capBooks: '教育部 108 綜合活動領綱（輔導）× 十二年國教會考免試入學與多元進路生涯手冊',
-    capHack: '輔導科與生涯升學滿分心法：溝通用「我訊息」、讀書搶攻「重要不緊急第二象限」、選志願對照「RIASEC＋普高／技高／綜高／五專實地參訪」！',
+    capHack: '輔導科與生涯探索滿分心法：溝通用「我訊息」、讀書搶攻「重要不緊急第二象限」、生涯規劃對照「RIASEC 六型興趣與理性決策平衡單」！',
     rhymeCue: '事件感受加希望，我訊息不帶責罵，重要不急先安排，六型興趣找生涯！'
   },
   local: {
@@ -377,7 +377,7 @@ function buildUnitEntry(u) {
   // Safe statutory/curriculum special notes
   let specialNote = '';
   if (u.id === 'math-18') {
-    specialNote = '（108 課綱 F-9-1/F-9-2 聚焦頂點式圖形平移與開口極值，一般式配方法與判別式歸為升高中延伸銜接）';
+    specialNote = '（108 課綱 F-9-1/F-9-2 國中會考聚焦頂點式圖形平移、對稱軸與開口極值，一般式配方法非國中會考部定範圍）';
   } else if (u.subject === 'civics') {
     specialNote = '（依臺灣現行最新法制：民法成年 18 歲、國民法官 23 歲、憲法法庭與懲戒法院）';
   } else if (u.subject === 'health') {
@@ -412,7 +412,7 @@ function buildUnitEntry(u) {
     [
       '部編與會考銜接',
       `依據教育部 108 課綱 ${codes}（${oa.scope ? stripEnd(oa.scope).slice(0, 56) : `${gradeLabel}階段核心學習指標`}），完整對接${dna.capBooks}中的「${capSubj}」關鍵評量重點。`,
-      `${dna.capHack}國中階段先把「${u.title}」的「${clean(r0[0])}」與「${clean(r2[0])}」練熟，上國中教育會考與升高中先修考場直接贏在起跑點！`
+      `${dna.capHack}國中階段先把「${u.title}」的「${clean(r0[0])}」與「${clean(r2[0])}」練熟，站上段考與國中教育會考考場直接贏在起跑點！`
     ]
   ];
 
@@ -453,7 +453,7 @@ function buildUnitEntry(u) {
 
   const tveTopTierDeepDive = {
     targetExam: capSubj,
-    bridgeConcept: `本單元「${u.title}」（108 課綱 ${codes}）是國中段考邁向「${dna.capBooks}」的關鍵核心齒輪。在${gradeLabel}${termLabel}打穩「${clean(r0[0])}」與「${clean(r1[0])}」的結構理解後，面對國中教育會考「${capSubj.split('（')[0]}」高鑑別度素養題組與升高中先備進階課程時，就能直接以底層邏輯秒讀題目、大幅壓縮解題時間，穩步站上全國前 5% 會考 A++ 精熟頂標區間${specialNote}。`,
+    bridgeConcept: `本單元「${u.title}」（108 課綱 ${codes}）是國中段考邁向「${dna.capBooks}」的關鍵核心齒輪。在${gradeLabel}${termLabel}打穩「${clean(r0[0])}」與「${clean(r1[0])}」的結構理解後，面對國中教育會考「${capSubj.split('（')[0]}」高鑑別度素養題組與九年級全冊綜合複習時，就能直接以底層邏輯秒讀題目、大幅壓縮解題時間，穩步站上全國前 5% 會考 A++ 精熟頂標區間${specialNote}。`,
     workedProblem: `【${s.name} ➔ 會考 A++ 頂標精講典範】某全國模擬會考素養題組將國中「${u.title}」融入生活探究任務：情境要求針對「${stripEnd(wc?.problem || u.task)}」進行研判，必須同時辨別「${ld ? `${clean(ld.leftLabel)}」與「${clean(ld.rightLabel)}` : `${clean(r0[0])}」與「${clean(r2[0])}`}」的適用界線，並${dcFact}。請問應如何分五步建立滿分推論並防範常見失誤？`,
     expertSteps: [
       `第 1 步【鎖定核心條件】：從題幹抽離「${clean(r0[0])}」與實例「${stripEnd(r0[2])}」，標明所有限制範圍與基準單位，不被多餘背景文字分心。`,
@@ -746,7 +746,7 @@ function buildUnitEntry(u) {
         `第 3 步【過濾高風險選項】：排除放任「${stripEnd(firstSent(u.pitfall)).slice(0, 26)}」、錯套「${s2.title}」與無證據猜測之作法。`,
         `第 4 步【確立最佳決策】：唯有選項 ({ANS}) 同時滿足科學原則與實務防呆，故選 ({ANS})。`
       ],
-      v: [`為什麼資深老師常強調「國中基礎觀念決定會考 A++ 與高中銜接天花板」？`, `因為會考壓軸素養題與升上高一後的進階課程（對照${dna.capBooks}），底層都有高度比例直接建立在國中「${clean(r0[0])}」與「${clean(r1[0])}」的正確直覺上。`]
+      v: [`為什麼資深老師常強調「國中基礎觀念決定段考滿分與會考 A++ 天花板」？`, `因為會考壓軸素養題與九年級跨章節綜合題組（對照${dna.capBooks}），底層都有高度比例直接建立在國中「${clean(r0[0])}」與「${clean(r1[0])}」的正確直覺上。`]
     }),
 
     // D9: 會考 — Multi-Row Synthesis & Counterexample Elimination

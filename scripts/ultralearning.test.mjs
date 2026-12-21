@@ -1,6 +1,6 @@
 // scripts/ultralearning.test.mjs
 // Comprehensive automated verification for Zhixing Ultralearning OS
-// (Scott H. Young's "Ultralearning" & "Get Better at Anything" -> JH 188 Units -> GSAT 頂頂標)
+// (Scott H. Young's "Ultralearning" & "Get Better at Anything" -> JH 21 Subjects / 188 Units -> CAP 5A++)
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -10,6 +10,7 @@ import { makeSession } from '../dist/engine.js';
 import {
   unitUltraData,
   gsatTopTierBlueprint,
+  capTopTierBlueprint,
   getUnitUltra,
   computeSweetSpotMetrics,
   findBottleneckUnits,
@@ -25,12 +26,13 @@ import {
   renderGsatTopTierBridge
 } from '../dist/ultralearning.js';
 
-const gsatDb = JSON.parse(fs.readFileSync('dist/gsat-database.json', 'utf8'));
-const validGsatIds = new Set(gsatDb.exams.map(e => e.exam_id));
+const capDb = JSON.parse(fs.readFileSync('dist/cap-bank.json', 'utf8'));
+const validCapIds = new Set(capDb.questions.map(q => `${q.year}-${q.subject}`));
 const validSubjectIds = new Set(subjects.map(s => s.id));
 
-test('1. Ultralearning Dataset: 100% 188-unit coverage with Metalearning, PARI, Completion & GSAT Bridge', () => {
+test('1. Ultralearning Dataset: 100% 188-unit coverage with Metalearning, PARI, Completion & CAP 5A++ Bridge', () => {
   assert.equal(Object.keys(unitUltraData).length, 188);
+  assert.equal(capTopTierBlueprint, gsatTopTierBlueprint);
   for (const u of units) {
     const ud = getUnitUltra(u.id);
     assert.ok(ud, `Missing unitUltraData for ${u.id}`);
@@ -55,20 +57,22 @@ test('1. Ultralearning Dataset: 100% 188-unit coverage with Metalearning, PARI, 
     assert.ok(Number.isInteger(cp.answer) && cp.answer >= 0 && cp.answer <= 3, `${u.id}: invalid completion answer`);
     assert.ok(cp.explanation.length >= 20, `${u.id}: completion explanation too short`);
 
-    // GSAT Vertical Bridge
-    assert.ok(validGsatIds.has(ud.gsatBridge.recommendedGsatExamId), `${u.id}: invalid GSAT exam ID ${ud.gsatBridge.recommendedGsatExamId}`);
+    // CAP 5A++ Bridge (pure Junior High)
+    assert.ok(validCapIds.has(ud.gsatBridge.recommendedGsatExamId), `${u.id}: invalid CAP paper ID ${ud.gsatBridge.recommendedGsatExamId}`);
     assert.ok(ud.gsatBridge.seniorEvolution.length >= 20, `${u.id}: seniorEvolution too short`);
     assert.ok(ud.gsatBridge.topTierTactic.length >= 20, `${u.id}: topTierTactic too short`);
+    assert.ok(!ud.gsatBridge.seniorEvolution.includes('學測') && !ud.gsatBridge.topTierTactic.includes('學測'), `${u.id}: must not reference GSAT`);
   }
 });
 
-test('2. GSAT 7-Subject 頂頂標 Blueprint Integrity', () => {
-  assert.equal(gsatTopTierBlueprint.length, 7);
-  for (const bp of gsatTopTierBlueprint) {
+test('2. CAP 7-Track 5A++ Blueprint Integrity (Pure Junior High)', () => {
+  assert.equal(capTopTierBlueprint.length, 7);
+  for (const bp of capTopTierBlueprint) {
     assert.ok(bp.name && bp.target && bp.ultraProtocol.length >= 20);
+    assert.ok(!bp.name.includes('學測') && !bp.ultraProtocol.includes('學測'), `${bp.code}: must not reference GSAT`);
     assert.ok(bp.coreSkills.length >= 2);
     assert.ok(bp.jhSubjects.length >= 1 && bp.jhSubjects.every(sid => validSubjectIds.has(sid)), `${bp.code}: invalid jhSubjects`);
-    assert.ok(bp.overkillExams.length >= 1 && bp.overkillExams.every(eid => validGsatIds.has(eid)), `${bp.code}: invalid overkillExams`);
+    assert.ok(bp.overkillExams.length >= 1 && bp.overkillExams.every(eid => validCapIds.has(eid)), `${bp.code}: invalid CAP paper IDs`);
   }
 });
 
@@ -153,14 +157,14 @@ test('7. Blind-Topic Interleaved Quiz Session & Full UI Rendering (Zero undefine
 
   const homeHtml = renderHomeUltralearningBanner({}, units, subjects, questions);
   assert.ok(homeHtml.includes('ultra-home-strip') && homeHtml.includes('home-ultra-interleaved'));
-  assert.ok(!homeHtml.includes('undefined') && !homeHtml.includes('NaN'));
+  assert.ok(!homeHtml.includes('undefined') && !homeHtml.includes('NaN') && !homeHtml.includes('學測') && !homeHtml.includes('#/gsat'));
 
   const hubHtml = renderUltralearningCommandCenter({}, units, subjects, questions);
   assert.ok(hubHtml.includes('ultra-gauge-bar') && hubHtml.includes('data-interleave="core5"') && hubHtml.includes('ultra-ladder'));
-  assert.ok(!hubHtml.includes('undefined') && !hubHtml.includes('NaN'));
+  assert.ok(!hubHtml.includes('undefined') && !hubHtml.includes('NaN') && !hubHtml.includes('學測') && !hubHtml.includes('#/gsat'));
 
   const gsatBridgeHtml = renderGsatTopTierBridge({}, units, questions);
-  assert.ok(gsatBridgeHtml.includes('ultra-gsat-bridge-panel') && !gsatBridgeHtml.includes('undefined'));
+  assert.ok(gsatBridgeHtml.includes('ultra-gsat-bridge-panel') && !gsatBridgeHtml.includes('undefined') && !gsatBridgeHtml.includes('學測') && !gsatBridgeHtml.includes('#/gsat'));
 
   const modeBarHtml = renderLessonCognitiveModeBar('full');
   assert.ok(modeBarHtml.includes('data-ultra-mode="see"') && modeBarHtml.includes('data-ultra-mode="do"') && modeBarHtml.includes('data-ultra-mode="feedback"'));
@@ -171,6 +175,7 @@ test('7. Blind-Topic Interleaved Quiz Session & Full UI Rendering (Zero undefine
     assert.ok(topHtml.includes('step-ultralearning') && topHtml.includes('ultra-pari-card') && topHtml.includes('ultra-gsat-bridge-box'), `${u.id}: missing top UI`);
     assert.ok(doHtml.includes('step-ultra-do') && doHtml.includes('ultra-comp-opt') && doHtml.includes('ultra-recall-input') && doHtml.includes('ultra-qb-add'), `${u.id}: missing do UI`);
     assert.ok(!topHtml.includes('undefined') && !doHtml.includes('undefined'), `${u.id}: rendered HTML contains undefined`);
+    assert.ok(!topHtml.includes('學測') && !topHtml.includes('#/gsat'), `${u.id}: rendered HTML must not reference GSAT`);
   }
 });
 

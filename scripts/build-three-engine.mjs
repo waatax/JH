@@ -1,11 +1,10 @@
 // scripts/build-three-engine.mjs
 // Builds dist/three-engine-data.js:
-// Complete structured specifications & 188-unit data for the Three-Engine Cross-Stage Learning OS:
+// Complete structured specifications & 188-unit data for the Zhixing Junior High Three-Engine Learning OS:
 //   Engine 1: Ultralearning (Scott H. Young — 9 Principles & 5-Step Project Execution)
 //   Engine 2: Musk First Principles & 5-Step Engineering Method (Idiot Index, Delete, Parallel, Telemetry, Safety Margin)
 //   Engine 3: Octalysis Human-Focused Gamification (Yu-kai Chou — 8 Core Drives, White/Black Hat, 4-Stage Journey, Bartle Types)
-// Across 5 Education Stages (Elementary, Junior High, Senior High, University, Certification)
-// plus AI System Prompt Architecture, 4 Reusable Ignition Patterns & 4 Non-Negotiable Guardrails.
+// Dedicated 100% to Taiwan 108-Curriculum Junior High School (Grades 7-9, 8 Domains, 21 Subjects, 188 Units) & CAP 5A++ Exam Prep.
 
 import fs from 'node:fs';
 import { subjects, units, subjectById, unitById } from '../dist/curriculum.js';
@@ -55,43 +54,16 @@ const CORE_EXAM_SUBJECTS = new Set([
 ]);
 
 // ============================================================================
-// 1. Five Education Stages Cross-Stage Adaptive Matrix (Report Section 4)
+// 1. Dedicated Junior High Learning Stage Profile (108-Curriculum Grades 7-9)
 // ============================================================================
 export const EDUCATION_STAGES = [
   {
-    id: 'elementary',
-    name: '國小階段',
-    shortName: '國小',
-    enName: 'Elementary',
-    icon: '🌱',
-    tagline: '保護內在好奇與玩樂直覺，零高壓排名的探索起點',
-    gamificationMode: 'explicit',
-    gamificationLabel: '顯性遊戲化（故事任務 × 好奇彩蛋）',
-    whiteHatRatio: 92,
-    blackHatRatio: 8,
-    dominantDrives: ['CD1', 'CD3', 'CD7'],
-    focusBlockMinutes: 15,
-    struggleLockSeconds: 0,
-    struggleLabel: '溫和引導模式（不鎖詳解，鼓勵動手玩懂）',
-    pruningStrategy: '系統於後台自動裁剪課綱與拆解微目標，每次畫面只聚焦單一具體任務，保護兒童工作記憶容量。',
-    directnessStrategy: '以蘇格拉底式生活提問、圖像模擬與動手實作建立直覺，嚴禁未懂先背抽象公式；透過遊戲重複將基礎算術與語感「程序化」。',
-    guardrails: {
-      hideCompetitiveLeaderboard: true,
-      hideCountdownAnxiety: true,
-      allowDeductionPenalty: false,
-      lockSolutionDuringStruggle: false,
-      autoPruneSingleTask: true
-    },
-    preferredDefaultLens: 'see',
-    recommendedCtaLabel: '開啟故事探索與視覺玩懂'
-  },
-  {
     id: 'junior',
-    name: '國中階段',
+    name: '國中全科學習模式',
     shortName: '國中',
     enName: 'Junior High',
     icon: '🧭',
-    tagline: '破除假性理解與拖延，建立三欄拆解、問題本與會考／段考實戰力',
+    tagline: '專注國中七～九年級 21 科 188 單元：破除假性理解與拖延，建立三欄拆解、問題本、段考與會考 5A++ 實戰力',
     gamificationMode: 'hybrid',
     gamificationLabel: '顯隱混合（破關成就 × 知識所有權 × 夥伴互助）',
     whiteHatRatio: 78,
@@ -100,7 +72,7 @@ export const EDUCATION_STAGES = [
     focusBlockMinutes: 25,
     struggleLockSeconds: 120,
     struggleLabel: '2 分鐘自主破題緩衝（可隨時自主解鎖）',
-    pruningStrategy: '引導學生親手進行簡易「概念／事實／程序」三欄分類，並識別段考與會考高投報單元，戒除無效抄筆記。',
+    pruningStrategy: '引導學生親手進行「概念／事實／程序」三欄分類，並識別段考與國中教育會考高投報單元，戒除無效抄筆記。',
     directnessStrategy: '以「5 分鐘微啟動法則」＋「25 分鐘番茄鐘」克服拖延；以個人「問題筆記本」取代機械抄寫，累積專屬錯題圖鑑（IKEA 效應）並啟動間隔重複。',
     guardrails: {
       hideCompetitiveLeaderboard: false,
@@ -111,87 +83,6 @@ export const EDUCATION_STAGES = [
     },
     preferredDefaultLens: 'full',
     recommendedCtaLabel: '啟動 5 分鐘微啟動與問題本'
-  },
-  {
-    id: 'senior',
-    name: '高中階段',
-    shortName: '高中',
-    enName: 'Senior High',
-    icon: '⚡',
-    tagline: '第一性原理破除類比刷題，10 分鐘深思與跨科交錯直攻學測頂標',
-    gamificationMode: 'implicit',
-    gamificationLabel: '偏隱性遊戲化（精通推導 × 考期迫切感）',
-    whiteHatRatio: 72,
-    blackHatRatio: 28,
-    dominantDrives: ['CD2', 'CD3', 'CD6'],
-    focusBlockMinutes: 50,
-    struggleLockSeconds: 600,
-    struggleLabel: '10 分鐘掙扎計時保護鎖（先提交自身推導或倒數完解鎖）',
-    pruningStrategy: '導入「第一性原理公理拆解」與「強調／排除法」，果斷刪除重複性機械刷題，聚焦跨章節核心公理與變形遷移。',
-    directnessStrategy: '啟用「50–60 分鐘深度專注塊＋跨科無提示交錯盲測」；強制「10 分鐘掙扎保護鎖」與費曼直覺驗收，搭配高一階學測 Overkill 過度學習。',
-    guardrails: {
-      hideCompetitiveLeaderboard: false,
-      hideCountdownAnxiety: false,
-      allowDeductionPenalty: false,
-      lockSolutionDuringStruggle: true,
-      autoPruneSingleTask: false
-    },
-    preferredDefaultLens: 'do',
-    recommendedCtaLabel: '開啟 50 分鐘跨科交錯與 10 分鐘深思'
-  },
-  {
-    id: 'university',
-    name: '大學階段',
-    shortName: '大學',
-    enName: 'University',
-    icon: '🔬',
-    tagline: '黃金角落創造力 × MIT Challenge 2x 減法 × 專案並行與跨界實驗',
-    gamificationMode: 'implicit',
-    gamificationLabel: '隱性遊戲化（黃金角落 CD3 創造力 × 使命與專家社群）',
-    whiteHatRatio: 88,
-    blackHatRatio: 12,
-    dominantDrives: ['CD3', 'CD1', 'CD5'],
-    focusBlockMinutes: 50,
-    struggleLockSeconds: 600,
-    struggleLabel: '10 分鐘第一性原理推導沙盒（先提出假說再檢視詳解）',
-    pruningStrategy: '實踐「MIT Challenge」與專家路徑對標法，直接以 2 倍速裁剪冗餘基礎，直指核心公理與真實研究／實務產出。',
-    directnessStrategy: '淡化標準題庫、主打真實專案作品集與「前置知識連鎖（Prerequisite Chaining）」；導入馬斯克「並行推進」看板與跨界技能實驗（Hybrid Skills）。',
-    guardrails: {
-      hideCompetitiveLeaderboard: false,
-      hideCountdownAnxiety: false,
-      allowDeductionPenalty: false,
-      lockSolutionDuringStruggle: true,
-      autoPruneSingleTask: false
-    },
-    preferredDefaultLens: 'prune',
-    recommendedCtaLabel: '啟動專案並行看板與前置連鎖'
-  },
-  {
-    id: 'certification',
-    name: '資格考階段',
-    shortName: '資格考',
-    enName: 'Certification',
-    icon: '🎯',
-    tagline: '特種部隊作戰模式：極致白痴指數裁剪 × 飛行模擬 × 安全邊際防線',
-    gamificationMode: 'pure-implicit',
-    gamificationLabel: '純隱性數據儀表（零卡通干擾 × 反帕金森倒數 × 安全邊際）',
-    whiteHatRatio: 55,
-    blackHatRatio: 45,
-    dominantDrives: ['CD2', 'CD6', 'CD8'],
-    focusBlockMinutes: 45,
-    struggleLockSeconds: 300,
-    struggleLabel: '5 分鐘實戰限時鎖定（模擬高壓考場獨立決策）',
-    pruningStrategy: '極致減法：以歷屆真題頻率熱力圖（Roger Craig 模式）計算每單元「白痴指數」，毫不猶豫砍掉高耗時低出題率冷門考點。',
-    directnessStrategy: '開啟全真「飛行模擬器」與「過度挑戰模式（Overkill）」；執行馬斯克「壞消息大聲說」遙測故障碼分析、SRS 全面管理與「核心安全邊際」護盤。',
-    guardrails: {
-      hideCompetitiveLeaderboard: false,
-      hideCountdownAnxiety: false,
-      allowDeductionPenalty: false,
-      lockSolutionDuringStruggle: true,
-      autoPruneSingleTask: false
-    },
-    preferredDefaultLens: 'feedback',
-    recommendedCtaLabel: '啟動特種作戰安全邊際與真題模擬'
   }
 ];
 
@@ -207,8 +98,8 @@ export const JOURNEY_STAGES = [
     ultraStep: '目標確立與動機校準',
     dominantDrives: ['CD7', 'CD1', 'CD5'],
     hatFocus: '白帽點燃好奇與使命（零焦慮入場）',
-    coreAction: '設定超越分數的真實學習使命、選擇你的教育階段與玩家風格，透過真實生活場景點燃好奇心。',
-    oasisActionLabel: '🎯 完成學習使命校準與階段設定',
+    coreAction: '設定超越分數的真實學習使命、選擇你的玩家風格與國中學習年級，透過真實生活場景點燃好奇心。',
+    oasisActionLabel: '🎯 完成學習使命校準與學習風格設定',
     oasisTarget: '#/three-engine?tab=overview'
   },
   {
@@ -243,7 +134,7 @@ export const JOURNEY_STAGES = [
     ultraStep: '步驟五：維持、重學或邁向精通（導師與原創產出）',
     dominantDrives: ['CD1', 'CD3', 'CD5', 'CD8'],
     hatFocus: '白帽深層意義與創造（拒絕沉沒成本監獄）',
-    coreAction: '將低頻知識安全封存待未來重學，核心能力轉為低頻維護，透過會考 A++／學測 Overkill、費曼原創輸出或跨界專案邁向真正精通。',
+    coreAction: '將低頻知識安全封存待未來重學，核心能力轉為低頻維護，透過會考 A++ 歷屆全真壓軸、費曼原創輸出或跨科專案邁向真正精通。',
     oasisActionLabel: '🧠 進入 M6 費曼原創驗收與 A/B 實驗',
     oasisTarget: '#/three-engine?tab=m6'
   }
@@ -260,7 +151,7 @@ export const OCTALYSIS_DRIVES = [
   { id: 'CD5', num: 5, name: '社會影響力與同理心', en: 'Social Influence & Relatedness', hat: 'neutral', brain: 'right', desc: '專家對標路徑、共同負責夥伴、師徒分享與「急迫的樂觀」同級動態對照。' },
   { id: 'CD6', num: 6, name: '稀缺性與迫切', en: 'Scarcity & Impatience', hat: 'black', brain: 'left', desc: '考期倒數、反帕金森短期死線與限時實戰衝刺（作為啟動催化劑，完賽後回歸白帽）。' },
   { id: 'CD7', num: 7, name: '不確定性與好奇心', en: 'Unpredictability & Curiosity', hat: 'black', brain: 'right', desc: '前向測試懸念、偶發性復活節彩蛋洞察與無提示交錯盲測的探索感。' },
-  { id: 'CD8', num: 8, name: '損失與避免', en: 'Loss & Avoidance', hat: 'black', brain: 'left', desc: '記憶衰退臨界提醒與安全邊際護盤（嚴禁對國小與初學者濫用扣分懲罰）。' }
+  { id: 'CD8', num: 8, name: '損失與避免', en: 'Loss & Avoidance', hat: 'black', brain: 'left', desc: '記憶衰退臨界提醒與安全邊際護盤（嚴禁對初學者濫用扣分懲罰）。' }
 ];
 
 export const BARTLE_TYPES = [
@@ -298,7 +189,7 @@ export const BARTLE_TYPES = [
     icon: '⚔️',
     drives: ['CD2', 'CD6'],
     desc: '在「急迫的樂觀」同級動態對決與 Overkill 限時挑戰中發揮極致專注。',
-    scaffoldingTip: '為你啟用置中 ±2 名「急迫的樂觀」同級動態基準（國小階段自動鎖定關閉）與 25 秒限時衝刺。'
+    scaffoldingTip: '為你啟用置中 ±2 名「急迫的樂觀」同級動態基準與 25 秒限時衝刺挑戰。'
   }
 ];
 
@@ -368,13 +259,13 @@ export const AI_SYSTEM_DIMENSIONS = [
     id: 'struggle',
     title: '維度三：抗錯覺與掙扎保護',
     theory: '《Ultralearning》提取＆直覺；《馬斯克原理》第一性原理',
-    constraint: '嚴禁扮演有求必應的詳解機！索取答案前必須先引導「閉卷提取」或「費曼白話解釋」；高中與大學階段未見學生自主推導前，僅能給底層公理線索。'
+    constraint: '嚴禁扮演有求必應的詳解機！索取答案前必須先引導「閉卷提取」或「費曼白話解釋」；未見學生自主嘗試前，僅能給底層公理線索與 2 分鐘思考緩衝。'
   },
   {
     id: 'alfred',
     title: '維度四：個人化記憶與動機校準',
     theory: '《遊戲化實戰全書》八角框架；艾佛烈效應與隱／顯性設計',
-    constraint: '持續調用學習者弱點與偏好記憶（艾佛烈效應）提升所有權感；並依「五大教育階段」與「四階段體驗旅程」動態切換顯／隱性語氣，嚴守白帽回歸節奏。'
+    constraint: '持續調用國中學習者弱點與偏好記憶（艾佛烈效應）提升所有權感；並依國中七～九年級學程與「四階段體驗旅程」動態校準白帽回歸節奏。'
   }
 ];
 
@@ -389,9 +280,9 @@ export const ARCHITECTURAL_GUARDRAILS = [
   {
     id: 'G2_ELEMENTARY_NO_BLACKHAT',
     code: '紅線 02',
-    title: '嚴禁對國小與初學階段濫用黑帽機制',
-    rule: '絕不可透過扣分、公開排名羞辱或沉沒成本威脅強迫低齡與新手學習者，否則將導致長期焦慮與系統性逃離。',
-    enforcedBy: 'enforceStageGuardrails("elementary") 於執行期自動隱藏競爭排行與倒數壓迫並切換為純白帽自我成長軌跡'
+    title: '嚴禁對初學與打底階段濫用黑帽機制',
+    rule: '絕不可透過扣分懲罰、公開排名羞辱或沉沒成本威脅強迫剛起步的國中學習者，否則將導致長期焦慮與逃避學習。',
+    enforcedBy: 'enforceStageGuardrails() 嚴格禁止扣分懲罰，並以「白帽 ➔ 黑帽催化 ➔ 白帽回歸」保護內在動機'
   },
   {
     id: 'G3_NO_LOCAL_OPTIMIZATION',
@@ -404,8 +295,8 @@ export const ARCHITECTURAL_GUARDRAILS = [
     id: 'G4_SAFETY_MARGIN',
     code: '紅線 04',
     title: '嚴禁無安全邊際的「災難性試錯」',
-    rule: '鼓勵星艦試飛式高頻容錯試錯以獲取數據，但在資格考與關鍵升學衝刺期，必先守住高頻核心考點基礎盤（安全邊際 ≥ 80%），防止單點實驗失敗導致總分崩盤。',
-    enforcedBy: 'M3 / 資格考「安全邊際護盾計算器（Safety Margin Shield）」即時監控核心盤穩健度'
+    rule: '鼓勵星艦試飛式高頻容錯試錯以獲取數據，但在段考與國中教育會考衝刺期，必先守住高頻核心考點基礎盤（安全邊際 ≥ 80%），防止單點失誤導致總分崩盤。',
+    enforcedBy: 'M3「安全邊際護盾計算器（Safety Margin Shield）」即時監控國中會考核心盤穩健度'
   }
 ];
 

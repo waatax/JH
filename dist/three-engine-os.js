@@ -1,5 +1,5 @@
 // dist/three-engine-os.js
-// Three-Engine Cross-Stage Learning Operating System:
+// Three-Engine Junior High Learning Operating System (Taiwan 108 Curriculum · Grades 7–9 · CAP 5A++):
 //   Engine 1: Ultralearning (Scott H. Young) — Metalearning, Directness, Drill, Retrieval, Intuition, Experimentation
 //   Engine 2: Musk First Principles & 5-Step Method — Axioms, Idiot Index, Deletion (10% Add-Back), Parallel Sprints, Telemetry, Safety Margin
 //   Engine 3: Octalysis Human-Focused Design (Yu-kai Chou) — 8 Core Drives, White->Black->White Rhythm, 4-Stage Lifecycle, Bartle Types, Guardrails
@@ -40,7 +40,7 @@ export function getUnitThreeEngine(unitId) {
 // ============================================================================
 
 export function getStageProfile(stageId = 'junior') {
-  return EDUCATION_STAGES.find(s => s.id === stageId) || EDUCATION_STAGES[1];
+  return EDUCATION_STAGES.find(s => s.id === stageId) || EDUCATION_STAGES[0];
 }
 
 export function getBartleProfile(playerType = 'explorer') {
@@ -48,8 +48,7 @@ export function getBartleProfile(playerType = 'explorer') {
 }
 
 /**
- * Architectural Guardrail Enforcement (Report Section 5.3)
- * Dynamically guarantees stage-appropriate constraints at runtime.
+ * Architectural Guardrail Enforcement (Dedicated Junior High 108-Curriculum & CAP Mode)
  */
 export function enforceStageGuardrails(stageId = 'junior') {
   const stage = getStageProfile(stageId);
@@ -63,12 +62,10 @@ export function enforceStageGuardrails(stageId = 'junior') {
     enableStruggleLock: Boolean(g.lockSolutionDuringStruggle),
     struggleLockSeconds: stage.struggleLockSeconds,
     autoPruneSingleTask: Boolean(g.autoPruneSingleTask),
-    safetyMarginRequired: stage.id === 'certification' || stage.id === 'senior',
+    safetyMarginRequired: true,
     activeGuardrailNotes: [
-      g.hideCompetitiveLeaderboard ? '🛡️ 紅線 02 已啟動：國小階段自動隱藏競爭排行、倒數焦慮與扣分懲罰，改採純白帽自我成長軌跡。' : null,
-      g.lockSolutionDuringStruggle ? `⏳ 抗錯覺保護已啟動：進入高階推導模式（建議先自主思考 ${Math.round(stage.struggleLockSeconds / 60)} 分鐘再核對詳解）。` : null,
-      stage.id === 'certification' ? '🎯 紅線 04 特種作戰安全邊際已啟動：優先鎖定高頻核心考點基礎盤 ≥ 80%。' : null
-    ].filter(Boolean)
+      '🛡️ 國中白帽護盾已啟動：維持 75% 白帽內在賦權（使命・成就・創造）與 25% 限時催化，優先穩固 79 個核心公理單元安全邊際。'
+    ]
   };
 }
 
@@ -125,14 +122,14 @@ export function computeOctalysisProfile(state = {}, units = [], allQuestions = [
 
   const clamp = v => Math.max(12, Math.min(100, Math.round(v)));
   const scores = {
-    CD1: clamp(24 + (te.mission ? 28 : 0) + appliedCount * 10 + (stage.id === 'elementary' || stage.id === 'university' ? 14 : 6)),
+    CD1: clamp(24 + (te.mission ? 28 : 0) + appliedCount * 10 + 6),
     CD2: clamp(20 + readCount * 2.2 + correctCount * 1.6 + Object.keys(state.completionDone || {}).length * 6),
     CD3: clamp(18 + feynmanCount * 14 + abCount * 14 + Object.keys(state.freeRecallDone || {}).length * 9 + appliedCount * 6),
     CD4: clamp(18 + qBookCount * 10 + (state.bookmarks || []).length * 6 + prunedCount * 4 + sprintCount * 8),
     CD5: clamp(20 + appliedCount * 8 + feynmanCount * 7 + (te.partnerNote ? 22 : 0) + (te.playerType === 'socializer' ? 14 : 4)),
-    CD6: stage.guardrails.hideCountdownAnxiety ? 15 : clamp(18 + timedCount * 15 + sprintCount * 9 + (te.examDate ? 22 : 0)),
+    CD6: clamp(18 + timedCount * 15 + sprintCount * 9),
     CD7: clamp(22 + forwardCount * 10 + easterCount * 14 + historyCount * 6),
-    CD8: stage.guardrails.hideCountdownAnxiety ? 12 : clamp(16 + Math.min(35, dueCount * 4) + retainedCount * 3 + (stage.id === 'certification' ? 24 : 0))
+    CD8: clamp(16 + Math.min(35, dueCount * 4) + retainedCount * 3)
   };
 
   const whiteAvg = Math.round((scores.CD1 + scores.CD2 + scores.CD3) / 3);
@@ -140,19 +137,17 @@ export function computeOctalysisProfile(state = {}, units = [], allQuestions = [
   const rightAvg = Math.round((scores.CD1 + scores.CD3 + scores.CD5 + scores.CD7) / 4);
   const leftAvg = Math.round((scores.CD2 + scores.CD4 + scores.CD6 + scores.CD8) / 4);
 
-  // Overjustification Guard (Report Section 2.2 & Red Line 01):
+  // Overjustification Guard (Red Line 01):
   // Warns if learner relies heavily on passive reading/clicking without active output/creation (CD3)
   const activeOutputSignals = feynmanCount + qBookCount + correctCount + Object.keys(state.freeRecallDone || {}).length + abCount;
   const overjustificationRisk = readCount >= 4 && activeOutputSignals < Math.max(2, Math.floor(readCount * 0.4));
 
   const whiteBlackRatio = Math.round((whiteAvg / Math.max(1, whiteAvg + blackAvg)) * 100);
-  let balanceVerdict = '🌟 白帽內在賦權健康主導，具備長期學習續航力。';
+  let balanceVerdict = '🌟 白帽內在賦權健康主導，具備長期國中學習續航力。';
   if (overjustificationRisk) {
     balanceVerdict = '⚠️ 偵測到「過度辯證／被動閱讀風險」：閱讀數偏高但主動提取與費曼創造（CD3 黃金角落）偏低，建議立刻做 1 次白紙回想或問題本輸出！';
-  } else if (stage.id === 'elementary' && blackAvg > 35) {
-    balanceVerdict = '🛡️ 國小護盾運作中：已自動壓低黑帽焦慮因子，保持純白帽玩樂直覺。';
   } else if (whiteBlackRatio < 45) {
-    balanceVerdict = '🔄 黑帽急迫感偏高：完成本次衝刺後，系統將引導你「回歸白帽」（成就復盤與知識資產確認），避免落入沉沒成本監獄。';
+    balanceVerdict = '🔄 黑帽急迫感偏高：完成本次段考／會考衝刺後，系統將引導你「回歸白帽」（成就復盤與知識資產確認），避免落入沉沒成本監獄。';
   }
 
   return {
@@ -179,13 +174,6 @@ export function computeWhiteBlackCycleStatus(state = {}) {
   const lastReturnAt = te.lastWhiteHatReturnAt || 0;
   const needsWhiteReturn = recentTimed && ((state.history || [])[0]?.at || 0) > lastReturnAt;
 
-  if (stage.id === 'elementary') {
-    return {
-      phase: 'white-sanctuary',
-      label: '🌱 純白帽探索環境（國小零高壓保護）',
-      desc: '全程以好奇彩蛋與動手玩懂驅動，不使用限時壓迫與懲罰機制。'
-    };
-  }
   if (inTimedExam) {
     return {
       phase: 'black-catalyst',
@@ -441,19 +429,10 @@ export function evaluateFeynmanExplanation(text = '', unit = null, ultraData = n
 }
 
 /**
- * Bartle "Urgent Optimism" Relative Peer Benchmark (Report Section 2.3 & Red Line 02)
- * Places learner in the middle with ±2 realistic nearby benchmarks; strictly BLOCKED in Elementary stage!
+ * Bartle "Urgent Optimism" Relative Peer Benchmark
+ * Places learner in the middle with ±2 realistic nearby benchmarks.
  */
 export function computeRelativeLeaderboard(state = {}, stageId = 'junior', xp = 0) {
-  const guard = enforceStageGuardrails(stageId);
-  if (!guard.showCompetitiveLeaderboard) {
-    return {
-      hidden: true,
-      reason: 'GUARDRAIL_ELEMENTARY_NO_RANK',
-      message: '🛡️ 紅線 02 保護生效：國小階段已隱藏所有比較性排行榜，改採「與昨天的自己比較」的純白帽成長軌跡！',
-      rows: []
-    };
-  }
   const base = Math.max(40, Math.round(xp || 0));
   const rows = [
     { offset: -2, name: '同級領跑夥伴 A', xp: base + 65, delta: '+65 XP', isSelf: false, note: '差 1 回瓶頸特訓即可追上' },
@@ -507,12 +486,12 @@ export function generateContextualPrompt(patternId = 'system', ctx = {}) {
   const safety = computeSafetyMargin(state, units, allQuestions);
 
   const alfredHeader = `[學習者畫像・艾佛烈效應記憶]
-- 教育階段：${stage.name}（${stage.enName}）｜遊戲化模式：${stage.gamificationLabel}
+- 學程定位：${stage.name}（${stage.enName}）｜遊戲化模式：${stage.gamificationLabel}
 - 當前體驗旅程：第 ${journey.stepNumber} 階段「${journey.name}」（${journey.ultraStep}）
 - 玩家風格：${bartle.name}（${bartle.en}）
 - 目標單元：${targetUnit.title}（白痴指數 ${teUnit?.idiotIndex?.score ?? '—'}｜核心安全邊際 ${safety.marginScore}%）
 - 最高頻遙測故障碼：${telemetry.topFault.code}（${telemetry.topFault.name}，累計 ${telemetry.topFault.count} 次）
-- 嚴守紅線：${stage.id === 'elementary' ? '嚴禁黑帽焦慮、扣分與競爭排名，全程純白帽玩樂引導；' : ''}禁止直接給完整詳解（須先引導閉卷提取或費曼解釋）、區分訊號與噪音。`;
+- 嚴守紅線：聚焦 108 課綱國中七～九年級與國中教育會考 5A++，禁止直接給完整詳解（須先引導閉卷提取或費曼解釋）、區分訊號與噪音。`;
 
   if (patternId === 'm1_pruner') {
     return `你現在是【第一性原理課程架構師】（融合《馬斯克原理》五步減法＆白痴指數 ×《Ultralearning》10% 後設學習法則）。
@@ -653,117 +632,39 @@ export function renderHomeDesertOasis(state, units, subjects, allQuestions, topR
   let secondaryLabel = '⚙️ 開啟三引擎六模組總部';
 
   if (journey.id === 'discovery') {
-    oasisTitle = `設定你的學習使命與 ${stage.name} 專屬模式`;
-    oasisDesc = '先用 30 秒校準超越分數的學習目標與玩家類型，再用前向測試與 5 分鐘啟動體驗第一次勝任感！';
+    oasisTitle = '設定你的國中學習使命與 21 科全學程衝刺起點';
+    oasisDesc = '先用 30 秒校準你的學習目標與玩家類型，再用前向測試與 5 分鐘啟動體驗國中段考與會考的第一次勝任感！';
     oasisHref = '#/three-engine?tab=overview';
-    oasisCta = '🎯 完成 30 秒三引擎啟航校準 →';
+    oasisCta = '🎯 完成 30 秒國中三引擎校準 →';
     secondaryHref = `#/lesson/${focusUnit.id}`;
     secondaryLabel = `直接體驗「${focusUnit.title}」→`;
   } else if (journey.id === 'onboarding') {
     oasisTitle = '執行 10% 第一性原理課綱裁剪 × 5 分鐘首課';
-    oasisDesc = '用馬斯克五步減法與白痴指數，先刪掉低投報干擾、鎖定 79 個核心公理單元，立即感受掌控感！';
+    oasisDesc = '用馬斯克五步減法與白痴指數，先刪掉低投報干擾、鎖定 79 個國中核心公理單元，立即感受掌控感！';
     oasisHref = '#/three-engine?tab=m1';
     oasisCta = '✂️ 打開 M1 課綱減法大廳 →';
     secondaryHref = `#/lesson/${focusUnit.id}`;
     secondaryLabel = `⚡ 5 分鐘首課：${focusUnit.title}`;
   } else if (journey.id === 'endgame') {
-    oasisTitle = `邁向精通：${stage.id === 'certification' ? '安全邊際護盤與全真飛行模擬' : '費曼直覺驗收 × 會考 A++／學測 Overkill'}`;
-    oasisDesc = '核心基礎已具備！轉入低頻間隔維護，並透過費曼無術語驗收、A/B 學習實驗或高階真題超載突破天花板。';
+    oasisTitle = '邁向精通：費曼直覺驗收 × 國中教育會考 5A++ 全真壓軸';
+    oasisDesc = '核心基礎已具備！轉入低頻間隔維護，並透過費曼無術語驗收、A/B 學習實驗與近七年會考歷屆全真模擬突破天花板。';
     oasisHref = '#/three-engine?tab=m6';
     oasisCta = '🧠 進入 M6 費曼與 A/B 實驗室 →';
-    secondaryHref = '#/gsat';
-    secondaryLabel = '🎓 挑戰學測頂標 Overkill →';
+    secondaryHref = '#/pastpapers';
+    secondaryLabel = '🎯 挑戰近七年會考全真卷 →';
   }
 
-  // Compute certification / exam countdown days if set (Strictly hidden in Elementary per Red Line 02)
-  const examDaysLeft = (!guard.showCountdownAnxiety || !te.examDate)
-    ? null
-    : Math.max(0, Math.ceil((new Date(te.examDate + 'T00:00:00').getTime() - Date.now()) / 86400000));
-  const prunableCount = units.filter(u => unitThreeEngineData[u.id]?.idiotIndex?.tier === 'prunable').length;
-  const prunedCount = (te.prunedUnits || []).length;
-
-  // Elementary Auto-Prune Single-Task Card (Report Section 4.1: protect children's working memory!)
-  if (guard.autoPruneSingleTask) {
-    return `
-    <section class="te-oasis-shell te-elementary-sanctuary" aria-label="國小純白帽單一探索任務台">
-      <div class="te-stage-ribbon" role="region" aria-label="跨階段與動機生命週期狀態列">
-        <div class="te-ribbon-group">
-          <span class="te-ribbon-label">跨階段模式</span>
-          <div class="te-stage-pills" role="group" aria-label="切換五大教育階段">
-            ${EDUCATION_STAGES.map(st => `
-              <button type="button" class="te-stage-pill ${st.id === stage.id ? 'active' : ''}" data-te-stage="${st.id}" aria-pressed="${st.id === stage.id}" title="${esc(st.tagline)}">
-                <span>${st.icon}</span><span>${st.shortName}</span>
-              </button>
-            `).join('')}
-          </div>
-        </div>
-        <div class="te-ribbon-meta">
-          <span class="te-meta-chip hat">🌱 純白帽保護 · 零競爭排名 · 一次只玩一件事</span>
-        </div>
-      </div>
-
-      <div class="te-oasis-card te-oasis-single-task">
-        <div class="te-oasis-main">
-          <div class="te-oasis-kicker">
-            <span class="te-kicker-badge">🌱 今天的唯一小小探險（自動減法保護工作記憶）</span>
-          </div>
-          <h2>一起來玩懂「${esc(focusUnit.title)}」！</h2>
-          <p>不用死背抽象公式，也沒有倒數計時壓力！先看故事與生活圖像，再用你自己的話說說看發生了什麼事。</p>
-          <div class="te-guardrail-inline">🛡️ 紅線 02 已生效：已為你自動隱藏排名比較與倒數焦慮，只保留「和昨天的自己比」的快樂成長紀錄！</div>
-          <div class="te-oasis-actions">
-            <a class="button" href="#/lesson/${esc(focusUnit.id)}">✨ 開始今天的探索：${esc(focusUnit.title)} →</a>
-            <a class="button secondary" href="./quest/#learn">🎮 進入趣味闖關冒險</a>
-          </div>
-        </div>
-        <div class="te-oasis-telemetry">
-          <div class="te-mini-kpi">
-            <small>我的探索小足跡</small>
-            <strong>已探索 ${(state.read || []).length} 個主題</strong>
-            <span>每玩懂一個原理都是超能力！</span>
-          </div>
-          <div class="te-mini-kpi">
-            <small>發現的驚喜彩蛋（CD7）</small>
-            <strong>🥚 ${(te.easterEggs || []).length} 顆彩蛋</strong>
-            <span>用白話說出原理就能解鎖隱藏彩蛋</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="te-six-modules-strip" aria-label="六大核心功能模組直達">
-        <a class="te-mod-tile" href="#/three-engine?tab=m1"><span class="te-mod-num">M1</span><strong>課綱裁剪大廳</strong><small>後台自動減法 · 聚焦核心</small></a>
-        <a class="te-mod-tile" href="#/three-engine?tab=m2"><span class="te-mod-num">M2</span><strong>輕鬆專注工作台</strong><small>15m 輕量節奏 · 零壓迫</small></a>
-        <a class="te-mod-tile" href="#/three-engine?tab=m3"><span class="te-mod-num">M3</span><strong>動手實作場</strong><small>生活互動實驗 · IKEA 作品</small></a>
-        <a class="te-mod-tile" href="#/three-engine?tab=m4"><span class="te-mod-num">M4</span><strong>卡關小診所</strong><small>圖解拆解 · 前置回溯</small></a>
-        <a class="te-mod-tile" href="#/three-engine?tab=m5"><span class="te-mod-num">M5</span><strong>記憶複習站</strong><small>溫和提取 · 不扣分</small></a>
-        <a class="te-mod-tile" href="#/three-engine?tab=m6"><span class="te-mod-num">M6</span><strong>小老師白板</strong><small>用白話講給朋友聽</small></a>
-      </div>
-    </section>`;
-  }
-
-  // Certification Special Forces Tactical Strip (Exam Countdown + One-Click Auto-Prune High Idiot Index)
-  const certTacticalBar = stage.id === 'certification' ? `
-    <div class="te-cert-tactical-bar" role="region" aria-label="資格考特種部隊作戰儀表">
-      <div class="te-cert-countdown">
-        <strong>🎯 特種部隊考期倒數（CD6 反帕金森急迫感）：</strong>
-        ${examDaysLeft !== null ? `<span class="te-cert-days">距離目標大考剩 <b>${examDaysLeft}</b> 天</span>` : '<span class="subtle">設定考試日期立即開啟倒數護盾</span>'}
-        <input type="date" id="te-exam-date-input" class="te-date-input" value="${esc(te.examDate || '')}" aria-label="設定目標考試日期">
-      </div>
-      <div class="te-cert-actions">
-        <button type="button" class="button small secondary" id="te-cert-autoprune">✂️ 一鍵極致減法（裁剪 ${prunableCount} 個高白痴指數冷門單元，已剪 ${prunedCount}）</button>
-      </div>
-    </div>` : '';
+  const domainCount = new Set(subjects.map(s => s.domain)).size;
 
   return `
-  <section class="te-oasis-shell" aria-label="三引擎沙漠綠洲行動指揮台">
-    <div class="te-stage-ribbon" role="region" aria-label="跨階段與動機生命週期狀態列">
+  <section class="te-oasis-shell" aria-label="國中三引擎沙漠綠洲行動指揮台">
+    <div class="te-stage-ribbon" role="region" aria-label="國中全科學程與動機生命週期狀態列">
       <div class="te-ribbon-group">
-        <span class="te-ribbon-label">跨階段模式</span>
-        <div class="te-stage-pills" role="group" aria-label="切換五大教育階段">
-          ${EDUCATION_STAGES.map(st => `
-            <button type="button" class="te-stage-pill ${st.id === stage.id ? 'active' : ''}" data-te-stage="${st.id}" aria-pressed="${st.id === stage.id}" title="${esc(st.tagline)}">
-              <span>${st.icon}</span><span>${st.shortName}</span>
-            </button>
-          `).join('')}
+        <span class="te-ribbon-label">108 課綱國中完整學程</span>
+        <div class="te-stage-pills" role="group" aria-label="國中完整學程快速導覽">
+          <a class="te-stage-pill active" href="#/courses"><span>📚</span><span>${domainCount} 領域 · ${subjects.length} 科 · ${units.length} 單元</span></a>
+          <a class="te-stage-pill" href="#/periodic-exams"><span>📝</span><span>17 次段考</span></a>
+          <a class="te-stage-pill" href="#/pastpapers"><span>🎯</span><span>近七年會考</span></a>
         </div>
       </div>
       <div class="te-ribbon-meta">
@@ -772,7 +673,6 @@ export function renderHomeDesertOasis(state, units, subjects, allQuestions, topR
         <span class="te-meta-chip bartle">${bartle.icon} ${esc(bartle.name)}</span>
       </div>
     </div>
-    ${certTacticalBar}
 
     <div class="te-oasis-card">
       <div class="te-oasis-main">
@@ -803,7 +703,7 @@ export function renderHomeDesertOasis(state, units, subjects, allQuestions, topR
         <div class="te-mini-kpi">
           <small>白帽 / 黑帽調度配比</small>
           <strong>${stage.whiteHatRatio}% : ${stage.blackHatRatio}%</strong>
-          <span>${esc(stage.name)}最佳化參數</span>
+          <span>國中三年最佳化參數</span>
         </div>
       </div>
     </div>
@@ -822,7 +722,7 @@ export function renderHomeDesertOasis(state, units, subjects, allQuestions, topR
       <a class="te-mod-tile" href="#/three-engine?tab=m3">
         <span class="te-mod-num">M3</span>
         <strong>直接實戰場</strong>
-        <small>飛行模擬 · IKEA 專案 · Overkill</small>
+        <small>會考模擬 · IKEA 專案 · 無提示盲測</small>
       </a>
       <a class="te-mod-tile" href="#/three-engine?tab=m4">
         <span class="te-mod-num">M4</span>
@@ -923,28 +823,45 @@ export function renderThreeEngineCommandCenter(state, units, subjects, allQuesti
       </section>
     </div>
 
-    <section class="panel te-panel">
-      <span class="tag accent">五大教育階段差異化適配引擎（國小 ➔ 資格考）</span>
-      <h2>🎚️ 跨階段認知負荷與動機光譜即時切換</h2>
-      <p class="muted">這不只是外觀切換：選擇你的階段後，全站的<strong>顯／隱性遊戲化模式、掙扎計時鎖、專注塊長度、白帽防線與推薦入口</strong>都會同步底層重組。</p>
+    <section class="panel te-panel" id="te-jh-curriculum-overview">
+      <div class="row">
+        <div>
+          <span class="tag accent">108 課綱國中完整學程總覽（七～九年級 · 8 大領域 · ${subjects.length} 科目 · ${units.length} 單元）</span>
+          <h2>📚 完整國中全科目學習學程與會考備戰地圖</h2>
+        </div>
+        <div class="actions" style="margin:0;">
+          <a class="button small" href="#/courses">開啟全科地圖 →</a>
+          <a class="button small secondary" href="#/cap-hub">🏆 會考×段考總部</a>
+        </div>
+      </div>
+      <p class="muted">完整涵蓋台灣國中三年八大領域全部 <strong>${subjects.length} 個必修與實作科目</strong>（語文・數學・自然科學・社會・科技・藝術・健康與體育・綜合活動），點選任一科目即可進入單元精讀、版本對照與段考／會考實戰。</p>
       <div class="te-stages-grid">
-        ${EDUCATION_STAGES.map(st => `
-          <article class="te-stage-card ${st.id === stage.id ? 'active' : ''}">
-            <div class="row">
-              <strong>${st.icon} ${esc(st.name)}</strong>
-              <span class="tag">${st.whiteHatRatio}% 白帽</span>
-            </div>
-            <p class="subtle">${esc(st.tagline)}</p>
-            <ul class="te-stage-specs">
-              <li><b>遊戲化：</b>${esc(st.gamificationLabel)}</li>
-              <li><b>減法：</b>${esc(st.pruningStrategy)}</li>
-              <li><b>專注／掙扎：</b>${st.focusBlockMinutes} 分鐘塊 · ${esc(st.struggleLabel)}</li>
-            </ul>
-            <button type="button" class="button small ${st.id === stage.id ? '' : 'secondary'}" data-te-stage="${st.id}">
-              ${st.id === stage.id ? '✓ 目前啟用此階段' : `切換至${st.shortName}模式`}
-            </button>
-          </article>
-        `).join('')}
+        ${(() => {
+          const readSet = new Set(state.read || []);
+          const domainOrder = [...new Set(subjects.map(s => s.domain))];
+          return domainOrder.map(dom => {
+            const domSubjects = subjects.filter(s => s.domain === dom);
+            const domUnits = units.filter(u => domSubjects.some(s => s.id === u.subject));
+            const domRead = domUnits.filter(u => readSet.has(u.id)).length;
+            const pctRead = domUnits.length ? Math.round((domRead / domUnits.length) * 100) : 0;
+            return `
+            <article class="te-stage-card ${domRead > 0 ? 'active' : ''}">
+              <div class="row">
+                <strong>${esc(dom)}領域</strong>
+                <span class="tag">${domSubjects.length} 科 · ${domUnits.length} 單元</span>
+              </div>
+              <p class="subtle">已研讀 ${domRead} / ${domUnits.length} 單元（${pctRead}%）</p>
+              <progress value="${domRead}" max="${Math.max(1, domUnits.length)}" aria-label="${esc(dom)}領域研讀進度" style="width:100%;margin-bottom:8px;"></progress>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                ${domSubjects.map(s => {
+                  const su = units.filter(u => u.subject === s.id);
+                  const sr = su.filter(u => readSet.has(u.id)).length;
+                  return `<a class="chip" href="#/subject/${esc(s.id)}">${s.icon} ${esc(s.name)} <small>(${sr}/${su.length})</small></a>`;
+                }).join('')}
+              </div>
+            </article>`;
+          }).join('');
+        })()}
       </div>
     </section>
 
@@ -1212,12 +1129,12 @@ export function renderThreeEngineCommandCenter(state, units, subjects, allQuesti
           </div>
         </article>
         <article class="te-arena-card">
-          <span class="tag accent">3. 過度挑戰模式（Overkill · Hard Fun）</span>
-          <h3>🚀 從理論完美倒推缺口，降維打擊</h3>
-          <p>刻意以高一階的學測 14–15 級分真題或無提示跨科盲測施壓，體驗拉薩洛定義的「艱難樂趣（Hard Fun）」。</p>
+          <span class="tag accent">3. 壓軸無提示挑戰（Hard Fun）</span>
+          <h3>🚀 從滿分標準倒推缺口，突破壓軸題</h3>
+          <p>刻意以無章節提示跨科交錯盲測與近七年國中教育會考 A++ 壓軸題組施壓，體驗拉薩洛定義的「艱難樂趣（Hard Fun）」。</p>
           <div class="actions">
             <button type="button" class="button small" id="te-m3-blind-overkill">🔀 15 題無提示交錯盲測</button>
-            <a class="button small secondary" href="#/gsat">🎓 108–115 學測 2,216 題 →</a>
+            <a class="button small secondary" href="#/pastpapers">🎯 109–115 會考 1,674 題 →</a>
           </div>
         </article>
       </div>
@@ -1416,7 +1333,7 @@ export function renderThreeEngineCommandCenter(state, units, subjects, allQuesti
     <section class="panel te-panel">
       <span class="tag accent">Section 5 · AI 開發與 Prompt 工程洞察工坊（自動帶入艾佛烈個人畫像）</span>
       <h2>🤖 情境化 AI 學習教練 Prompt 生成器</h2>
-      <p class="muted">已自動讀取你的<strong>教育階段（${esc(stage.name)}）、旅程進度（${esc(journey.name)}）、目標單元（${esc(selectedUnit.title)}）與最高頻故障碼（${esc(telemetry.topFault.code)}）</strong>，一鍵複製即可讓任何 AI 化身嚴守三引擎紅線的專屬導師！</p>
+      <p class="muted">已自動讀取你的<strong>學程模式（${esc(stage.name)}）、旅程進度（${esc(journey.name)}）、目標單元（${esc(selectedUnit.title)}）與最高頻故障碼（${esc(telemetry.topFault.code)}）</strong>，一鍵複製即可讓任何 AI 化身嚴守三引擎紅線的專屬國中導師！</p>
       <div class="filters" style="margin-bottom:12px;">
         ${promptPatterns.map(p => `
           <button type="button" class="chip ${p.id === activePromptId ? 'active' : ''}" data-te-prompt="${p.id}">${esc(p.name)}</button>
@@ -1451,10 +1368,10 @@ export function renderThreeEngineCommandCenter(state, units, subjects, allQuesti
   return `
   <div class="te-hub" data-active-stage="${esc(stage.id)}">
     <header class="te-hero">
-      <div class="eyebrow">THREE-ENGINE CROSS-STAGE LEARNING OS</div>
-      <h1>三引擎跨階段學習總部｜超速學習 × 馬斯克第一性原理 × 八角框架</h1>
+      <div class="eyebrow">THREE-ENGINE JUNIOR HIGH LEARNING OS</div>
+      <h1>國中三引擎學習總部｜超速學習 × 馬斯克第一性原理 × 八角框架</h1>
       <p class="te-hero-lead">
-        告別「只堆影片、題庫與點數」的功能中心陷阱：以<strong>第一性原理極致減法</strong>砍除冗餘，以<strong>直接實戰＋瓶頸鑽研＋遙測提取</strong>驅動真實遷移，並以<strong>八角人本動機（白帽 ➔ 黑帽催化 ➔ 白帽回歸）</strong>適配國小至資格考五大教育階段。
+        專為台灣 <strong>108 課綱國中七～九年級（8 大領域 21 科 188 單元）與國中教育會考</strong>打造：以<strong>第一性原理極致減法</strong>砍除冗餘，以<strong>直接實戰＋瓶頸鑽研＋遙測提取</strong>驅動真實遷移，並以<strong>八角人本動機（白帽 ➔ 黑帽催化 ➔ 白帽回歸）</strong>穩健奪下段考與會考 5A++。
       </p>
       <div class="te-hero-status-bar">
         <span>${stage.icon} <strong>${esc(stage.name)}</strong>（${esc(stage.gamificationLabel)}）</span>
@@ -1671,51 +1588,15 @@ export function applyStageAttributes(state) {
   const stage = getStageProfile(te.stage);
   document.documentElement.setAttribute('data-edu-stage', stage.id);
   document.documentElement.setAttribute('data-gamification-mode', stage.gamificationMode);
-  const sel = document.getElementById('edu-stage-select');
-  if (sel && sel.value !== stage.id) sel.value = stage.id;
 }
 
 export function wireHomeDesertOasis(root, state, callbacks = {}) {
-  const { save, toast, rerender, openFiveMinLaunch } = callbacks;
-  root.querySelectorAll('[data-te-stage]').forEach(btn => {
-    btn.onclick = () => {
-      const te = ensureThreeEngineState(state);
-      te.stage = btn.dataset.teStage;
-      applyStageAttributes(state);
-      if (save) save();
-      const sp = getStageProfile(te.stage);
-      if (toast) toast(`${sp.icon} 已切換為「${sp.name}」模式（${sp.gamificationLabel}）`);
-      if (rerender) rerender();
-    };
-  });
+  const { openFiveMinLaunch } = callbacks;
   const launch5 = root.querySelector('#te-oasis-5min-launch');
   if (launch5) {
     launch5.onclick = () => {
       if (openFiveMinLaunch) openFiveMinLaunch();
       else location.hash = '#/three-engine?tab=m2';
-    };
-  }
-  const dateInp = root.querySelector('#te-exam-date-input');
-  if (dateInp) {
-    dateInp.onchange = () => {
-      const te = ensureThreeEngineState(state);
-      te.examDate = dateInp.value;
-      if (save) save();
-      if (toast) toast('🎯 考期倒數已設定！反帕金森衝刺模式已就緒。');
-      if (rerender) rerender();
-    };
-  }
-  const autoPruneBtn = root.querySelector('#te-cert-autoprune');
-  if (autoPruneBtn) {
-    autoPruneBtn.onclick = () => {
-      const te = ensureThreeEngineState(state);
-      const prunableIds = Object.values(unitThreeEngineData)
-        .filter(d => d.idiotIndex?.tier === 'prunable')
-        .map(d => d.unitId);
-      te.prunedUnits = [...new Set([...(te.prunedUnits || []), ...prunableIds])];
-      if (save) save();
-      if (toast) toast(`✂️ 已一鍵裁剪 ${prunableIds.length} 個高白痴指數冷門單元！系統將集中火力護衛 79 個核心公理安全盤。`);
-      if (rerender) rerender();
     };
   }
 }
@@ -1965,18 +1846,6 @@ export function wireThreeEngineCommandCenter(root, state, units, subjects, allQu
     btn.onclick = () => {
       const tab = btn.dataset.teTab;
       location.hash = `#/three-engine?tab=${tab}`;
-    };
-  });
-
-  // Education Stage switcher
-  root.querySelectorAll('[data-te-stage]').forEach(btn => {
-    btn.onclick = () => {
-      te.stage = btn.dataset.teStage;
-      applyStageAttributes(state);
-      if (save) save();
-      const sp = getStageProfile(te.stage);
-      if (toast) toast(`${sp.icon} 已切換跨階段模式：${sp.name}（${sp.gamificationLabel}）`);
-      if (rerender) rerender();
     };
   });
 

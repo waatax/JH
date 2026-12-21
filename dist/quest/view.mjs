@@ -658,38 +658,8 @@ function popover(n, status, u) {
 // -------------------------------------------------------------
 // Views: #leaderboard (Duolingo Weekly League)
 // -------------------------------------------------------------
-function getSyncedEduStage() {
-  try {
-    const raw = storage?.getItem('zhixing-academy-v1');
-    if (raw) {
-      const parsed = JSON.parse(raw);
-      const st = parsed?.threeEngine?.stage;
-      if (['elementary', 'junior', 'senior', 'university', 'certification'].includes(st)) return st;
-    }
-  } catch {}
-  return 'junior';
-}
-
 function leaderboardPage() {
-  const eduStage = getSyncedEduStage();
   const l = game.getLeagueData();
-  if (eduStage === 'elementary') {
-    const userEntry = l.entries.find(e => e.isUser);
-    return `
-      <section class="league-hero">
-        <div class="league-badge"><span>🌱</span><b>國小純白帽成長軌跡（紅線 02 保護中）</b></div>
-        <h1 style="font-size:1.55rem;font-weight:800;margin:0.25rem 0;">只和昨天的自己比較！</h1>
-        <p class="small muted">依三引擎架構防錯紅線 02：國小階段已自動隱藏競爭排名與降級壓力，專注點燃好奇心與動手玩懂的樂趣！</p>
-      </section>
-      <div class="card">
-        <h3>✨ 我的探索里程碑</h3>
-        <p class="muted" style="margin:0.5rem 0 1rem;">本週已累積 <b>${userEntry?.weeklyXp || 0}</b> 點探索能量，連續探索 <b>${userEntry?.streak || 0}</b> 天！每一次動手試錯都在讓大腦長出新連結。</p>
-        <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
-          <a class="btn primary" href="#learn">🧭 回到探索地圖</a>
-          <a class="btn ghost" href="../#/three-engine">⚙️ 切換跨階段模式</a>
-        </div>
-      </div>`;
-  }
   const top3 = l.entries.slice(0, 3);
   const myIdx = l.entries.findIndex(e => e.isUser);
   const nearPeers = myIdx >= 0 ? l.entries.slice(Math.max(0, myIdx - 2), Math.min(l.entries.length, myIdx + 3)) : [];
@@ -1704,15 +1674,15 @@ function render() {
     ];
     body = `
       <h1>💪 全科鞏固練習與快篩評量</h1>
-      <p class="muted">結合《Ultralearning》×《Get Better at Anything》：交錯變異快篩、85% 甜蜜點診斷、錯題本消剿與學測頂標聯動。</p>
+      <p class="muted">結合《Ultralearning》×《Get Better at Anything》：交錯變異快篩、85% 甜蜜點診斷、錯題本消剿與國中教育會考 5A++ 聯動。</p>
       <div style="display:flex;flex-direction:column;gap:1rem;margin-top:1.25rem;">
         <div class="card" style="border-left:4px solid var(--accent, #1e6045);">
-          <div class="guide-section-badge">🚀 超學習 × 學測頂標雙書實戰教練</div>
+          <div class="guide-section-badge">🚀 超學習 × 會考 5A++ 雙書實戰教練</div>
           <h3 style="margin-top:0.25rem;">See（看示範）➔ Do（交錯變異）➔ Feedback（錯題修復）</h3>
-          <p class="muted small">依 Scott H. Young 學習科學：單課連刷容易產生「假性流暢」，建議每完成 2 個單元就點下方「🌟 全科隨機快篩」做跨科交錯盲測，並前往主站開啟「挖空補全・白紙回想・學測頂標藍圖」！</p>
+          <p class="muted small">依 Scott H. Young 學習科學：單課連刷容易產生「假性流暢」，建議每完成 2 個單元就點下方「🌟 全科隨機快篩」做跨科交錯盲測，並前往主站開啟「挖空補全・白紙回想・會考 5A++ 藍圖」！</p>
           <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:0.75rem;">
-            <a class="btn primary small" href="../#/ultralearning">🚀 開啟超學習・學測頂標總部 →</a>
-            <a class="btn ghost small" href="../#/gsat">🎓 挑戰 108–115 學測歷屆真題 →</a>
+            <a class="btn primary small" href="../#/ultralearning">🚀 開啟超學習・會考頂標總部 →</a>
+            <a class="btn ghost small" href="../#/pastpapers">🎯 挑戰 109–115 會考歷屆真題 →</a>
           </div>
         </div>
         <div class="card">

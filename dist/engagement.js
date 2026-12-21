@@ -115,7 +115,7 @@ export const BADGE_DEFS = [
   { id: 'b_feynman3', name: '費曼傳人', icon: '🧠', desc: '完成 3 篇深度自學筆記 (20字以上)' },
   { id: 'b_review10', name: '記憶大師', icon: '📇', desc: '完成 10 題以上跨日答對記憶卡' },
   { id: 'b_all_domains', name: '全科探索', icon: '🌐', desc: '學習足跡涵蓋 5 個不同學科領域' },
-  { id: 'b_mock_ace', name: '模考勇者', icon: '⏱️', desc: '完成 1 回完整會考或學測全真模考' }
+  { id: 'b_mock_ace', name: '模考勇者', icon: '⏱️', desc: '完成 1 回完整會考全真模考' }
 ];
 
 export function getBadgesStatus(state, units) {

@@ -149,7 +149,7 @@ export function renderUnitUpgradeInfograph(u, m) {
           <rect x="0" y="40" width="216" height="134" rx="12" fill="var(--svg-card, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="2"/>
           <rect x="10" y="50" width="196" height="26" rx="7" fill="var(--svg-tint-amber, #fff7ea)"/>
           <text x="108" y="67.5" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--svg-amber, #b45309)">🏆 國中會考 A++ 頂標</text>
-          <text x="14" y="96" font-size="12" font-weight="700" fill="var(--svg-ink, #19332a)">🚀 跨科素養與升高中銜接</text>
+          <text x="14" y="96" font-size="12" font-weight="700" fill="var(--svg-ink, #19332a)">🚀 跨科素養與會考 A++ 精熟</text>
           <text x="14" y="118" font-size="11.5" fill="var(--svg-muted, #475569)">對接：${esc(targetShort)}</text>
           <text x="14" y="140" font-size="11.5" fill="var(--svg-muted, #475569)">策略：15秒速解＋壓軸題演練</text>
           <rect x="14" y="150" width="188" height="16" rx="6" fill="var(--svg-tint-amber, #fff7ea)"/>

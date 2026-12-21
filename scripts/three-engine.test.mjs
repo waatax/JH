@@ -1,6 +1,6 @@
 // scripts/three-engine.test.mjs
-// Comprehensive automated verification suite for the Three-Engine Cross-Stage Learning OS
-// (Ultralearning × Musk First Principles × Octalysis Framework across 5 Education Stages & 6 Core Modules)
+// Comprehensive automated verification suite for the Three-Engine Junior High Learning OS
+// (Ultralearning × Musk First Principles × Octalysis Framework focused strictly on Taiwan 108-Curriculum Grades 7–9 & CAP 5A++)
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -76,8 +76,9 @@ test('1. 188-Unit Three-Engine Data Layer: Axioms, Idiot Index, Forward-Testing,
   assert.ok(tierCounts.core >= 40 && tierCounts.leverage >= 20 && tierCounts.prunable >= 30, `Idiot Index distribution skewed: ${JSON.stringify(tierCounts)}`);
 });
 
-test('2. Five Education Stages & Runtime Architectural Guardrails (Red Line 02 Elementary Protection)', () => {
-  assert.equal(EDUCATION_STAGES.length, 5);
+test('2. Dedicated Junior High Stage & Runtime Architectural Guardrails (No 5-Stage Switcher)', () => {
+  assert.equal(EDUCATION_STAGES.length, 1);
+  assert.equal(EDUCATION_STAGES[0].id, 'junior');
   assert.equal(JOURNEY_STAGES.length, 4);
   assert.equal(OCTALYSIS_DRIVES.length, 8);
   assert.equal(BARTLE_TYPES.length, 4);
@@ -85,37 +86,20 @@ test('2. Five Education Stages & Runtime Architectural Guardrails (Red Line 02 E
   assert.equal(AI_SYSTEM_DIMENSIONS.length, 4);
   assert.equal(ARCHITECTURAL_GUARDRAILS.length, 4);
 
-  // Elementary Guardrail: MUST hide competitive leaderboard & countdown anxiety & disallow penalties
-  const gElem = enforceStageGuardrails('elementary');
-  assert.equal(gElem.gamificationMode, 'explicit');
-  assert.equal(gElem.showCompetitiveLeaderboard, false);
-  assert.equal(gElem.showCountdownAnxiety, false);
-  assert.equal(gElem.allowDeductionPenalty, false);
-  const elemBoard = computeRelativeLeaderboard({}, 'elementary', 300);
-  assert.equal(elemBoard.hidden, true);
-  assert.equal(elemBoard.reason, 'GUARDRAIL_ELEMENTARY_NO_RANK');
-  assert.equal(elemBoard.rows.length, 0);
+  // Any legacy stage ID safely falls back to dedicated Junior High mode
+  assert.equal(getStageProfile('elementary').id, 'junior');
+  assert.equal(getStageProfile('senior').id, 'junior');
+  assert.equal(getStageProfile('certification').id, 'junior');
 
-  // Junior High: Hybrid gamification + centered ±2 Urgent Optimism benchmark
+  // Junior High: Hybrid gamification + centered ±2 Urgent Optimism benchmark + Safety Margin
   const gJr = enforceStageGuardrails('junior');
+  assert.equal(gJr.stageId, 'junior');
   assert.equal(gJr.gamificationMode, 'hybrid');
+  assert.equal(gJr.safetyMarginRequired, true);
   const jrBoard = computeRelativeLeaderboard({}, 'junior', 200);
   assert.equal(jrBoard.hidden, false);
   assert.equal(jrBoard.rows.length, 5);
   assert.equal(jrBoard.rows[2].isSelf, true);
-
-  // Senior High & University: Struggle Lock enabled (10 minutes = 600s)
-  const gSr = enforceStageGuardrails('senior');
-  assert.equal(gSr.enableStruggleLock, true);
-  assert.equal(gSr.struggleLockSeconds, 600);
-  const gUni = enforceStageGuardrails('university');
-  assert.equal(gUni.enableStruggleLock, true);
-  assert.equal(gUni.struggleLockSeconds, 600);
-
-  // Certification: Pure-Implicit HUD + Safety Margin Required
-  const gCert = enforceStageGuardrails('certification');
-  assert.equal(gCert.gamificationMode, 'pure-implicit');
-  assert.equal(gCert.safetyMarginRequired, true);
 });
 
 test('3. Dynamic 4-Stage Motivation Lifecycle, White->Black->White Rhythm & Overjustification Guard', () => {
@@ -228,35 +212,38 @@ test('5. Socratic / Musk-Polygraph Feynman Verifier, A/B Experiments & Alfred-Ef
   assert.equal(abEval[0].winner, 'B');
   assert.equal(abEval[0].delta, 25);
 
-  // Context-Aware Alfred-Effect AI Prompt Generator (all 5 templates)
+  // Context-Aware Alfred-Effect AI Prompt Generator (all 5 templates, pure Junior High)
   for (const pid of ['system', 'm1_pruner', 'm6_socratic', 'm4_telemetry', 'm2_scheduler']) {
     const prompt = generateContextualPrompt(pid, {
-      state: { threeEngine: { stage: 'certification', playerType: 'achiever' } },
+      state: { threeEngine: { stage: 'junior', playerType: 'achiever' } },
       unit: u,
       units,
       allQuestions: questions,
-      stageId: 'certification'
+      stageId: 'junior'
     });
-    assert.ok(prompt.includes('資格考階段') && prompt.includes(u.title) && prompt.length >= 250, `${pid}: prompt incomplete`);
-    assert.ok(!prompt.includes('undefined') && !prompt.includes('NaN'), `${pid}: prompt contains invalid tokens`);
+    assert.ok(prompt.includes('國中全科學習') && prompt.includes(u.title) && prompt.length >= 250, `${pid}: prompt incomplete`);
+    assert.ok(!prompt.includes('undefined') && !prompt.includes('NaN') && !prompt.includes('資格考') && !prompt.includes('國小'), `${pid}: prompt contains invalid tokens`);
   }
 });
 
-test('6. Full UI Rendering Across Homepage Oasis, All 8 Command Center Tabs & All 188 Lessons (Zero undefined/NaN)', () => {
+test('6. Full UI Rendering Across Homepage Oasis, All 8 Command Center Tabs & All 188 Lessons (Pure JH, Zero 5-Stage/GSAT)', () => {
   const oasisHtml = renderHomeDesertOasis({}, units, subjects, questions, units[0]);
   assert.ok(oasisHtml.includes('te-oasis-shell') && oasisHtml.includes('te-six-modules-strip'));
-  assert.ok(!oasisHtml.includes('undefined') && !oasisHtml.includes('NaN'));
-
-  // Elementary auto-prune single-task sanctuary & Certification tactical countdown strip
-  const elemOasis = renderHomeDesertOasis({ threeEngine: { stage: 'elementary' } }, units, subjects, questions, units[0]);
-  assert.ok(elemOasis.includes('te-elementary-sanctuary') && elemOasis.includes('紅線 02') && !elemOasis.includes('te-cert-tactical-bar'));
-  const certOasis = renderHomeDesertOasis({ threeEngine: { stage: 'certification', examDate: '2027-05-15' } }, units, subjects, questions, units[0]);
-  assert.ok(certOasis.includes('te-cert-tactical-bar') && certOasis.includes('te-cert-autoprune'));
+  assert.ok(oasisHtml.includes('21 科 · 188 單元') && !oasisHtml.includes('te-elementary-sanctuary') && !oasisHtml.includes('te-cert-tactical-bar'));
+  assert.ok(!oasisHtml.includes('undefined') && !oasisHtml.includes('NaN') && !oasisHtml.includes('國小') && !oasisHtml.includes('資格考') && !oasisHtml.includes('學測'));
 
   for (const tab of ['overview', 'm1', 'm2', 'm3', 'm4', 'm5', 'm6', 'prompts']) {
     const html = renderThreeEngineCommandCenter({}, units, subjects, questions, tab, 'math-1');
     assert.ok(html.includes('class="te-hub"'), `Tab ${tab}: missing root .te-hub`);
     assert.ok(!html.includes('undefined') && !html.includes('NaN') && !html.includes('[object Object]'), `Tab ${tab}: invalid token rendered`);
+    assert.ok(!html.includes('國小') && !html.includes('資格考') && !html.includes('學測') && !html.includes('#/gsat'), `Tab ${tab}: must remain strictly Junior High`);
+  }
+
+  // Overview tab MUST display the complete 8-domain 21-subject Junior High curriculum overview
+  const overviewHtml = renderThreeEngineCommandCenter({}, units, subjects, questions, 'overview', 'math-1');
+  assert.ok(overviewHtml.includes('te-jh-curriculum-overview'), 'Overview tab must render complete Junior High curriculum overview');
+  for (const s of subjects) {
+    assert.ok(overviewHtml.includes(`#/subject/${s.id}`), `Overview tab must link to Junior High subject ${s.id}`);
   }
 
   for (const u of units) {
@@ -270,20 +257,22 @@ test('6. Full UI Rendering Across Homepage Oasis, All 8 Command Center Tabs & Al
   }
 });
 
-test('7. Full Integration: index.html, app.js, three-engine.css, quest/view.mjs & sw.js v43', () => {
+test('7. Full Integration: index.html, app.js, three-engine.css, quest/view.mjs & sw.js v45 (Pure Junior High)', () => {
   const html = fs.readFileSync('dist/index.html', 'utf8');
   const app = fs.readFileSync('dist/app.js', 'utf8');
   const css = fs.readFileSync('dist/three-engine.css', 'utf8');
   const sw = fs.readFileSync('dist/sw.js', 'utf8');
   const questView = fs.readFileSync('dist/quest/view.mjs', 'utf8');
 
-  assert.ok(html.includes('./three-engine.css') && html.includes('#/three-engine') && html.includes('id="edu-stage-select"') && html.includes('id="pomodoro-5min-btn"'));
+  assert.ok(html.includes('./three-engine.css') && html.includes('#/three-engine') && html.includes('id="pomodoro-5min-btn"'));
+  assert.ok(!html.includes('id="edu-stage-select"') && !html.includes('#/gsat') && !html.includes('學測') && !html.includes('國小') && !html.includes('資格考'));
   assert.equal((html.match(/<main\b/g) || []).length, 1, 'index.html must expose exactly one <main> accessibility landmark');
   assert.ok(app.includes('renderThreeEngineCommandCenter') && app.includes('renderHomeDesertOasis') && app.includes('renderLessonFirstPrinciplesTop') && app.includes('home-deck'));
+  assert.ok(!app.includes('gsat-interactive.js') && !app.includes('edu-stage-select') && !app.includes('#/gsat'));
   assert.ok(app.includes('mode-bestiary') && app.includes('filter-core-axioms') && app.includes('te-slim-studio-bar'));
-  assert.ok(fs.readFileSync('dist/three-engine-os.js', 'utf8').includes('te-struggle-gate'));
-  assert.ok(css.includes('[data-edu-stage="elementary"]') && css.includes('[data-gamification-mode="pure-implicit"]') && css.includes('[data-theme="dark"]'));
-  assert.ok(questView.includes('getSyncedEduStage') && questView.includes('紅線 02'));
-  assert.ok(Number(sw.match(/const CACHE_NAME = 'zhixing-cache-v(\d+)'/)?.[1]) >= 43);
+  assert.ok(css.includes('[data-theme="dark"]') && !css.includes('[data-edu-stage="elementary"]'));
+  assert.ok(!questView.includes('國小純白帽') && !questView.includes('#/gsat') && !questView.includes('學測'));
+  assert.ok(Number(sw.match(/const CACHE_NAME = 'zhixing-cache-v(\d+)'/)?.[1]) >= 45);
+  assert.ok(!sw.includes('gsat-interactive.js'));
   assert.ok(sw.includes('./three-engine.css') && sw.includes('./three-engine-data.js') && sw.includes('./three-engine-os.js'));
 });

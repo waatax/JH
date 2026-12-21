@@ -168,10 +168,10 @@ export function renderHomeRoadmap() {
               <td><a class="source-link" href="#/labs">進入實驗室 →</a></td>
             </tr>
             <tr>
-              <th scope="row">會考與學測模考</th>
-              <td>109~115 會考歷屆、108~115 學測 53 卷 2,216 題</td>
-              <td>全真計時模擬考、多選與選填題答案自動核對</td>
-              <td><a class="source-link" href="#/exam">模擬考場 →</a></td>
+              <th scope="row">國中會考全真模考</th>
+              <td>109~115 近七年國中教育會考 41 卷 1,674 題官方真題</td>
+              <td>全真計時模擬考、官方原音英聽、數學非選自評與精解</td>
+              <td><a class="source-link" href="#/pastpapers">歷屆會考題庫 →</a></td>
             </tr>
             <tr>
               <th scope="row">智能記憶卡與錯題</th>
@@ -1174,133 +1174,8 @@ export function renderProgressRadar(state, subjects, units, allQuestions) {
 }
 
 // ============================================================================
-// 8. GSAT / COLLEGE ENTRANCE STRATEGY: Math A vs B, 5-Tier Percentiles & 18 Clusters
+// 8. (Removed GSAT section — site focuses strictly on Junior High 108 Curriculum & CAP)
 // ============================================================================
-export function renderGsatStrategy() {
-  return `
-    <section class="panel pedagogy-gsat-panel" style="margin-top:28px;">
-      <div class="row" style="align-items:center;margin-bottom:12px;">
-        <span class="tag accent">升學導引 · 學測全真</span>
-        <span class="subtle">大學多元入學 · 108 課綱考招新制解析</span>
-      </div>
-      <h2>大考中心學測選考制度、15 級分五標分布圖與 18 學群採計導引</h2>
-      <p class="muted">學測（學科能力測驗）為高中升大學核心評量。掌握考科特色、15 級分制換算與五標百分位數門檻，才能精準擬定升學策略。</p>
-
-      <div class="diagram-box" style="margin:16px 0 22px;">
-        <div class="diagram-header">
-          <span class="diagram-icon">📊</span>
-          <div class="diagram-title-group">
-            <strong>大考中心學測 15 級分制換算與「五標」百分位數分布圖</strong>
-            <span class="subtle">級距＝前 1% 考生平均原得總分 ÷ 15；五標依全體到考考生第 88、75、50、25、12 百分位數訂定</span>
-          </div>
-        </div>
-        <div class="diagram-svg-wrap">
-          <svg viewBox="0 0 640 165" style="width:100%;max-width:640px;display:block;margin:0 auto;" role="img" aria-label="學測15級分與五標百分位數分布圖">
-            <rect x="6" y="6" width="628" height="153" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
-            <!-- Bell Curve / Percentile Bar -->
-            <path d="M 45 118 Q 140 112 220 68 Q 320 14 420 68 Q 500 112 595 118 L 595 122 L 45 122 Z" fill="#e8f3ee" stroke="#2f5e4e" stroke-width="2"/>
-            <!-- 5 Markers -->
-            <line x1="125" y1="95" x2="125" y2="125" stroke="#b84735" stroke-width="2" stroke-dasharray="3,2"/>
-            <text x="125" y="88" font-size="9.5" font-weight="800" fill="#b84735" text-anchor="middle">底標 (P12)</text>
-            <text x="125" y="138" font-size="8.5" fill="#687b74" text-anchor="middle">後 12% 警戒線</text>
-
-            <line x1="215" y1="68" x2="215" y2="125" stroke="#3b789e" stroke-width="2" stroke-dasharray="3,2"/>
-            <text x="215" y="60" font-size="9.5" font-weight="800" fill="#3b789e" text-anchor="middle">後標 (P25)</text>
-            <text x="215" y="138" font-size="8.5" fill="#687b74" text-anchor="middle">前 75% 門檻</text>
-
-            <line x1="320" y1="38" x2="320" y2="125" stroke="#c4821a" stroke-width="2.2"/>
-            <text x="320" y="30" font-size="10" font-weight="800" fill="#c4821a" text-anchor="middle">均標 (P50 · 中位數)</text>
-            <text x="320" y="138" font-size="8.5" font-weight="700" fill="#c4821a" text-anchor="middle">前 50% 公私立核心線</text>
-
-            <line x1="425" y1="68" x2="425" y2="125" stroke="#45825b" stroke-width="2" stroke-dasharray="3,2"/>
-            <text x="425" y="60" font-size="9.5" font-weight="800" fill="#45825b" text-anchor="middle">前標 (P75)</text>
-            <text x="425" y="138" font-size="8.5" fill="#45825b" text-anchor="middle">前 25% 國立中字輩</text>
-
-            <line x1="515" y1="95" x2="515" y2="125" stroke="#1e3c30" stroke-width="2.2"/>
-            <text x="515" y="88" font-size="10" font-weight="800" fill="#1e3c30" text-anchor="middle">頂標 (P88)</text>
-            <text x="515" y="138" font-size="8.5" font-weight="800" fill="#1e3c30" text-anchor="middle">前 12% 頂大醫牙門檻</text>
-          </svg>
-        </div>
-      </div>
-      
-      <!-- Math A vs B Comparison Table -->
-      <div class="table-wrap">
-        <table class="teaching-table">
-          <caption>學測 數學A vs 數學B 選考深度與學群對照表</caption>
-          <thead>
-            <tr>
-              <th scope="col" style="width:16%;">考科名稱</th>
-              <th scope="col" style="width:26%;">難度定位與知識深度</th>
-              <th scope="col" style="width:28%;">高頻考點與代表單元</th>
-              <th scope="col" style="width:30%;">主要採計大學學群與目標校系</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row" style="color:#b84735;">數學 A<br><span class="subtle">(高數學需求)</span></th>
-              <td>強調嚴密幾何空間論證、向量內積外積、矩陣線性變換與空間坐標系。</td>
-              <td>空間向量、空間平面與直線方程式、三階行列式、三角函數和差角。</td>
-              <td>醫學、牙醫、中醫、電機、資工、機械、理學院（數學/物理/化學）、頂大商管財務。</td>
-            </tr>
-            <tr>
-              <th scope="row" style="color:#3b789e;">數學 B<br><span class="subtle">(低數學需求)</span></th>
-              <td>強調生活情境數據解讀、平面向量、圓錐曲線、按比例縮放與單點透視。</td>
-              <td>單點透視圖、連續複利估算、圓與直線、球體經緯度、平面幾何。</td>
-              <td>文史哲、法學、社會心理、傳播設計、外語、部分商管（企管/行銷）、教育體育藝術。</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <!-- 5-Tier Percentiles Table -->
-      <div class="table-wrap" style="margin-top:24px;">
-        <table class="teaching-table">
-          <caption>大考中心學測成績「五標」官方統計定義規準表</caption>
-          <thead>
-            <tr>
-              <th scope="col">標準名稱</th>
-              <th scope="col">大考中心官方統計百分位數定義</th>
-              <th scope="col">分數意涵解讀</th>
-              <th scope="col">個人申請志願選填參考點</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row" style="color:#2d5c48;">頂標 (Top)</th>
-              <td>該科全體到考考生中，得分由小到大排序第 <strong>88 百分位數</strong>之考生級分。</td>
-              <td>前 12% 優秀頂尖群體。</td>
-              <td>頂大（臺成清交政）熱門科系、醫學牙醫系之基本檢定篩選門檻。</td>
-            </tr>
-            <tr>
-              <th scope="row" style="color:#45825b;">前標 (Front)</th>
-              <td>該科全體到考考生中，得分由小到大排序第 <strong>75 百分位數</strong>之考生級分。</td>
-              <td>前 25% 穩健領先群體。</td>
-              <td>國立中字輩大學（中興/中正/中央/中山）、頂大人文社會學系門檻。</td>
-            </tr>
-            <tr>
-              <th scope="row" style="color:#c4821a;">均標 (Mean)</th>
-              <td>該科全體到考考生中，得分由小到大排序第 <strong>50 百分位數</strong>之考生級分。</td>
-              <td>全體考生的平均中位水準。</td>
-              <td>公立與老牌私立大學多數科系標準檢定門檻。</td>
-            </tr>
-            <tr>
-              <th scope="row" style="color:#3b789e;">後標 (Back)</th>
-              <td>該科全體到考考生中，得分由小到大排序第 <strong>25 百分位數</strong>之考生級分。</td>
-              <td>後 25% 基礎底線。</td>
-              <td>部分校系篩選條件，低於此標需評估後續分科測驗轉換策略。</td>
-            </tr>
-            <tr>
-              <th scope="row" style="color:#b84735;">底標 (Bottom)</th>
-              <td>該科全體到考考生中，得分由小到大排序第 <strong>12 百分位數</strong>之考生級分。</td>
-              <td>全體後 12% 警戒線。</td>
-              <td>多數大學校系設定不得低於底標，否則無法進入繁星或個人申請二階。</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-  `;
-}
 
 // ============================================================================
 // 9. LESSON STAGE 01 & 04 ENHANCEMENT TABLES
@@ -2313,7 +2188,7 @@ export function renderFeynmanCycleChart(u) {
           <span class="cycle-num">2</span>
           <div class="cycle-content">
             <strong>白話重述</strong>
-            <span class="subtle">用國小生聽得懂的話向自己解釋</span>
+            <span class="subtle">用同學聽得懂的白話向自己解釋</span>
           </div>
         </div>
         <div class="cycle-arrow">➔</div>

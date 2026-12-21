@@ -76,9 +76,9 @@ export function computeCapSimSummary(rawScores) {
     : `${gradeParts.join('')}${plusCount ? ` ${plusCount}+` : ''} · 寫作 ${s.wr} 級分`;
 
   const tier = total >= 33.6
-    ? '🏆 頂尖指標高中精熟頂標區間（5A++／5A 高標強勢衝刺第一志願高中！）'
+    ? '🏆 全國頂尖精熟頂標區間（5A++／5A 強勢制霸國中教育會考！）'
     : total >= 27.6
-    ? '🌟 公立優質高中／熱門指標校穩健區間（鎖定弱科跨過 A 門檻＋非選英聽衝 A++！）'
+    ? '🌟 會考精熟穩健領先區間（鎖定弱科跨過 A 門檻＋非選英聽衝 A++！）'
     : '🚀 基礎扎根翻身期：優先消滅 C 級並把 B++ 推進至 A（精熟），段考同步拉抬總積分大躍進！';
 
   return { scores: s, total, pct, levelBadge, tier, writingPt };
@@ -165,9 +165,9 @@ export function renderTvePanoramaInfograph() {
         <text x="108" y="33" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-amber, #b45309)">STEP 3｜國中教育會考 5A++</text>
         <text x="16" y="64" font-size="12.5" font-weight="700" fill="var(--svg-ink, #19332a)">• 五科精熟 A++ ＋寫作 5–6 級分</text>
         <text x="16" y="88" font-size="12.5" font-weight="700" fill="var(--svg-ink, #19332a)">• 英聽 20%・數非選 15% 護城河</text>
-        <text x="16" y="112" font-size="12.5" font-weight="700" fill="var(--svg-ink, #19332a)">• 穩健衝刺理想高中職第一志願</text>
+        <text x="16" y="112" font-size="12.5" font-weight="700" fill="var(--svg-ink, #19332a)">• 全國前 5% 精熟頂標實力認證</text>
         <rect x="16" y="132" width="184" height="30" rx="8" fill="var(--svg-tint-amber, #fff7ea)"/>
-        <text x="108" y="152" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-amber, #b45309)">目標：會考 5A++ 錄取理想高中</text>
+        <text x="108" y="152" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-amber, #b45309)">目標：國中教育會考 5A++ 滿分</text>
       </g>
     </svg>
   </figure>`;
@@ -185,7 +185,7 @@ export function renderHomeTvePeriodicBanner() {
         <span class="tve-pill blue">📚 康軒・翰林・南一・部編全版本</span>
       </div>
       <h2>快樂學好國中 188 課 ➔ 段考穩拿高分・會考直衝 5A++ 頂標！</h2>
-      <p>國中升高中（普通高中、技術型高中、綜合高中與五專）的核心大考就是<strong>國中教育會考</strong>。把 108 課綱 21 科 188 單元練成自動化直覺，每次段考輕鬆高分、會考五科精熟 A++ 與寫作 6 級分一次到位！</p>
+      <p>台灣國中三年學習成果的總驗收就是<strong>國中教育會考（CAP）</strong>。把 108 課綱八大領域 21 科 188 單元練成自動化直覺，每次段考輕鬆高分、會考五科精熟 A++ 與寫作 6 級分一次到位！</p>
       <div class="tve-home-actions">
         <a class="button" href="#/cap-hub">🏆 開啟會考頂標 × 段考衝刺總部 →</a>
         <a class="button secondary" href="#/periodic-exams">📝 段考期中期末講義 →</a>
@@ -272,7 +272,7 @@ export function renderLessonTvePeriodicSection(u, { idPrefix = 'step' } = {}) {
             <dd>${esc(data.tveBridge.tveSubject)}</dd>
           </div>
           <div>
-            <dt>📘 108 課綱深化與升高中先備銜接</dt>
+            <dt>📘 108 課綱深化與會考 A++ 核心對接</dt>
             <dd>${esc(data.tveBridge.vhsBridge)}</dd>
           </div>
           <div>
@@ -570,7 +570,7 @@ export function renderTveCommandHub(state = {}) {
             <span class="tve-pill blue">📚 108 課綱康軒・翰林・南一・部編全版本</span>
           </div>
           <h1>快樂學好國中全科，段考滿分、會考直衝 5A++ 頂標！</h1>
-          <p class="tve-hero-lead">專為國中生打造的<strong>「在校 17 次段考 ➔ 108 課綱 188 課精熟 ➔ 國中教育會考 5A++（寫作 6 級分）」</strong>全攻略指揮中心。把枯燥死背變成<strong>連擊闖關、視覺圖解與跨版本精準對照</strong>，每次期中期末考與升高中會考都胸有成竹！</p>
+          <p class="tve-hero-lead">專為國中生打造的<strong>「在校 17 次段考 ➔ 108 課綱 21 科 188 課精熟 ➔ 國中教育會考 5A++（寫作 6 級分）」</strong>全攻略指揮中心。把枯燥死背變成<strong>連擊闖關、視覺圖解與跨版本精準對照</strong>，每次期中期末考與國中教育會考都胸有成竹！</p>
         </div>
         <div class="tve-hero-kpis">
           <div class="tve-kpi-box"><strong>${solvedTotal}/${units.length}</strong><span>單元雙棲制霸</span></div>
@@ -697,7 +697,7 @@ export function renderTveCommandHub(state = {}) {
               <th scope="row" data-label="會考科目">✍️ 會考寫作測驗</th>
               <td data-label="時間與規格">50 分鐘・1 題（評定 1～6 級分，常作為免試入學關鍵積分與同分比序）</td>
               <td data-label="國中決勝基礎">精準審題立意、起承轉合篇章架構、具體生活觀察與深度個人反思、精煉詞彙與正確標點符號</td>
-              <td data-label="頂標策略">先花 5 分鐘列大綱鎖定主旨，用具體細節代替空泛口號，穩定拿下 5～6 級分成為升高中關鍵加分武器</td>
+              <td data-label="頂標策略">先花 5 分鐘列大綱鎖定主旨，用具體細節代替空泛口號，穩定拿下 5～6 級分成為會考關鍵加分武器</td>
             </tr>
           </tbody>
         </table>

@@ -1,13 +1,11 @@
 /* dist/three-engine.css
- * Adaptive Design System for Three-Engine Cross-Stage Learning OS
+ * Adaptive Design System for Three-Engine Junior High Learning OS (Taiwan 108 Curriculum · Grades 7–9 · CAP 5A++)
  * Supports:
  * - 4 Reading Themes: sage / paper / dark / day
- * - 4 Gamification Skins via [data-gamification-mode]: explicit / hybrid / implicit / pure-implicit
- * - 5 Education Stages via [data-edu-stage]: elementary / junior / senior / university / certification
  * - Full Mobile Portrait, Landscape, Tablet & Desktop RWD
  */
 
-/* --- Grouped Sidebar Navigation & Topbar Education Stage Selector --- */
+/* --- Grouped Sidebar Navigation --- */
 .side-group-label {
   font-size: 0.7rem;
   font-weight: 800;
@@ -22,47 +20,6 @@
   border-top: none;
   margin-top: 0;
   padding-top: 4px;
-}
-.edu-stage-select {
-  min-height: 44px;
-  padding: 0 10px;
-  border: 1.5px solid var(--border, #dbe4df);
-  border-radius: 9px;
-  background: var(--surface, #fff);
-  color: var(--text, #19332a);
-  font-weight: 700;
-  font-size: 0.84rem;
-  cursor: pointer;
-  font-family: inherit;
-}
-.edu-stage-select:focus-visible {
-  outline: 2px solid var(--accent, #226046);
-  outline-offset: 2px;
-}
-
-/* --- Cross-Stage Visual & Gamification Mode Skinning --- */
-/* Pure-Implicit (Certification Special Forces Telemetry HUD): crisp borders, zero cartoon fluff */
-html[data-gamification-mode="pure-implicit"] .entrance-sticker,
-html[data-gamification-mode="pure-implicit"] .entrance-spark {
-  display: none !important;
-}
-html[data-gamification-mode="pure-implicit"] .study-note {
-  transform: none;
-  border-radius: 12px;
-  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
-}
-html[data-gamification-mode="pure-implicit"] .te-hero {
-  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-}
-
-/* Explicit (Elementary): warm playful visual emphasis + Guardrail 02 strict suppression of black-hat countdown/rank clutter */
-html[data-edu-stage="elementary"] .te-rel-board,
-html[data-edu-stage="elementary"] #streak-topbar-btn {
-  display: none !important;
-}
-html[data-edu-stage="elementary"] .te-oasis-card {
-  border-color: #68b684;
-  border-width: 2px;
 }
 
 /* --- Homepage Desert Oasis & Six-Module Launcher --- */
@@ -1172,5 +1129,4 @@ html[data-theme="dark"] .te-clock-display { color: #d6fa77; }
   .te-hero { padding: 20px 18px; }
   .te-rel-row { grid-template-columns: 1fr auto; }
   .te-rel-row small { grid-column: 1 / -1; }
-  .edu-stage-select { max-width: 6.4rem; padding: 0 6px; font-size: 0.78rem; }
 }

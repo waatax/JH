@@ -427,7 +427,7 @@ export function renderLabs(main, speak) {
               <th scope="row">市場供需曲線與限價</th>
               <td>需求變動 ΔD、供給變動 ΔS、價格管制 P_cap</td>
               <td>市場均衡 Q_d(P*)＝Q_s(P*)；限價過低生短缺、過高生過剩</td>
-              <td>熱門商品搶購排隊與黃牛成因、公民與學測社會核心經濟分析</td>
+              <td>熱門商品搶購排隊與黃牛成因、公民與會考社會核心經濟分析</td>
             </tr>
             <tr>
               <th scope="row">線性 vs 二分搜尋演算法</th>

@@ -282,7 +282,7 @@ export function renderApplyHubPage(state, units, subjects, allQuestions, activeT
       <p>不再問「學這個到底有什麼用？」——直接從你關心的<strong>省錢決策、科技演算法、身體健康、旅遊防災、法律權益與創意表達</strong>切入，動手玩 14 座互動實驗室，把 21 科 188 單元真正用進真實世界！</p>
       <div class="actions" style="margin-top:14px;">
         <a class="button" href="#/labs">🧪 體驗全部 14 座互動實驗室 →</a>
-        <a class="button secondary" href="#/ultralearning">🚀 前往超學習・學測頂標總部</a>
+        <a class="button secondary" href="#/ultralearning">🚀 前往超學習・會考頂標總部</a>
       </div>
     </header>
 
