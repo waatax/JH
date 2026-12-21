@@ -37,8 +37,8 @@ function renderSourceCases(id) {
 }
 
 function renderQuestion(q, index, studio) {
-  const srcCls = q.s === '會考' ? 'drill-src-cap' : (q.s === '統測' ? 'drill-src-tve' : '');
-  const srcLabel = q.s === '統測' ? '🏆 統測型' : `${q.s}型`;
+  const srcCls = q.s === '會考' ? 'drill-src-cap' : (q.s === '會考頂標' ? 'drill-src-tve' : '');
+  const srcLabel = q.s === '會考頂標' ? '🏆 會考頂標型' : `${q.s}型`;
   return `<article class="drill-card" data-drill data-drill-idx="${index}" data-kind="${esc(q.s)}" data-answer="${q.a}" hidden>
     <div class="drill-head">
       <div class="drill-head-left">
@@ -74,7 +74,7 @@ export function renderExamDrills(u, { studio = false, practical = false } = {}) 
     <h4>${esc(name)}</h4><span class="drill-src">${esc(kind)}</span>
     <dl><dt>識別線索</dt><dd>${esc(clue)}</dd><dt>必備觀念</dt><dd>${esc(knowledge)}</dd><dt>解題方法</dt><dd>${esc(method)}</dd></dl>
   </article>`).join('');
-  const tveCount = data?.qs?.filter(q => q.s === '統測').length || 0;
+  const topTierCount = data?.qs?.filter(q => q.s === '會考頂標').length || 0;
   const exercise = data ? `<details class="drill-disclosure"><summary>題型索引與必備觀念（${data.types.length} 類高頻題型＋微觀補強）</summary>
     <p>${esc(data.focus)}</p>
     <div class="drill-type-grid">${types}</div>
@@ -84,7 +84,7 @@ export function renderExamDrills(u, { studio = false, practical = false } = {}) 
   </details>
   <section class="drill-session" aria-label="選擇題練習">
     <div class="drill-session-bar">
-      <label>題型 <select data-drill-filter><option value="">全部題型 (${data.qs.length})</option><option value="段考">段考期中期末</option>${tveCount ? `<option value="統測">🏆 統測頂標銜接 (${tveCount})</option>` : ''}<option value="會考">會考素養大考</option></select></label>
+      <label>題型 <select data-drill-filter><option value="">全部題型 (${data.qs.length})</option><option value="段考">段考期中期末</option>${topTierCount ? `<option value="會考頂標">🏆 會考 A++ 頂標進階 (${topTierCount})</option>` : ''}<option value="會考">會考素養大考</option></select></label>
       <div class="drill-gamify-hud">
         <span class="drill-hud-chip combo" data-drill-combo>🔥 連擊 x0</span>
         <span class="drill-hud-chip xp" data-drill-xp>⭐ +0 XP</span>

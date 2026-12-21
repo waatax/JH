@@ -1,10 +1,10 @@
 // dist/mastery-2026.js
 // 2026-12-01 全站深度教學升級互動引擎：
 // 1. 快樂開竅故事 × 黃金秒記口訣
-// 2. 段考 ➔ 會考 ➔ 統測頂標 知識進化路徑 SVG Infographic
-// 3. 108 課綱四版本實戰術語差異矩陣（支援自動適配／直式圖卡／完整表格切換）
+// 2. 段考 ➔ 精熟 ➔ 會考 A++ 頂標 知識進化路徑 SVG Infographic
+// 3. 108 課綱四維跨版本實戰術語差異矩陣（支援自動適配／直式圖卡／完整表格切換）
 // 4. 每次段考・期中・期末 三階拿分攻略視覺表（70分保底 → 88分變形 → 98+壓軸）
-// 5. 四技二專統測頂標實戰範例逐階推導實驗室
+// 5. 國中教育會考 A++ 頂標實戰範例逐階推導實驗室
 // 6. 遊戲化評量：30秒段考真假雷區快篩（Combo/XP/Confetti）＋ 3D 跨版本秒懂翻翻卡
 
 import { mastery2026Data } from './mastery-2026-data.js';
@@ -95,18 +95,18 @@ export function launchConfetti(durationMs = 2000) {
   requestAnimationFrame(frame);
 }
 
-// Per-unit adaptive SVG Infographic: 國中段考 ➔ 會考 ➔ 統測頂標 知識進化路徑
+// Per-unit adaptive SVG Infographic: 國中段考 ➔ 精熟變形 ➔ 會考 A++ 頂標 知識進化路徑
 export function renderUnitUpgradeInfograph(u, m) {
   const subj = subjectById[u.subject]?.name || u.subject;
-  const targetShort = String(m.tveTopTierDeepDive?.targetExam || '四技二專統測頂標').slice(0, 18);
+  const targetShort = String(m.tveTopTierDeepDive?.targetExam || '國中教育會考 A++ 頂標').slice(0, 18);
   const titleShort = String(u.title || '').slice(0, 14);
-  return `<figure class="m26-infograph-card" aria-label="${esc(u.title)} 段考至統測頂標三階知識升維圖解">
+  return `<figure class="m26-infograph-card" aria-label="${esc(u.title)} 段考至會考 A++ 頂標三階知識升維圖解">
     <div class="m26-infograph-head">
       <span class="m26-kicker-pill">🗺️ 知識升維全景圖表 · ONE-GLANCE MASTERY PATH</span>
       <button type="button" class="button small ghost m26-svg-zoom-btn" title="放大高清檢視圖表">🔍 放大圖表</button>
     </div>
     <div class="m26-svg-wrap">
-      <svg viewBox="0 0 740 212" width="100%" class="m26-svg" role="img" aria-label="${esc(u.title)}：段考基礎保底、會考跨版變形與統測頂標升維路徑">
+      <svg viewBox="0 0 740 212" width="100%" class="m26-svg" role="img" aria-label="${esc(u.title)}：段考基礎保底、素養跨版變形與國中會考 A++ 頂標升維路徑">
         <rect x="2" y="2" width="736" height="208" rx="16" fill="var(--svg-bg, #f8fbf9)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.5"/>
         <!-- Track line -->
         <line x1="80" y1="38" x2="660" y2="38" stroke="var(--svg-border, #cbd5e1)" stroke-width="4" stroke-linecap="round"/>
@@ -133,7 +133,7 @@ export function renderUnitUpgradeInfograph(u, m) {
           <text x="108" y="21" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">2</text>
           <rect x="0" y="40" width="216" height="134" rx="12" fill="var(--svg-card, #ffffff)" stroke="var(--svg-blue, #0369a1)" stroke-width="1.8"/>
           <rect x="10" y="50" width="196" height="26" rx="7" fill="var(--svg-tint-blue, #edf5fc)"/>
-          <text x="108" y="67.5" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--svg-blue, #0369a1)">段考 98+ ＆ 會考 A++</text>
+          <text x="108" y="67.5" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--svg-blue, #0369a1)">段考 98+ ＆ 素養精熟</text>
           <text x="14" y="96" font-size="12" font-weight="700" fill="var(--svg-ink, #19332a)">⚡ 真假雷區快篩 × 翻翻卡</text>
           <text x="14" y="118" font-size="11.5" fill="var(--svg-muted, #475569)">科別：${esc(subj)} · ${u.grade}${u.term === 1 ? '上' : '下'}</text>
           <text x="14" y="140" font-size="11.5" fill="var(--svg-muted, #475569)">策略：拆解變形＋逐項排錯</text>
@@ -142,19 +142,19 @@ export function renderUnitUpgradeInfograph(u, m) {
           <text x="196" y="162" text-anchor="end" font-size="10" font-weight="800" fill="var(--svg-blue, #0369a1)">精熟盤</text>
         </g>
 
-        <!-- Node 3: TVE Top-Tier -->
+        <!-- Node 3: CAP A++ Top-Tier -->
         <g transform="translate(504, 22)">
           <circle cx="108" cy="16" r="14" fill="var(--svg-amber, #b45309)"/>
           <text x="108" y="21" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">3</text>
           <rect x="0" y="40" width="216" height="134" rx="12" fill="var(--svg-card, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="2"/>
           <rect x="10" y="50" width="196" height="26" rx="7" fill="var(--svg-tint-amber, #fff7ea)"/>
-          <text x="108" y="67.5" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--svg-amber, #b45309)">🏆 四技二專統測頂標</text>
-          <text x="14" y="96" font-size="12" font-weight="700" fill="var(--svg-ink, #19332a)">🚀 技高專科與共同科直通</text>
+          <text x="108" y="67.5" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--svg-amber, #b45309)">🏆 國中會考 A++ 頂標</text>
+          <text x="14" y="96" font-size="12" font-weight="700" fill="var(--svg-ink, #19332a)">🚀 跨科素養與升高中銜接</text>
           <text x="14" y="118" font-size="11.5" fill="var(--svg-muted, #475569)">對接：${esc(targetShort)}</text>
-          <text x="14" y="140" font-size="11.5" fill="var(--svg-muted, #475569)">策略：15秒速解＋頂標題演練</text>
+          <text x="14" y="140" font-size="11.5" fill="var(--svg-muted, #475569)">策略：15秒速解＋壓軸題演練</text>
           <rect x="14" y="150" width="188" height="16" rx="6" fill="var(--svg-tint-amber, #fff7ea)"/>
           <rect x="14" y="150" width="188" height="16" rx="6" fill="var(--svg-amber, #b45309)" opacity=".88"/>
-          <text x="108" y="162" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">頂標制霸 100%</text>
+          <text x="108" y="162" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">A++ 頂標制霸 100%</text>
         </g>
       </svg>
     </div>
@@ -171,16 +171,16 @@ export function renderMasteryUpgradeSection(u, { idPrefix = 'step' } = {}) {
   const tierColors = ['green', 'blue', 'amber'];
   const tierPcts = [70, 88, 100];
 
-  return `<section class="lesson-step m26-mastery-section" id="${esc(idPrefix)}-mastery-2026" aria-label="${esc(u.title)} 快樂精熟、全版本翻譯、段考三階攻略與統測頂標實戰">
-    <div class="step-label">JOYFUL MASTERY × ALL-PUBLISHER × MIDTERM/FINAL × TVE TOP-TIER</div>
+  return `<section class="lesson-step m26-mastery-section" id="${esc(idPrefix)}-mastery-2026" aria-label="${esc(u.title)} 快樂精熟、全版本翻譯、段考三階攻略與會考 A++ 頂標實戰">
+    <div class="step-label">JOYFUL MASTERY × ALL-PUBLISHER × MIDTERM/FINAL × CAP A++ TOP-TIER</div>
     <header class="m26-header">
       <div>
         <div class="tve-badge-strip">
           <span class="tve-pill teal">✨ 快樂開竅故事＋記憶口訣</span>
-          <span class="tve-pill blue">📚 四版本考卷術語全譯</span>
-          <span class="tve-pill gold">🏆 統測頂標實戰精講</span>
+          <span class="tve-pill blue">📚 跨版本考卷術語全譯</span>
+          <span class="tve-pill gold">🏆 會考 A++ 頂標實戰精講</span>
         </div>
-        <h2>段考滿分 × 統測頂標深度攻略艙：${esc(u.title)}</h2>
+        <h2>段考滿分 × 會考頂標深度攻略艙：${esc(u.title)}</h2>
       </div>
       <div class="m26-mini-hud">
         <span class="m26-hud-pill" data-m26-lightning-best="${esc(u.id)}">⚡ 快篩最高 ${bestLightning}/${(m.lightningChecks || []).length}</span>
@@ -206,7 +206,7 @@ export function renderMasteryUpgradeSection(u, { idPrefix = 'step' } = {}) {
     <!-- 3. All-Publisher Terminology & Exam Translation Matrix -->
     <div class="m26-block">
       <div class="table-view-toolbar" role="group" aria-label="四版本實戰術語對照表切換">
-        <span class="table-view-hint">📚 108 課綱四版本實戰差異與考卷術語翻譯表（康軒／翰林／南一／部編＆技高）</span>
+        <span class="table-view-hint">📚 108 課綱四維版本實戰差異與考卷術語翻譯表（康軒／翰林／南一／部編會考）</span>
         <div class="table-view-btns">
           <button type="button" class="table-view-btn active" data-table-mode="auto">📱 自動適配</button>
           <button type="button" class="table-view-btn" data-table-mode="cards">🗂️ 直式圖卡</button>
@@ -215,12 +215,12 @@ export function renderMasteryUpgradeSection(u, { idPrefix = 'step' } = {}) {
       </div>
       <div class="table-wrap responsive-teaching-wrap" data-table-mode="auto">
         <table class="teaching-table m26-pub-table">
-          <caption>${esc(u.title)}｜各版本教材切入差異、考卷名詞翻譯與段考統測對接</caption>
+          <caption>${esc(u.title)}｜各版本教材切入差異、考卷名詞翻譯與段考會考對接</caption>
           <thead>
             <tr>
               <th scope="col">教材版本</th>
               <th scope="col">章節切入特色與名詞／圖表差異</th>
-              <th scope="col">段考・統測考卷翻譯與拿分提醒</th>
+              <th scope="col">段考・會考考卷翻譯與拿分提醒</th>
             </tr>
           </thead>
           <tbody>
@@ -265,18 +265,18 @@ export function renderMasteryUpgradeSection(u, { idPrefix = 'step' } = {}) {
       </div>
     </div>
 
-    <!-- 5. TVE Top-Tier Worked Deep Dive Lab -->
+    <!-- 5. CAP A++ Top-Tier Worked Deep Dive Lab -->
     <div class="m26-block m26-tve-lab">
       <div class="m26-tve-lab-head">
         <div>
-          <span class="tve-pill gold">🏆 四技二專統測頂標實戰精講</span>
+          <span class="tve-pill gold">🏆 國中教育會考 A++ 頂標實戰精講</span>
           <h3>對接考科：${esc(td.targetExam || '')}</h3>
         </div>
         <button type="button" class="button small secondary" data-m26-reveal-all="${esc(u.id)}">👁️ 展開全部 5 步推導</button>
       </div>
-      <p class="m26-bridge-lead"><strong>🌉 國中 ➔ 技高升維橋梁：</strong>${esc(td.bridgeConcept || '')}</p>
+      <p class="m26-bridge-lead"><strong>🌉 段考基礎 ➔ 會考 A++ 升維橋梁：</strong>${esc(td.bridgeConcept || '')}</p>
       <div class="m26-worked-box">
-        <div class="m26-worked-label">📝 統測頂標銜接實戰典範題</div>
+        <div class="m26-worked-label">📝 會考 A++ 頂標實戰典範題</div>
         <p class="m26-worked-stem">${esc(td.workedProblem || '')}</p>
         <div class="m26-steps-wrap" data-m26-steps="${esc(u.id)}">
           ${(td.expertSteps || []).map((step, i) => `
@@ -382,7 +382,7 @@ export function wireMasteryUpgradeSection(root, u, hooks = {}) {
       const mTitle = document.getElementById('kp-zoom-title');
       const mBody = document.getElementById('kp-zoom-content');
       if (modal && mTitle && mBody) {
-        mTitle.textContent = `${u.title}｜段考 ➔ 會考 ➔ 統測頂標 知識進化全景圖`;
+        mTitle.textContent = `${u.title}｜段考 ➔ 精熟 ➔ 國中會考 A++ 頂標 知識進化全景圖`;
         mBody.innerHTML = svg;
         if (typeof modal.showModal === 'function') modal.showModal();
         else modal.setAttribute('open', 'true');

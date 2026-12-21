@@ -667,7 +667,7 @@ export function renderHomeDesertOasis(state, units, subjects, allQuestions, topR
     secondaryHref = `#/lesson/${focusUnit.id}`;
     secondaryLabel = `⚡ 5 分鐘首課：${focusUnit.title}`;
   } else if (journey.id === 'endgame') {
-    oasisTitle = `邁向精通：${stage.id === 'certification' ? '安全邊際護盤與全真飛行模擬' : '費曼直覺驗收 × 學測/統測 Overkill'}`;
+    oasisTitle = `邁向精通：${stage.id === 'certification' ? '安全邊際護盤與全真飛行模擬' : '費曼直覺驗收 × 會考 A++／學測 Overkill'}`;
     oasisDesc = '核心基礎已具備！轉入低頻間隔維護，並透過費曼無術語驗收、A/B 學習實驗或高階真題超載突破天花板。';
     oasisHref = '#/three-engine?tab=m6';
     oasisCta = '🧠 進入 M6 費曼與 A/B 實驗室 →';
@@ -1194,10 +1194,10 @@ export function renderThreeEngineCommandCenter(state, units, subjects, allQuesti
         <article class="te-arena-card">
           <span class="tag accent">1. 飛行模擬器（Flight Simulator）</span>
           <h3>⏱️ 全真考場壓力與決策還原</h3>
-          <p>完整還原真實會考（41 卷 1,674 題）、四技二專統測（20 群類）與 17 次段考的時間壓力與圖文題幹條件。</p>
+          <p>完整還原真實國中教育會考（41 卷 1,674 題）、17 次段考期中期末與 188 單元精熟素養題的時間壓力與圖文題幹條件。</p>
           <div class="actions">
             <a class="button small" href="#/pastpapers">近七年會考全真卷 →</a>
-            <a class="button small secondary" href="#/tve">統測×段考衝刺 →</a>
+            <a class="button small secondary" href="#/cap-hub">會考×段考衝刺 →</a>
             <a class="button small ghost" href="#/exam">自訂計時模考</a>
           </div>
         </article>

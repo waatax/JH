@@ -35,7 +35,7 @@ const pre1127Baseline = JSON.parse(fs.readFileSync(pre1127Path, 'utf8'));
 const pre1127BeforeById = Object.fromEntries(pre1127Baseline.units.map(u => [u.id, u.after]));
 assert.deepEqual(Object.keys(pre1127BeforeById).sort(), units.map(u => u.id).sort());
 
-// 5. Pre-2026-12-01 baseline（統測頂標×全版本×段考三階攻略深度升級前）：每個單元再成長 ≥ 25%
+// 5. Pre-2026-12-01 baseline（會考頂標×全版本×段考三階攻略深度升級前）：每個單元再成長 ≥ 25%
 const pre1201Path = 'docs/expansion-pre-2026-12-01-baseline.json';
 const pre1201Baseline = JSON.parse(fs.readFileSync(pre1201Path, 'utf8'));
 const pre1201BeforeById = Object.fromEntries(pre1201Baseline.units.map(u => [u.id, u.after]));

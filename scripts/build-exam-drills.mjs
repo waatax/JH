@@ -68,7 +68,7 @@ for (const u of units) {
 
   const qs = (d.qs || []).map((q, i) => {
     const tag = `${u.id} q${i + 1}`;
-    if (!['段考', '會考', '統測'].includes(q.s)) errors.push(`${tag}: s must be 段考/會考/統測`);
+    if (!['段考', '會考', '會考頂標'].includes(q.s)) errors.push(`${tag}: s must be 段考/會考/會考頂標`);
     if (!q.t || !q.q || q.q.length < 8) errors.push(`${tag}: stem/type missing`);
     if (!Array.isArray(q.o) || q.o.length !== 4 || new Set(q.o).size !== 4) errors.push(`${tag}: need 4 distinct options`);
     if (!Number.isInteger(q.a) || q.a < 0 || q.a > 3) errors.push(`${tag}: bad answer index`);

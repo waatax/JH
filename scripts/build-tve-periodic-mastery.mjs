@@ -1,9 +1,9 @@
 // scripts/build-tve-periodic-mastery.mjs
 // Generates dist/tve-periodic-data.js covering all 188 108-Curriculum units & 21 subjects:
-// 1. 四技二專統測（TVE）頂標領航藍圖（共同科國/英/數A・B・C ＋ 20大群類專一專二 × 技高台科大/全華/龍騰/旗立版本銜接）
+// 1. 國中教育會考（CAP 5A++）頂標領航藍圖（五大會考主科＋寫作測驗＋八大領域多元評量 × 108 課綱康軒/翰林/南一/部編全版本對接）
 // 2. 國中每次段考（第一次段考・期中考・第二次段考・第三次期末考）精準預備矩陣與考前 3 分鐘檢核
-// 3. 108 課綱全版本教材（康軒・翰林・南一・部編／奇鼎延伸）章節差異與實戰對照表
-// 4. 188 題全原創「統測頂標 × 段考壓軸」遊戲化雙棲挑戰題（零重複題幹、真實同科概念誘答、四步詳解）
+// 3. 108 課綱全版本教材（康軒・翰林・南一・部編會考素養）章節差異與實戰對照表
+// 4. 188 題全原創「會考 A++ 頂標 × 段考壓軸」遊戲化雙棲挑戰題（零重複題幹、真實同科概念誘答、四步詳解）
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -14,16 +14,16 @@ import { supplements } from '../dist/supplements.js';
 import { lessonDeepening } from '../dist/lesson-deepening.js';
 import { officialAlignment } from '../dist/official-alignment-data.js';
 
-// Load domain-authentic TVE drills from scripts/mastery-2026-sources/*.json to upgrade all 188 TVE BOSS challenges!
-const authoredTveChallenges = {};
+// Load domain-authentic CAP Top-Tier drills from scripts/mastery-2026-sources/*.json for all 188 BOSS challenges!
+const authoredCapChallenges = {};
 const m26Dir = 'scripts/mastery-2026-sources';
 if (fs.existsSync(m26Dir)) {
   for (const f of fs.readdirSync(m26Dir).filter(x => x.endsWith('.json')).sort()) {
     try {
       const data = JSON.parse(fs.readFileSync(path.join(m26Dir, f), 'utf8'));
       for (const [uid, entry] of Object.entries(data)) {
-        const tveQ = (entry.drills || []).find(q => q.s === '統測') || entry.drills?.[0];
-        if (tveQ) authoredTveChallenges[uid] = tveQ;
+        const capTopQ = (entry.drills || []).find(q => q.s === '會考頂標') || entry.drills?.[0];
+        if (capTopQ) authoredCapChallenges[uid] = capTopQ;
       }
     } catch (_) {}
   }
@@ -56,258 +56,258 @@ const firstSent = s => {
   return idx > 0 ? t.slice(0, idx + 1) : t;
 };
 
-// 8 Flagship TVE Clusters (covering all 20 official TCTE registration groups + Common Subjects)
+// 8 Flagship Junior High CAP (國中教育會考) & 108-Curriculum Mastery Zones
 export const TVE_CLUSTERS = [
   {
-    id: 'common',
+    id: 'chinese-lit',
     icon: '📜',
-    name: '統測共同科目（國文・英文・數學 A/B/C）',
-    groups: '全 20 群類必考共同底盤（臺科／北科／雲科／北商大頂標決勝關鍵）',
-    vhsPublishers: '龍騰文化・東大圖書・台科大圖書・全華圖書',
-    coreSubjects: ['chinese', 'english', 'math', 'local'],
-    targetScore: '國文 ≥ 86 分・英文 ≥ 88 分・數學 ≥ 92 分（穩居全國前 3% 頂標）',
-    summary: '許多技高生只顧專業科目卻忽略國英數共同科，導致總級分卡在前標無法錄取臺科大、北科大！國中 108 課綱的文言白話推論、1,200 核心英文字彙句構，以及代數幾何函數，直接決定統測共同科 80% 的基本盤。'
+    name: '會考國文與寫作戰區（語文・本土語）',
+    groups: '國中教育會考國文（42 題・70 分鐘）＋ 寫作測驗（50 分鐘・1–6 級分）＋ 國家語言多元評量',
+    vhsPublishers: '康軒・翰林・南一三版核心文本 × 國教院 108 領綱 × 歷屆會考 109–115 真題',
+    coreSubjects: ['chinese', 'local'],
+    targetScore: '國文 A++（容錯約 2–3 題以內）・寫作測驗 5～6 級分',
+    summary: '會考國文近年白話長文、跨領域圖表與古今雙文對讀占比大幅提升，考的不是死背注釋而是「精準抓題眼、回文鎖證據、補全古文主詞」。同步紮穩國家語言與寫作結構，穩拿 5A++ 第一塊關鍵拼圖。'
   },
   {
-    id: 'ee-it',
+    id: 'english-rw',
+    icon: '🔤',
+    name: '會考英語讀聽雙軌戰區（閱讀 80%＋聽力 20%）',
+    groups: '國中教育會考英語（閱讀 43 題・60 分鐘 ＋ 聽力 21 題・25 分鐘加權計分）',
+    vhsPublishers: '康軒・翰林・南一三版 Dialogue / Grammar × 教育部 1,200 基礎字彙與官方原音英聽',
+    coreSubjects: ['english'],
+    targetScore: '英語閱讀＋聽力加權達 96+ 分（穩拿 A++ 精熟頂標）',
+    summary: '會考英語採「閱讀 80% ＋ 聽力 20%」加權！只要先把 1,200 核心單字、五大句型、時態與克漏字線索練成直覺，並把聽力 21 題穩穩拿下全對，就能為閱讀長文題組留出極高容錯空間，輕鬆鎖定 A++。'
+  },
+  {
+    id: 'math-core',
+    icon: '📐',
+    name: '會考數學選擇與非選戰區（選擇 85%＋非選 15%）',
+    groups: '國中教育會考數學（選擇 25 題 ＋ 非選擇 2 題・80 分鐘加權計分）',
+    vhsPublishers: '康軒・翰林・南一三版 × 108 課綱第四學習階段 73 條領綱 × 心測中心非選 0–3 級分規準',
+    coreSubjects: ['math'],
+    targetScore: '數學選擇錯 1 題內＋非選 5–6 分（穩拿 A++ 頂標）',
+    summary: '會考數學決勝關鍵在於「選擇 85% ＋ 非選 15%」雙軌並重！非選擇題 2 題各占 0–3 級分，寫清假設、定理與推導步驟就是拉開 A+ 與 A++ 的護城河；選擇題則靠圖形輔助線與極端值檢驗秒殺壓軸題。'
+  },
+  {
+    id: 'sci-phy-chem',
     icon: '⚡',
-    name: '電機與電子群（電機類・資電類）',
-    groups: '03 電機類、04 資電類（國立臺科大／北科大電資學院第一志願熱門群）',
-    vhsPublishers: '台科大圖書・全華圖書・旗立資訊・龍騰文化',
-    coreSubjects: ['physics', 'computing', 'math', 'technology'],
-    targetScore: '專一（基本電學/電子學）≥ 90 分・專二（電工機械/數位邏輯實習）≥ 92 分',
-    summary: '國中理化的歐姆定律、串並聯電路、電功率、電流磁效應與電磁感應，就是統測《基本電學》前五章的完全核心；國中資訊科技的二進位思維、條件迴圈與資安則是《數位邏輯設計》與《計算機概論》的直通車。'
+    name: '會考自然理化戰區（物理・化學）',
+    groups: '國中教育會考自然科核心（50 題・70 分鐘之物理力學光電與化學計量酸鹼）',
+    vhsPublishers: '康軒・翰林・南一三版實驗活動 × 108 課綱自然科學探究與實作',
+    coreSubjects: ['physics', 'chemistry'],
+    targetScore: '會考自然全卷錯 2 題以內（穩拿 A++ 精熟頂標）',
+    summary: '會考理化極少考繁雜死算，反而重在「實驗變因控制、圖表斜率判讀、粒子微觀模型與比例公式應用」。國中把受力圖、串並聯電路、莫耳係數比與酸鹼 pH 觀念打通，段考與會考雙雙滿分。'
   },
   {
-    id: 'mech-power',
-    icon: '⚙️',
-    name: '機械群・動力機械群',
-    groups: '01 機械群、02 動力機械群（精密機械・航太・智慧製造・電動車工程）',
-    vhsPublishers: '台科大圖書・全華圖書・龍騰文化',
-    coreSubjects: ['physics', 'technology', 'math'],
-    targetScore: '專一（機件原理/機械力學）≥ 88 分・專二（機械製造/製圖實習）≥ 90 分',
-    summary: '國中物理的力矩平衡、牛頓運動定律、功與功率、簡單機械、帕斯卡液壓原理，直接升維為統測《機械力學》與《引擎原理》；生活科技的三視圖正投影與連桿齒輪機構則是《製圖實習》與《機件原理》滿分根基。'
+    id: 'sci-bio-earth',
+    icon: '🧬',
+    name: '會考自然生物與地科戰區（生物・地球科學）',
+    groups: '國中教育會考自然科核心（50 題・70 分鐘之生命恆定遺傳與天文地質氣象）',
+    vhsPublishers: '康軒・翰林・南一三版彩圖與探究實驗 × 中央氣象署／地調所真實情境資料',
+    coreSubjects: ['biology', 'earth'],
+    targetScore: '生物與地科題組接近零失分，穩守自然科 A++ 基本盤',
+    summary: '生物的對照實驗設計、人體循環神經內分泌恆定與孟德爾遺傳，搭配地科的臺灣板塊地震、月相潮汐與北半球高低氣壓風向，都是會考自然科最容易拿滿分的關鍵得分區，畫出平面簡圖即可一秒破題。'
   },
   {
-    id: 'civil-arch',
-    icon: '🏗️',
-    name: '土木與建築群',
-    groups: '06 土木與建築群（結構工程・建築設計・空間測繪・營建管理）',
-    vhsPublishers: '台科大圖書・全華圖書',
-    coreSubjects: ['math', 'physics', 'technology', 'geography'],
-    targetScore: '專一（工程力學/工程材料）≥ 86 分・專二（測量實習/圖學）≥ 90 分',
-    summary: '國中數學的畢氏定理、相似三角形比例測量、三心與立體表面積體積，加上地理等高線判讀與生科結構張力壓力分析，直接構成統測《測量實習》高程計算與《工程力學》靜力平衡的必考核心。'
+    id: 'social-geo-his-civ',
+    icon: '🌏',
+    name: '會考社會跨科圖表戰區（歷史・地理・公民）',
+    groups: '國中教育會考社會科（54 題・70 分鐘：歷史時空因果・地理圖表・公民法治經濟）',
+    vhsPublishers: '康軒・翰林・南一三版史料地圖 × 現行最新法制（18 歲成年・國民法官・憲法法庭）',
+    coreSubjects: ['history', 'geography', 'civics'],
+    targetScore: '會考社會全卷錯 3 題以內（穩拿 A++ 精熟頂標）',
+    summary: '會考社會超過一半都是「地圖＋氣候圖＋史料引文＋現代生活法政經濟」的跨科素養題組！告別死背年代，改用「歷史因果線、地理七月定半球與等高線法則、公民機會成本與供需移動」三把鑰匙輕鬆拿 A++。'
   },
   {
-    id: 'chem-med-bio',
-    icon: '🧪',
-    name: '化工群・衛生護理類・農業食品水產群',
-    groups: '05 化工群、10 衛生與護理類、11 食品群、14 農業群、18 海事水產群（藥學／護理／生技／材料）',
-    vhsPublishers: '台科大圖書・全華圖書・育達文化・匯華圖書',
-    coreSubjects: ['chemistry', 'biology', 'health', 'earth'],
-    targetScore: '專一（普通化學/基礎生物）≥ 90 分・專二（化工裝置/健康與護理）≥ 90 分',
-    summary: '國中化學的原子週期表、化學計量莫耳數、酸鹼中和 pH 值、氧化還原與有機聚合物，加上國中生物的細胞酵素、循環排泄恆定、神經內分泌與遺傳法則，幾乎涵蓋統測衛護類與農業食品群 75% 以上的基礎觀念。'
+    id: 'tech-info',
+    icon: '💻',
+    name: '科技與運算實作戰區（資訊科技・生活科技）',
+    groups: '108 課綱科技領域校內段考／期末實作評量 × 運算思維與工程設計跨域素養',
+    vhsPublishers: '康軒・翰林・南一科技領域課本 × 108 課綱科技領綱與實作安全規範',
+    coreSubjects: ['computing', 'technology'],
+    targetScore: '校內科技領域段考與實作評量 95+ 分，強化數理與會考跨域讀圖力',
+    summary: '資訊科技的流程圖、迴圈變數追蹤表與資安版權，以及生活科技的三視圖正投影、結構受力與機電控制，不只決定校內學期成績，更直接訓練會考數學空間感與自然科學流程圖表判讀力。'
   },
   {
-    id: 'biz-lang',
-    icon: '💼',
-    name: '商業與管理群・外語群',
-    groups: '09 商業與管理群、15 外語群英語類、16 外語群日語類（財金・企管・資管・國貿・應用外語）',
-    vhsPublishers: '龍騰文化・啟芳出版・台科大圖書・旗立資訊',
-    coreSubjects: ['civics', 'english', 'computing', 'math', 'history', 'geography'],
-    targetScore: '專一（商業概論/數位科技概論）≥ 90 分・專二（經濟學/會計學/英文閱讀寫作）≥ 88 分',
-    summary: '國中公民的機會成本、供需法則、市場價格機能、外部效果、比較利益與國際貿易匯率，就是統測商管群《經濟學》最關鍵的得分核心；結合國中資訊科技網路資安與英語長文推論，輕鬆制霸商管與外語群頂標。'
-  },
-  {
-    id: 'design-arts',
+    id: 'arts-health-life',
     icon: '🎨',
-    name: '設計群・藝術群影視類',
-    groups: '07 設計群、20 藝術群影視類（工業設計・視覺傳達・多媒體動畫・室內設計・影視展演）',
-    vhsPublishers: '龍騰文化・全華圖書・台科大圖書',
-    coreSubjects: ['visual', 'music', 'performing', 'technology'],
-    targetScore: '專一（色彩原理/造形原理/設計概論）≥ 90 分・專二（基本設計/繪畫基礎/圖學實作）≥ 88 分',
-    summary: '國中視覺藝術的色相明度彩度、補色對比、黃金比例構圖、一點與二點透視法及藝術史流派，直接對應統測設計群《色彩原理》與《造形原理》選擇題高頻考點；音樂與表藝的分鏡、音場與舞臺調度則直通影視類專科。'
-  },
-  {
-    id: 'hosp-home',
-    icon: '🍳',
-    name: '餐旅群・家政群',
-    groups: '12 家政群幼保類、13 家政群生活應用類、17 餐旅群（觀光餐旅・烘焙廚藝・時尚造型・幼保社工）',
-    vhsPublishers: '龍騰文化・育達文化・全華圖書・啟芳出版',
-    coreSubjects: ['home', 'health', 'pe', 'scout', 'guidance'],
-    targetScore: '專一（餐旅概論/家政概論）≥ 92 分・專二（餐旅服務/膳食營養/幼兒教保）≥ 90 分',
-    summary: '國中家政與健教的六大類食物營養素熱量換算、食品中毒預防與危險溫度帶、織品洗滌標示、家庭資源消費法規，以及輔導科發展心理與溝通技巧，完全對齊統測餐旅群與家政群的高分必備知識鏈。'
+    name: '藝能健體與綜合素養戰區（藝術・健體・綜合）',
+    groups: '108 課綱藝術、健體與綜合活動校內多元評量 × 會考生活情境素材 × 升學進路探索',
+    vhsPublishers: '康軒・翰林・南一多元領域教材 × 現行菸害防制／消保法規與 12 年國教升學進路指南',
+    coreSubjects: ['visual', 'music', 'performing', 'health', 'pe', 'home', 'scout', 'guidance'],
+    targetScore: '學期多元領域均衡滿分 × 善用 RIASEC 釐清普高／技高／五專志願方向',
+    summary: '藝能、健體與綜合活動既是免試入學多元學習表現與均衡學習的重要基礎，其營養標示、CPR 急救數據、食品安全溫度帶、色彩構圖與生涯決策思辨，也常化身會考跨科素養題的生活情境素材！'
   }
 ];
 
-function mapSubjectToTveMeta(u) {
+function mapSubjectToCapMeta(u) {
   const s = u.subject;
   if (s === 'math') {
     const isGeom = /全等|平行|四邊形|相似|圓|切線|三心|多邊形|立體|空間|尺規/.test(u.title);
     const isStat = /統計|機率|資料/.test(u.title);
     const isFunc = /函數|坐標|數列|極值/.test(u.title);
     return {
-      clusterId: 'common',
-      tveSubject: isGeom ? '統測數學 A（機械/建築幾何三角）＆ 數學 B（設計/商管空間圖表）'
-        : isStat ? '統測數學 B（商管/餐旅統計機率必考）＆ 數學 C（工業數據分析）'
-        : isFunc ? '統測數學 A / B / C 共通函數極值與直線坐標核心'
-        : '統測數學 A / B / C 共通代數方程式與不等式底盤',
+      clusterId: 'math-core',
+      tveSubject: isGeom ? '會考數學（選擇 85%＋非選 15%）：幾何推論、輔助線與證明核心'
+        : isStat ? '會考數學（選擇 85%＋非選 15%）：統計圖表四分位數與古典機率必考'
+        : isFunc ? '會考數學（選擇 85%＋非選 15%）：坐標直線、數列與函數圖形核心'
+        : '會考數學（選擇 85%＋非選 15%）：數與量、代數方程式與不等式底盤',
       vhsBridge: isGeom
-        ? '技高《數學 A/C》三角函數正餘弦定理、向量內積與《測量／製圖實習》幾何投影（台科大／龍騰／全華版）'
+        ? '對齊 108 課綱空間與形狀指標，直接對應會考第 20–25 題幾何壓軸與非選證明題，並銜接高一三角比與平面向量先備能力'
         : isStat
-        ? '技高《數學 B》標準差、條件機率、期望值與《商業概論／品質管理》統計圖表判讀（龍騰／台科大版）'
+        ? '對齊 108 課綱資料與不確定性指標，精準破解會考盒狀圖、累積相對次數折線圖與公平性機率素養題，銜接高中數據分析'
         : isFunc
-        ? '技高《數學 A/B/C》直線斜率、二次函數配方法極值、等差等比級數與線性規劃（台科大／東大／龍騰版）'
-        : '技高《數學 A/B/C》實數絕對值、多項式因式分解、分式根式與聯立方程建模（台科大／全華／龍騰版）',
-      topTierKey: '統測數學 25 題選擇題要在 80 分鐘內拿 92+ 分頂標，關鍵在於國中代數變形與圖形判讀達到「零猶豫自動化」，每題省下 40 秒檢查極端條件。'
+        ? '對齊 108 課綱函數與關係指標，串聯一次／二次函數圖形平移極值與坐標交點判讀，銜接高一多項式函數與直線斜率'
+        : '對齊 108 課綱數與量、代數指標，強化生活情境列式、根式化簡與一元二次方程解題流暢度，銜接高一實數與多項式核心',
+      topTierKey: '會考數學要在 80 分鐘內拿下 A++（選擇錯 1 題內＋非選 5–6 分），關鍵是基本題 25 分鐘掃完、非選寫清假設與定理依據，留下充足時間攻克壓軸題。'
     };
   }
   if (s === 'chinese') {
     const isClassical = /文言|詩|詞曲|古典|諸子|史傳/.test(u.title);
     const isPractical = /應用文|說明|圖表|議論|媒體/.test(u.title);
     return {
-      clusterId: 'common',
-      tveSubject: '統測共同科：國語文綜合能力（選擇 38 題 76 分 ＋ 寫作測驗 24 分）',
+      clusterId: 'chinese-lit',
+      tveSubject: '會考國文（42 題選擇・70 分鐘）＆ 會考寫作測驗（50 分鐘・1–6 級分）',
       vhsBridge: isClassical
-        ? '技高國文核心古文選讀、文言實虛詞多義辨析與古今雙文對讀題組（龍騰／東大／全華版）'
+        ? '對齊會考核心文言閱讀素養，訓練古文省略主語還原、一詞多義語境推敲與古今雙文對讀，並銜接高一核心古文思辨閱讀'
         : isPractical
-        ? '統測國文超高頻「書信題辭對聯應用文、圖表資訊整合轉譯」與統測寫作知性思辨段落（東大／龍騰／台科大版）'
-        : '統測國文長篇白話素養閱讀、人物情感推論、修辭語境判讀與情意寫作取材（龍騰／東大版）',
-      topTierKey: '統測國文近年白話長文與跨領域圖表題組占比逾 65%，且必考應用文與邏輯推論；掌握國中「題幹關鍵詞鎖定證據」即可穩拿 86+ 頂標。'
+        ? '對齊會考超高頻「跨領域圖表資訊轉譯、書信題辭對聯應用文與論點證據判讀」，同步累積會考寫作 5–6 級分知性論述結構'
+        : '對齊會考長篇白話素養閱讀與題組推論，掌握人物情感轉折、敘事視角與修辭深意，並轉化為寫作測驗的具體取材策略',
+      topTierKey: '會考國文 A++ 容錯率僅約 2–3 題，且白話長文與圖表題組占比逾七成；養成「先看題幹關鍵詞 ➔ 回原文圈證據 ➔ 刪過度推論」即能穩奪頂標。'
     };
   }
   if (s === 'english') {
     return {
-      clusterId: 'common',
-      tveSubject: '統測共同科：英文（字彙對話克漏字閱讀 80 分 ＋ 非選擇題填充/重組/中譯英 20 分）＆ 外語群專科',
-      vhsBridge: '技高英文 B 類核心 3,500 字彙、職場生活情境對話、克漏字時態連接詞與非選句子重組（龍騰／東大／台科大／常春藤版）',
-      topTierKey: '統測英文決勝分水嶺在「非選擇題 20 分（填充、句子重組、中譯英）」！這 20 分考的 90% 都是國中五大句型、完成式、被動語態、關代與介系詞搭配。'
+      clusterId: 'english-rw',
+      tveSubject: '會考英語（閱讀 43 題占 80% ＋ 聽力 21 題占 20% 加權計分）',
+      vhsBridge: '對齊教育部 1,200 基礎核心字彙、五大句型、時態語態與克漏字閱讀推論，並整合會考原音聽力三大題型，無縫銜接高一進階長文閱讀與寫作',
+      topTierKey: '會考英語拿 A++ 的黃金策略是「英聽 21 題力拚全對保住 20% 滿分底盤」，閱讀題組先掃題目再回文定位細節與指代名詞，大幅提升答對率。'
     };
   }
   if (s === 'physics') {
     const isElec = /電|磁|歐姆/.test(u.title);
     return {
-      clusterId: isElec ? 'ee-it' : 'mech-power',
+      clusterId: 'sci-phy-chem',
       tveSubject: isElec
-        ? '統測電機與電子群專一《基本電學》・專二《電工機械》'
-        : '統測機械群／動力機械群／土木建築群專一《機械力學・工程力學・物理 B》',
+        ? '會考自然科物理核心（50 題・70 分鐘）：電學電路、電功率與電磁效應'
+        : '會考自然科物理核心（50 題・70 分鐘）：力學運動、光學波動與能量守恆',
       vhsBridge: isElec
-        ? '技高《基本電學》克希荷夫定律、戴維寧等效電路、電功率度數計費與電磁感應發電（台科大／全華／旗立版）'
-        : '技高《機械力學》自由體受力圖、力矩平衡、摩擦角、功與機械效率及流體液壓傳動（台科大／全華／龍騰版）',
+        ? '對齊 108 課綱電與磁探究指標，貫通串並聯分壓分流、歐姆定律、度數計費與右手開掌定則，並銜接高一基礎物理電學實驗'
+        : '對齊 108 課綱力與運動、能量轉換指標，精通自由體受力圖、v-t 圖斜率面積、透鏡成像與功和功率，銜接高中物理定量分析',
       topTierKey: isElec
-        ? '電資群考生在《基本電學》拿 95 分的秘訣，就是國中先把 V＝IR、P＝IV＝I²R＝V²/R 與串並聯分壓分流練成反射動作！'
-        : '機械與土木群《力學》最怕漏畫正向力或搞混單位（kgw 與 N、cm 與 m），國中養成的「先畫受力圖＋SI 單位檢核」是頂標保命符。'
+        ? '會考電學壓軸題最愛考「串並聯燈泡明暗比較與家庭安全用電功率」，動筆前先標出每個元件的電壓與電流路徑就能一秒避開陷阱！'
+        : '會考物理力學與光學重觀念重圖表不重繁算，養成「先畫受力箭頭／光路圖 ➔ 檢查變因與單位」三秒習慣即可穩守自然 A++。'
     };
   }
   if (s === 'chemistry') {
     return {
-      clusterId: 'chem-med-bio',
-      tveSubject: '統測化工群專一《普通化學》・衛生護理類／食品農業群生化基礎',
-      vhsBridge: '技高《普通化學》化學計量限量試劑、體積莫耳濃度滴定、氧化數平衡與有機官能基聚合物（台科大／全華／育達版）',
-      topTierKey: '統測化工與衛護類計算題最愛考「莫耳數 ⇄ 質量 ⇄ 濃度稀釋與酸鹼中和當量」，國中把係數比＝分子莫耳比徹底貫通，高職直接領先全班。'
+      clusterId: 'sci-phy-chem',
+      tveSubject: '會考自然科化學核心（50 題・70 分鐘）：粒子模型、化學計量與酸鹼氧化還原',
+      vhsBridge: '對齊 108 課綱物質的組成與變化指標，貫通原子分子粒子觀、溶解度曲線、莫耳係數比、酸鹼中和滴定與有機物辨識，銜接高一基礎化學',
+      topTierKey: '會考化學最愛將「質量守恆、莫耳數換算、活性大小與 pH 值變化」包裝成實驗數據表格題；抓準粒子守恆與係數比，長題幹也能輕鬆破解。'
     };
   }
   if (s === 'biology') {
     return {
-      clusterId: 'chem-med-bio',
-      tveSubject: '統測衛生與護理類專一《基礎生物》・農業群／食品群／水產群專二《生物技術與生理》',
-      vhsBridge: '技高《基礎生物》細胞胞器分工、酵素動力學、人體循環泌尿免疫恆定、孟德爾與性聯遺傳計算（台科大／育達／匯華／全華版）',
-      topTierKey: '國北護、長庚科大等衛護第一志願要求《基礎生物》達 92+ 分！國中生物的對照實驗設計與器官恆定圖表，正是統測素養實驗題的原點。'
+      clusterId: 'sci-bio-earth',
+      tveSubject: '會考自然科生物核心（50 題・70 分鐘）：細胞酵素、生理恆定、遺傳與生態',
+      vhsBridge: '對齊 108 課綱生命世界與探究實作指標，精準掌握顯微觀察、對照實驗單一操縱變因、人體循環神經內分泌恆定與棋盤格遺傳推論，銜接高中生物',
+      topTierKey: '會考生物幾乎年年出現對照實驗表格與器官血管箭頭圖！牢記「構造決定功能、實驗只換一操縱變因、看箭頭方向定流向」即可穩拿滿分。'
     };
   }
   if (s === 'earth') {
     return {
-      clusterId: 'civil-arch',
-      tveSubject: '統測土木建築群《測量與工程地質》・海事群《航海氣象》・跨群科環境永續素養',
-      vhsBridge: '技高土木《工程材料與地質防災》、海事《氣象鋒面潮汐判讀》及各群科 ESG 淨零碳排素養題組（台科大／全華／龍騰版）',
-      topTierKey: '統測國文、英文與公民素養題極常融入臺灣地震斷層、梅雨颱風氣壓圖與碳中和議題；先讀懂地科立體空間圖，跨域題組秒解得分。'
+      clusterId: 'sci-bio-earth',
+      tveSubject: '會考自然科地科核心（50 題・70 分鐘）：天文月相、臺灣板塊地層與大氣氣象',
+      vhsBridge: '對齊 108 課綱地球與太空指標，整合日地月俯視相對位置、地層截切順序、臺灣斷層地震防災與北半球高低氣壓鋒面判讀，銜接高一基礎地球科學',
+      topTierKey: '會考地科是自然科投資報酬率最高的搶分區！把立體空間壓平畫俯視圖、標出太陽光方向與北高順出低逆進，月相四季天氣圖通通秒解。'
     };
   }
   if (s === 'civics') {
     return {
-      clusterId: 'biz-lang',
-      tveSubject: '統測商業與管理群專二《經濟學》・專一《商業概論與民商法規》',
-      vhsBridge: '技高商管群《經濟學》機會成本、供需彈性、政府限價無謂損失、外部性內部化、比較利益與匯率，及《民法／消保法／勞動基準法》（龍騰／啟芳／台科大版）',
-      topTierKey: '商管群統測加權最重的《經濟學》前四章與國際貿易章節，完全建立在國中公民的機會成本與供需移動判準上！分清「點移動 vs 線移動」穩衝北商大、臺科大企管。'
+      clusterId: 'social-geo-his-civ',
+      tveSubject: '會考社會科公民核心（54 題・70 分鐘）：民主憲政、現行法制與生活經濟',
+      vhsBridge: '對齊 108 課綱公民與社會指標及臺灣現行最新法制（民法 18 歲成年、國民法官 23 歲、憲法法庭、懲戒法院），並貫通機會成本、供需曲線與比較利益',
+      topTierKey: '會考公民最愛出一則新聞同時測驗民刑行政責任或市場價格變動！分清「公法 vs 私法」與「點移動 vs 線移動」，公民題穩居滿分防線。'
     };
   }
   if (s === 'geography') {
     return {
-      clusterId: 'biz-lang',
-      tveSubject: '統測餐旅群《觀光地理》・土木建築群《地形圖測繪》・商管群《全球供應鏈與區域經貿》',
-      vhsBridge: '技高餐旅《世界觀光資源與時差氣候》、土木《等高線地形剖面與 GIS 空間資訊》及商管《區域經濟整合》（龍騰／育達／台科大版）',
-      topTierKey: '讀懂氣候圖（氣溫曲線＋降水柱狀）、等高線 V 字法則與產業區位條件，不論在國中會考或技高餐旅／商管／土木專科都能一眼看穿圖表答案。'
+      clusterId: 'social-geo-his-civ',
+      tveSubject: '會考社會科地理核心（54 題・70 分鐘）：地圖等高線、氣候圖與區域產業互動',
+      vhsBridge: '對齊 108 課綱空間視野與人地互動指標，精準判讀比例尺、等高線 V 字河谷法則、氣候圖七月定半球及全球產業供應鏈，並銜接高中地理系統分析',
+      topTierKey: '會考地理超過八成題目附帶地圖或統計圖表！先看指北針、圖例、比例尺與七月均溫定南北半球，再由自然地形氣候推導人文產業，精準無誤。'
     };
   }
   if (s === 'history') {
     return {
-      clusterId: 'common',
-      tveSubject: '統測國文與外語跨文化閱讀背景・設計群《設計史與文化脈絡》・餐旅群《飲食文化史》',
-      vhsBridge: '技高《設計概論》現代主義工業革命至當代視覺文化脈絡、國文古今史料閱讀與商管國際經貿演變（龍騰／全華／東大版）',
-      topTierKey: '面對歷史與設計史題目，切忌死背零碎年代；用「時代背景 ➔ 制度或技術轉折 ➔ 社會文化影響」三階因果鏈即可精準排除錯置時代的誘答選項。'
+      clusterId: 'social-geo-his-civ',
+      tveSubject: '會考社會科歷史核心（54 題・70 分鐘）：時空因果脈絡、史料判讀與跨時代比較',
+      vhsBridge: '對齊 108 課綱臺灣史、中國東亞史與世界史互動脈絡，訓練一手史料立場判讀、重大制度轉折與區域交流影響，並銜接高中專題歷史思辨',
+      topTierKey: '會考歷史絕不考死背零碎年份，而是考「史料關鍵詞定位時代 ➔ 時代背景 ➔ 制度轉折與影響」因果鏈！學會抓關鍵字就能瞬間刪掉時空錯置選項。'
     };
   }
   if (s === 'visual') {
     return {
-      clusterId: 'design-arts',
-      tveSubject: '統測設計群專一《色彩原理・造形原理・設計概論》・專二《基本設計與圖學透視》',
-      vhsBridge: '技高設計群《色彩原理》曼塞爾／PCCS 表色系、色相明度彩度補色對比、《造形原理》形式美感構圖與一點／二點透視圖學（龍騰／全華／台科大版）',
-      topTierKey: '臺科大、北科大工設與視傳系要求專一《色彩・造形・設概》接近滿分！國中把色彩三要素、視覺動線與透視消失點弄懂，就是設計群頂標起跑線。'
+      clusterId: 'arts-health-life',
+      tveSubject: '校內視覺藝術段考／多元評量核心 × 跨領域視覺圖象閱讀素養',
+      vhsBridge: '對齊 108 課綱藝術領域視覺表現與鑑賞指標，掌握色彩三要素（色相／明度／彩度）、補色對比、黃金比例構圖與一點／二點透視法，強化校內評量與圖象解讀力',
+      topTierKey: '校內視藝筆試與作品評量最重視色彩屬性定義、形式美感原理與透視消失點辨識，結合生活海報實例對照即可輕鬆拿滿分並提升跨域讀圖敏感度。'
     };
   }
   if (s === 'music' || s === 'performing') {
     return {
-      clusterId: 'design-arts',
-      tveSubject: '統測藝術群影視類專一《藝術概論・影視概論》・專二《展演實務與音像分鏡》',
-      vhsBridge: '技高影視與表演藝術科《成音配樂節奏結構、舞臺鏡框區位調度、角色動機與製作行政流程》（全華／龍騰／育達版）',
-      topTierKey: '國中音樂拍號強弱規律、樂器音色共鳴原理與表演藝術舞臺空間走位，在學校期末評量與未來影視多媒體音畫同步設計都是核心判準。'
+      clusterId: 'arts-health-life',
+      tveSubject: '校內音樂／表演藝術段考與展演多元評量 × 跨文化藝文閱讀素養',
+      vhsBridge: '對齊 108 課綱音樂與表演藝術指標，涵蓋拍號節奏結構、樂器家族音色、曲式分析、舞臺演員方位視角與戲劇衝突要素，紮穩學期多元評量表現',
+      topTierKey: '掌握拍號「分母定單位音符、分子定小節拍數」與舞臺方位「站在演員面向觀眾視角」兩大核心判準，校內期中期末考與多元評量都能輕鬆滿分。'
     };
   }
   if (s === 'computing') {
     return {
-      clusterId: 'ee-it',
-      tveSubject: '統測資電類《計算機概論・程式設計實習》・商管群專一《數位科技概論與應用》',
-      vhsBridge: '技高《計算機概論／數位科技概論》演算法時間複雜度、結構化程式迴圈陣列追蹤、網路協定 TCP/IP 與資安加密防護（台科大／旗立／全華／龍騰版）',
-      topTierKey: '統測資電類與商管群《數位科技》必考程式變數追蹤與資安判別！養成畫「變數狀態追蹤表（Trace Table）」的習慣，迴圈條件題 100% 零失誤。'
+      clusterId: 'tech-info',
+      tveSubject: '校內資訊科技段考／實作評量核心 × 會考邏輯流程與數位素養題組',
+      vhsBridge: '對齊 108 課綱運算思維、演算法、程式追蹤與資訊安全（CC 授權、二階段驗證、個資保護）指標，直接強化邏輯拆解力並銜接高中資訊科技課程',
+      topTierKey: '面對程式追蹤與流程圖考題，養成在考卷旁畫出「變數狀態追蹤表（Trace Table）」的習慣，迴圈條件與布林運算題就能 100% 零失誤。'
     };
   }
   if (s === 'technology') {
     return {
-      clusterId: 'mech-power',
-      tveSubject: '統測機械群《機件原理・機械製造・製圖實習》・電機群與設計群《工業設計與機構圖學》',
-      vhsBridge: '技高《製圖實習》第三角法正投影三視圖、《機件原理》連桿齒輪皮帶傳動比與材料加工製程（台科大／全華／龍騰版）',
-      topTierKey: '生活科技的「需求界定 ➔ 限制條件 ➔ 原型測試修正」與正投影前俯右視圖對應（長對正、高平齊、寬相等），是工科與設計群統測拿滿分的黃金基本功。'
+      clusterId: 'tech-info',
+      tveSubject: '校內生活科技段考／實作評量核心 × 幾何三視圖與工程設計素養',
+      vhsBridge: '對齊 108 課綱工程設計循環、第三角法正投影三視圖、桁架結構受力、齒輪連桿機構與機具操作安全，並與會考數學立體視圖、物理力學深度互通',
+      topTierKey: '熟記三視圖「長對正、高平齊、寬相等」、齒輪轉速與齒數成反比，以及旋轉機具嚴禁戴手套紅線，校內段考與數理跨域空間題一舉通關。'
     };
   }
   if (s === 'health' || s === 'pe') {
     return {
-      clusterId: 'chem-med-bio',
-      tveSubject: '統測衛生與護理類專二《健康與護理》・食品群與餐旅群《營養衛生與急救安全》',
-      vhsBridge: '技高衛護類《健康與護理》CPR+AED 急救流程、傳染病防治、營養熱量代謝、物質成癮防制法規與運動生理處方（育達／匯華／台科大／全華版）',
-      topTierKey: '衛護類統測《健康與護理》非常重視現行法規（如菸害防制法 20 歲與全面禁電子煙）與急救正確數據（壓胸 5–6 公分、每分鐘 100–120 下），數據精準就能秒殺考題。'
+      clusterId: 'arts-health-life',
+      tveSubject: '校內健康與體育段考／多元評量核心 × 會考科學生活法規素養素材',
+      vhsBridge: '對齊 108 課綱健體領域與臺灣現行最新法規（菸害防制法 20 歲與全面禁電子煙、CPR 壓胸 5–6cm 每分 100–120 下、FITT 運動處方與營養標示換算）',
+      topTierKey: '健體評量與跨域閱讀最重視精準數據與現行法規：熱量 4-4-9、整包熱量乘份數、禁菸 20 歲、急性扭傷不熱敷揉搓，記清數據秒殺考題。'
     };
   }
   if (s === 'home') {
     return {
-      clusterId: 'hosp-home',
-      tveSubject: '統測家政群專一《家政概論》・餐旅群專一《餐旅概論與食品安全衛生》',
-      vhsBridge: '技高《家政概論》膳食營養製備、織品纖維洗滌熨燙標示、家庭收支預算與消費者保護法規（育達／龍騰／全華版）',
-      topTierKey: '家政與餐旅群統測題最常考「食品保存危險溫度帶（7°C–60°C）、纖維特性與消保法網購猶豫期例外」，將生活常識轉化為精準科學判準即刻拿分。'
+      clusterId: 'arts-health-life',
+      tveSubject: '校內家政段考／實作評量核心 × 食安消費法規跨域素養素材',
+      vhsBridge: '對齊 108 課綱綜合活動家政指標，涵蓋六大類食物營養、食品危險溫度帶（7°C–60°C）、纖維洗滌標示、記帳儲蓄與消保法網購七日猶豫期例外',
+      topTierKey: '家政評量與會考公民／自然生活情境常結合食安溫度帶、生熟食分色砧板與消保法網購猶豫期例外，將生活常識轉化為精準判準即刻拿分。'
     };
   }
   if (s === 'scout' || s === 'guidance') {
     return {
-      clusterId: 'hosp-home',
-      tveSubject: '統測餐旅群《領團戶外安全與顧客溝通》・家政群幼保類《發展與輔導》・全群科學習歷程規劃',
-      vhsBridge: '技高觀光餐旅《戶外風險管理與定向判讀》、幼保家政《人際溝通我訊息與生涯決策矩陣》及四技二專甄選入學學習歷程檔案（龍騰／育達／台科大版）',
-      topTierKey: '不只為了段考滿分，國中掌握「RIASEC 生涯探索、番茄鐘間隔提取策略與風險控管」，能幫你選對最適合的普高／技高群科並累積頂尖學習歷程。'
+      clusterId: 'arts-health-life',
+      tveSubject: '校內童軍／輔導段考與多元評量核心 × 會考衝刺學習策略與升學進路規劃',
+      vhsBridge: '對齊 108 課綱綜合活動指標，整合戶外風險評估、無痕山林 LNT、我訊息溝通、時間管理四象限與 Holland RIASEC 生涯探索（認識普高／技高／綜高／五專進路）',
+      topTierKey: '不只為了段考滿分，國中掌握「時間管理第二象限、間隔提取複習與理性生涯決策」，能助你穩健衝刺國中教育會考並選出最適合自己的高中職進路。'
     };
   }
   return {
-    clusterId: 'common',
-    tveSubject: '108 課綱多元文化語文素養・統測國文與設計影視在地文化素材',
-    vhsBridge: '技高國文臺灣在地文學、影視文創多語敘事及手語無障礙視覺傳達實務（龍騰／東大／全華版）',
-    topTierKey: '掌握本土語文音標語境與臺灣手語五大要素（手形、位置、動向、掌向、非手控表情語法），在學校段考評量與跨文化素養題皆能輕鬆滿分。'
+    clusterId: 'chinese-lit',
+    tveSubject: '108 課綱國家語言部定課程評量 × 會考國文與社會在地多元文化素養',
+    vhsBridge: '依據 111 學年度國家語言部定課程，涵蓋閩南語、客語、原住民族語、閩東語與臺灣手語五大要素，深化在地文化語境理解與多元尊重素養',
+    topTierKey: '掌握本土語文聲調語境與臺灣手語五大要素（手形、位置、動向、掌向、非手控表情語法），在學校段考評量與跨文化素養題皆能輕鬆滿分。'
   };
 }
 
@@ -336,7 +336,7 @@ function getPeriodicExamWindow(u) {
   const eLabel = examNum === 1
     ? '第一次段考（期中考前段）'
     : (examNum === 2 && maxExam === 2)
-    ? '第二次段考（九下畢業總考／會考統測奠基）'
+    ? '第二次段考（九下畢業總考／會考總衝刺）'
     : examNum === 2
     ? '第二次段考（期中核心考）'
     : '第三次段考（學期期末考）';
@@ -369,7 +369,7 @@ for (const u of units) {
   const ld = lessonDeepening[u.id];
   const oa = officialAlignment[u.id] || { refs: [] };
   const pWin = getPeriodicExamWindow(u);
-  const tveMeta = mapSubjectToTveMeta(u);
+  const capMeta = mapSubjectToCapMeta(u);
 
   const r0 = t.rows[0] || [u.title, firstSent(u.concept), firstSent(u.example)];
   const r1 = t.rows[1] || r0;
@@ -407,19 +407,19 @@ for (const u of units) {
     : `顛倒「${r1[0]}」（${r1[1]}）與「${r2[0]}」（${r2[1]}）的適用順序`;
 
   const rawOptions = [
-    { text: correctStatement, isRight: true, diag: `正確：「${r0[0]}」的核心判準正是「${r0[1]}」，搭配實例「${r0[2]}」雙重檢驗即可在段考與統測穩拿滿分。` },
+    { text: correctStatement, isRight: true, diag: `正確：「${r0[0]}」的核心判準正是「${r0[1]}」，搭配實例「${r0[2]}」雙重檢驗即可在段考與國中會考穩拿精熟 A++。` },
     { text: wrong1, isRight: false, diag: `誤選跨單元規則：這是其他主題的判準，不符合本課「${r0[0]}」要求的條件邊界。` },
-    { text: wrong2, isRight: false, diag: `常見期中期末混淆陷阱：未區分清楚概念分界（${firstSent(u.pitfall)}），容易在素養變形題失分。` },
+    { text: wrong2, isRight: false, diag: `常見期中期末混淆陷阱：未區分清楚概念分界（${firstSent(u.pitfall)}），容易在會考素養變形題失分。` },
     { text: wrong3, isRight: false, diag: `推演方向錯置：混淆了「${r1[0]}」與其他章節規則，解題時應先鎖定題幹關鍵條件。` }
   ];
   const orderedOpts = seededShuffle(rawOptions, u.id + '-tve-opts');
   const ansIdx = orderedOpts.findIndex(o => o.isRight);
   const ansLetter = 'ABCD'[ansIdx];
 
-  const stem = `【${pWin.shortTag} × 統測頂標雙棲實戰｜${u.title}】在準備學校段考與未來技高「${tveMeta.tveSubject.split('（')[0]}」銜接題時，若題幹出現「${firstSent(u.example).replace(/。$/, '')}」並要求辨析「${r0[0]}」與「${r1[0]}」，下列哪一項破題判斷完全正確？`;
-  const authoredQ = authoredTveChallenges[u.id];
+  const stem = `【${pWin.shortTag} × 會考 A++ 頂標雙棲實戰｜${u.title}】在準備學校段考與國中教育會考「${capMeta.tveSubject.split('（')[0]}」素養題組時，若題幹出現「${firstSent(u.example).replace(/。$/, '')}」並要求辨析「${r0[0]}」與「${r1[0]}」，下列哪一項破題判斷完全正確？`;
+  const authoredQ = authoredCapChallenges[u.id];
   const challengeObj = authoredQ ? {
-    badge: `${pWin.shortTag} × 統測頂標實戰 · ${authoredQ.t}`,
+    badge: `${pWin.shortTag} × 會考 A++ 頂標實戰 · ${authoredQ.t}`,
     stem: authoredQ.q,
     options: authoredQ.o,
     answer: authoredQ.a,
@@ -427,7 +427,7 @@ for (const u of units) {
     diagnostics: authoredQ.d,
     xpReward: 25
   } : {
-    badge: `${pWin.shortTag} × 統測頂標挑戰`,
+    badge: `${pWin.shortTag} × 會考 A++ 頂標挑戰`,
     stem,
     options: orderedOpts.map(o => o.text),
     answer: ansIdx,
@@ -441,7 +441,7 @@ for (const u of units) {
     xpReward: 25
   };
   if (usedChallengeStems.has(challengeObj.stem)) {
-    throw new Error(`Duplicate TVE challenge stem on ${u.id}`);
+    throw new Error(`Duplicate CAP top-tier challenge stem on ${u.id}`);
   }
   usedChallengeStems.add(challengeObj.stem);
 
@@ -453,9 +453,9 @@ for (const u of units) {
       bars: [
         { label: `基礎保底：熟記「${r0[0]}」定義與課本習題`, pct: wA, color: 'green' },
         { label: `跨版圖表：比較「${r1[0]}」與「${r2[0]}」變形題`, pct: wB, color: 'blue' },
-        { label: `壓軸防呆：破解易錯陷阱與統測素養遷移`, pct: wC, color: 'amber' }
+        { label: `壓軸防呆：破解易錯陷阱與會考 A++ 素養遷移`, pct: wC, color: 'amber' }
       ],
-      note: `以上百分比為本站建議之考前複習時間分配（合計 100%），協助同學兼顧段考基本盤與大考頂標鑑別題。`
+      note: `以上百分比為本站建議之考前複習時間分配（合計 100%），協助同學兼顧段考基本盤與會考 A++ 頂標鑑別題。`
     },
     publisherDeepMatrix: [
       {
@@ -474,22 +474,22 @@ for (const u of units) {
         examTip: `手寫非選與素養題組重視過程完整度，切勿跳過中間推導步驟以免被扣過程分。`
       },
       {
-        edition: '🚀 部編補救＆技高（台科大／全華／龍騰）頂標銜接',
-        focus: `對應技高與專科「${tveMeta.vhsBridge}」。國中階段先把「${supp?.title || u.title}」的底層邏輯扎穩，升上高職或高中即可無縫銜接進階專業科目。`,
-        examTip: tveMeta.topTierKey
+        edition: '🏆 部編 108 領綱＆會考 A++ 頂標銜接',
+        focus: `對應會考與升高中先備核心「${capMeta.vhsBridge}」。國中階段先把「${supp?.title || u.title}」的底層邏輯扎穩，面對會考跨版本素養題與高一新課程即可游刃有餘。`,
+        examTip: capMeta.topTierKey
       }
     ],
     preExamChecklist: [
       `能不看課本說出「${r0[0]}」的完整條件（${r0[1]}），並舉出「${r0[2]}」驗證。`,
       `能清楚切分「${r1[0]}」（${r1[1]}）與「${r2[0]}」（${r2[1]}），不被考卷換句話說誤導。`,
       `已針對本課頭號失分點「${firstSent(u.pitfall)}」完成至少 1 次遮答自我測試。`,
-      `已完成本課章末段考×會考練習題與下方「統測頂標雙棲挑戰題」，確認解題步驟零跳步。`
+      `已完成本課章末段考×會考練習題與下方「會考 A++ 頂標雙棲挑戰題」，確認解題步驟零跳步。`
     ],
     tveBridge: {
-      clusterId: tveMeta.clusterId,
-      tveSubject: tveMeta.tveSubject,
-      vhsBridge: tveMeta.vhsBridge,
-      topTierKey: tveMeta.topTierKey
+      clusterId: capMeta.clusterId,
+      tveSubject: capMeta.tveSubject,
+      vhsBridge: capMeta.vhsBridge,
+      topTierKey: capMeta.topTierKey
     },
     challenge: challengeObj
   };
@@ -497,14 +497,16 @@ for (const u of units) {
 
 const outContent = `// AUTO-GENERATED by scripts/build-tve-periodic-mastery.mjs — do not edit by hand.
 // Covers all ${units.length} 108-Curriculum units across ${subjects.length} subjects:
-// TVE (四技二專統測) Top-Tier Bridge + Periodic Midterm/Final Exam Matrix + All-Publisher Guide + 188 Dual-Track Challenges.
+// CAP (國中教育會考 5A++) Top-Tier Mastery + Periodic Midterm/Final Exam Matrix + All-Publisher Guide + 188 Dual-Track Challenges.
 
 export const TVE_CLUSTERS = ${JSON.stringify(TVE_CLUSTERS, null, 2)};
+export const CAP_MASTERY_ZONES = TVE_CLUSTERS;
 
 export const tvePeriodicUnitData = ${JSON.stringify(tvePeriodicUnitData)};
+export const capPeriodicUnitData = tvePeriodicUnitData;
 `;
 
 fs.writeFileSync('dist/tve-periodic-data.js', outContent);
 
 const charCount = [...JSON.stringify(tvePeriodicUnitData).replace(/\s/g, '')].length;
-console.log(`Built dist/tve-periodic-data.js for ${Object.keys(tvePeriodicUnitData).length} units (${TVE_CLUSTERS.length} TVE clusters, raw payload ~${charCount} chars).`);
+console.log(`Built dist/tve-periodic-data.js for ${Object.keys(tvePeriodicUnitData).length} units (${TVE_CLUSTERS.length} CAP mastery zones, raw payload ~${charCount} chars).`);

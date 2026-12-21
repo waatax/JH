@@ -222,7 +222,7 @@ export const JOURNEY_STAGES = [
       "CD8"
     ],
     "hatFocus": "白帽深層意義與創造（拒絕沉沒成本監獄）",
-    "coreAction": "將低頻知識安全封存待未來重學，核心能力轉為低頻維護，透過學測/統測 Overkill、費曼原創輸出或跨界專案邁向真正精通。",
+    "coreAction": "將低頻知識安全封存待未來重學，核心能力轉為低頻維護，透過會考 A++／學測 Overkill、費曼原創輸出或跨界專案邁向真正精通。",
     "oasisActionLabel": "🧠 進入 M6 費曼原創驗收與 A/B 實驗",
     "oasisTarget": "#/three-engine?tab=m6"
   }

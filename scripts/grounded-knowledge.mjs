@@ -52,7 +52,7 @@ export function rowDiagram(row, theme, index) {
   }).join('');
 
   const height = y + 30;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 ${height}" class="kp-svg-infograph" role="img" aria-label="${esc(row[0])}：概念、規則與實例"><title>${esc(row[0])}</title><desc>依同一筆原創比較表整理。依序閱讀，不表示因果循環或數值比例。</desc><rect x="1" y="1" width="598" height="${height - 2}" rx="16" fill="var(--svg-bg, ${theme.bg})" stroke="var(--svg-border, ${theme.primary})" stroke-opacity=".5" stroke-width="1.5"/><rect x="20" y="14" width="560" height="40" rx="11" fill="var(--svg-card, #ffffff)" stroke="var(--svg-border, ${theme.primary})" stroke-opacity=".35"/><g transform="translate(30, 22) scale(1)"><path d="${modeMeta.glyph}" fill="${theme.primary}" fill-opacity=".22" stroke="${theme.accent}" stroke-width="1.9"/></g><text x="62" y="39" font-size="15" font-weight="800" fill="var(--svg-ink, ${theme.accent})">${esc(theme.label || '核心圖解')}｜${esc(modeMeta.badge)}</text>${blocks}<text x="24" y="${height - 12}" font-size="11.5" fill="var(--svg-muted, ${theme.text})">108 課綱結構化閱讀圖卡 · 段考／會考／統測檢核對照（閱讀順序示意，不代表數值比例）</text></svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 ${height}" class="kp-svg-infograph" role="img" aria-label="${esc(row[0])}：概念、規則與實例"><title>${esc(row[0])}</title><desc>依同一筆原創比較表整理。依序閱讀，不表示因果循環或數值比例。</desc><rect x="1" y="1" width="598" height="${height - 2}" rx="16" fill="var(--svg-bg, ${theme.bg})" stroke="var(--svg-border, ${theme.primary})" stroke-opacity=".5" stroke-width="1.5"/><rect x="20" y="14" width="560" height="40" rx="11" fill="var(--svg-card, #ffffff)" stroke="var(--svg-border, ${theme.primary})" stroke-opacity=".35"/><g transform="translate(30, 22) scale(1)"><path d="${modeMeta.glyph}" fill="${theme.primary}" fill-opacity=".22" stroke="${theme.accent}" stroke-width="1.9"/></g><text x="62" y="39" font-size="15" font-weight="800" fill="var(--svg-ink, ${theme.accent})">${esc(theme.label || '核心圖解')}｜${esc(modeMeta.badge)}</text>${blocks}<text x="24" y="${height - 12}" font-size="11.5" fill="var(--svg-muted, ${theme.text})">108 課綱結構化閱讀圖卡 · 段考／會考檢核對照（閱讀順序示意，不代表數值比例）</text></svg>`;
 }
 
 function numberLine(theme) {
@@ -76,7 +76,7 @@ export function groundedKnowledge(u, table, theme, knowledgeNode, unitById) {
       mechanism: `對照判準與實例：${rule}。${example}。`,
       explanation: `辨認「${label}」時，先說出「${rule}」，再核對「${example}」。段考與大考複習時，請用自己的話說明例子如何對應判準，並指出使用時需要注意的限制條件，避免與「${next[0]}」混淆。`,
       formula: `${rule}｜實例與界線：${example}`,
-      examIntel: `段考・會考・統測自測：遮住說明，試著解釋「${example}」與「${rule}」的關係，並檢查若條件改變是否仍能套用。`,
+      examIntel: `段考・會考自測：遮住說明，試著解釋「${example}」與「${rule}」的關係，並檢查若條件改變是否仍能套用。`,
       practicalTip: `核對本點實例與界線：${example}（考前務必與「${next[0]}」並排比對一次）`,
       bloom: ['理解', '應用', '分析'][index],
       examWeight: index === 0 ? 3 : (index === 1 ? 2 : 3),

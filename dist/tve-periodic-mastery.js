@@ -1,21 +1,88 @@
 // dist/tve-periodic-mastery.js
 // Interactive UI, Infographics, Responsive Tables, Charts & Gamified Assessment Arena for:
-// 1. #/tve — 統測頂標（四技二專統一入學測驗）× 國中每次段考・期中・期末全制霸總部
-// 2. Per-Lesson (#/lesson/:id & Landscape Studio) 全版本教材對照 × 段考配分圖表 × 統測頂標雙棲挑戰
+// 1. #/cap-hub (and legacy alias #/tve) — 會考頂標（國中教育會考 5A++）× 國中每次段考・期中・期末全制霸總部
+// 2. Per-Lesson (#/lesson/:id & Landscape Studio) 全版本教材對照 × 段考配分圖表 × 會考 A++ 頂標雙棲挑戰
 // 3. Home Quick-Launch Banner
 
 import { units, subjects, unitById, subjectById } from './curriculum.js';
-import { TVE_CLUSTERS, tvePeriodicUnitData } from './tve-periodic-data.js';
+import { TVE_CLUSTERS, CAP_MASTERY_ZONES, tvePeriodicUnitData, capPeriodicUnitData } from './tve-periodic-data.js';
 import { examDrills } from './exam-drills-data.js';
 import { launchConfetti } from './mastery-2026.js';
 
-export { TVE_CLUSTERS, tvePeriodicUnitData };
+export { TVE_CLUSTERS, CAP_MASTERY_ZONES, tvePeriodicUnitData, capPeriodicUnitData };
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[c]));
 
 const STORAGE_KEY = 'zhixing_tve_periodic_v1';
+
+const CAP_LEVEL_LABELS = {
+  1: 'C（待加強 · 1 分）',
+  2: 'B（基礎 · 2 分）',
+  3: 'B+（基礎 · 3 分）',
+  4: 'B++（基礎 · 4 分）',
+  5: 'A（精熟 · 5 分）',
+  6: 'A+（精熟 · 6 分）',
+  7: 'A++（精熟頂標 · 7 分）'
+};
+
+const CAP_WRITING_POINTS = {
+  1: 0.1,
+  2: 0.2,
+  3: 0.4,
+  4: 0.6,
+  5: 0.8,
+  6: 1.0
+};
+
+function sanitizeCapSimScores(raw) {
+  const isValidSubj = v => Number.isInteger(v) && v >= 1 && v <= 7;
+  const isValidWr = v => Number.isInteger(v) && v >= 1 && v <= 6;
+  if (
+    raw &&
+    isValidSubj(raw.ch) &&
+    isValidSubj(raw.en) &&
+    isValidSubj(raw.ma) &&
+    isValidSubj(raw.so) &&
+    isValidSubj(raw.sc) &&
+    isValidWr(raw.wr)
+  ) {
+    return { ch: raw.ch, en: raw.en, ma: raw.ma, so: raw.so, sc: raw.sc, wr: raw.wr };
+  }
+  return { ch: 6, en: 6, ma: 7, so: 6, sc: 6, wr: 5 };
+}
+
+export function computeCapSimSummary(rawScores) {
+  const s = sanitizeCapSimScores(rawScores);
+  const subjScores = [s.ch, s.en, s.ma, s.so, s.sc];
+  const aCount = subjScores.filter(v => v >= 5).length;
+  const bCount = subjScores.filter(v => v >= 2 && v <= 4).length;
+  const cCount = subjScores.filter(v => v === 1).length;
+  const plusCount = subjScores.reduce((acc, v) => {
+    if (v === 7 || v === 4) return acc + 2;
+    if (v === 6 || v === 3) return acc + 1;
+    return acc;
+  }, 0);
+  const writingPt = CAP_WRITING_POINTS[s.wr] ?? 0.8;
+  const total = Number((subjScores.reduce((a, b) => a + b, 0) + writingPt).toFixed(1));
+  const pct = Math.round((total / 36) * 100);
+  const gradeParts = [];
+  if (aCount) gradeParts.push(`${aCount}A`);
+  if (bCount) gradeParts.push(`${bCount}B`);
+  if (cCount) gradeParts.push(`${cCount}C`);
+  const levelBadge = aCount === 5 && plusCount === 10
+    ? `5A++ 滿貫（5A10+）· 寫作 ${s.wr} 級分`
+    : `${gradeParts.join('')}${plusCount ? ` ${plusCount}+` : ''} · 寫作 ${s.wr} 級分`;
+
+  const tier = total >= 33.6
+    ? '🏆 頂尖指標高中精熟頂標區間（5A++／5A 高標強勢衝刺第一志願高中！）'
+    : total >= 27.6
+    ? '🌟 公立優質高中／熱門指標校穩健區間（鎖定弱科跨過 A 門檻＋非選英聽衝 A++！）'
+    : '🚀 基礎扎根翻身期：優先消滅 C 級並把 B++ 推進至 A（精熟），段考同步拉抬總積分大躍進！';
+
+  return { scores: s, total, pct, levelBadge, tier, writingPt };
+}
 
 export function loadTveState(storage = globalThis.localStorage) {
   try {
@@ -34,7 +101,7 @@ export function loadTveState(storage = globalThis.localStorage) {
     selectedGrade: 7,
     selectedTerm: 1,
     selectedExam: 1,
-    selectedCluster: 'common'
+    selectedCluster: 'chinese-lit'
   };
 }
 
@@ -47,7 +114,7 @@ export function saveTveState(tveState, storage = globalThis.localStorage) {
   }
 }
 
-// Vector SVG Icon Generator for TVE Clusters & Periodic Exam Badges
+// Vector SVG Icon Generator for CAP Mastery Zones & Periodic Exam Badges
 export function renderTveVectorIcon(kind = 'trophy', size = 40) {
   const icons = {
     trophy: `<svg viewBox="0 0 48 48" width="${size}" height="${size}" class="tve-vec-icon" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--svg-tint-amber, #fff7ea)" stroke="var(--svg-amber, #b45309)" stroke-width="1.5"/><path d="M16 12h16v9a8 8 0 0 1-16 0v-9Z" fill="var(--svg-amber, #d97706)" fill-opacity=".22" stroke="var(--svg-amber, #b45309)" stroke-width="2"/><path d="M16 15h-4a3 3 0 0 0 0 6h4M32 15h4a3 3 0 0 1 0 6h-4M24 29v6M18 35h12" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="19" r="2.5" fill="var(--svg-amber, #b45309)"/></svg>`,
@@ -58,10 +125,10 @@ export function renderTveVectorIcon(kind = 'trophy', size = 40) {
   return icons[kind] || icons.trophy;
 }
 
-// Panoramic SVG Infographic for #/tve Hero
+// Panoramic SVG Infographic for #/cap-hub Hero
 export function renderTvePanoramaInfograph() {
-  return `<figure class="tve-panorama-infograph" aria-label="國中段考、會考與四技二專統測頂標雙軌升維資訊圖表">
-    <svg viewBox="0 0 760 220" width="100%" role="img" aria-label="從國中段考期中期末滿分，走向會考 5A++ 與四技二專統測頂標／學測頂標全景圖">
+  return `<figure class="tve-panorama-infograph" aria-label="國中段考、188 課精熟與國中教育會考 5A++ 頂標升維資訊圖表">
+    <svg viewBox="0 0 760 220" width="100%" role="img" aria-label="從國中段考期中期末滿分，走向 108 課綱精熟與國中教育會考 5A++ 頂標全景圖">
       <rect x="2" y="2" width="756" height="216" rx="16" fill="var(--svg-bg, #f8fbf9)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.5"/>
       <!-- Stage 1 -->
       <g transform="translate(20, 22)">
@@ -86,7 +153,7 @@ export function renderTvePanoramaInfograph() {
         <text x="16" y="88" font-size="12.5" font-weight="700" fill="var(--svg-ink, #19332a)">• 近七年會考 1,674 題真題回推</text>
         <text x="16" y="112" font-size="12.5" font-weight="700" fill="var(--svg-ink, #19332a)">• 85% 甜蜜點 × 交錯盲測除錯</text>
         <rect x="16" y="132" width="176" height="30" rx="8" fill="var(--svg-tint-blue, #edf5fc)"/>
-        <text x="104" y="152" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-blue, #0369a1)">目標：國中教育會考 5A++</text>
+        <text x="104" y="152" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-blue, #0369a1)">目標：五科觀念零死角自動化</text>
       </g>
       <!-- Connector 2 -->
       <path d="M490 110 H514" stroke="var(--svg-amber, #b45309)" stroke-width="3" stroke-linecap="round"/>
@@ -95,12 +162,12 @@ export function renderTvePanoramaInfograph() {
       <g transform="translate(524, 22)">
         <rect width="216" height="176" rx="14" fill="var(--svg-card, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="2.2"/>
         <rect x="14" y="14" width="188" height="28" rx="8" fill="var(--svg-tint-amber, #fff7ea)"/>
-        <text x="108" y="33" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-amber, #b45309)">STEP 3｜統測頂標 ＆ 學測頂標</text>
-        <text x="16" y="64" font-size="12.5" font-weight="700" fill="var(--svg-ink, #19332a)">• 統測國英數 A/B/C 滿分底盤</text>
-        <text x="16" y="88" font-size="12.5" font-weight="700" fill="var(--svg-ink, #19332a)">• 20 大群類專一專二先備直通</text>
-        <text x="16" y="112" font-size="12.5" font-weight="700" fill="var(--svg-ink, #19332a)">• 台科大/全華/龍騰教材無縫接軌</text>
+        <text x="108" y="33" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-amber, #b45309)">STEP 3｜國中教育會考 5A++</text>
+        <text x="16" y="64" font-size="12.5" font-weight="700" fill="var(--svg-ink, #19332a)">• 五科精熟 A++ ＋寫作 5–6 級分</text>
+        <text x="16" y="88" font-size="12.5" font-weight="700" fill="var(--svg-ink, #19332a)">• 英聽 20%・數非選 15% 護城河</text>
+        <text x="16" y="112" font-size="12.5" font-weight="700" fill="var(--svg-ink, #19332a)">• 穩健衝刺理想高中職第一志願</text>
         <rect x="16" y="132" width="184" height="30" rx="8" fill="var(--svg-tint-amber, #fff7ea)"/>
-        <text x="108" y="152" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-amber, #b45309)">目標：臺科・北科・頂大第一志願</text>
+        <text x="108" y="152" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-amber, #b45309)">目標：會考 5A++ 錄取理想高中</text>
       </g>
     </svg>
   </figure>`;
@@ -110,19 +177,19 @@ export function renderTvePanoramaInfograph() {
 export function renderHomeTvePeriodicBanner() {
   const ts = loadTveState();
   const solvedCount = Object.values(ts.solvedChallenges || {}).filter(Boolean).length;
-  return `<section class="tve-home-banner" aria-label="統測頂標與段考期中期末全制霸捷徑">
+  return `<section class="tve-home-banner" aria-label="會考頂標與段考期中期末全制霸捷徑">
     <div class="tve-home-banner-left">
       <div class="tve-home-pills">
-        <span class="tve-pill gold">🏆 統測頂標領航（20 群類＋數A/B/C）</span>
-        <span class="tve-pill teal">📅 段考・期中・期末三段制霸</span>
-        <span class="tve-pill blue">📚 康軒・翰林・南一・技高全版本</span>
+        <span class="tve-pill gold">🏆 國中教育會考 5A++ 頂標領航</span>
+        <span class="tve-pill teal">📅 段考・期中・期末 17 次全制霸</span>
+        <span class="tve-pill blue">📚 康軒・翰林・南一・部編全版本</span>
       </div>
-      <h2>快樂學好國中 188 課 ➔ 段考穩拿高分・統測＆學測直衝頂標！</h2>
-      <p>無論未來選擇<strong>技術型高中／五專衝刺四技二專統測頂標（臺科大、北科大、北商大、國北護）</strong>，或<strong>普通高中衝刺學測頂標</strong>，國中 108 課綱都是決定勝負的 80% 黃金根基。立即選擇你的段考範圍或目標群科開啟遊戲化闖關！</p>
+      <h2>快樂學好國中 188 課 ➔ 段考穩拿高分・會考直衝 5A++ 頂標！</h2>
+      <p>國中升高中（普通高中、技術型高中、綜合高中與五專）的核心大考就是<strong>國中教育會考</strong>。把 108 課綱 21 科 188 單元練成自動化直覺，每次段考輕鬆高分、會考五科精熟 A++ 與寫作 6 級分一次到位！</p>
       <div class="tve-home-actions">
-        <a class="button" href="#/tve">🏆 開啟統測頂標 × 段考衝刺總部 →</a>
+        <a class="button" href="#/cap-hub">🏆 開啟會考頂標 × 段考衝刺總部 →</a>
         <a class="button secondary" href="#/periodic-exams">📝 段考期中期末講義 →</a>
-        <a class="button ghost" href="./notes/">▤ A4/A3 全景重點筆記 →</a>
+        <a class="button ghost" href="#/pastpapers">▤ 近七年會考歷屆題庫 →</a>
       </div>
     </div>
     <div class="tve-home-stats-card">
@@ -149,27 +216,27 @@ export function renderLessonTvePeriodicSection(u, { idPrefix = 'step' } = {}) {
 
   const checkDoneCount = data.preExamChecklist.filter((_, i) => ts.checks?.[`${u.id}:${i}`]).length;
 
-  return `<section class="lesson-step tve-lesson-mastery" id="${esc(idPrefix)}-tve-periodic" aria-label="本課全版本教材對照、段考期中期末預備與統測頂標銜接">
-    <div class="step-label">ALL-PUBLISHER × PERIODIC EXAM × TVE TOP-TIER</div>
+  return `<section class="lesson-step tve-lesson-mastery" id="${esc(idPrefix)}-tve-periodic" aria-label="本課全版本教材對照、段考期中期末預備與國中會考 A++ 頂標升維">
+    <div class="step-label">ALL-PUBLISHER × PERIODIC EXAM × CAP A++ TOP-TIER</div>
     <div class="tve-lesson-head">
       <div class="tve-lesson-title-wrap">
         ${renderTveVectorIcon('trophy', 46)}
         <div>
           <div class="tve-badge-strip">
             <span class="tve-pill teal">📅 ${esc(data.periodicWindow.label)}</span>
-            <span class="tve-pill gold">🏆 統測頂標對接</span>
+            <span class="tve-pill gold">🏆 會考 A++ 頂標對接</span>
             <span class="tve-pill blue">📚 108 課綱全版本精析</span>
           </div>
-          <h2>段考期中期末預備 × 全版本對照 × 統測頂標升維：${esc(u.title)}</h2>
+          <h2>段考期中期末預備 × 全版本對照 × 會考 A++ 升維：${esc(u.title)}</h2>
         </div>
       </div>
       <div class="tve-lesson-quick-links">
         <a class="button small secondary" href="${esc(data.periodicWindow.periodicRoute)}">📝 本回段考講義 →</a>
-        <a class="button small ghost" href="#/tve">🏆 統測頂標總部 →</a>
+        <a class="button small ghost" href="#/cap-hub">🏆 會考頂標總部 →</a>
       </div>
     </div>
 
-    <!-- Visual Chart + TVE Bridge Split Grid -->
+    <!-- Visual Chart + CAP Bridge Split Grid -->
     <div class="tve-visual-split">
       <!-- Quantitative Allocation SVG Chart Card -->
       <figure class="tve-chart-card" aria-label="${esc(data.allocationChart.caption)}">
@@ -193,23 +260,23 @@ export function renderLessonTvePeriodicSection(u, { idPrefix = 'step' } = {}) {
         <p class="tve-chart-note">${esc(data.allocationChart.note)}</p>
       </figure>
 
-      <!-- TVE Top-Tier Bridge Infographic Card -->
+      <!-- CAP A++ Top-Tier Bridge Infographic Card -->
       <div class="tve-bridge-card">
         <div class="tve-card-kicker">
-          <span>🚀 國中基石 ➔ 四技二專統測頂標直通車</span>
-          <span class="tve-mini-tag">臺科・北科・第一志願</span>
+          <span>🚀 段考基石 ➔ 國中教育會考 A++ 頂標直通車</span>
+          <span class="tve-mini-tag">5A++ 精熟衝刺</span>
         </div>
         <dl class="tve-bridge-dl">
           <div>
-            <dt>🎯 對應統測考科與群類</dt>
+            <dt>🎯 對應會考考科與評量核心</dt>
             <dd>${esc(data.tveBridge.tveSubject)}</dd>
           </div>
           <div>
-            <dt>📘 技高主流教材版本銜接</dt>
+            <dt>📘 108 課綱深化與升高中先備銜接</dt>
             <dd>${esc(data.tveBridge.vhsBridge)}</dd>
           </div>
           <div>
-            <dt>💡 考取頂標（前 3%）關鍵心法</dt>
+            <dt>💡 考取會考 A++ 頂標（前 5%）關鍵心法</dt>
             <dd>${esc(data.tveBridge.topTierKey)}</dd>
           </div>
         </dl>
@@ -218,7 +285,7 @@ export function renderLessonTvePeriodicSection(u, { idPrefix = 'step' } = {}) {
 
     <!-- All-Publisher Comparative Table (Mobile Card-Ready + Table View Switcher) -->
     <div class="table-view-toolbar" role="group" aria-label="全版本對照表顯示切換">
-      <span class="table-view-hint">📚 108 課綱全版本（康軒・翰林・南一・部編＆技高版本）考點差異矩陣</span>
+      <span class="table-view-hint">📚 108 課綱四維對照（康軒・翰林・南一・部編領綱與會考素養）考點差異矩陣</span>
       <div class="table-view-btns">
         <button type="button" class="table-view-btn active" data-table-mode="auto">📱 自動適配</button>
         <button type="button" class="table-view-btn" data-table-mode="cards">🗂️ 直式圖卡</button>
@@ -227,12 +294,12 @@ export function renderLessonTvePeriodicSection(u, { idPrefix = 'step' } = {}) {
     </div>
     <div class="table-wrap responsive-teaching-wrap" data-table-mode="auto">
       <table class="teaching-table tve-pub-table">
-        <caption>${esc(u.title)}｜全版本教材切入脈絡與段考・統測實戰提醒</caption>
+        <caption>${esc(u.title)}｜全版本教材切入脈絡與段考・會考實戰提醒</caption>
         <thead>
           <tr>
-            <th scope="col">教材版本與銜接體系</th>
+            <th scope="col">教材版本與評量對接</th>
             <th scope="col">單元切入脈絡與核心知識重點</th>
-            <th scope="col">段考・期中期末・統測得分要訣</th>
+            <th scope="col">段考・期中期末・會考得分要訣</th>
           </tr>
         </thead>
         <tbody>
@@ -279,7 +346,7 @@ export function renderLessonTvePeriodicSection(u, { idPrefix = 'step' } = {}) {
         <button type="button" class="button small ghost" data-tve-5050="${esc(u.id)}" title="排除兩個錯誤誘答選項">🎯 50/50 破題雷達</button>
       </div>
       <p class="tve-challenge-stem">${esc(ch.stem)}</p>
-      <div class="tve-challenge-opts" role="group" aria-label="統測與段考雙棲挑戰選項">
+      <div class="tve-challenge-opts" role="group" aria-label="會考與段考雙棲挑戰選項">
         ${ch.options.map((opt, idx) => `
           <button type="button" class="tve-opt-btn" data-tve-opt="${idx}" data-unit="${esc(u.id)}">
             <span class="tve-opt-letter">${'ABCD'[idx]}</span>
@@ -372,7 +439,7 @@ export function wireLessonTvePeriodicSection(root, u, hooks = {}) {
           fb.hidden = false;
           fbBanner.className = 'tve-fb-banner ' + (isRight ? 'ok' : 'ng');
           fbBanner.innerHTML = isRight
-            ? `<strong>🎉 太神啦！一舉攻克「${esc(u.title)}」段考×統測雙棲挑戰！獲得 +25 XP！</strong>`
+            ? `<strong>🎉 太神啦！一舉攻克「${esc(u.title)}」段考×會考 A++ 雙棲挑戰！獲得 +25 XP！</strong>`
             : `<strong>💡 差一點點！你選了 (${'ABCD'[pick]})，正確答案是 (${'ABCD'[ans]})。先看下方四步推演秒懂關鍵：</strong>`;
         }
 
@@ -388,7 +455,7 @@ export function wireLessonTvePeriodicSection(root, u, hooks = {}) {
           if (statusChip) statusChip.textContent = '🏅 已制霸（+25 XP 已入袋）';
           hooks.playChimeTone?.('success');
           hooks.activity?.();
-          hooks.toast?.(`🏆 恭喜制霸「${u.title}」統測×段考挑戰！+25 XP！`);
+          hooks.toast?.(`🏆 恭喜制霸「${u.title}」會考×段考挑戰！+25 XP！`);
           window.dispatchEvent(new CustomEvent('zhixing:joyful-update'));
         }
       };
@@ -396,8 +463,8 @@ export function wireLessonTvePeriodicSection(root, u, hooks = {}) {
   }
 }
 
-// Build Gamified Quiz Pool for either a Periodic Exam window OR a TVE Cluster
-export function buildGamifiedSprintPool({ mode = 'periodic', examId = '7-1-1', clusterId = 'common', count = 8 } = {}) {
+// Build Gamified Quiz Pool for either a Periodic Exam window OR a CAP Mastery Zone
+export function buildGamifiedSprintPool({ mode = 'periodic', examId = '7-1-1', clusterId = 'chinese-lit', count = 8 } = {}) {
   let targetUnits = [];
   if (mode === 'periodic') {
     targetUnits = units.filter(u => tvePeriodicUnitData[u.id]?.periodicWindow?.examId === examId);
@@ -415,7 +482,7 @@ export function buildGamifiedSprintPool({ mode = 'periodic', examId = '7-1-1', c
     const td = tvePeriodicUnitData[u.id];
     if (td?.challenge) {
       pool.push({
-        id: `tve-${u.id}`,
+        id: `cap-top-${u.id}`,
         unitId: u.id,
         unitTitle: u.title,
         subjectName: subjectById[u.subject]?.name || u.subject,
@@ -429,7 +496,7 @@ export function buildGamifiedSprintPool({ mode = 'periodic', examId = '7-1-1', c
     const ed = examDrills[u.id];
     if (ed?.qs?.length) {
       const preferred = mode === 'cluster'
-        ? (ed.qs.filter(q => q.s === '統測')[0] || ed.qs[0])
+        ? (ed.qs.filter(q => q.s === '會考頂標')[0] || ed.qs.filter(q => q.s === '會考')[0] || ed.qs[0])
         : (ed.qs.filter(q => q.s === '段考')[0] || ed.qs[0]);
       if (preferred) {
         pool.push({
@@ -444,7 +511,7 @@ export function buildGamifiedSprintPool({ mode = 'periodic', examId = '7-1-1', c
           explanation: preferred.x.join('\n')
         });
       }
-      const second = ed.qs.find(q => q !== preferred && (q.s === '統測' || q.s === '段考'));
+      const second = ed.qs.find(q => q !== preferred && (q.s === '會考頂標' || q.s === '會考' || q.s === '段考'));
       if (second) {
         pool.push({
           id: `drill-${u.id}-2`,
@@ -466,7 +533,7 @@ export function buildGamifiedSprintPool({ mode = 'periodic', examId = '7-1-1', c
   return shuffled.slice(0, Math.min(count, shuffled.length));
 }
 
-// Standalone #/tve Command Hub Page
+// Standalone #/cap-hub (and #/tve alias) Command Hub Page
 export function renderTveCommandHub(state = {}) {
   const ts = loadTveState();
   if (typeof location !== 'undefined' && location.hash?.includes('exam=')) {
@@ -490,26 +557,20 @@ export function renderTveCommandHub(state = {}) {
     activeCluster.coreSubjects.includes(u.subject)
   );
   const solvedTotal = Object.values(ts.solvedChallenges || {}).filter(Boolean).length;
-  const sim = ts.simScores || { ch: 86, en: 88, ma: 92, p1: 90, p2: 92 };
-  const simWeighted = sim.ch + sim.en + sim.ma + sim.p1 * 2 + sim.p2 * 2;
-  const simPct = Math.round((simWeighted / 700) * 100);
-  const simTier = simWeighted >= 620
-    ? '🏆 國立頂尖科大頂標區間（臺科大・北科大・北商大・國北護第一志願潛力！）'
-    : simWeighted >= 560
-    ? '🌟 國立優質科大前標區間（雲科・高科・虎科等國立熱門系所穩健衝刺！）'
-    : '🚀 基礎扎根衝刺期：優先把國中「國英數共同科＋專一基礎」拉上 85 分，總分立刻暴漲！';
+  const simInfo = computeCapSimSummary(ts.capSimScores || ts.simScores);
+  const sim = simInfo.scores;
 
   return `<div class="tve-hub-page">
     <header class="tve-hero-card">
       <div class="tve-hero-top">
         <div>
           <div class="tve-home-pills">
-            <span class="tve-pill gold">🏆 四技二專統測頂標 × 大學學測雙軌領航</span>
+            <span class="tve-pill gold">🏆 國中教育會考 5A++ 頂標領航</span>
             <span class="tve-pill teal">📅 國中 17 次段考・期中・期末全制霸</span>
-            <span class="tve-pill blue">📚 108 課綱康軒・翰林・南一・技高全版本</span>
+            <span class="tve-pill blue">📚 108 課綱康軒・翰林・南一・部編全版本</span>
           </div>
-          <h1>快樂學好國中全科，段考滿分、統測考到頂標！</h1>
-          <p class="tve-hero-lead">專為國中生打造的<strong>「在校段考 ➔ 會考 5A++ ➔ 統測頂標（臺科大／北科大／雲科大／北商大／國北護）」</strong>全攻略指揮中心。把枯燥死背變成<strong>連擊闖關、視覺圖解與全版本精準對照</strong>，每次期中期末考都胸有成竹！</p>
+          <h1>快樂學好國中全科，段考滿分、會考直衝 5A++ 頂標！</h1>
+          <p class="tve-hero-lead">專為國中生打造的<strong>「在校 17 次段考 ➔ 108 課綱 188 課精熟 ➔ 國中教育會考 5A++（寫作 6 級分）」</strong>全攻略指揮中心。把枯燥死背變成<strong>連擊闖關、視覺圖解與跨版本精準對照</strong>，每次期中期末考與升高中會考都胸有成竹！</p>
         </div>
         <div class="tve-hero-kpis">
           <div class="tve-kpi-box"><strong>${solvedTotal}/${units.length}</strong><span>單元雙棲制霸</span></div>
@@ -581,104 +642,123 @@ export function renderTveCommandHub(state = {}) {
       </div>
     </section>
 
-    <!-- SECTION 2: TVE Math A / B / C & Common Subject Strategic Table -->
+    <!-- SECTION 2: CAP 5 Subjects + Writing Strategic Table -->
     <section class="panel tve-section-card">
       <div class="tve-sec-title-row">
         ${renderTveVectorIcon('books', 44)}
         <div>
-          <span class="tag accent">📊 統測頂標關鍵決策表</span>
-          <h2>四技二專統測「數學 A / B / C」與共同科目 × 國中 108 課綱必備基石對照</h2>
+          <span class="tag accent">📊 國中教育會考 A++ 關鍵決策表</span>
+          <h2>國中教育會考「五大考科＋寫作測驗」規格配分 × 108 課綱必勝策略總覽</h2>
         </div>
       </div>
       <div class="table-wrap responsive-teaching-wrap" data-table-mode="auto" style="margin-top:14px;">
         <table class="teaching-table tve-strategy-table">
-          <caption>統測共同科目分流架構與國中三年必精熟核心單元一覽表</caption>
+          <caption>國中教育會考（CAP）五科與寫作測驗架構、高頻核心與衝刺 5A++ 策略一覽表</caption>
           <thead>
             <tr>
-              <th scope="col">統測考科類別</th>
-              <th scope="col">適用技高招生群類</th>
+              <th scope="col">會考測驗科目</th>
+              <th scope="col">考試時間・題數與加權規格</th>
               <th scope="col">國中 108 課綱決勝基礎（現在必學好！）</th>
-              <th scope="col">衝刺全國頂標策略</th>
+              <th scope="col">衝刺精熟 A++ 頂標策略</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <th scope="row" data-label="統測考科">📐 統測數學 A</th>
-              <td data-label="適用群類">機械群、動力機械群、土木與建築群、化工群、衛生與護理類</td>
-              <td data-label="國中決勝基礎">一元二次方程式、相似形與畢氏定理（三角函數前身）、圓與切線、坐標直線與二次函數極值</td>
-              <td data-label="頂標策略">幾何圖形先標邊長比例與直角，函數題配方法求頂點零失誤，穩拿 92+ 分</td>
+              <th scope="row" data-label="會考科目">📜 會考國文</th>
+              <td data-label="時間與規格">70 分鐘・42 題選擇題（白話閱讀、文言閱讀與圖表題組）</td>
+              <td data-label="國中決勝基礎">白話長文語意推論、古文實虛字與省略主語還原、書信題辭對聯應用文、跨領域圖表資訊轉譯</td>
+              <td data-label="頂標策略">A++ 容錯約 2–3 題；養成「先讀題幹鎖關鍵 ➔ 回原文找證據 ➔ 刪過度推論」三步 SOP</td>
             </tr>
             <tr>
-              <th scope="row" data-label="統測考科">📊 統測數學 B</th>
-              <td data-label="適用群類">商業與管理群、設計群、餐旅群、家政群、外語群、農業／食品／海事水產／藝術群</td>
-              <td data-label="國中決勝基礎">比例與百分比、二元一次聯立方程式（線性規劃前身）、等差數列、統計圖表四分位數與古典機率</td>
-              <td data-label="頂標策略">讀懂商管與生活情境文字轉為不等式／表格，統計與機率題占分極高必拿滿分</td>
+              <th scope="row" data-label="會考科目">🔤 會考英語</th>
+              <td data-label="時間與規格">閱讀 60 分鐘 43 題（占 80%）＋ 聽力 25 分鐘 21 題（占 20%）</td>
+              <td data-label="國中決勝基礎">教育部 1,200 基礎單字、五大句型、時態語態、關係子句、克漏字上下文線索與生活對話辨識</td>
+              <td data-label="頂標策略">英聽 21 題力拚全對守住 20% 滿分底盤，長文題組先看問題再回文掃描定位，輕鬆鎖定 A++</td>
             </tr>
             <tr>
-              <th scope="row" data-label="統測考科">⚡ 統測數學 C</th>
-              <td data-label="適用群類">電機與電子群（電機類、資電類）高階工程運算</td>
-              <td data-label="國中決勝基礎">乘法公式與因式分解、根式與指數律、函數圖形斜率變化、幾何向量空間感</td>
-              <td data-label="頂標策略">代數化簡速度決定微積分與交流電相量運算流暢度，國中代數務必練到反射直覺</td>
+              <th scope="row" data-label="會考科目">📐 會考數學</th>
+              <td data-label="時間與規格">80 分鐘・選擇 25 題（占 85%）＋ 非選擇 2 題（占 15%，每題 0–3 級分）</td>
+              <td data-label="國中決勝基礎">數與量計算、方程式與不等式、函數圖形極值、全等相似圓形幾何證明、統計盒狀圖與古典機率</td>
+              <td data-label="頂標策略">非選 2 題寫清假設、定理與推導步驟穩拿 5–6 分，選擇基本題速清、保留 30 分鐘攻克第 20–25 壓軸題</td>
             </tr>
             <tr>
-              <th scope="row" data-label="統測考科">📜 統測國文＆英文</th>
-              <td data-label="適用群類">全 20 大招生群類共同必考（占總分極高加權比重）</td>
-              <td data-label="國中決勝基礎">國文：白話長文推論、核心文言虛字、書信題辭對聯應用文；英文：1,200 單字、五大句型、時態與關代非選造句</td>
-              <td data-label="頂標策略">電資與工科考生只要國英穩居 85+ 分，總分直接拉開對手 30–50 分輕鬆錄取臺科／北科！</td>
+              <th scope="row" data-label="會考科目">🌏 會考社會</th>
+              <td data-label="時間與規格">70 分鐘・54 題選擇題（歷史・地理・公民跨科素養題組）</td>
+              <td data-label="國中決勝基礎">歷史時空因果與一手史料、地理氣候圖／等高線／區域產業、公民現行法制（18 歲成年／國民法官）與經濟供需</td>
+              <td data-label="頂標策略">跨科與圖表題占比過半，讀圖先查指北針、圖例、7 月均溫與時代關鍵詞，切忌死背零碎年份</td>
+            </tr>
+            <tr>
+              <th scope="row" data-label="會考科目">🔬 會考自然</th>
+              <td data-label="時間與規格">70 分鐘・50 題選擇題（生物・理化・地科實驗探究與圖表分析）</td>
+              <td data-label="國中決勝基礎">對照實驗單一操縱變因、生理恆定與遺傳、力學受力圖與串並聯電路、莫耳係數比與酸鹼、月相板塊氣象</td>
+              <td data-label="頂標策略">重觀念重圖表不重繁算，動筆前先畫受力／電路／太陽俯視簡圖，確實檢核控制變因與單位</td>
+            </tr>
+            <tr>
+              <th scope="row" data-label="會考科目">✍️ 會考寫作測驗</th>
+              <td data-label="時間與規格">50 分鐘・1 題（評定 1～6 級分，常作為免試入學關鍵積分與同分比序）</td>
+              <td data-label="國中決勝基礎">精準審題立意、起承轉合篇章架構、具體生活觀察與深度個人反思、精煉詞彙與正確標點符號</td>
+              <td data-label="頂標策略">先花 5 分鐘列大綱鎖定主旨，用具體細節代替空泛口號，穩定拿下 5～6 級分成為升高中關鍵加分武器</td>
             </tr>
           </tbody>
         </table>
       </div>
     </section>
 
-    <!-- SECTION 2.5: Interactive TVE 700-Point Weighted Goal Simulator -->
-    <section class="panel tve-section-card" id="tve-score-simulator" aria-label="四技二專統測 700 分加權頂標試算器">
+    <!-- SECTION 2.5: Interactive CAP 5A++ (36-Point Reference) Goal Simulator -->
+    <section class="panel tve-section-card" id="tve-score-simulator" aria-label="國中教育會考 5A++（36 分制）目標積分試算器">
       <div class="tve-sec-title-row">
         ${renderTveVectorIcon('trophy', 44)}
         <div>
-          <span class="tag accent">🎯 互動式統測頂標策略儀表板</span>
-          <h2>四技二專統測「滿分 700 分加權制」目標試算器（國×1＋英×1＋數×1＋專一×2＋專二×2）</h2>
+          <span class="tag accent">🎯 互動式國中教育會考頂標策略儀表板</span>
+          <h2>國中教育會考「5A++ 精熟（基北區 36 分制參考）」目標積分試算器</h2>
         </div>
       </div>
-      <p class="muted" style="margin:8px 0 14px;">拖動下方滑桿模擬五科目標分數，立刻看見為什麼「國中先把國英數與自然社會底盤打穩」就能讓總分直衝國立頂尖科大！</p>
+      <p class="muted" style="margin:8px 0 14px;">拖動下方五科等級（C ～ A++）與寫作級分（1 ～ 6 級）滑桿，立刻試算你的會考等級組合與總積分，鎖定最值得優先拉抬的關鍵科目！</p>
       <div class="tve-sim-grid">
         <div class="tve-sim-sliders">
           ${[
-            ['ch', '📜 共同國文 (×1)', sim.ch],
-            ['en', '🔤 共同英文 (×1)', sim.en],
-            ['ma', '📐 共同數學 A/B/C (×1)', sim.ma],
-            ['p1', '⚡ 專業科目一 (×2 加權)', sim.p1],
-            ['p2', '🚀 專業科目二 (×2 加權)', sim.p2]
-          ].map(([key, lbl, val]) => `
+            ['ch', '📜 會考國文（42 題）', sim.ch, 1, 7, CAP_LEVEL_LABELS[sim.ch]],
+            ['en', '🔤 會考英語（讀 80%＋聽 20%）', sim.en, 1, 7, CAP_LEVEL_LABELS[sim.en]],
+            ['ma', '📐 會考數學（選 85%＋非選 15%）', sim.ma, 1, 7, CAP_LEVEL_LABELS[sim.ma]],
+            ['so', '🌏 會考社會（54 題跨科）', sim.so, 1, 7, CAP_LEVEL_LABELS[sim.so]],
+            ['sc', '🔬 會考自然（50 題探究）', sim.sc, 1, 7, CAP_LEVEL_LABELS[sim.sc]],
+            ['wr', '✍️ 會考寫作測驗（1–6 級分）', sim.wr, 1, 6, `${sim.wr} 級分（${simInfo.writingPt.toFixed(1)} 分）`]
+          ].map(([key, lbl, val, minV, maxV, txt]) => `
             <label class="tve-sim-row">
-              <div class="tve-sim-row-head"><span>${lbl}</span><strong data-sim-val="${key}">${val} 分</strong></div>
-              <input type="range" min="40" max="100" step="2" value="${val}" data-sim-key="${key}">
+              <div class="tve-sim-row-head"><span>${lbl}</span><strong data-sim-val="${key}">${txt}</strong></div>
+              <input type="range" min="${minV}" max="${maxV}" step="1" value="${val}" data-sim-key="${key}">
             </label>
           `).join('')}
         </div>
         <div class="tve-sim-output">
-          <div class="tve-sim-score-big"><strong id="tve-sim-total">${simWeighted}</strong><small> / 700 分（<span id="tve-sim-pct">${simPct}</span>%）</small></div>
-          <div class="tve-bar-track" style="height:12px;margin:10px 0;"><div id="tve-sim-bar" class="tve-bar-fill tve-bar-amber" style="width:${simPct}%"></div></div>
-          <p id="tve-sim-tier" class="tve-sim-tier">${simTier}</p>
-          <p class="subtle" style="margin:6px 0 0;">※ 說明：四技二專統一入學測驗各科滿分 100 分，多數招生管道採「共同三科 ×1 ＋ 專一專二 ×2（總分 700）」計分；實際錄取標準依當年度招聯會簡章與各校加權為準。</p>
+          <div style="margin-bottom:8px;"><span class="tve-pill gold" id="cap-sim-level-badge">${esc(simInfo.levelBadge)}</span></div>
+          <div class="tve-sim-score-big"><strong id="tve-sim-total">${simInfo.total.toFixed(1)}</strong><small> / 36.0 分（<span id="tve-sim-pct">${simInfo.pct}</span>%）</small></div>
+          <div class="tve-bar-track" style="height:12px;margin:10px 0;"><div id="tve-sim-bar" class="tve-bar-fill tve-bar-amber" style="width:${simInfo.pct}%"></div></div>
+          <p id="tve-sim-tier" class="tve-sim-tier">${esc(simInfo.tier)}</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 8px;">
+            <a class="button small" href="#/pastpapers">▤ 寫近七年會考官方真題 →</a>
+            <a class="button small secondary" href="#/exam">⏱ 進入五科會考模擬考場</a>
+            <a class="button small ghost" href="#/writing">✍️ 練 50 分鐘寫作測驗</a>
+          </div>
+          <p class="subtle" style="margin:6px 0 0;">※ 說明：國中教育會考五科採「三等級七標示（A++、A+、A、B++、B+、B、C）」與寫作 1–6 級分；本試算器以基北區 36 分制（每科 1–7 分＋寫作 0.1–1.0 分）為參考範例，各就學區實際超額比序積分／積點規定請依當年度免試入學簡章為準。</p>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 3: TVE 8 Flagship Cluster Explorer & Gamified Boss Raid -->
+    <!-- SECTION 3: 8 CAP Core Subjects & 108-Curriculum Domains Explorer -->
     <section class="panel tve-section-card" id="tve-cluster-explorer">
       <div class="tve-sec-head">
         <div class="tve-sec-title-row">
           ${renderTveVectorIcon('gamepad', 44)}
           <div>
-            <span class="tag accent">🚀 統測 20 群類頂標藍圖 × 技高版本對接</span>
-            <h2>選擇你的興趣群科：從國中單元直通國立科大頂標</h2>
+            <span class="tag accent">🚀 國中教育會考五大考科 × 八大領域精熟藍圖</span>
+            <h2>選擇你的主攻戰區：188 課逐點擊破直衝 5A++</h2>
           </div>
         </div>
         <button type="button" class="button" id="launch-cluster-arena-btn" data-cluster-id="${esc(activeCluster.id)}">🔥 挑戰「${esc(activeCluster.name.split('（')[0])}」頂標闖關賽 →</button>
       </div>
 
-      <div class="tve-cluster-tabs" role="tablist" aria-label="統測八大核心群類">
+      <div class="tve-cluster-tabs" role="tablist" aria-label="會考與 108 課綱八大精熟戰區">
         ${TVE_CLUSTERS.map(c => `
           <button type="button" class="tve-cluster-tab ${c.id === activeCluster.id ? 'active' : ''}" data-tve-cluster="${esc(c.id)}" role="tab" aria-selected="${c.id === activeCluster.id}">
             <span>${c.icon}</span>
@@ -690,21 +770,21 @@ export function renderTveCommandHub(state = {}) {
       <div class="tve-cluster-detail-box">
         <div class="tve-cluster-meta-grid">
           <div>
-            <small class="subtle">涵蓋統測招生群類</small>
+            <small class="subtle">對應會考與評量範圍</small>
             <strong>${esc(activeCluster.groups)}</strong>
           </div>
           <div>
-            <small class="subtle">技高主流教材版本銜接</small>
+            <small class="subtle">108 課綱版本與對齊依據</small>
             <strong>${esc(activeCluster.vhsPublishers)}</strong>
           </div>
           <div>
-            <small class="subtle">國立前段科大頂標目標</small>
+            <small class="subtle">精熟 A++ 頂標目標</small>
             <strong>${esc(activeCluster.targetScore)}</strong>
           </div>
         </div>
         <p class="tve-cluster-summary">${esc(activeCluster.summary)}</p>
 
-        <h3>📌 本群類最關鍵的國中先備基石單元（共 ${clusterUnits.length} 課，點擊即可進入深度學習）：</h3>
+        <h3>📌 本戰區最關鍵的 108 課綱單元（共 ${clusterUnits.length} 課，點擊即可進入深度學習）：</h3>
         <div class="tve-unit-cards-grid">
           ${clusterUnits.slice(0, 18).map(u => {
             const s = subjectById[u.subject];
@@ -765,36 +845,37 @@ export function wireTveCommandHub(root, state = {}, hooks = {}) {
     };
   });
 
-  // Interactive TVE 700-point Weighted Score Simulator
+  // Interactive CAP 5A++ (36-Point Reference) Score Simulator
   const simInputs = [...root.querySelectorAll('[data-sim-key]')];
   if (simInputs.length) {
     const recalcSim = () => {
       const vals = {};
       simInputs.forEach(inp => {
         const k = inp.dataset.simKey;
-        const v = Number(inp.value) || 80;
-        vals[k] = v;
-        const lbl = root.querySelector(`[data-sim-val="${k}"]`);
-        if (lbl) lbl.textContent = `${v} 分`;
+        vals[k] = Number(inp.value) || (k === 'wr' ? 4 : 5);
       });
-      const total = (vals.ch || 0) + (vals.en || 0) + (vals.ma || 0) + (vals.p1 || 0) * 2 + (vals.p2 || 0) * 2;
-      const pct = Math.round((total / 700) * 100);
+      const summary = computeCapSimSummary(vals);
+      const s = summary.scores;
+      for (const k of ['ch', 'en', 'ma', 'so', 'sc']) {
+        const lbl = root.querySelector(`[data-sim-val="${k}"]`);
+        if (lbl) lbl.textContent = CAP_LEVEL_LABELS[s[k]];
+      }
+      const wrLbl = root.querySelector('[data-sim-val="wr"]');
+      if (wrLbl) wrLbl.textContent = `${s.wr} 級分（${summary.writingPt.toFixed(1)} 分）`;
+
+      const badgeEl = root.querySelector('#cap-sim-level-badge');
       const totalEl = root.querySelector('#tve-sim-total');
       const pctEl = root.querySelector('#tve-sim-pct');
       const barEl = root.querySelector('#tve-sim-bar');
       const tierEl = root.querySelector('#tve-sim-tier');
-      if (totalEl) totalEl.textContent = String(total);
-      if (pctEl) pctEl.textContent = String(pct);
-      if (barEl) barEl.style.width = `${pct}%`;
-      if (tierEl) {
-        tierEl.textContent = total >= 620
-          ? '🏆 國立頂尖科大頂標區間（臺科大・北科大・北商大・國北護第一志願潛力！）'
-          : total >= 560
-          ? '🌟 國立優質科大前標區間（雲科・高科・虎科等國立熱門系所穩健衝刺！）'
-          : '🚀 基礎扎根衝刺期：優先把國中「國英數共同科＋專一基礎」拉上 85 分，總分立刻暴漲！';
-      }
+      if (badgeEl) badgeEl.textContent = summary.levelBadge;
+      if (totalEl) totalEl.textContent = summary.total.toFixed(1);
+      if (pctEl) pctEl.textContent = String(summary.pct);
+      if (barEl) barEl.style.width = `${summary.pct}%`;
+      if (tierEl) tierEl.textContent = summary.tier;
+
       const ts = loadTveState();
-      ts.simScores = vals;
+      ts.capSimScores = s;
       saveTveState(ts);
     };
     simInputs.forEach(inp => { inp.oninput = recalcSim; });
@@ -844,7 +925,7 @@ export function wireTveCommandHub(root, state = {}, hooks = {}) {
 
         arenaEl.innerHTML = `<div class="tve-arena-finish">
           <span class="tve-pill gold">🏆 闖關結算報告${timedMode ? ' · ⏱️ 限時衝刺加成 ×1.5' : ''}</span>
-          <h2>${shields <= 0 ? '🛡️ 護盾耗盡！雖敗猶榮，觀念補起來下次必勝！' : (pct >= 85 ? '🌟 頂標大滿貫！你的觀念已經具備考場壓制力！' : '🎉 闖關完成！繼續累積連擊直衝頂標！')}</h2>
+          <h2>${shields <= 0 ? '🛡️ 護盾耗盡！雖敗猶榮，觀念補起來下次必勝！' : (pct >= 85 ? '🌟 5A++ 頂標大滿貫！你的觀念已經具備考場壓制力！' : '🎉 闖關完成！繼續累積連擊直衝會考 5A++！')}</h2>
           <div class="tve-finish-stats">
             <div><strong>${score} / ${questions.length}</strong><span>答對題數 (${pct}%)</span></div>
             <div><strong>🔥 ${maxCombo}</strong><span>本局最高連擊</span></div>
@@ -984,8 +1065,15 @@ export function wireTveCommandHub(root, state = {}, hooks = {}) {
         clusterId: cl.id,
         count: 8,
         timed: isTimedChecked(),
-        title: `🏆 ${cl.name.split('（')[0]}・統測頂標闖關`
+        title: `🏆 ${cl.name.split('（')[0]}・會考頂標闖關`
       });
     };
   }
 }
+
+export const renderCapCommandHub = renderTveCommandHub;
+export const wireCapCommandHub = wireTveCommandHub;
+export const renderHomeCapPeriodicBanner = renderHomeTvePeriodicBanner;
+export const renderLessonCapPeriodicSection = renderLessonTvePeriodicSection;
+export const wireLessonCapPeriodicSection = wireLessonTvePeriodicSection;
+export const renderCapPanoramaInfograph = renderTvePanoramaInfograph;
