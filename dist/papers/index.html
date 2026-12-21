@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#193e35">
+<meta name="description" content="國中教育會考 102–115 年歷屆試題 PDF 一鍵下載：國文、英語閱讀、英語聽力、數學、社會、自然、寫作測驗與參考答案，附官方試題分析。">
+<title>會考歷屆考古題下載（102–115 年）｜知行學院</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23193e35'/%3E%3Cpath d='M10 11h8l3 4 3-4h6v19h-8l-2 3-2-3h-8z' fill='%23d6fa77'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../lite/lite.css">
+<style>
+.toolbar{margin-bottom:16px}
+.toolbar .field{margin-bottom:10px}
+.years{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
+@media (max-width:400px){.years{grid-template-columns:1fr}}
+.year{display:flex;flex-direction:column}
+.year h3{margin:0;font-size:22px}
+.year .meta{font-size:13px;color:var(--muted)}
+.files{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:12px 0}
+.file{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--bg);min-height:52px}
+.file .ico{flex:none;width:34px;height:34px;border-radius:9px;display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff}
+.file .t{flex:1;min-width:0;line-height:1.25}
+.file .t b{display:block;font-size:15px}
+.file .t small{color:var(--muted);font-size:12px}
+.file a.dl{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;text-decoration:none;background:var(--brand);color:#fff;font-size:18px}
+@media (prefers-color-scheme:dark){.file a.dl{color:#10201a}}
+.file .t a{color:inherit;text-decoration:none}
+.file .t a:hover b{text-decoration:underline}
+.year .btn{margin-top:auto}
+.ico.chinese{background:#5867a2}.ico.english{background:#4879a5}.ico.listening{background:#2f8fa3}.ico.math{background:#668c36}.ico.social{background:#a97b36}.ico.science{background:#3f8768}.ico.writing{background:#9d6092}.ico.answers{background:#c2553a}.ico.notes{background:#6b7570}
+.ana{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+.how ol{margin:0;padding-left:20px}.how li{margin:4px 0}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<main id="main" class="wrap" tabindex="-1">
+  <section class="hero">
+    <h1>國中教育會考・歷屆考古題下載</h1>
+    <p>收錄 102–115 年會考全部科目原始題本、英聽音檔、寫作測驗與參考答案。點 <b>⬇</b> 直接下載，點科目名稱可線上開啟；也能一次下載整年或整科。</p>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <section class="card toolbar no-print" aria-label="篩選">
+    <div class="field"><span class="lbl">年度</span><div class="chips" id="f-range" role="group" aria-label="年度範圍"></div></div>
+    <div class="field" style="margin-bottom:6px"><span class="lbl">科目</span><div class="chips" id="f-subject" role="group" aria-label="科目"></div></div>
+    <div class="row"><span class="muted small" id="f-summary"></span><span class="spacer"></span>
+      <button class="btn sm" id="dl-filtered" type="button">⬇ 下載目前篩選的全部檔案</button></div>
+  </section>
+
+  <section class="years" id="years" aria-live="polite"></section>
+
+  <section class="card" style="margin-top:20px" id="analysis-card">
+    <h2>📊 官方試題分析（111–115 年）</h2>
+    <p class="muted small">心測中心逐題說明「考什麼能力、對應哪個學習內容、全國答對率」，最適合寫完考古題後對照弱點。</p>
+    <div class="ana" id="analysis"></div>
+  </section>
+
+  <section class="card how">
+    <h2>📝 建議這樣用考古題</h2>
+    <ol>
+      <li><b>九上</b>：先用近七年（109–115）的單科題本，寫完對答案，錯題回到「<a href="../syllabus/">課綱單元</a>」補觀念。</li>
+      <li><b>九下</b>：依會考時間表（國文 70 分、數學 80 分、其餘 60–70 分）整份計時寫，練時間分配。</li>
+      <li><b>每天 10 分鐘</b>：用「<a href="../practice/">隨機練習</a>」從 1,660 題歷屆選擇題中抽題，系統會記住錯題。</li>
+      <li>寫作測驗：每月練一篇，對照「試題說明」中的評分規準與樣卷。</li>
+    </ol>
+    <p class="muted small">題本、答案與試題分析版權屬國立臺灣師範大學心理與教育測驗研究發展中心，僅供個人學習使用。原始來源：<a href="https://cap.rcpet.edu.tw/examination.html" target="_blank" rel="noopener">會考官網・歷屆試題 ↗</a></p>
+  </section>
+</main>
+<script type="module">
+import { DATA } from '../lite/data.js';
+import { mountShell, $, $$, esc, fmtSize, toast, store } from '../lite/shell.js';
+mountShell('papers');
+
+const L = DATA.subjectLabel;
+const EXT = { pdf: 'PDF', zip: '音檔 ZIP', mp3: '音檔 MP3' };
+const SUBJ = ['all', 'chinese', 'english', 'listening', 'math', 'social', 'science', 'writing', 'answers'];
+const RANGES = [['recent', '近七年 109–115'], ['all', '全部 102–115']];
+let range = store.get('papers-range', 'recent');
+let subj = store.get('papers-subject', 'all');
+
+const yearsAll = new Set(DATA.papers.map(p => p.year));
+const totalBytes = DATA.papers.flatMap(p => p.items).reduce((n, f) => n + f.bytes, 0);
+$('#stats').innerHTML = `<span><b>${yearsAll.size}</b> 個年度</span><span><b>${DATA.stats.paperFiles}</b> 個檔案</span><span><b>6</b> 科＋寫作＋答案</span><span>共 ${fmtSize(totalBytes)}</span>`;
+
+const fname = (p, f) => `${p.year}年會考${p.retest ? '(新店重考)' : ''}-${L[f.s]}${f.ext === 'pdf' && f.s === 'listening' ? '題本' : ''}.${f.ext}`;
+const inRange = p => range === 'all' || p.year >= 109;
+const inSubj = f => subj === 'all' || f.s === subj || (subj === 'answers' && f.s === 'notes');
+
+function chips(el, list, cur, on) {
+  el.innerHTML = list.map(([v, t]) => `<button type="button" class="chip" data-v="${v}" aria-pressed="${v === cur}">${t}</button>`).join('');
+  el.onclick = e => { const b = e.target.closest('.chip'); if (b) on(b.dataset.v); };
+}
+
+function fileTile(p, f) {
+  const href = '../' + f.path;
+  const sub = f.ext === 'pdf' ? fmtSize(f.bytes) : `${EXT[f.ext]}・${fmtSize(f.bytes)}`;
+  const name = L[f.s] + (f.s === 'listening' && f.ext === 'pdf' ? '題本' : '');
+  return `<div class="file"><span class="ico ${f.s}" aria-hidden="true">${f.ext === 'pdf' ? 'PDF' : '♪'}</span>
+    <span class="t"><a href="${href}" target="_blank" rel="noopener" title="線上開啟"><b>${esc(name)}</b></a><small>${sub}</small></span>
+    <a class="dl" href="${href}" download="${esc(fname(p, f))}" aria-label="下載 ${p.year} 年${esc(name)}" title="下載">⬇</a></div>`;
+}
+
+function visible() {
+  return DATA.papers.filter(inRange).map(p => ({ ...p, items: p.items.filter(inSubj) })).filter(p => p.items.length);
+}
+
+function render() {
+  chips($('#f-range'), RANGES, range, v => { range = v; store.set('papers-range', v); render(); });
+  chips($('#f-subject'), SUBJ.map(s => [s, s === 'all' ? '全部科目' : s === 'answers' ? '答案／說明' : L[s]]), subj, v => { subj = v; store.set('papers-subject', v); render(); });
+  const list = visible();
+  const files = list.flatMap(p => p.items);
+  $('#f-summary').textContent = `${list.length} 個年度・${files.length} 個檔案・約 ${fmtSize(files.reduce((n, f) => n + f.bytes, 0))}`;
+  $('#years').innerHTML = list.map((p, i) => {
+    const bytes = p.items.reduce((n, f) => n + f.bytes, 0);
+    return `<article class="card year"><div class="row"><h3>${p.year} 年</h3>${p.note ? `<span class="tag">${p.note}</span>` : ''}${!p.retest && p.year === Math.max(...yearsAll) ? '<span class="tag hot">最新</span>' : ''}<span class="spacer"></span><span class="meta">${p.items.length} 檔・${fmtSize(bytes)}</span></div>
+      ${p.year === 109 && !p.retest && (subj === 'all' || subj === 'listening') ? '<p class="meta" style="margin:6px 0 0">109 年官方未公布英聽題本與音檔。</p>' : ''}
+      <div class="files">${p.items.map(f => fileTile(p, f)).join('')}</div>
+      <button class="btn ghost" type="button" data-year="${i}">⬇ 一次下載 ${p.year} 年${subj === 'all' ? '全部' : '這些'}檔案</button></article>`;
+  }).join('') || '<div class="card empty">此篩選沒有檔案。</div>';
+  $$('[data-year]').forEach(b => b.onclick = () => bulk(list[b.dataset.year].items.map(f => [list[b.dataset.year], f])));
+}
+
+let busy = false;
+async function bulk(pairs) {
+  if (busy) return;
+  if (pairs.length > 12 && !confirm(`將依序下載 ${pairs.length} 個檔案（約 ${fmtSize(pairs.reduce((n, [, f]) => n + f.bytes, 0))}）。\n瀏覽器若詢問「允許下載多個檔案」，請選擇允許。要開始嗎？`)) return;
+  busy = true;
+  for (let i = 0; i < pairs.length; i++) {
+    const [p, f] = pairs[i];
+    const a = document.createElement('a');
+    a.href = '../' + f.path; a.download = fname(p, f); document.body.append(a); a.click(); a.remove();
+    toast(`下載中 ${i + 1}/${pairs.length}：${fname(p, f)}`);
+    await new Promise(r => setTimeout(r, 900));
+  }
+  toast(`已送出 ${pairs.length} 個下載`);
+  busy = false;
+}
+$('#dl-filtered').onclick = () => bulk(visible().flatMap(p => p.items.map(f => [p, f])));
+
+const ANA = { chinese: '國文', english: '英語閱讀', listening: '英語聽力', math: '數學', social: '社會', science: '自然' };
+$('#analysis').innerHTML = [...DATA.analysis].sort((a, b) => b.year - a.year || Object.keys(ANA).indexOf(a.s) - Object.keys(ANA).indexOf(b.s)).map(a =>
+  `<div class="file"><span class="ico ${a.s}" aria-hidden="true">析</span><span class="t"><a href="../${a.path}" target="_blank" rel="noopener"><b>${a.year} ${ANA[a.s] || a.s}</b></a><small>試題分析・${fmtSize(a.bytes)}</small></span>
+  <a class="dl" href="../${a.path}" download="${a.year}年會考-${ANA[a.s] || a.s}試題分析.pdf" aria-label="下載 ${a.year} 年${ANA[a.s]}試題分析">⬇</a></div>`).join('');
+render();
+</script>
+</body>
+</html>

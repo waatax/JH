@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#193e35">
+<meta name="description" content="國中教育會考歷屆選擇題隨機練習：109–115 年國文、英語、英聽、數學、社會、自然 1,660 題原卷題目，即時對答、錯題本、依課綱單元練習。">
+<title>會考歷屆題隨機練習｜知行學院</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23193e35'/%3E%3Cpath d='M10 11h8l3 4 3-4h6v19h-8l-2 3-2-3h-8z' fill='%23d6fa77'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../lite/lite.css">
+<style>
+.wrap{max-width:920px}
+.setup-grid{display:grid;grid-template-columns:1fr 280px;gap:16px;align-items:start}
+.setup-grid .card{margin-top:0}
+@media (max-width:760px){.setup-grid{grid-template-columns:1fr}}
+.kpi{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kpi div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.kpi b{display:block;font-size:24px}
+.subj-acc{display:grid;gap:8px;margin-top:12px;font-size:14px}
+.subj-acc .row{gap:8px}.subj-acc .bar{flex:1}
+.banner{background:var(--ok-bg);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:14px}
+/* 作答畫面 */
+.qhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.qhead .bar{flex:1;min-width:120px}
+.timer{font-variant-numeric:tabular-nums;color:var(--muted);font-size:14px}
+.paper{background:#fff;border-radius:12px;border:1px solid var(--line);padding:10px;overflow:auto}
+.paper img{display:block;margin:0 auto;width:100%;max-width:760px}
+@media (prefers-color-scheme:dark){.paper{background:#fff}}
+details.group{margin-bottom:12px}
+details.group summary{cursor:pointer;font-weight:700;padding:6px 0}
+.opts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.opts.three{grid-template-columns:repeat(3,1fr)}
+.opt{min-height:60px;font-size:24px;font-weight:800;border-radius:14px;border:2px solid var(--line);background:var(--card);cursor:pointer;transition:transform .08s}
+.opt:hover:not([disabled]){border-color:var(--accent)}
+.opt:active{transform:scale(.97)}
+.opt.picked{border-color:var(--brand);background:var(--bg)}
+.opt.right{border-color:var(--ok);background:var(--ok-bg);color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-bg);color:var(--bad)}
+.feedback{border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.feedback.ok{background:var(--ok-bg)}.feedback.no{background:var(--bad-bg)}
+.feedback h3{margin:0 0 4px;font-size:18px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.navbtns{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.kbd{font-size:12px;color:var(--muted)}
+kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 5px;font-size:12px;background:var(--card)}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.dot{width:32px;height:32px;border-radius:8px;border:1px solid var(--line);background:var(--card);font-size:13px;cursor:pointer}
+.dot.done{background:var(--bg);font-weight:700}.dot.cur{outline:2px solid var(--brand)}
+.dot.right{background:var(--ok-bg);color:var(--ok);border-color:var(--ok)}.dot.wrong{background:var(--bad-bg);color:var(--bad);border-color:var(--bad)}
+.score{font-size:56px;font-weight:900;line-height:1;margin:6px 0}
+.review-list{display:grid;gap:10px}
+.review-item{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:8px;background:var(--bg);cursor:pointer;text-align:left;width:100%}
+.review-item img{width:120px;height:64px;object-fit:cover;object-position:top;border-radius:8px;background:#fff;flex:none}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<main id="main" class="wrap" tabindex="-1"><div class="card empty">題庫載入中…</div></main>
+<script type="module">
+import { DATA } from '../lite/data.js';
+import { mountShell, $, $$, esc, toast, store, shuffle, CAP_SUBJECT_OF } from '../lite/shell.js';
+mountShell(new URLSearchParams(location.search).get('mode') === 'wrong' ? 'review' : 'practice');
+
+const SUBJ = { chinese: '國文', english: '英語閱讀', listening: '英語聽力', math: '數學', social: '社會', science: '自然' };
+const YEARS = [115, 114, 113, 112, 111, 110, 109];
+const hasAnalysis = new Set(DATA.analysis.map(a => a.year + '-' + a.s));
+const main = $('#main');
+const params = new URLSearchParams(location.search);
+
+let BANK;
+try { BANK = await (await fetch('./bank.json')).json(); }
+catch { main.innerHTML = '<div class="card empty">題庫載入失敗，請確認網路後重新整理。</div>'; throw new Error('bank'); }
+const Q = Object.fromEntries(BANK.questions.map(q => [q.id, q]));
+
+// ---------- 紀錄 ----------
+const getWrong = () => store.get('wrong', []).filter(id => Q[id]);
+const setWrong = a => store.set('wrong', [...new Set(a)]);
+const seen = store.get('seen', {});
+const stats = store.get('stats', {});
+function record(q, ok) {
+  seen[q.id] = (seen[q.id] || 0) + 1; store.set('seen', seen);
+  const s = stats[q.s] || (stats[q.s] = { n: 0, c: 0 }); s.n++; if (ok) s.c++; store.set('stats', stats);
+  const w = getWrong();
+  if (!ok) setWrong([...w, q.id]);
+  else if (w.includes(q.id) && session.mode === 'wrong') setWrong(w.filter(x => x !== q.id));
+}
+
+// ---------- 設定畫面 ----------
+const cfg = Object.assign({ subjects: ['chinese', 'english', 'math', 'social', 'science'], years: [...YEARS], count: 10, instant: true }, store.get('cfg', {}));
+const saveCfg = () => store.set('cfg', cfg);
+
+function pool(c = cfg) {
+  return BANK.questions.filter(q => c.subjects.includes(q.s) && c.years.includes(q.y));
+}
+
+function setup() {
+  stopTimer();
+  const only = params.get('subject');
+  if (only && SUBJ[only]) { cfg.subjects = [only]; saveCfg(); params.delete('subject'); history.replaceState(null, '', location.pathname); }
+  const wrong = getWrong();
+  const total = Object.values(stats).reduce((a, s) => ({ n: a.n + s.n, c: a.c + s.c }), { n: 0, c: 0 });
+  if (params.get('mode') === 'wrong') { params.delete('mode'); history.replaceState(null, '', location.pathname); if (wrong.length) return start(shuffle(wrong.map(id => Q[id])), 'wrong'); }
+  main.innerHTML = `
+  <section class="hero"><h1>會考歷屆題・隨機練習</h1><p>從 109–115 年會考 <b>${BANK.questions.length.toLocaleString()}</b> 題原卷選擇題中隨機抽題。答錯自動收進錯題本，優先抽你還沒做過的題目。</p></section>
+  <div class="setup-grid">
+    <section class="card">
+      <h2>1．選擇科目</h2>
+      <div class="chips" id="c-subj" role="group" aria-label="科目">${Object.entries(SUBJ).map(([k, t]) => `<button type="button" class="chip" data-v="${k}" aria-pressed="${cfg.subjects.includes(k)}">${t}</button>`).join('')}</div>
+      <h2 style="margin-top:18px">2．選擇年度</h2>
+      <div class="chips" id="c-year" role="group" aria-label="年度"><button type="button" class="chip" data-v="all" aria-pressed="${cfg.years.length === YEARS.length}">全部七年</button>${YEARS.map(y => `<button type="button" class="chip" data-v="${y}" aria-pressed="${cfg.years.includes(y) && cfg.years.length !== YEARS.length}">${y}</button>`).join('')}</div>
+      <h2 style="margin-top:18px">3．題數與模式</h2>
+      <div class="chips" id="c-count" role="group" aria-label="題數">${[5, 10, 20, 30].map(n => `<button type="button" class="chip" data-v="${n}" aria-pressed="${cfg.count === n}">${n} 題</button>`).join('')}</div>
+      <div class="chips" id="c-mode" role="group" aria-label="模式" style="margin-top:10px"><button type="button" class="chip" data-v="1" aria-pressed="${cfg.instant}">✅ 每題立即對答</button><button type="button" class="chip" data-v="0" aria-pressed="${!cfg.instant}">⏱ 模擬考（交卷後對答）</button></div>
+      <p class="muted small" id="pool-info" style="margin:14px 0 10px"></p>
+      <div class="row"><button class="btn lime" id="go" type="button">🎲 開始隨機練習</button>
+      <button class="btn ghost" id="go-wrong" type="button" ${wrong.length ? '' : 'disabled'}>📕 錯題本重練（${wrong.length}）</button></div>
+    </section>
+    <aside class="card">
+      <h2>我的練習紀錄</h2>
+      <div class="kpi"><div><b>${total.n}</b><span class="small muted">累計作答</span></div><div><b>${total.n ? Math.round(total.c / total.n * 100) : 0}%</b><span class="small muted">正確率</span></div></div>
+      <div class="subj-acc">${Object.entries(SUBJ).map(([k, t]) => { const s = stats[k]; const p = s?.n ? Math.round(s.c / s.n * 100) : 0; return `<div class="row"><span style="width:64px">${t}</span><div class="bar"><i style="width:${p}%"></i></div><span style="width:72px;text-align:right" class="muted">${s?.n ? p + '%・' + s.n : '—'}</span></div>`; }).join('')}</div>
+      <p class="muted small" style="margin-bottom:0">紀錄只存在這台裝置的瀏覽器。<button class="btn sm ghost" id="reset" type="button" style="margin-top:8px">清除紀錄</button></p>
+    </aside>
+  </div>`;
+  const info = () => { const n = pool().length; $('#pool-info').textContent = n ? `符合條件的題目共 ${n} 題，本次抽 ${Math.min(cfg.count, n)} 題。` : '請至少選擇一個科目與年度。'; $('#go').disabled = !n; };
+  $('#c-subj').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; const v = b.dataset.v; cfg.subjects = cfg.subjects.includes(v) ? cfg.subjects.filter(x => x !== v) : [...cfg.subjects, v]; b.setAttribute('aria-pressed', cfg.subjects.includes(v)); saveCfg(); info(); };
+  $('#c-year').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; const v = b.dataset.v;
+    if (v === 'all') cfg.years = [...YEARS];
+    else { const y = Number(v); const cur = cfg.years.length === YEARS.length ? [] : cfg.years; cfg.years = cur.includes(y) ? cur.filter(x => x !== y) : [...cur, y]; if (!cfg.years.length) cfg.years = [...YEARS]; }
+    $$('#c-year .chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.v === 'all' ? cfg.years.length === YEARS.length : cfg.years.includes(Number(c.dataset.v)) && cfg.years.length !== YEARS.length)); saveCfg(); info(); };
+  $('#c-count').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; cfg.count = Number(b.dataset.v); $$('#c-count .chip').forEach(c => c.setAttribute('aria-pressed', c === b)); saveCfg(); info(); };
+  $('#c-mode').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; cfg.instant = b.dataset.v === '1'; $$('#c-mode .chip').forEach(c => c.setAttribute('aria-pressed', c === b)); saveCfg(); };
+  $('#go').onclick = () => start(pick(pool(), cfg.count), 'random');
+  $('#go-wrong').onclick = () => start(shuffle(getWrong().map(id => Q[id])).slice(0, Math.max(cfg.count, 10)), 'wrong');
+  $('#reset').onclick = () => { if (confirm('確定清除這台裝置上的練習紀錄與錯題本嗎？此動作無法復原。')) { ['wrong', 'seen', 'stats'].forEach(k => store.set(k, k === 'wrong' ? [] : {})); location.reload(); } };
+  info();
+}
+
+// 優先抽沒做過的題目，再依做過次數少到多
+function pick(list, n) {
+  return shuffle(list).sort((a, b) => (seen[a.id] || 0) - (seen[b.id] || 0)).slice(0, n).sort(() => Math.random() - .5);
+}
+
+// ---------- 作答 ----------
+let session, tick;
+function stopTimer() { clearInterval(tick); }
+function start(list, mode) {
+  if (!list.length) return toast('沒有可練習的題目');
+  session = { list, mode, i: 0, ans: {}, instant: mode === 'wrong' || cfg.instant, t0: Date.now(), done: false };
+  stopTimer(); tick = setInterval(() => { const el = $('#timer'); if (el) el.textContent = clock(); }, 1000);
+  show();
+}
+const clock = () => { const s = Math.floor((Date.now() - session.t0) / 1000); return `⏱ ${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`; };
+const pdfOf = q => `../downloads/cap/${q.y}-${q.s}.pdf`;
+
+function show() {
+  const { list, i } = session; const q = list[i]; const a = session.ans[q.id];
+  const reveal = a && (session.instant || session.done);
+  const g = q.g && BANK.groups[q.g];
+  const letters = q.opt.split('');
+  const answered = Object.keys(session.ans).length;
+  main.innerHTML = `
+  <section class="card">
+    <div class="qhead"><b>第 ${i + 1} / ${list.length} 題</b><span class="tag">${q.y} 年・${SUBJ[q.s]}・第 ${q.n} 題</span><div class="bar" aria-hidden="true"><i style="width:${answered / list.length * 100}%"></i></div><span class="timer" id="timer">${clock()}</span>
+    <button class="btn sm ghost" id="quit" type="button">${session.done ? '回到設定' : '結束'}</button></div>
+    ${session.mode === 'wrong' ? '<p class="muted small" style="margin:0 0 8px">📕 錯題本模式：答對就會從錯題本移除。</p>' : ''}
+    ${g ? `<details class="group" open><summary>📄 題組閱讀（第 ${q.g.match(/g(\d+)-(\d+)/)?.slice(1).join('～') || ''} 題共用）</summary><div class="paper">${g.img.map(s => `<img src="../${s}" alt="題組內容" loading="lazy">`).join('')}</div></details>` : ''}
+    ${q.au ? `<p><audio controls preload="none" src="../${q.au}" style="width:100%"></audio></p>` : ''}
+    <div class="paper">${q.img.map(s => `<img src="../${s}" alt="${q.y} 年會考${SUBJ[q.s]}第 ${q.n} 題">`).join('')}</div>
+    <div class="opts ${letters.length === 3 ? 'three' : ''}" role="group" aria-label="選擇答案">${letters.map((L, k) => {
+      let cls = a === L ? 'picked' : '';
+      if (reveal) cls = L === q.a ? 'right' : a === L ? 'wrong' : '';
+      return `<button class="opt ${cls}" type="button" data-l="${L}" ${reveal ? 'disabled' : ''} aria-label="選 ${L}${k < 4 ? `（快速鍵 ${k + 1}）` : ''}">${L}</button>`; }).join('')}</div>
+    ${reveal ? feedback(q, a) : ''}
+    <div class="navbtns"><button class="btn ghost" id="prev" type="button" ${i ? '' : 'disabled'}>← 上一題</button>
+      ${!session.done && !session.instant && answered === list.length ? '<button class="btn lime" id="submit" type="button">交卷看成績</button>' : ''}
+      ${i < list.length - 1 ? `<button class="btn" id="next" type="button">${!a && !session.done ? '跳過' : '下一題'} →</button>` : session.done ? '<button class="btn" id="toresult" type="button">回成績單</button>' : session.instant ? `<button class="btn lime" id="submit" type="button" ${a ? '' : 'disabled'}>看成績</button>` : answered < list.length ? `<button class="btn" id="submit" type="button">交卷（尚有 ${list.length - answered} 題未答）</button>` : ''}</div>
+    ${!session.instant && !session.done ? `<div class="dots" aria-label="題目導覽">${list.map((x, k) => `<button class="dot ${session.ans[x.id] ? 'done' : ''} ${k === i ? 'cur' : ''}" data-k="${k}" type="button">${k + 1}</button>`).join('')}</div>` : ''}
+    <p class="kbd">快速鍵：<kbd>1</kbd>–<kbd>4</kbd> 或 <kbd>A</kbd>–<kbd>D</kbd> 作答・<kbd>→</kbd>/<kbd>Enter</kbd> 下一題・<kbd>←</kbd> 上一題</p>
+  </section>`;
+  $$('.opt').forEach(b => b.onclick = () => choose(b.dataset.l));
+  $('#prev').onclick = () => go(-1);
+  if ($('#next')) $('#next').onclick = () => go(1);
+  if ($('#submit')) $('#submit').onclick = finish;
+  if ($('#toresult')) $('#toresult').onclick = result;
+  $('#quit').onclick = () => { if (session.done || !answered || confirm('確定結束這次練習嗎？已作答的題目會計入紀錄。')) { if (!session.done && answered) finish(); else setup(); } };
+  $$('.dot').forEach(d => d.onclick = () => { session.i = Number(d.dataset.k); show(); });
+}
+
+function feedback(q, a) {
+  const ok = a === q.a;
+  return `<div class="feedback ${ok ? 'ok' : 'no'}" role="status"><h3>${ok ? '✅ 答對了！' : `❌ 正確答案是 ${q.a}`}</h3>
+    <div class="small">${q.k ? `考點：<b>${esc(q.k)}</b>` : ''}${!ok ? `${q.k ? '　' : ''}已加入錯題本` : ''}</div>
+    <div class="links"><a class="btn sm ghost" href="${pdfOf(q)}" target="_blank" rel="noopener">📄 看原卷</a><a class="btn sm ghost" href="../downloads/cap/${q.y}-answers.pdf" target="_blank" rel="noopener">✔ 官方答案</a>${hasAnalysis.has(q.y + '-' + q.s) ? `<a class="btn sm ghost" href="../downloads/cap-analysis/${q.y}-${q.s}.pdf" target="_blank" rel="noopener" title="心測中心逐題說明與全國答對率">📊 官方試題分析（第 ${q.n} 題）</a>` : ''}<a class="btn sm ghost" href="../syllabus/">📚 回課綱單元補觀念</a></div></div>`;
+}
+
+function choose(L) {
+  const q = session.list[session.i];
+  if (session.done || (session.instant && session.ans[q.id])) return;
+  session.ans[q.id] = L;
+  if (session.instant) record(q, L === q.a);
+  show();
+  if (!session.instant && session.i < session.list.length - 1) setTimeout(() => { if (session.list[session.i] === q) go(1); }, 250);
+}
+function go(d) { const n = session.i + d; if (n < 0 || n >= session.list.length) return; session.i = n; show(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+
+function finish() {
+  if (!session.instant && !session.done) session.list.forEach(q => { if (session.ans[q.id]) record(q, session.ans[q.id] === q.a); });
+  session.done = true; session.sec = Math.floor((Date.now() - session.t0) / 1000); stopTimer();
+  result();
+}
+
+function result() {
+  const { list, ans } = session;
+  const right = list.filter(q => ans[q.id] === q.a);
+  const wrongQs = list.filter(q => ans[q.id] !== q.a);
+  const pct = Math.round(right.length / list.length * 100);
+  const by = {};
+  list.forEach(q => { const s = by[q.s] || (by[q.s] = { n: 0, c: 0 }); s.n++; if (ans[q.id] === q.a) s.c++; });
+  const msg = pct >= 90 ? '太強了！保持手感 🎉' : pct >= 70 ? '很穩！把錯題弄懂就更上一層 💪' : pct >= 50 ? '有基礎了，錯題是最好的老師 📘' : '別灰心，先回單元補觀念再來 🌱';
+  main.innerHTML = `
+  <section class="card" style="text-align:center"><p class="muted" style="margin:0">本次成績</p><div class="score">${pct}<small style="font-size:24px">%</small></div>
+    <p style="margin:0">答對 <b>${right.length}</b> / ${list.length} 題・用時 ${Math.floor(session.sec / 60)} 分 ${session.sec % 60} 秒</p><p class="muted">${msg}</p>
+    <div class="row" style="justify-content:center">${wrongQs.length ? `<button class="btn lime" id="again-wrong" type="button">📕 重練這次錯的 ${wrongQs.length} 題</button>` : ''}<button class="btn" id="again" type="button">🎲 再來一組</button><button class="btn ghost" id="back" type="button">調整設定</button></div></section>
+  <section class="card"><h2>各科表現</h2><div class="subj-acc">${Object.entries(by).map(([k, s]) => `<div class="row"><span style="width:72px">${SUBJ[k]}</span><div class="bar"><i style="width:${s.c / s.n * 100}%"></i></div><span class="muted" style="width:56px;text-align:right">${s.c}/${s.n}</span></div>`).join('')}</div></section>
+  ${wrongQs.length ? `<section class="card"><h2>需要再看一次的題目</h2><div class="review-list">${wrongQs.map(q => `<button class="review-item" type="button" data-id="${q.id}"><img src="../${q.img[0]}" alt="" loading="lazy"><span><b>${q.y} 年${SUBJ[q.s]}第 ${q.n} 題</b><br><span class="small muted">你的答案：${ans[q.id] || '未作答'}・正解：${q.a}${q.k ? '・' + esc(q.k) : ''}</span></span></button>`).join('')}</div></section>` : ''}`;
+  $('#again').onclick = () => start(session.mode === 'wrong' ? shuffle(getWrong().map(id => Q[id])).slice(0, Math.max(cfg.count, 10)) : pick(pool(), cfg.count), session.mode === 'wrong' ? 'wrong' : 'random');
+  $('#back').onclick = setup;
+  if ($('#again-wrong')) $('#again-wrong').onclick = () => start(shuffle(wrongQs), 'retry');
+  $$('.review-item').forEach(b => b.onclick = () => { session.i = list.findIndex(q => q.id === b.dataset.id); show(); });
+  window.scrollTo(0, 0);
+}
+
+document.addEventListener('keydown', e => {
+  if (!session || e.target.closest('input,select,textarea') || e.ctrlKey || e.metaKey || e.altKey || !$('.opts')) return;
+  const q = session.list[session.i];
+  const k = e.key.toUpperCase();
+  const idx = '1234'.indexOf(e.key);
+  if (idx >= 0 && q.opt[idx]) choose(q.opt[idx]);
+  else if (q.opt.includes(k) && k.length === 1) choose(k);
+  else if (e.key === 'ArrowRight' || e.key === 'Enter') { if (e.key === 'Enter' && e.target.closest('button')) return; if (session.i < session.list.length - 1) go(1); else if (!session.done && $('#submit') && !$('#submit').disabled) finish(); }
+  else if (e.key === 'ArrowLeft') go(-1);
+});
+
+setup();
+</script>
+</body>
+</html>
