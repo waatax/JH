@@ -536,7 +536,7 @@
           "info.math-1.kp3",
           "q.math-1.pitfall",
           "cap.109-math-1",
-          "cap.109-math-2",
+          "cap.109-math-6",
           "q.math-1.cap.example",
           "q.math-1.cap.followup",
           "q.math-1.archetype.TypeC"
@@ -556,7 +556,7 @@
           "enrich.math-1.1",
           "q.math-1.pitfall",
           "cap.109-math-1",
-          "cap.109-math-2",
+          "cap.109-math-6",
           "q.math-1.cap.example",
           "q.math-1.cap.followup",
           "q.math-1.archetype.TypeC"
@@ -1054,7 +1054,7 @@
           "info.math-2.kp3",
           "q.math-2.pitfall",
           "cap.109-math-8",
-          "cap.111-math-3",
+          "cap.110-math-22",
           "q.math-2.cap.example",
           "q.math-2.cap.followup",
           "q.math-2.archetype.TypeC"
@@ -1074,7 +1074,7 @@
           "enrich.math-2.1",
           "q.math-2.pitfall",
           "cap.109-math-8",
-          "cap.111-math-3",
+          "cap.110-math-22",
           "q.math-2.cap.example",
           "q.math-2.cap.followup",
           "q.math-2.archetype.TypeC"
@@ -1658,8 +1658,8 @@
         "math-3:mastery": [
           "info.math-3.kp3",
           "q.math-3.pitfall",
-          "cap.111-math-1",
-          "cap.111-math-3",
+          "cap.109-math-2",
+          "cap.110-math-3",
           "q.math-3.cap.example",
           "q.math-3.cap.followup",
           "q.math-3.archetype.TypeC"
@@ -1678,8 +1678,8 @@
           "enrich.math-3.0",
           "enrich.math-3.1",
           "q.math-3.pitfall",
-          "cap.111-math-1",
-          "cap.111-math-3",
+          "cap.109-math-2",
+          "cap.110-math-3",
           "q.math-3.cap.example",
           "q.math-3.cap.followup",
           "q.math-3.archetype.TypeC"
@@ -2229,8 +2229,8 @@
         "math-4:mastery": [
           "info.math-4.kp3",
           "q.math-4.pitfall",
-          "cap.111-math-11",
-          "cap.112-math-18",
+          "cap.109-math-14",
+          "cap.109-math-25",
           "q.math-4.cap.example",
           "q.math-4.cap.followup",
           "q.math-4.archetype.TypeC"
@@ -2249,8 +2249,8 @@
           "enrich.math-4.0",
           "enrich.math-4.1",
           "q.math-4.pitfall",
-          "cap.111-math-11",
-          "cap.112-math-18",
+          "cap.109-math-14",
+          "cap.109-math-25",
           "q.math-4.cap.example",
           "q.math-4.cap.followup",
           "q.math-4.archetype.TypeC"
@@ -2814,8 +2814,8 @@
         "math-5:mastery": [
           "info.math-5.kp3",
           "q.math-5.pitfall",
-          "cap.110-math-3",
-          "cap.111-math-7",
+          "cap.109-math-23",
+          "cap.109-math-25",
           "q.math-5.cap.example",
           "q.math-5.cap.followup",
           "q.math-5.archetype.TypeC"
@@ -2834,8 +2834,8 @@
           "enrich.math-5.0",
           "enrich.math-5.1",
           "q.math-5.pitfall",
-          "cap.110-math-3",
-          "cap.111-math-7",
+          "cap.109-math-23",
+          "cap.109-math-25",
           "q.math-5.cap.example",
           "q.math-5.cap.followup",
           "q.math-5.archetype.TypeC"
@@ -3334,8 +3334,8 @@
         "math-6:mastery": [
           "info.math-6.kp3",
           "q.math-6.pitfall",
+          "cap.109-math-16",
           "cap.110-math-24",
-          "cap.111-math-24",
           "q.math-6.cap.example",
           "q.math-6.cap.followup",
           "q.math-6.archetype.TypeC"
@@ -3354,8 +3354,8 @@
           "enrich.math-6.0",
           "enrich.math-6.1",
           "q.math-6.pitfall",
+          "cap.109-math-16",
           "cap.110-math-24",
-          "cap.111-math-24",
           "q.math-6.cap.example",
           "q.math-6.cap.followup",
           "q.math-6.archetype.TypeC"
@@ -3864,7 +3864,6 @@
           "info.math-7.kp3",
           "q.math-7.pitfall",
           "cap.109-math-18",
-          "cap.111-math-25",
           "q.math-7.cap.example",
           "q.math-7.cap.followup",
           "q.math-7.archetype.TypeC"
@@ -3884,7 +3883,6 @@
           "enrich.math-7.3",
           "q.math-7.pitfall",
           "cap.109-math-18",
-          "cap.111-math-25",
           "q.math-7.cap.example",
           "q.math-7.cap.followup",
           "q.math-7.archetype.TypeC"
@@ -5074,8 +5072,8 @@
         "math-9:mastery": [
           "info.math-9.kp3",
           "q.math-9.pitfall",
-          "cap.111-math-2",
-          "cap.111-math-8",
+          "cap.109-math-7",
+          "cap.110-math-8",
           "q.math-9.cap.example",
           "q.math-9.cap.followup",
           "q.math-9.archetype.TypeC"
@@ -5094,8 +5092,8 @@
           "enrich.math-9.0",
           "enrich.math-9.1",
           "q.math-9.pitfall",
-          "cap.111-math-2",
-          "cap.111-math-8",
+          "cap.109-math-7",
+          "cap.110-math-8",
           "q.math-9.cap.example",
           "q.math-9.cap.followup",
           "q.math-9.archetype.TypeC"
@@ -5686,8 +5684,8 @@
         "math-10:mastery": [
           "info.math-10.kp3",
           "q.math-10.pitfall",
-          "cap.111-math-6",
-          "cap.112-math-4",
+          "cap.109-math-4",
+          "cap.110-math-6",
           "q.math-10.cap.example",
           "q.math-10.cap.followup",
           "q.math-10.archetype.TypeC"
@@ -5706,8 +5704,8 @@
           "enrich.math-10.0",
           "enrich.math-10.1",
           "q.math-10.pitfall",
-          "cap.111-math-6",
-          "cap.112-math-4",
+          "cap.109-math-4",
+          "cap.110-math-6",
           "q.math-10.cap.example",
           "q.math-10.cap.followup",
           "q.math-10.archetype.TypeC"
@@ -6266,7 +6264,7 @@
           "info.math-11.kp3",
           "q.math-11.pitfall",
           "cap.111-math-8",
-          "cap.111-math-10",
+          "cap.112-math-2",
           "q.math-11.cap.example",
           "q.math-11.cap.followup",
           "q.math-11.archetype.TypeC"
@@ -6286,7 +6284,7 @@
           "enrich.math-11.1",
           "q.math-11.pitfall",
           "cap.111-math-8",
-          "cap.111-math-10",
+          "cap.112-math-2",
           "q.math-11.cap.example",
           "q.math-11.cap.followup",
           "q.math-11.archetype.TypeC"
@@ -7433,8 +7431,8 @@
         "math-13:mastery": [
           "info.math-13.kp3",
           "q.math-13.pitfall",
+          "cap.109-math-23",
           "cap.110-math-13",
-          "cap.111-math-16",
           "q.math-13.cap.example",
           "q.math-13.cap.followup",
           "q.math-13.archetype.TypeC"
@@ -7453,8 +7451,8 @@
           "enrich.math-13.0",
           "enrich.math-13.1",
           "q.math-13.pitfall",
+          "cap.109-math-23",
           "cap.110-math-13",
-          "cap.111-math-16",
           "q.math-13.cap.example",
           "q.math-13.cap.followup",
           "q.math-13.archetype.TypeC"
@@ -8040,8 +8038,8 @@
         "math-14:mastery": [
           "info.math-14.kp3",
           "q.math-14.pitfall",
-          "cap.110-math-19",
-          "cap.111-math-23",
+          "cap.109-math-20",
+          "cap.110-math-15",
           "q.math-14.cap.example",
           "q.math-14.cap.followup",
           "q.math-14.archetype.TypeC"
@@ -8060,8 +8058,8 @@
           "enrich.math-14.0",
           "enrich.math-14.1",
           "q.math-14.pitfall",
-          "cap.110-math-19",
-          "cap.111-math-23",
+          "cap.109-math-20",
+          "cap.110-math-15",
           "q.math-14.cap.example",
           "q.math-14.cap.followup",
           "q.math-14.archetype.TypeC"
@@ -8596,8 +8594,8 @@
         "math-15:mastery": [
           "info.math-15.kp3",
           "q.math-15.pitfall",
-          "cap.112-math-3",
-          "cap.112-math-23",
+          "cap.109-math-17",
+          "cap.110-math-19",
           "q.math-15.cap.example",
           "q.math-15.cap.followup",
           "q.math-15.archetype.TypeC"
@@ -8616,8 +8614,8 @@
           "enrich.math-15.0",
           "enrich.math-15.1",
           "q.math-15.pitfall",
-          "cap.112-math-3",
-          "cap.112-math-23",
+          "cap.109-math-17",
+          "cap.110-math-19",
           "q.math-15.cap.example",
           "q.math-15.cap.followup",
           "q.math-15.archetype.TypeC"
@@ -9169,7 +9167,7 @@
         "math-16:mastery": [
           "info.math-16.kp3",
           "q.math-16.pitfall",
-          "cap.109-math-22",
+          "cap.109-math-24",
           "cap.110-math-21",
           "q.math-16.cap.example",
           "q.math-16.cap.followup",
@@ -9189,7 +9187,7 @@
           "enrich.math-16.0",
           "enrich.math-16.1",
           "q.math-16.pitfall",
-          "cap.109-math-22",
+          "cap.109-math-24",
           "cap.110-math-21",
           "q.math-16.cap.example",
           "q.math-16.cap.followup",
@@ -9709,8 +9707,8 @@
         "math-17:mastery": [
           "info.math-17.kp3",
           "q.math-17.pitfall",
-          "cap.111-math-13",
-          "cap.111-math-21",
+          "cap.109-math-12",
+          "cap.109-math-19",
           "q.math-17.cap.example",
           "q.math-17.cap.followup",
           "q.math-17.archetype.TypeC"
@@ -9729,8 +9727,8 @@
           "enrich.math-17.0",
           "enrich.math-17.1",
           "q.math-17.pitfall",
-          "cap.111-math-13",
-          "cap.111-math-21",
+          "cap.109-math-12",
+          "cap.109-math-19",
           "q.math-17.cap.example",
           "q.math-17.cap.followup",
           "q.math-17.archetype.TypeC"
@@ -10225,8 +10223,8 @@
         "math-18:mastery": [
           "info.math-18.kp3",
           "q.math-18.pitfall",
-          "cap.109-math-17",
-          "cap.111-math-22",
+          "cap.109-math-21",
+          "cap.110-math-18",
           "q.math-18.cap.example",
           "q.math-18.cap.followup",
           "q.math-18.archetype.TypeC"
@@ -10245,8 +10243,8 @@
           "enrich.math-18.0",
           "enrich.math-18.1",
           "q.math-18.pitfall",
-          "cap.109-math-17",
-          "cap.111-math-22",
+          "cap.109-math-21",
+          "cap.110-math-18",
           "q.math-18.cap.example",
           "q.math-18.cap.followup",
           "q.math-18.archetype.TypeC"
@@ -10812,8 +10810,8 @@
         "math-19:mastery": [
           "info.math-19.kp3",
           "q.math-19.pitfall",
+          "cap.109-math-3",
           "cap.109-math-13",
-          "cap.110-math-9",
           "q.math-19.cap.example",
           "q.math-19.cap.followup",
           "q.math-19.archetype.TypeC"
@@ -10832,8 +10830,8 @@
           "enrich.math-19.0",
           "enrich.math-19.1",
           "q.math-19.pitfall",
+          "cap.109-math-3",
           "cap.109-math-13",
-          "cap.110-math-9",
           "q.math-19.cap.example",
           "q.math-19.cap.followup",
           "q.math-19.archetype.TypeC"
@@ -11342,8 +11340,8 @@
         "math-20:mastery": [
           "info.math-20.kp3",
           "q.math-20.pitfall",
-          "cap.111-math-19",
-          "cap.112-math-17",
+          "cap.109-math-26",
+          "cap.110-math-26",
           "q.math-20.cap.example",
           "q.math-20.cap.followup",
           "q.math-20.archetype.TypeC"
@@ -11362,8 +11360,8 @@
           "enrich.math-20.0",
           "enrich.math-20.1",
           "q.math-20.pitfall",
-          "cap.111-math-19",
-          "cap.112-math-17",
+          "cap.109-math-26",
+          "cap.110-math-26",
           "q.math-20.cap.example",
           "q.math-20.cap.followup",
           "q.math-20.archetype.TypeC"
@@ -11835,7 +11833,7 @@
         "math-21:mastery": [
           "info.math-21.kp3",
           "q.math-21.pitfall",
-          "cap.110-math-10",
+          "cap.109-math-16",
           "q.math-21.cap.example",
           "q.math-21.cap.followup",
           "q.math-21.archetype.TypeC"
@@ -11854,7 +11852,7 @@
           "enrich.math-21.0",
           "enrich.math-21.1",
           "q.math-21.pitfall",
-          "cap.110-math-10",
+          "cap.109-math-16",
           "q.math-21.cap.example",
           "q.math-21.cap.followup",
           "q.math-21.archetype.TypeC"
@@ -12409,8 +12407,7 @@
         "math-22:mastery": [
           "info.math-22.kp3",
           "q.math-22.pitfall",
-          "cap.110-math-26",
-          "cap.111-math-16",
+          "cap.113-math-5",
           "q.math-22.cap.example",
           "q.math-22.cap.followup",
           "q.math-22.archetype.TypeC"
@@ -12429,8 +12426,7 @@
           "enrich.math-22.0",
           "enrich.math-22.1",
           "q.math-22.pitfall",
-          "cap.110-math-26",
-          "cap.111-math-16",
+          "cap.113-math-5",
           "q.math-22.cap.example",
           "q.math-22.cap.followup",
           "q.math-22.archetype.TypeC"
@@ -12933,8 +12929,8 @@
         "math-23:mastery": [
           "info.math-23.kp3",
           "q.math-23.pitfall",
-          "cap.109-math-5",
-          "cap.109-math-15",
+          "cap.109-math-22",
+          "cap.112-math-20",
           "q.math-23.cap.example",
           "q.math-23.cap.followup",
           "q.math-23.archetype.TypeC"
@@ -12953,8 +12949,8 @@
           "enrich.math-23.0",
           "enrich.math-23.1",
           "q.math-23.pitfall",
-          "cap.109-math-5",
-          "cap.109-math-15",
+          "cap.109-math-22",
+          "cap.112-math-20",
           "q.math-23.cap.example",
           "q.math-23.cap.followup",
           "q.math-23.archetype.TypeC"
@@ -13492,8 +13488,8 @@
         "math-24:mastery": [
           "info.math-24.kp3",
           "q.math-24.pitfall",
-          "cap.111-math-17",
-          "cap.112-math-8",
+          "cap.109-math-5",
+          "cap.109-math-15",
           "q.math-24.cap.example",
           "q.math-24.cap.followup",
           "q.math-24.archetype.TypeC"
@@ -13512,8 +13508,8 @@
           "enrich.math-24.0",
           "enrich.math-24.1",
           "q.math-24.pitfall",
-          "cap.111-math-17",
-          "cap.112-math-8",
+          "cap.109-math-5",
+          "cap.109-math-15",
           "q.math-24.cap.example",
           "q.math-24.cap.followup",
           "q.math-24.archetype.TypeC"
@@ -13990,6 +13986,7 @@
         "math-25:mastery": [
           "info.math-25.kp3",
           "q.math-25.pitfall",
+          "cap.109-math-19",
           "q.math-25.cap.example",
           "q.math-25.cap.followup",
           "q.math-25.archetype.TypeC"
@@ -14008,6 +14005,7 @@
           "enrich.math-25.0",
           "enrich.math-25.1",
           "q.math-25.pitfall",
+          "cap.109-math-19",
           "q.math-25.cap.example",
           "q.math-25.cap.followup",
           "q.math-25.archetype.TypeC"
@@ -14572,7 +14570,7 @@
           "info.math-26.kp3",
           "q.math-26.pitfall",
           "cap.111-math-4",
-          "cap.111-math-13",
+          "cap.112-math-3",
           "q.math-26.cap.example",
           "q.math-26.cap.followup",
           "q.math-26.archetype.TypeC"
@@ -14592,7 +14590,7 @@
           "enrich.math-26.1",
           "q.math-26.pitfall",
           "cap.111-math-4",
-          "cap.111-math-13",
+          "cap.112-math-3",
           "q.math-26.cap.example",
           "q.math-26.cap.followup",
           "q.math-26.archetype.TypeC"
@@ -15086,8 +15084,7 @@
         "math-27:mastery": [
           "info.math-27.kp3",
           "q.math-27.pitfall",
-          "cap.109-math-3",
-          "cap.110-math-11",
+          "cap.115-math-6",
           "q.math-27.cap.example",
           "q.math-27.cap.followup",
           "q.math-27.archetype.TypeC"
@@ -15106,8 +15103,7 @@
           "enrich.math-27.0",
           "enrich.math-27.1",
           "q.math-27.pitfall",
-          "cap.109-math-3",
-          "cap.110-math-11",
+          "cap.115-math-6",
           "q.math-27.cap.example",
           "q.math-27.cap.followup",
           "q.math-27.archetype.TypeC"

@@ -53,7 +53,8 @@
     },
     "trap": "人口多寡不是唯一判準，重點是同一批移工的競爭。",
     "unitIds": [
-      "history-1"
+      "geography-3",
+      "geography-4"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -92,8 +93,7 @@
     },
     "trap": "衛星圖面積大不代表整個生產過程已機械化。",
     "unitIds": [
-      "geography-5",
-      "geography-6"
+      "geography-5"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -171,7 +171,8 @@
     },
     "trap": "先看軸方向與平均分界，再判國家類型。",
     "unitIds": [
-      "geography-11"
+      "geography-6",
+      "geography-3"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -249,7 +250,7 @@
     },
     "trap": "漫畫年份與圖說都要使用。",
     "unitIds": [
-      "history-1"
+      "history-8"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -288,7 +289,7 @@
     },
     "trap": "外交條約線索比愛國口號更能限定時代。",
     "unitIds": [
-      "history-9"
+      "history-4"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -327,7 +328,7 @@
     },
     "trap": "荷蘭觀察到的族群不必住在荷蘭最早據點旁。",
     "unitIds": [
-      "history-3"
+      "history-2"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -405,8 +406,7 @@
     },
     "trap": "分清供貨數量與消費者需求量。",
     "unitIds": [
-      "civics-5",
-      "civics-9"
+      "civics-5"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -445,7 +445,7 @@
     },
     "trap": "提到移工不代表議題一定是文化衝突。",
     "unitIds": [
-      "history-15"
+      "civics-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -484,7 +484,7 @@
     },
     "trap": "選舉權與被選舉權不能混用；此處依施測題目設定解釋。",
     "unitIds": [
-      "civics-4"
+      "civics-3"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -562,7 +562,7 @@
     },
     "trap": "美洲三大文明要分辨中美洲與南美洲位置。",
     "unitIds": [
-      "geography-5",
+      "geography-10",
       "geography-6"
     ],
     "gap": "",
@@ -602,7 +602,7 @@
     },
     "trap": "航線可通行條件與貨運需求是兩層原因。",
     "unitIds": [
-      "geography-11"
+      "geography-6"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -641,8 +641,8 @@
     },
     "trap": "本題問無助，先將措施的供需方向標清。",
     "unitIds": [
-      "geography-5",
-      "geography-6"
+      "geography-6",
+      "geography-7"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -681,7 +681,7 @@
     },
     "trap": "河流因果判斷須分辨上游與下游。",
     "unitIds": [
-      "geography-8"
+      "geography-4"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -720,7 +720,7 @@
     },
     "trap": "排外與革命並非同一種歷史運動。",
     "unitIds": [
-      "history-1"
+      "history-6"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -759,7 +759,7 @@
     },
     "trap": "先換算世紀到朝代，再看文化內容。",
     "unitIds": [
-      "civics-1"
+      "history-5"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -798,7 +798,7 @@
     },
     "trap": "制服西式化不足以單獨判民國，須看機關名稱。",
     "unitIds": [
-      "history-1"
+      "history-3"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -837,7 +837,8 @@
     },
     "trap": "提到基督教不代表核心一定是因信得救。",
     "unitIds": [
-      "history-15"
+      "history-8",
+      "history-6"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -876,7 +877,7 @@
     },
     "trap": "居留權、國籍與政治權利要分開。",
     "unitIds": [
-      "civics-2"
+      "civics-1"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -915,7 +916,8 @@
     },
     "trap": "同一事件可能同時有不同法律責任，調解也不等於取代所有刑事程序。",
     "unitIds": [
-      "history-1"
+      "civics-4",
+      "civics-8"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -954,7 +956,7 @@
     },
     "trap": "經濟推論採其他條件不變，也不能把單項貿易等同國家總收支。",
     "unitIds": [
-      "civics-5",
+      "civics-12",
       "civics-9"
     ],
     "gap": "",
@@ -994,7 +996,7 @@
     },
     "trap": "民事賠償、刑事罰金與行政罰鍰不可混用。",
     "unitIds": [
-      "civics-4"
+      "civics-8"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1033,7 +1035,7 @@
     },
     "trap": "不能只看現在的中段寬度，還要看將來補入的兒少世代。",
     "unitIds": [
-      "civics-12"
+      "geography-3"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -1111,7 +1113,7 @@
     },
     "trap": "相同的頭尾字樣，在兩族群的命名依據不同。",
     "unitIds": [
-      "history-4"
+      "geography-3"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1150,8 +1152,7 @@
     },
     "trap": "歷史契約解讀須以條款為據，避免補入未記載情節。",
     "unitIds": [
-      "history-9",
-      "history-11"
+      "history-9"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -1190,7 +1191,8 @@
     },
     "trap": "先用國王與 1614 年久未召開兩線索限定事件。",
     "unitIds": [
-      "history-14"
+      "history-7",
+      "history-8"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1229,7 +1231,7 @@
     },
     "trap": "引文是殖民司法當局的說法，不代表其評價客觀。",
     "unitIds": [
-      "history-1"
+      "history-3"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1268,7 +1270,8 @@
     },
     "trap": "先由對外敵國與失地判年代，再判選才方法。",
     "unitIds": [
-      "history-1"
+      "history-10",
+      "history-5"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -1307,7 +1310,7 @@
     },
     "trap": "可用宗教出現時間先排除明顯年代錯誤。",
     "unitIds": [
-      "geography-10"
+      "history-7"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1386,8 +1389,7 @@
     },
     "trap": "地方自治條例與中央法律、罰鍰與罰金要區分。",
     "unitIds": [
-      "civics-3",
-      "civics-11"
+      "civics-8"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -1426,7 +1428,7 @@
     },
     "trap": "題目要求工作品質，不是再增加一個計數欄位。",
     "unitIds": [
-      "civics-4"
+      "civics-11"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1465,7 +1467,7 @@
     },
     "trap": "環保違規裁罰與民事賠償爭議不是同一類。",
     "unitIds": [
-      "civics-6"
+      "civics-5"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -1504,7 +1506,7 @@
     },
     "trap": "題引逆首是當時官方立場的稱呼，識別仍依具體史實。",
     "unitIds": [
-      "history-11"
+      "history-3"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -1543,8 +1545,7 @@
     },
     "trap": "不是只看船隻出發的歐洲位置，還要看集中終點。",
     "unitIds": [
-      "geography-5",
-      "geography-6"
+      "history-2"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1622,7 +1623,7 @@
     },
     "trap": "國名蘇丹與南蘇丹分立後，接壤關係須依圖判斷。",
     "unitIds": [
-      "history-1"
+      "geography-12"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1661,7 +1662,7 @@
     },
     "trap": "比例趨勢、絕對人數、性別及動機是不同資訊。",
     "unitIds": [
-      "civics-4"
+      "civics-1"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1700,7 +1701,7 @@
     },
     "trap": "建築功能須連結設置地氣候。",
     "unitIds": [
-      "geography-8"
+      "geography-5"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -1739,7 +1740,7 @@
     },
     "trap": "結合自然地形與人文移民歷史定位。",
     "unitIds": [
-      "history-1"
+      "geography-4"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1778,7 +1779,7 @@
     },
     "trap": "傳播有效與內容正確須分開判斷。",
     "unitIds": [
-      "history-1"
+      "civics-6"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1817,7 +1818,8 @@
     },
     "trap": "本題是固定資料的媒體識讀練習；新增、累積與因果不能混用。",
     "unitIds": [
-      "history-1"
+      "civics-1",
+      "civics-4"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1895,7 +1897,7 @@
     },
     "trap": "作物地理要先由全文辨認是甘蔗，不是甜菜。",
     "unitIds": [
-      "history-5"
+      "geography-7"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -1934,7 +1936,7 @@
     },
     "trap": "先抓明確的 1950 年，再與產業階段配對。",
     "unitIds": [
-      "geography-3"
+      "history-4"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1973,7 +1975,7 @@
     },
     "trap": "產業轉型不一定是增加原料種植量。",
     "unitIds": [
-      "history-5"
+      "geography-3"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -2012,7 +2014,7 @@
     },
     "trap": "選項都可能與國家建設相關，但需符合時代與經營主體。",
     "unitIds": [
-      "history-1"
+      "history-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -2051,7 +2053,7 @@
     },
     "trap": "以年份與政府名稱雙重核對。",
     "unitIds": [
-      "history-1"
+      "history-14"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -2090,7 +2092,7 @@
     },
     "trap": "1911、1937、1941 是不同段落事件，須抓題問的那一段。",
     "unitIds": [
-      "history-15"
+      "history-8"
     ],
     "gap": "",
     "skill": "概念辨析",

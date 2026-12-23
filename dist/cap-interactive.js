@@ -272,32 +272,45 @@ export async function capLandingPage(container) {
 
         <!-- 108 課綱歷屆出題重點與趨勢熱力表 -->
         <section class="panel" style="margin-top:32px;">
-          <h2>108 課綱會考重點分佈與出題頻率熱力表</h2>
-          <p class="muted">大數據分析 109~115 年共 1,674 道題目所對應之 108 課綱國中教學單元，點選單元名稱可直接前往觀念教學頁面複習。</p>
-          <div class="table-wrap" style="max-height:480px;overflow-y:auto;">
+          <div class="row" style="justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+            <div>
+              <h2 style="margin:0;">108 課綱會考重點分佈與出題頻率總表（全 154 考科單元）</h2>
+              <p class="muted" style="margin:4px 0 0;">已依 108 課綱代碼重新對照 109–115 年全部 1,674 題的所屬單元；點選即可「依單元練會考題」或進入線上教學。</p>
+            </div>
+            <label><strong>篩選學科：</strong>
+              <select id="cap-heatmap-subj">
+                <option value="all">全部 10 學科（依題數排序）</option>
+                ${['chinese','english','math','biology','physics','chemistry','earth','history','geography','civics'].map(s => `<option value="${s}">${esc(subjectById[s]?.name || s)}</option>`).join('')}
+              </select>
+            </label>
+          </div>
+          <div class="table-wrap" style="max-height:520px;overflow-y:auto;margin-top:12px;">
             <table class="teaching-table">
               <thead>
                 <tr>
-                  <th>考科</th>
+                  <th>學科</th>
                   <th>108 課綱核心單元</th>
-                  <th>年級</th>
-                  <th>出題頻率 (7年)</th>
-                  <th>複習捷徑</th>
+                  <th>學期</th>
+                  <th>近 7 年會考題數</th>
+                  <th>學習與實戰捷徑</th>
                 </tr>
               </thead>
-              <tbody>
-                ${units.filter(u => ['math', 'chinese', 'english', 'biology', 'physics', 'chemistry', 'earth', 'history', 'geography', 'civics'].includes(u.subject)).slice(0, 45).map(u => {
-                  const hits = bank.questions.filter(q => q.unitIds && q.unitIds.includes(u.id));
-                  return `
-                    <tr>
+              <tbody id="cap-heatmap-tbody">
+                ${units.filter(u => ['math', 'chinese', 'english', 'biology', 'physics', 'chemistry', 'earth', 'history', 'geography', 'civics'].includes(u.subject))
+                  .map(u => ({ u, hits: bank.questions.filter(q => q.unitIds && q.unitIds.includes(u.id)) }))
+                  .sort((a, b) => b.hits.length - a.hits.length)
+                  .map(({ u, hits }) => `
+                    <tr data-hsubj="${u.subject}">
                       <td><span class="tag">${subjectById[u.subject]?.name || u.subject}</span></td>
                       <td><strong>${esc(u.title)}</strong><br><small class="muted">${esc(u.concept.split('。')[0])}。</small></td>
-                      <td>${u.grade} 年級</td>
+                      <td>${u.grade}${u.term === 1 ? '上' : '下'}</td>
                       <td><span class="tag accent" style="font-weight:700;">${hits.length} 題</span></td>
-                      <td><a class="button small secondary" href="#/lesson/${u.id}">前往教學單元 →</a></td>
+                      <td style="white-space:nowrap;">
+                        ${hits.length ? `<a class="button small" href="./practice/?unit=${u.id}">🎯 練本單元</a> ` : ''}
+                        <a class="button small secondary" href="#/lesson/${u.id}">📖 教學 →</a>
+                      </td>
                     </tr>
-                  `;
-                }).join('')}
+                  `).join('')}
               </tbody>
             </table>
           </div>
@@ -312,6 +325,15 @@ export async function capLandingPage(container) {
         activeYear = e.target.value;
         render();
       };
+      const hmSel = container.querySelector('#cap-heatmap-subj');
+      if (hmSel) {
+        hmSel.onchange = e => {
+          const v = e.target.value;
+          container.querySelectorAll('#cap-heatmap-tbody tr').forEach(tr => {
+            tr.style.display = (v === 'all' || tr.dataset.hsubj === v) ? '' : 'none';
+          });
+        };
+      }
     };
 
     render();
@@ -1037,10 +1059,11 @@ export async function renderLessonCapSection(unitId, container) {
             </div>
           `;
         }).join('')}
-        ${matchingQs.length > 5 ? `
-          <div style="text-align:center;padding:12px;">
-            <span class="subtle">本單元共於歷屆會考出現 ${matchingQs.length} 次，</span>
-            <a class="button small secondary" href="#/pastpapers">前往歷屆會考題庫瀏覽全部 →</a>
+        ${matchingQs.length > 0 ? `
+          <div style="text-align:center;padding:12px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center;">
+            <span class="subtle">本單元共精準對照近七年會考 <strong>${matchingQs.length}</strong> 題：</span>
+            <a class="button small" href="./practice/?unit=${unitId}">🎯 依本單元專練全部會考題（${matchingQs.filter(q => q.kind !== 'written').length} 題選擇）→</a>
+            <a class="button small secondary" href="#/pastpapers">前往全科歷屆試卷 →</a>
           </div>
         ` : ''}
       </div>

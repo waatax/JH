@@ -25,6 +25,11 @@
   "cycle1201GrowthPercent": 44.36,
   "cycle1201MinimumUnitGrowthPercent": 34.68,
   "cycle1201UnitsAtTarget25": 188,
+  "cycle1223CountingMethod": "以句為單位，去除空白；同一句出現於 4 課以上視為模板，新舊兩邊皆不計；與該課既有句子相同者不計。",
+  "cycle1223BeforeCharacters": 6233888,
+  "cycle1223AddedCharacters": 1254211,
+  "cycle1223GrowthPercent": 20.12,
+  "cycle1223MinimumUnitGrowthPercent": 9.24,
   "examDrillQuestions": 3817,
   "writtenQuestions": 131,
   "growthPercent": 6015.53,
@@ -52,7 +57,10 @@
       "cycle1201GrowthPercent": 54.06,
       "remainingTo25Percent": 0,
       "drillQuestions": 18,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 24736,
+      "cycle1223Added": 5908,
+      "cycle1223GrowthPercent": 23.88
     },
     {
       "id": "math-2",
@@ -73,7 +81,10 @@
       "cycle1201GrowthPercent": 53.2,
       "remainingTo25Percent": 0,
       "drillQuestions": 18,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 26370,
+      "cycle1223Added": 5857,
+      "cycle1223GrowthPercent": 22.21
     },
     {
       "id": "math-3",
@@ -94,7 +105,10 @@
       "cycle1201GrowthPercent": 54.48,
       "remainingTo25Percent": 0,
       "drillQuestions": 19,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 26643,
+      "cycle1223Added": 5703,
+      "cycle1223GrowthPercent": 21.41
     },
     {
       "id": "math-4",
@@ -115,7 +129,10 @@
       "cycle1201GrowthPercent": 53.55,
       "remainingTo25Percent": 0,
       "drillQuestions": 20,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 26359,
+      "cycle1223Added": 5474,
+      "cycle1223GrowthPercent": 20.77
     },
     {
       "id": "math-5",
@@ -136,7 +153,10 @@
       "cycle1201GrowthPercent": 53.77,
       "remainingTo25Percent": 0,
       "drillQuestions": 19,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 26475,
+      "cycle1223Added": 5559,
+      "cycle1223GrowthPercent": 21
     },
     {
       "id": "math-6",
@@ -157,7 +177,10 @@
       "cycle1201GrowthPercent": 53.28,
       "remainingTo25Percent": 0,
       "drillQuestions": 20,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 25332,
+      "cycle1223Added": 5271,
+      "cycle1223GrowthPercent": 20.81
     },
     {
       "id": "math-7",
@@ -178,7 +201,10 @@
       "cycle1201GrowthPercent": 54.81,
       "remainingTo25Percent": 0,
       "drillQuestions": 20,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 24542,
+      "cycle1223Added": 5308,
+      "cycle1223GrowthPercent": 21.63
     },
     {
       "id": "math-8",
@@ -199,7 +225,10 @@
       "cycle1201GrowthPercent": 53.5,
       "remainingTo25Percent": 0,
       "drillQuestions": 18,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 26041,
+      "cycle1223Added": 5490,
+      "cycle1223GrowthPercent": 21.08
     },
     {
       "id": "math-9",
@@ -220,7 +249,10 @@
       "cycle1201GrowthPercent": 53.52,
       "remainingTo25Percent": 0,
       "drillQuestions": 19,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 27630,
+      "cycle1223Added": 5401,
+      "cycle1223GrowthPercent": 19.55
     },
     {
       "id": "math-10",
@@ -241,7 +273,10 @@
       "cycle1201GrowthPercent": 53.03,
       "remainingTo25Percent": 0,
       "drillQuestions": 19,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 25824,
+      "cycle1223Added": 5444,
+      "cycle1223GrowthPercent": 21.08
     },
     {
       "id": "math-11",
@@ -262,7 +297,10 @@
       "cycle1201GrowthPercent": 51.59,
       "remainingTo25Percent": 0,
       "drillQuestions": 19,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 27250,
+      "cycle1223Added": 5428,
+      "cycle1223GrowthPercent": 19.92
     },
     {
       "id": "math-12",
@@ -283,7 +321,10 @@
       "cycle1201GrowthPercent": 51.79,
       "remainingTo25Percent": 0,
       "drillQuestions": 20,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 27533,
+      "cycle1223Added": 5466,
+      "cycle1223GrowthPercent": 19.85
     },
     {
       "id": "math-13",
@@ -304,7 +345,10 @@
       "cycle1201GrowthPercent": 51.66,
       "remainingTo25Percent": 0,
       "drillQuestions": 20,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 27574,
+      "cycle1223Added": 5166,
+      "cycle1223GrowthPercent": 18.74
     },
     {
       "id": "math-14",
@@ -325,7 +369,10 @@
       "cycle1201GrowthPercent": 51.9,
       "remainingTo25Percent": 0,
       "drillQuestions": 20,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 29088,
+      "cycle1223Added": 5900,
+      "cycle1223GrowthPercent": 20.28
     },
     {
       "id": "math-15",
@@ -346,7 +393,10 @@
       "cycle1201GrowthPercent": 52.09,
       "remainingTo25Percent": 0,
       "drillQuestions": 19,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 28482,
+      "cycle1223Added": 5735,
+      "cycle1223GrowthPercent": 20.14
     },
     {
       "id": "math-16",
@@ -367,7 +417,10 @@
       "cycle1201GrowthPercent": 49.51,
       "remainingTo25Percent": 0,
       "drillQuestions": 21,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 28101,
+      "cycle1223Added": 5823,
+      "cycle1223GrowthPercent": 20.72
     },
     {
       "id": "math-17",
@@ -388,7 +441,10 @@
       "cycle1201GrowthPercent": 51.34,
       "remainingTo25Percent": 0,
       "drillQuestions": 21,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 26957,
+      "cycle1223Added": 5487,
+      "cycle1223GrowthPercent": 20.35
     },
     {
       "id": "math-18",
@@ -409,7 +465,10 @@
       "cycle1201GrowthPercent": 48.32,
       "remainingTo25Percent": 0,
       "drillQuestions": 20,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 28027,
+      "cycle1223Added": 5787,
+      "cycle1223GrowthPercent": 20.65
     },
     {
       "id": "math-19",
@@ -430,7 +489,10 @@
       "cycle1201GrowthPercent": 51.65,
       "remainingTo25Percent": 0,
       "drillQuestions": 21,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 28646,
+      "cycle1223Added": 5371,
+      "cycle1223GrowthPercent": 18.75
     },
     {
       "id": "chinese-1",
@@ -451,7 +513,10 @@
       "cycle1201GrowthPercent": 48.51,
       "remainingTo25Percent": 0,
       "drillQuestions": 20,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 30012,
+      "cycle1223Added": 6547,
+      "cycle1223GrowthPercent": 21.81
     },
     {
       "id": "chinese-2",
@@ -472,7 +537,10 @@
       "cycle1201GrowthPercent": 47.74,
       "remainingTo25Percent": 0,
       "drillQuestions": 18,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 27826,
+      "cycle1223Added": 6997,
+      "cycle1223GrowthPercent": 25.15
     },
     {
       "id": "chinese-3",
@@ -493,7 +561,10 @@
       "cycle1201GrowthPercent": 46.95,
       "remainingTo25Percent": 0,
       "drillQuestions": 21,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 29092,
+      "cycle1223Added": 6466,
+      "cycle1223GrowthPercent": 22.23
     },
     {
       "id": "chinese-4",
@@ -514,7 +585,10 @@
       "cycle1201GrowthPercent": 45.87,
       "remainingTo25Percent": 0,
       "drillQuestions": 19,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 30974,
+      "cycle1223Added": 7502,
+      "cycle1223GrowthPercent": 24.22
     },
     {
       "id": "chinese-5",
@@ -535,7 +609,10 @@
       "cycle1201GrowthPercent": 46.89,
       "remainingTo25Percent": 0,
       "drillQuestions": 20,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 29228,
+      "cycle1223Added": 7555,
+      "cycle1223GrowthPercent": 25.85
     },
     {
       "id": "chinese-6",
@@ -556,7 +633,10 @@
       "cycle1201GrowthPercent": 47.13,
       "remainingTo25Percent": 0,
       "drillQuestions": 20,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 30469,
+      "cycle1223Added": 7209,
+      "cycle1223GrowthPercent": 23.66
     },
     {
       "id": "english-1",
@@ -577,7 +657,10 @@
       "cycle1201GrowthPercent": 36.05,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 36040,
+      "cycle1223Added": 6429,
+      "cycle1223GrowthPercent": 17.84
     },
     {
       "id": "english-2",
@@ -598,7 +681,10 @@
       "cycle1201GrowthPercent": 38.25,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 35144,
+      "cycle1223Added": 7087,
+      "cycle1223GrowthPercent": 20.17
     },
     {
       "id": "english-3",
@@ -619,7 +705,10 @@
       "cycle1201GrowthPercent": 37.17,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 38034,
+      "cycle1223Added": 7128,
+      "cycle1223GrowthPercent": 18.74
     },
     {
       "id": "english-4",
@@ -640,7 +729,10 @@
       "cycle1201GrowthPercent": 38.76,
       "remainingTo25Percent": 0,
       "drillQuestions": 25,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 39888,
+      "cycle1223Added": 7247,
+      "cycle1223GrowthPercent": 18.17
     },
     {
       "id": "english-5",
@@ -661,7 +753,10 @@
       "cycle1201GrowthPercent": 41.43,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 37235,
+      "cycle1223Added": 7371,
+      "cycle1223GrowthPercent": 19.8
     },
     {
       "id": "english-6",
@@ -682,7 +777,10 @@
       "cycle1201GrowthPercent": 43.46,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 40345,
+      "cycle1223Added": 8314,
+      "cycle1223GrowthPercent": 20.61
     },
     {
       "id": "math-20",
@@ -703,7 +801,10 @@
       "cycle1201GrowthPercent": 49.61,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 28132,
+      "cycle1223Added": 6074,
+      "cycle1223GrowthPercent": 21.59
     },
     {
       "id": "chinese-7",
@@ -724,7 +825,10 @@
       "cycle1201GrowthPercent": 44.83,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 29997,
+      "cycle1223Added": 7099,
+      "cycle1223GrowthPercent": 23.67
     },
     {
       "id": "chinese-8",
@@ -745,7 +849,10 @@
       "cycle1201GrowthPercent": 44.8,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 32054,
+      "cycle1223Added": 7463,
+      "cycle1223GrowthPercent": 23.28
     },
     {
       "id": "chinese-9",
@@ -766,7 +873,10 @@
       "cycle1201GrowthPercent": 48.85,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 30484,
+      "cycle1223Added": 7751,
+      "cycle1223GrowthPercent": 25.43
     },
     {
       "id": "chinese-10",
@@ -787,7 +897,10 @@
       "cycle1201GrowthPercent": 47.06,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 31954,
+      "cycle1223Added": 5492,
+      "cycle1223GrowthPercent": 17.19
     },
     {
       "id": "chinese-11",
@@ -808,7 +921,10 @@
       "cycle1201GrowthPercent": 45.01,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 31383,
+      "cycle1223Added": 5743,
+      "cycle1223GrowthPercent": 18.3
     },
     {
       "id": "chinese-12",
@@ -829,7 +945,10 @@
       "cycle1201GrowthPercent": 47,
       "remainingTo25Percent": 0,
       "drillQuestions": 25,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 32124,
+      "cycle1223Added": 5338,
+      "cycle1223GrowthPercent": 16.62
     },
     {
       "id": "english-7",
@@ -850,7 +969,10 @@
       "cycle1201GrowthPercent": 36.99,
       "remainingTo25Percent": 0,
       "drillQuestions": 28,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 44334,
+      "cycle1223Added": 8534,
+      "cycle1223GrowthPercent": 19.25
     },
     {
       "id": "english-8",
@@ -871,7 +993,10 @@
       "cycle1201GrowthPercent": 35.4,
       "remainingTo25Percent": 0,
       "drillQuestions": 27,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 47178,
+      "cycle1223Added": 8450,
+      "cycle1223GrowthPercent": 17.91
     },
     {
       "id": "english-9",
@@ -892,7 +1017,10 @@
       "cycle1201GrowthPercent": 38.49,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 40931,
+      "cycle1223Added": 8739,
+      "cycle1223GrowthPercent": 21.35
     },
     {
       "id": "english-10",
@@ -913,7 +1041,10 @@
       "cycle1201GrowthPercent": 37.29,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 43577,
+      "cycle1223Added": 8829,
+      "cycle1223GrowthPercent": 20.26
     },
     {
       "id": "english-11",
@@ -934,7 +1065,10 @@
       "cycle1201GrowthPercent": 37.67,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 42935,
+      "cycle1223Added": 8808,
+      "cycle1223GrowthPercent": 20.51
     },
     {
       "id": "english-12",
@@ -955,7 +1089,10 @@
       "cycle1201GrowthPercent": 37.05,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 40170,
+      "cycle1223Added": 9171,
+      "cycle1223GrowthPercent": 22.83
     },
     {
       "id": "math-21",
@@ -976,7 +1113,10 @@
       "cycle1201GrowthPercent": 49.63,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 28996,
+      "cycle1223Added": 5200,
+      "cycle1223GrowthPercent": 17.93
     },
     {
       "id": "math-22",
@@ -997,7 +1137,10 @@
       "cycle1201GrowthPercent": 51.84,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 28790,
+      "cycle1223Added": 4966,
+      "cycle1223GrowthPercent": 17.25
     },
     {
       "id": "math-23",
@@ -1018,7 +1161,10 @@
       "cycle1201GrowthPercent": 50.81,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 28320,
+      "cycle1223Added": 5560,
+      "cycle1223GrowthPercent": 19.63
     },
     {
       "id": "math-24",
@@ -1039,7 +1185,10 @@
       "cycle1201GrowthPercent": 50.21,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 29005,
+      "cycle1223Added": 5896,
+      "cycle1223GrowthPercent": 20.33
     },
     {
       "id": "math-25",
@@ -1060,7 +1209,10 @@
       "cycle1201GrowthPercent": 48.63,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 30909,
+      "cycle1223Added": 5201,
+      "cycle1223GrowthPercent": 16.83
     },
     {
       "id": "math-26",
@@ -1081,7 +1233,10 @@
       "cycle1201GrowthPercent": 49.44,
       "remainingTo25Percent": 0,
       "drillQuestions": 21,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 28444,
+      "cycle1223Added": 5927,
+      "cycle1223GrowthPercent": 20.84
     },
     {
       "id": "math-27",
@@ -1102,7 +1257,10 @@
       "cycle1201GrowthPercent": 47.55,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 32349,
+      "cycle1223Added": 6175,
+      "cycle1223GrowthPercent": 19.09
     },
     {
       "id": "chinese-13",
@@ -1123,7 +1281,10 @@
       "cycle1201GrowthPercent": 44.21,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 31431,
+      "cycle1223Added": 5595,
+      "cycle1223GrowthPercent": 17.8
     },
     {
       "id": "chinese-14",
@@ -1144,7 +1305,10 @@
       "cycle1201GrowthPercent": 45.89,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 31381,
+      "cycle1223Added": 5890,
+      "cycle1223GrowthPercent": 18.77
     },
     {
       "id": "chinese-15",
@@ -1165,7 +1329,10 @@
       "cycle1201GrowthPercent": 45.89,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 31110,
+      "cycle1223Added": 5821,
+      "cycle1223GrowthPercent": 18.71
     },
     {
       "id": "chinese-16",
@@ -1186,7 +1353,10 @@
       "cycle1201GrowthPercent": 43.67,
       "remainingTo25Percent": 0,
       "drillQuestions": 21,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 31107,
+      "cycle1223Added": 5460,
+      "cycle1223GrowthPercent": 17.55
     },
     {
       "id": "english-13",
@@ -1207,7 +1377,10 @@
       "cycle1201GrowthPercent": 36.08,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 40546,
+      "cycle1223Added": 9315,
+      "cycle1223GrowthPercent": 22.97
     },
     {
       "id": "english-14",
@@ -1228,7 +1401,10 @@
       "cycle1201GrowthPercent": 37.2,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 39734,
+      "cycle1223Added": 9117,
+      "cycle1223GrowthPercent": 22.95
     },
     {
       "id": "english-15",
@@ -1249,7 +1425,10 @@
       "cycle1201GrowthPercent": 36.43,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 41376,
+      "cycle1223Added": 9118,
+      "cycle1223GrowthPercent": 22.04
     },
     {
       "id": "english-16",
@@ -1270,7 +1449,10 @@
       "cycle1201GrowthPercent": 35.51,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 46996,
+      "cycle1223Added": 10751,
+      "cycle1223GrowthPercent": 22.88
     },
     {
       "id": "biology-1",
@@ -1291,7 +1473,10 @@
       "cycle1201GrowthPercent": 47.63,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 29479,
+      "cycle1223Added": 6039,
+      "cycle1223GrowthPercent": 20.49
     },
     {
       "id": "biology-2",
@@ -1312,7 +1497,10 @@
       "cycle1201GrowthPercent": 48.96,
       "remainingTo25Percent": 0,
       "drillQuestions": 21,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 29320,
+      "cycle1223Added": 6778,
+      "cycle1223GrowthPercent": 23.12
     },
     {
       "id": "biology-3",
@@ -1333,7 +1521,10 @@
       "cycle1201GrowthPercent": 49.01,
       "remainingTo25Percent": 0,
       "drillQuestions": 21,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 28125,
+      "cycle1223Added": 6684,
+      "cycle1223GrowthPercent": 23.77
     },
     {
       "id": "biology-4",
@@ -1354,7 +1545,10 @@
       "cycle1201GrowthPercent": 47.67,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 30658,
+      "cycle1223Added": 6978,
+      "cycle1223GrowthPercent": 22.76
     },
     {
       "id": "biology-5",
@@ -1375,7 +1569,10 @@
       "cycle1201GrowthPercent": 46.56,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 29725,
+      "cycle1223Added": 6569,
+      "cycle1223GrowthPercent": 22.1
     },
     {
       "id": "biology-6",
@@ -1396,7 +1593,10 @@
       "cycle1201GrowthPercent": 47.32,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 31362,
+      "cycle1223Added": 6935,
+      "cycle1223GrowthPercent": 22.11
     },
     {
       "id": "physics-1",
@@ -1417,7 +1617,10 @@
       "cycle1201GrowthPercent": 47.37,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 28463,
+      "cycle1223Added": 6843,
+      "cycle1223GrowthPercent": 24.04
     },
     {
       "id": "physics-2",
@@ -1438,7 +1641,10 @@
       "cycle1201GrowthPercent": 47.94,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 26739,
+      "cycle1223Added": 6570,
+      "cycle1223GrowthPercent": 24.57
     },
     {
       "id": "physics-3",
@@ -1459,7 +1665,10 @@
       "cycle1201GrowthPercent": 49.16,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 30297,
+      "cycle1223Added": 6460,
+      "cycle1223GrowthPercent": 21.32
     },
     {
       "id": "physics-4",
@@ -1480,7 +1689,10 @@
       "cycle1201GrowthPercent": 46.7,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 28423,
+      "cycle1223Added": 6859,
+      "cycle1223GrowthPercent": 24.13
     },
     {
       "id": "physics-5",
@@ -1501,7 +1713,10 @@
       "cycle1201GrowthPercent": 51.99,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 30522,
+      "cycle1223Added": 6890,
+      "cycle1223GrowthPercent": 22.57
     },
     {
       "id": "physics-6",
@@ -1522,7 +1737,10 @@
       "cycle1201GrowthPercent": 51.76,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 28613,
+      "cycle1223Added": 7203,
+      "cycle1223GrowthPercent": 25.17
     },
     {
       "id": "physics-7",
@@ -1543,7 +1761,10 @@
       "cycle1201GrowthPercent": 51.69,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 26980,
+      "cycle1223Added": 7157,
+      "cycle1223GrowthPercent": 26.53
     },
     {
       "id": "chemistry-1",
@@ -1564,7 +1785,10 @@
       "cycle1201GrowthPercent": 48.2,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 29819,
+      "cycle1223Added": 8125,
+      "cycle1223GrowthPercent": 27.25
     },
     {
       "id": "chemistry-2",
@@ -1585,7 +1809,10 @@
       "cycle1201GrowthPercent": 49.12,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 27752,
+      "cycle1223Added": 7983,
+      "cycle1223GrowthPercent": 28.77
     },
     {
       "id": "chemistry-3",
@@ -1606,7 +1833,10 @@
       "cycle1201GrowthPercent": 46.71,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 29989,
+      "cycle1223Added": 8189,
+      "cycle1223GrowthPercent": 27.31
     },
     {
       "id": "chemistry-4",
@@ -1627,7 +1857,10 @@
       "cycle1201GrowthPercent": 47,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 30582,
+      "cycle1223Added": 7970,
+      "cycle1223GrowthPercent": 26.06
     },
     {
       "id": "chemistry-5",
@@ -1648,7 +1881,10 @@
       "cycle1201GrowthPercent": 46.32,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 28858,
+      "cycle1223Added": 9101,
+      "cycle1223GrowthPercent": 31.54
     },
     {
       "id": "chemistry-6",
@@ -1669,7 +1905,10 @@
       "cycle1201GrowthPercent": 47.49,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 31800,
+      "cycle1223Added": 8927,
+      "cycle1223GrowthPercent": 28.07
     },
     {
       "id": "earth-1",
@@ -1690,7 +1929,10 @@
       "cycle1201GrowthPercent": 46.02,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 29961,
+      "cycle1223Added": 7539,
+      "cycle1223GrowthPercent": 25.16
     },
     {
       "id": "earth-2",
@@ -1711,7 +1953,10 @@
       "cycle1201GrowthPercent": 45.48,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 32011,
+      "cycle1223Added": 7602,
+      "cycle1223GrowthPercent": 23.75
     },
     {
       "id": "earth-3",
@@ -1732,7 +1977,10 @@
       "cycle1201GrowthPercent": 45.77,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 32365,
+      "cycle1223Added": 8149,
+      "cycle1223GrowthPercent": 25.18
     },
     {
       "id": "earth-4",
@@ -1753,7 +2001,10 @@
       "cycle1201GrowthPercent": 44.19,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 30858,
+      "cycle1223Added": 8354,
+      "cycle1223GrowthPercent": 27.07
     },
     {
       "id": "earth-5",
@@ -1774,7 +2025,10 @@
       "cycle1201GrowthPercent": 44.31,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 29956,
+      "cycle1223Added": 8621,
+      "cycle1223GrowthPercent": 28.78
     },
     {
       "id": "earth-6",
@@ -1795,7 +2049,10 @@
       "cycle1201GrowthPercent": 43.08,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 34111,
+      "cycle1223Added": 8936,
+      "cycle1223GrowthPercent": 26.2
     },
     {
       "id": "biology-7",
@@ -1816,7 +2073,10 @@
       "cycle1201GrowthPercent": 44.81,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 33552,
+      "cycle1223Added": 7078,
+      "cycle1223GrowthPercent": 21.1
     },
     {
       "id": "biology-8",
@@ -1837,7 +2097,10 @@
       "cycle1201GrowthPercent": 46.83,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 30271,
+      "cycle1223Added": 6864,
+      "cycle1223GrowthPercent": 22.68
     },
     {
       "id": "biology-9",
@@ -1858,7 +2121,10 @@
       "cycle1201GrowthPercent": 45.78,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 31954,
+      "cycle1223Added": 6836,
+      "cycle1223GrowthPercent": 21.39
     },
     {
       "id": "biology-10",
@@ -1879,7 +2145,10 @@
       "cycle1201GrowthPercent": 44.34,
       "remainingTo25Percent": 0,
       "drillQuestions": 25,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 33541,
+      "cycle1223Added": 6824,
+      "cycle1223GrowthPercent": 20.35
     },
     {
       "id": "biology-11",
@@ -1900,7 +2169,10 @@
       "cycle1201GrowthPercent": 45.06,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 32525,
+      "cycle1223Added": 6749,
+      "cycle1223GrowthPercent": 20.75
     },
     {
       "id": "biology-12",
@@ -1921,7 +2193,10 @@
       "cycle1201GrowthPercent": 47.75,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 32279,
+      "cycle1223Added": 6691,
+      "cycle1223GrowthPercent": 20.73
     },
     {
       "id": "physics-8",
@@ -1942,7 +2217,10 @@
       "cycle1201GrowthPercent": 49.02,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 31614,
+      "cycle1223Added": 6997,
+      "cycle1223GrowthPercent": 22.13
     },
     {
       "id": "physics-9",
@@ -1963,7 +2241,10 @@
       "cycle1201GrowthPercent": 46.03,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 33550,
+      "cycle1223Added": 7000,
+      "cycle1223GrowthPercent": 20.86
     },
     {
       "id": "physics-10",
@@ -1984,7 +2265,10 @@
       "cycle1201GrowthPercent": 48.5,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 33147,
+      "cycle1223Added": 7208,
+      "cycle1223GrowthPercent": 21.75
     },
     {
       "id": "physics-11",
@@ -2005,7 +2289,10 @@
       "cycle1201GrowthPercent": 47.49,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 32219,
+      "cycle1223Added": 6845,
+      "cycle1223GrowthPercent": 21.25
     },
     {
       "id": "physics-12",
@@ -2026,7 +2313,10 @@
       "cycle1201GrowthPercent": 46.63,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 29701,
+      "cycle1223Added": 7065,
+      "cycle1223GrowthPercent": 23.79
     },
     {
       "id": "physics-13",
@@ -2047,7 +2337,10 @@
       "cycle1201GrowthPercent": 44.59,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 30455,
+      "cycle1223Added": 7092,
+      "cycle1223GrowthPercent": 23.29
     },
     {
       "id": "chemistry-7",
@@ -2068,7 +2361,10 @@
       "cycle1201GrowthPercent": 44.19,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 34158,
+      "cycle1223Added": 7260,
+      "cycle1223GrowthPercent": 21.25
     },
     {
       "id": "chemistry-8",
@@ -2089,7 +2385,10 @@
       "cycle1201GrowthPercent": 46.55,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 32984,
+      "cycle1223Added": 7136,
+      "cycle1223GrowthPercent": 21.63
     },
     {
       "id": "chemistry-9",
@@ -2110,7 +2409,10 @@
       "cycle1201GrowthPercent": 45.73,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 31792,
+      "cycle1223Added": 7650,
+      "cycle1223GrowthPercent": 24.06
     },
     {
       "id": "chemistry-10",
@@ -2131,7 +2433,10 @@
       "cycle1201GrowthPercent": 44.85,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 32386,
+      "cycle1223Added": 7691,
+      "cycle1223GrowthPercent": 23.75
     },
     {
       "id": "chemistry-11",
@@ -2152,7 +2457,10 @@
       "cycle1201GrowthPercent": 44.77,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 32621,
+      "cycle1223Added": 7250,
+      "cycle1223GrowthPercent": 22.22
     },
     {
       "id": "chemistry-12",
@@ -2173,7 +2481,10 @@
       "cycle1201GrowthPercent": 47,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 31871,
+      "cycle1223Added": 6958,
+      "cycle1223GrowthPercent": 21.83
     },
     {
       "id": "earth-7",
@@ -2194,7 +2505,10 @@
       "cycle1201GrowthPercent": 46.54,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 33085,
+      "cycle1223Added": 7625,
+      "cycle1223GrowthPercent": 23.05
     },
     {
       "id": "earth-8",
@@ -2215,7 +2529,10 @@
       "cycle1201GrowthPercent": 46.11,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 33608,
+      "cycle1223Added": 7628,
+      "cycle1223GrowthPercent": 22.7
     },
     {
       "id": "earth-9",
@@ -2236,7 +2553,10 @@
       "cycle1201GrowthPercent": 45.1,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 34154,
+      "cycle1223Added": 7807,
+      "cycle1223GrowthPercent": 22.86
     },
     {
       "id": "earth-10",
@@ -2257,7 +2577,10 @@
       "cycle1201GrowthPercent": 45.81,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 34733,
+      "cycle1223Added": 7412,
+      "cycle1223GrowthPercent": 21.34
     },
     {
       "id": "biology-13",
@@ -2278,7 +2601,10 @@
       "cycle1201GrowthPercent": 49.32,
       "remainingTo25Percent": 0,
       "drillQuestions": 22,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 31699,
+      "cycle1223Added": 6721,
+      "cycle1223GrowthPercent": 21.2
     },
     {
       "id": "biology-14",
@@ -2299,7 +2625,10 @@
       "cycle1201GrowthPercent": 48.48,
       "remainingTo25Percent": 0,
       "drillQuestions": 23,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 32460,
+      "cycle1223Added": 6863,
+      "cycle1223GrowthPercent": 21.14
     },
     {
       "id": "physics-14",
@@ -2320,7 +2649,10 @@
       "cycle1201GrowthPercent": 45.37,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 33481,
+      "cycle1223Added": 7247,
+      "cycle1223GrowthPercent": 21.65
     },
     {
       "id": "physics-15",
@@ -2341,7 +2673,10 @@
       "cycle1201GrowthPercent": 46.18,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 0
+      "writtenQuestions": 0,
+      "cycle1223Before": 33955,
+      "cycle1223Added": 7802,
+      "cycle1223GrowthPercent": 22.98
     },
     {
       "id": "chemistry-13",
@@ -2362,7 +2697,10 @@
       "cycle1201GrowthPercent": 45.82,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 29858,
+      "cycle1223Added": 7717,
+      "cycle1223GrowthPercent": 25.85
     },
     {
       "id": "chemistry-14",
@@ -2383,7 +2721,10 @@
       "cycle1201GrowthPercent": 48.03,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 30588,
+      "cycle1223Added": 7378,
+      "cycle1223GrowthPercent": 24.12
     },
     {
       "id": "earth-11",
@@ -2404,7 +2745,10 @@
       "cycle1201GrowthPercent": 43.91,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 35027,
+      "cycle1223Added": 7533,
+      "cycle1223GrowthPercent": 21.51
     },
     {
       "id": "earth-12",
@@ -2425,7 +2769,10 @@
       "cycle1201GrowthPercent": 44.21,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 35661,
+      "cycle1223Added": 8127,
+      "cycle1223GrowthPercent": 22.79
     },
     {
       "id": "history-1",
@@ -2446,7 +2793,10 @@
       "cycle1201GrowthPercent": 49.09,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 28582,
+      "cycle1223Added": 6449,
+      "cycle1223GrowthPercent": 22.56
     },
     {
       "id": "history-2",
@@ -2467,7 +2817,10 @@
       "cycle1201GrowthPercent": 47.81,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 28386,
+      "cycle1223Added": 7158,
+      "cycle1223GrowthPercent": 25.22
     },
     {
       "id": "history-3",
@@ -2488,7 +2841,10 @@
       "cycle1201GrowthPercent": 47.8,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 29650,
+      "cycle1223Added": 7966,
+      "cycle1223GrowthPercent": 26.87
     },
     {
       "id": "history-4",
@@ -2509,7 +2865,10 @@
       "cycle1201GrowthPercent": 45.29,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 30312,
+      "cycle1223Added": 7731,
+      "cycle1223GrowthPercent": 25.5
     },
     {
       "id": "history-5",
@@ -2530,7 +2889,10 @@
       "cycle1201GrowthPercent": 49.35,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 29162,
+      "cycle1223Added": 6894,
+      "cycle1223GrowthPercent": 23.64
     },
     {
       "id": "history-6",
@@ -2551,7 +2913,10 @@
       "cycle1201GrowthPercent": 45.12,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 28986,
+      "cycle1223Added": 8087,
+      "cycle1223GrowthPercent": 27.9
     },
     {
       "id": "history-7",
@@ -2572,7 +2937,10 @@
       "cycle1201GrowthPercent": 45.94,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 29448,
+      "cycle1223Added": 7963,
+      "cycle1223GrowthPercent": 27.04
     },
     {
       "id": "history-8",
@@ -2593,7 +2961,10 @@
       "cycle1201GrowthPercent": 47.19,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 30469,
+      "cycle1223Added": 7923,
+      "cycle1223GrowthPercent": 26
     },
     {
       "id": "geography-1",
@@ -2614,7 +2985,10 @@
       "cycle1201GrowthPercent": 49.42,
       "remainingTo25Percent": 0,
       "drillQuestions": 25,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 31151,
+      "cycle1223Added": 8617,
+      "cycle1223GrowthPercent": 27.66
     },
     {
       "id": "geography-2",
@@ -2635,7 +3009,10 @@
       "cycle1201GrowthPercent": 47.93,
       "remainingTo25Percent": 0,
       "drillQuestions": 25,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 32796,
+      "cycle1223Added": 8838,
+      "cycle1223GrowthPercent": 26.95
     },
     {
       "id": "geography-3",
@@ -2656,7 +3033,10 @@
       "cycle1201GrowthPercent": 46.81,
       "remainingTo25Percent": 0,
       "drillQuestions": 25,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 32465,
+      "cycle1223Added": 8970,
+      "cycle1223GrowthPercent": 27.63
     },
     {
       "id": "geography-4",
@@ -2677,7 +3057,10 @@
       "cycle1201GrowthPercent": 45.61,
       "remainingTo25Percent": 0,
       "drillQuestions": 26,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 31432,
+      "cycle1223Added": 9313,
+      "cycle1223GrowthPercent": 29.63
     },
     {
       "id": "geography-5",
@@ -2698,7 +3081,10 @@
       "cycle1201GrowthPercent": 38.07,
       "remainingTo25Percent": 0,
       "drillQuestions": 17,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 37222,
+      "cycle1223Added": 9938,
+      "cycle1223GrowthPercent": 26.7
     },
     {
       "id": "geography-6",
@@ -2719,7 +3105,10 @@
       "cycle1201GrowthPercent": 37.48,
       "remainingTo25Percent": 0,
       "drillQuestions": 17,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 38638,
+      "cycle1223Added": 10038,
+      "cycle1223GrowthPercent": 25.98
     },
     {
       "id": "geography-7",
@@ -2740,7 +3129,10 @@
       "cycle1201GrowthPercent": 38.19,
       "remainingTo25Percent": 0,
       "drillQuestions": 16,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 38629,
+      "cycle1223Added": 7598,
+      "cycle1223GrowthPercent": 19.67
     },
     {
       "id": "civics-1",
@@ -2761,7 +3153,10 @@
       "cycle1201GrowthPercent": 38.74,
       "remainingTo25Percent": 0,
       "drillQuestions": 17,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 38421,
+      "cycle1223Added": 7869,
+      "cycle1223GrowthPercent": 20.48
     },
     {
       "id": "civics-2",
@@ -2782,7 +3177,10 @@
       "cycle1201GrowthPercent": 37.12,
       "remainingTo25Percent": 0,
       "drillQuestions": 17,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 39839,
+      "cycle1223Added": 8606,
+      "cycle1223GrowthPercent": 21.6
     },
     {
       "id": "civics-3",
@@ -2803,7 +3201,10 @@
       "cycle1201GrowthPercent": 36.57,
       "remainingTo25Percent": 0,
       "drillQuestions": 17,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 41113,
+      "cycle1223Added": 8157,
+      "cycle1223GrowthPercent": 19.84
     },
     {
       "id": "civics-4",
@@ -2824,7 +3225,10 @@
       "cycle1201GrowthPercent": 34.68,
       "remainingTo25Percent": 0,
       "drillQuestions": 17,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 40481,
+      "cycle1223Added": 8474,
+      "cycle1223GrowthPercent": 20.93
     },
     {
       "id": "civics-5",
@@ -2845,7 +3249,10 @@
       "cycle1201GrowthPercent": 41.81,
       "remainingTo25Percent": 0,
       "drillQuestions": 14,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 32723,
+      "cycle1223Added": 8488,
+      "cycle1223GrowthPercent": 25.94
     },
     {
       "id": "civics-6",
@@ -2866,7 +3273,10 @@
       "cycle1201GrowthPercent": 42.26,
       "remainingTo25Percent": 0,
       "drillQuestions": 14,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 36398,
+      "cycle1223Added": 8582,
+      "cycle1223GrowthPercent": 23.58
     },
     {
       "id": "history-9",
@@ -2887,7 +3297,10 @@
       "cycle1201GrowthPercent": 46.59,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 31586,
+      "cycle1223Added": 8002,
+      "cycle1223GrowthPercent": 25.33
     },
     {
       "id": "history-10",
@@ -2908,7 +3321,10 @@
       "cycle1201GrowthPercent": 45.23,
       "remainingTo25Percent": 0,
       "drillQuestions": 25,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 30832,
+      "cycle1223Added": 7437,
+      "cycle1223GrowthPercent": 24.12
     },
     {
       "id": "history-11",
@@ -2929,7 +3345,10 @@
       "cycle1201GrowthPercent": 44.5,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 31679,
+      "cycle1223Added": 7578,
+      "cycle1223GrowthPercent": 23.92
     },
     {
       "id": "history-12",
@@ -2950,7 +3369,10 @@
       "cycle1201GrowthPercent": 45.22,
       "remainingTo25Percent": 0,
       "drillQuestions": 24,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 31493,
+      "cycle1223Added": 7711,
+      "cycle1223GrowthPercent": 24.48
     },
     {
       "id": "geography-8",
@@ -2971,7 +3393,10 @@
       "cycle1201GrowthPercent": 38.56,
       "remainingTo25Percent": 0,
       "drillQuestions": 17,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 40395,
+      "cycle1223Added": 7667,
+      "cycle1223GrowthPercent": 18.98
     },
     {
       "id": "geography-9",
@@ -2992,7 +3417,10 @@
       "cycle1201GrowthPercent": 36.41,
       "remainingTo25Percent": 0,
       "drillQuestions": 17,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 40521,
+      "cycle1223Added": 7769,
+      "cycle1223GrowthPercent": 19.17
     },
     {
       "id": "geography-10",
@@ -3013,7 +3441,10 @@
       "cycle1201GrowthPercent": 42.3,
       "remainingTo25Percent": 0,
       "drillQuestions": 14,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 36456,
+      "cycle1223Added": 8432,
+      "cycle1223GrowthPercent": 23.13
     },
     {
       "id": "civics-7",
@@ -3034,7 +3465,10 @@
       "cycle1201GrowthPercent": 37.09,
       "remainingTo25Percent": 0,
       "drillQuestions": 14,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 38948,
+      "cycle1223Added": 9217,
+      "cycle1223GrowthPercent": 23.66
     },
     {
       "id": "civics-8",
@@ -3055,7 +3489,10 @@
       "cycle1201GrowthPercent": 35.85,
       "remainingTo25Percent": 0,
       "drillQuestions": 14,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 39985,
+      "cycle1223Added": 9633,
+      "cycle1223GrowthPercent": 24.09
     },
     {
       "id": "civics-9",
@@ -3076,7 +3513,10 @@
       "cycle1201GrowthPercent": 42.2,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 36638,
+      "cycle1223Added": 8853,
+      "cycle1223GrowthPercent": 24.16
     },
     {
       "id": "history-13",
@@ -3097,7 +3537,10 @@
       "cycle1201GrowthPercent": 44.15,
       "remainingTo25Percent": 0,
       "drillQuestions": 26,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 32923,
+      "cycle1223Added": 7798,
+      "cycle1223GrowthPercent": 23.69
     },
     {
       "id": "history-14",
@@ -3118,7 +3561,10 @@
       "cycle1201GrowthPercent": 42.07,
       "remainingTo25Percent": 0,
       "drillQuestions": 27,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 34225,
+      "cycle1223Added": 8107,
+      "cycle1223GrowthPercent": 23.69
     },
     {
       "id": "history-15",
@@ -3139,7 +3585,10 @@
       "cycle1201GrowthPercent": 43.03,
       "remainingTo25Percent": 0,
       "drillQuestions": 27,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 34114,
+      "cycle1223Added": 8223,
+      "cycle1223GrowthPercent": 24.1
     },
     {
       "id": "geography-11",
@@ -3160,7 +3609,10 @@
       "cycle1201GrowthPercent": 42.9,
       "remainingTo25Percent": 0,
       "drillQuestions": 14,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 37035,
+      "cycle1223Added": 8153,
+      "cycle1223GrowthPercent": 22.01
     },
     {
       "id": "geography-12",
@@ -3181,7 +3633,10 @@
       "cycle1201GrowthPercent": 42.97,
       "remainingTo25Percent": 0,
       "drillQuestions": 14,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 36631,
+      "cycle1223Added": 8253,
+      "cycle1223GrowthPercent": 22.53
     },
     {
       "id": "geography-13",
@@ -3202,7 +3657,10 @@
       "cycle1201GrowthPercent": 39.41,
       "remainingTo25Percent": 0,
       "drillQuestions": 14,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 39687,
+      "cycle1223Added": 8793,
+      "cycle1223GrowthPercent": 22.16
     },
     {
       "id": "civics-10",
@@ -3223,7 +3681,10 @@
       "cycle1201GrowthPercent": 42.29,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 37801,
+      "cycle1223Added": 8507,
+      "cycle1223GrowthPercent": 22.5
     },
     {
       "id": "civics-11",
@@ -3244,7 +3705,10 @@
       "cycle1201GrowthPercent": 39.79,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 39372,
+      "cycle1223Added": 8906,
+      "cycle1223GrowthPercent": 22.62
     },
     {
       "id": "civics-12",
@@ -3265,7 +3729,10 @@
       "cycle1201GrowthPercent": 40.52,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 38888,
+      "cycle1223Added": 9437,
+      "cycle1223GrowthPercent": 24.27
     },
     {
       "id": "visual-1",
@@ -3286,7 +3753,10 @@
       "cycle1201GrowthPercent": 42.04,
       "remainingTo25Percent": 0,
       "drillQuestions": 16,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 34501,
+      "cycle1223Added": 4190,
+      "cycle1223GrowthPercent": 12.14
     },
     {
       "id": "visual-2",
@@ -3307,7 +3777,10 @@
       "cycle1201GrowthPercent": 40.15,
       "remainingTo25Percent": 0,
       "drillQuestions": 16,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 37475,
+      "cycle1223Added": 4225,
+      "cycle1223GrowthPercent": 11.27
     },
     {
       "id": "visual-3",
@@ -3328,7 +3801,10 @@
       "cycle1201GrowthPercent": 38.6,
       "remainingTo25Percent": 0,
       "drillQuestions": 16,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 39134,
+      "cycle1223Added": 4041,
+      "cycle1223GrowthPercent": 10.33
     },
     {
       "id": "music-1",
@@ -3349,7 +3825,10 @@
       "cycle1201GrowthPercent": 41.25,
       "remainingTo25Percent": 0,
       "drillQuestions": 15,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 35159,
+      "cycle1223Added": 3545,
+      "cycle1223GrowthPercent": 10.08
     },
     {
       "id": "music-2",
@@ -3370,7 +3849,10 @@
       "cycle1201GrowthPercent": 39.88,
       "remainingTo25Percent": 0,
       "drillQuestions": 15,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 37567,
+      "cycle1223Added": 3840,
+      "cycle1223GrowthPercent": 10.22
     },
     {
       "id": "music-3",
@@ -3391,7 +3873,10 @@
       "cycle1201GrowthPercent": 38.24,
       "remainingTo25Percent": 0,
       "drillQuestions": 15,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 38031,
+      "cycle1223Added": 3891,
+      "cycle1223GrowthPercent": 10.23
     },
     {
       "id": "performing-1",
@@ -3412,7 +3897,10 @@
       "cycle1201GrowthPercent": 46.63,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 33343,
+      "cycle1223Added": 3816,
+      "cycle1223GrowthPercent": 11.44
     },
     {
       "id": "performing-2",
@@ -3433,7 +3921,10 @@
       "cycle1201GrowthPercent": 43.56,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 34303,
+      "cycle1223Added": 3838,
+      "cycle1223GrowthPercent": 11.19
     },
     {
       "id": "performing-3",
@@ -3454,7 +3945,10 @@
       "cycle1201GrowthPercent": 46.68,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 32163,
+      "cycle1223Added": 3795,
+      "cycle1223GrowthPercent": 11.8
     },
     {
       "id": "computing-1",
@@ -3475,7 +3969,10 @@
       "cycle1201GrowthPercent": 47.36,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 34278,
+      "cycle1223Added": 3822,
+      "cycle1223GrowthPercent": 11.15
     },
     {
       "id": "computing-2",
@@ -3496,7 +3993,10 @@
       "cycle1201GrowthPercent": 47,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 34721,
+      "cycle1223Added": 3643,
+      "cycle1223GrowthPercent": 10.49
     },
     {
       "id": "computing-3",
@@ -3517,7 +4017,10 @@
       "cycle1201GrowthPercent": 44.24,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 35878,
+      "cycle1223Added": 4106,
+      "cycle1223GrowthPercent": 11.44
     },
     {
       "id": "technology-1",
@@ -3538,7 +4041,10 @@
       "cycle1201GrowthPercent": 43.58,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 35240,
+      "cycle1223Added": 3771,
+      "cycle1223GrowthPercent": 10.7
     },
     {
       "id": "technology-2",
@@ -3559,7 +4065,10 @@
       "cycle1201GrowthPercent": 45.16,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 34480,
+      "cycle1223Added": 3714,
+      "cycle1223GrowthPercent": 10.77
     },
     {
       "id": "technology-3",
@@ -3580,7 +4089,10 @@
       "cycle1201GrowthPercent": 43.16,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 35335,
+      "cycle1223Added": 3672,
+      "cycle1223GrowthPercent": 10.39
     },
     {
       "id": "health-1",
@@ -3601,7 +4113,10 @@
       "cycle1201GrowthPercent": 41.14,
       "remainingTo25Percent": 0,
       "drillQuestions": 16,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 38616,
+      "cycle1223Added": 3853,
+      "cycle1223GrowthPercent": 9.98
     },
     {
       "id": "health-2",
@@ -3622,7 +4137,10 @@
       "cycle1201GrowthPercent": 40.45,
       "remainingTo25Percent": 0,
       "drillQuestions": 16,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 37610,
+      "cycle1223Added": 3673,
+      "cycle1223GrowthPercent": 9.77
     },
     {
       "id": "health-3",
@@ -3643,7 +4161,10 @@
       "cycle1201GrowthPercent": 38.26,
       "remainingTo25Percent": 0,
       "drillQuestions": 16,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 40078,
+      "cycle1223Added": 3980,
+      "cycle1223GrowthPercent": 9.93
     },
     {
       "id": "pe-1",
@@ -3664,7 +4185,10 @@
       "cycle1201GrowthPercent": 38.05,
       "remainingTo25Percent": 0,
       "drillQuestions": 16,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 38638,
+      "cycle1223Added": 3690,
+      "cycle1223GrowthPercent": 9.55
     },
     {
       "id": "pe-2",
@@ -3685,7 +4209,10 @@
       "cycle1201GrowthPercent": 37.7,
       "remainingTo25Percent": 0,
       "drillQuestions": 16,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 38786,
+      "cycle1223Added": 3583,
+      "cycle1223GrowthPercent": 9.24
     },
     {
       "id": "pe-3",
@@ -3706,7 +4233,10 @@
       "cycle1201GrowthPercent": 38.71,
       "remainingTo25Percent": 0,
       "drillQuestions": 16,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 39318,
+      "cycle1223Added": 3767,
+      "cycle1223GrowthPercent": 9.58
     },
     {
       "id": "home-1",
@@ -3727,7 +4257,10 @@
       "cycle1201GrowthPercent": 46.82,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 33590,
+      "cycle1223Added": 3649,
+      "cycle1223GrowthPercent": 10.86
     },
     {
       "id": "home-2",
@@ -3748,7 +4281,10 @@
       "cycle1201GrowthPercent": 44.74,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 34617,
+      "cycle1223Added": 3669,
+      "cycle1223GrowthPercent": 10.6
     },
     {
       "id": "home-3",
@@ -3769,7 +4305,10 @@
       "cycle1201GrowthPercent": 44.83,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 34966,
+      "cycle1223Added": 3607,
+      "cycle1223GrowthPercent": 10.32
     },
     {
       "id": "scout-1",
@@ -3790,7 +4329,10 @@
       "cycle1201GrowthPercent": 42.85,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 35484,
+      "cycle1223Added": 3786,
+      "cycle1223GrowthPercent": 10.67
     },
     {
       "id": "scout-2",
@@ -3811,7 +4353,10 @@
       "cycle1201GrowthPercent": 42.96,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 35189,
+      "cycle1223Added": 3654,
+      "cycle1223GrowthPercent": 10.38
     },
     {
       "id": "scout-3",
@@ -3832,7 +4377,10 @@
       "cycle1201GrowthPercent": 42.83,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 35003,
+      "cycle1223Added": 3723,
+      "cycle1223GrowthPercent": 10.64
     },
     {
       "id": "guidance-1",
@@ -3853,7 +4401,10 @@
       "cycle1201GrowthPercent": 41.13,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 35841,
+      "cycle1223Added": 3722,
+      "cycle1223GrowthPercent": 10.38
     },
     {
       "id": "guidance-2",
@@ -3874,7 +4425,10 @@
       "cycle1201GrowthPercent": 41.15,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 37114,
+      "cycle1223Added": 3590,
+      "cycle1223GrowthPercent": 9.67
     },
     {
       "id": "guidance-3",
@@ -3895,7 +4449,10 @@
       "cycle1201GrowthPercent": 39.86,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 38189,
+      "cycle1223Added": 3922,
+      "cycle1223GrowthPercent": 10.27
     },
     {
       "id": "local-1",
@@ -3916,7 +4473,10 @@
       "cycle1201GrowthPercent": 45.39,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 36112,
+      "cycle1223Added": 3730,
+      "cycle1223GrowthPercent": 10.33
     },
     {
       "id": "local-2",
@@ -3937,7 +4497,10 @@
       "cycle1201GrowthPercent": 49,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 32763,
+      "cycle1223Added": 3675,
+      "cycle1223GrowthPercent": 11.22
     },
     {
       "id": "local-3",
@@ -3958,7 +4521,10 @@
       "cycle1201GrowthPercent": 45.1,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 33958,
+      "cycle1223Added": 3669,
+      "cycle1223GrowthPercent": 10.8
     },
     {
       "id": "local-4",
@@ -3979,7 +4545,10 @@
       "cycle1201GrowthPercent": 46.25,
       "remainingTo25Percent": 0,
       "drillQuestions": 13,
-      "writtenQuestions": 1
+      "writtenQuestions": 1,
+      "cycle1223Before": 33555,
+      "cycle1223Added": 3797,
+      "cycle1223GrowthPercent": 11.32
     }
   ]
 }

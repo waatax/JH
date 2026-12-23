@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#193e35">
-<meta name="description" content="108 課綱國中三年 21 科 188 單元總表：每單元附線上重點筆記、A4 講義 PDF、對應的會考歷屆題練習，並可勾選已掌握單元追蹤進度。">
-<title>108 課綱國中單元總表（188 單元）｜知行學院</title>
+<meta name="description" content="108 課綱國中三年 21 科 188 單元總表：每單元附官方 108 課綱代碼、預備與段考重點速覽、線上教學、重點筆記、A4 講義 PDF，以及已校核對應的歷屆會考題一鍵專練。">
+<title>108 課綱國中單元總表（188 單元・依單元練會考題）｜知行學院</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23193e35'/%3E%3Cpath d='M10 11h8l3 4 3-4h6v19h-8l-2 3-2-3h-8z' fill='%23d6fa77'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../lite/lite.css">
 <style>
-.layout{display:grid;grid-template-columns:250px 1fr;gap:16px;align-items:start}
+.layout{display:grid;grid-template-columns:255px 1fr;gap:16px;align-items:start}
 @media (max-width:860px){.layout{grid-template-columns:1fr}}
 .side{position:sticky;top:72px}
 @media (max-width:860px){.side{position:static}}
@@ -23,13 +23,18 @@
 .dom{font-size:12px;color:var(--muted);margin:10px 10px 2px;font-weight:700;letter-spacing:.05em}
 @media (max-width:860px){.subj-list{display:flex;overflow-x:auto;gap:6px;padding-bottom:4px}.subj-btn{width:auto;white-space:nowrap;border:1px solid var(--line)}.dom{display:none}.subj-btn .n{display:none}}
 .term{margin-top:18px}
-.term h3{font-size:16px;margin:0 0 8px;color:var(--muted)}
-.unit{display:grid;grid-template-columns:auto 1fr;gap:12px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:8px}
+.term h3{font-size:16px;margin:0 0 8px;color:var(--muted);display:flex;align-items:center;gap:8px}
+.unit{display:grid;grid-template-columns:auto 1fr;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:10px}
 .unit.done{background:var(--ok-bg)}
 .unit input{width:22px;height:22px;margin-top:3px;accent-color:var(--ok);cursor:pointer}
-.unit h4{margin:0;font-size:17px}
-.unit p{margin:2px 0 8px;color:var(--muted);font-size:14px}
+.unit h4{margin:0;font-size:17px;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.unit p{margin:4px 0 8px;color:var(--muted);font-size:14px}
+.unit-meta{display:flex;flex-wrap:wrap;gap:5px;margin:4px 0 8px}
+.cap-badge{background:var(--lime);color:#193e35;font-weight:800;font-size:12px;padding:2px 8px;border-radius:999px}
 .acts{display:flex;flex-wrap:wrap;gap:6px}
+.preview-box{margin-top:8px;font-size:13px;border-top:1px dashed var(--line);padding-top:6px}
+.preview-box summary{cursor:pointer;color:var(--accent);font-weight:700}
+.preview-box p{margin:4px 0;color:var(--ink)}
 .subj-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:6px}
 .subj-head h2{margin:0}
 .prog{display:flex;align-items:center;gap:10px;font-size:14px}.prog .bar{flex:1}
@@ -44,26 +49,27 @@ mark{background:var(--lime);color:#193e35;border-radius:3px}
 <main id="main" class="wrap" tabindex="-1">
   <section class="hero">
     <h1>108 課綱・國中三年單元總表</h1>
-    <p>八大領域 21 科、七上到九下共 <b>188</b> 個單元。每個單元都有線上學習、重點筆記與可列印的 A4 講義；會考考科可一鍵練本科歷屆會考題。勾選「已掌握」，進度一目了然。</p>
+    <p>八大領域 21 科、七上到九下共 <b>188</b> 個單元。每單元完整對照官方 108 課綱代碼、預備／段考／會考三階教學與講義，並精準串聯 <b>109–115 年歷屆會考真題</b>——看到哪個單元弱，直接一鍵練該單元歷屆會考題！</p>
     <div class="stats" id="stats"></div>
   </section>
 
   <div class="layout">
-    <aside class="card side" aria-label="科目">
-      <input class="input" id="q" type="search" placeholder="搜尋單元，例如：二次函數、光合作用" aria-label="搜尋單元">
-      <div class="chips" id="grade" role="group" aria-label="年級" style="margin:10px 0"></div>
+    <aside class="card side" aria-label="科目與篩選">
+      <input class="input" id="q" type="search" placeholder="搜尋單元、觀念或 108 代碼" aria-label="搜尋單元">
+      <div class="chips" id="grade" role="group" aria-label="年級" style="margin:10px 0 6px"></div>
+      <div class="chips" id="hot-filter" role="group" aria-label="篩選模式" style="margin:0 0 10px"></div>
       <div class="subj-list" id="subjects" role="group" aria-label="科目"></div>
     </aside>
     <section>
       <div class="card" id="content" aria-live="polite"></div>
       <div class="card">
-        <h2>📚 總複習資源</h2>
+        <h2>📚 總複習與段考／會考資源</h2>
         <div class="res" id="resources"></div>
       </div>
     </section>
   </div>
 </main>
-<p class="foot">單元內容依教育部《十二年國民基本教育課程綱要》國民中學階段整理，並對照康軒、翰林、南一版本進度；講義為本站原創整理。</p>
+<p class="foot">單元內容依教育部《十二年國民基本教育課程綱要》國民中學階段整理，並對照康軒、翰林、南一版本進度；歷屆會考題單元對照已依官方 108 代碼與重新對照完成建檔。</p>
 <script type="module">
 import { DATA } from '../lite/data.js';
 import { mountShell, $, $$, esc, fmtSize, store, CAP_SUBJECT_OF } from '../lite/shell.js';
@@ -76,16 +82,18 @@ const TERM = { '7-1': '七年級上學期', '7-2': '七年級下學期', '8-1': 
 let done = new Set(store.get('mastered', []));
 let subj = store.get('syl-subject', 'math');
 let grade = store.get('syl-grade', 'all');
+let hotOnly = store.get('syl-hot', false);
 let query = '';
 
 function stats() {
   const core = DATA.units.filter(u => CORE.includes(u.s));
   const coreDone = core.filter(u => done.has(u.id)).length;
-  $('#stats').innerHTML = `<span><b>${done.size}</b>／188 單元已掌握</span><span>會考考科 <b>${coreDone}</b>／${core.length}</span><span>每單元附 <b>講義＋筆記</b></span>`;
+  $('#stats').innerHTML = `<span><b>${done.size}</b>／188 單元已掌握</span><span>會考考科 <b>${coreDone}</b>／${core.length}</span><span><b>${DATA.stats.mappedUnits}</b> 單元直練歷屆會考題</span><span>共 <b>${DATA.stats.questions.toLocaleString()}</b> 題已對照</span>`;
 }
 
 function renderSide() {
   $('#grade').innerHTML = [['all', '全部'], ['7', '七年級'], ['8', '八年級'], ['9', '九年級']].map(([v, t]) => `<button class="chip" type="button" data-v="${v}" aria-pressed="${grade === v}">${t}</button>`).join('');
+  $('#hot-filter').innerHTML = `<button class="chip" type="button" data-hot="1" aria-pressed="${hotOnly}">🔥 只看高頻會考單元（≥8 題）</button>`;
   let lastDom = '', html = '';
   const order = [...CORE, ...DATA.subjects.map(s => s.id).filter(id => !CORE.includes(id))];
   order.forEach((id, i) => {
@@ -101,36 +109,50 @@ function renderSide() {
 const hl = t => query ? esc(t).replaceAll(esc(query), `<mark>${esc(query)}</mark>`) : esc(t);
 
 function unitRow(u) {
+  const codes = (u.codes || []).slice(0, 3);
   return `<article class="unit ${done.has(u.id) ? 'done' : ''}"><input type="checkbox" data-u="${u.id}" ${done.has(u.id) ? 'checked' : ''} aria-label="標記「${esc(u.title)}」已掌握">
-    <div><h4>${hl(u.title)}</h4><p>${hl(u.c)}</p><div class="acts">
-      <a class="btn sm" href="../#/lesson/${u.id}">▶ 線上學習・${u.m} 分</a>
-      ${u.ch ? `<a class="btn sm ghost" href="../notes/chapters/${u.id}.html">📖 重點筆記</a>` : ''}
-      ${u.h ? `<a class="btn sm ghost" href="../downloads/handouts/${u.id}.pdf" download="${esc(S[u.s].name)}-${esc(u.title)}-講義.pdf">⬇ 講義 PDF</a>` : ''}
-    </div></div></article>`;
+    <div>
+      <h4>${hl(u.title)}${u.cap > 0 ? `<span class="cap-badge" title="109–115 年會考對應本單元題數">🔥 會考 ${u.cap} 題</span>` : ''}</h4>
+      <p>${hl(u.c)}</p>
+      ${codes.length ? `<div class="unit-meta">${codes.map(c => `<span class="tag">108：${esc(c)}</span>`).join('')}</div>` : ''}
+      <div class="acts">
+        <a class="btn sm" href="../#/lesson/${u.id}">▶ 線上教學・${u.m} 分</a>
+        ${u.cap > 0 ? `<a class="btn sm lime" href="../practice/?unit=${u.id}">🎯 練本單元會考題（${u.cap}）</a>` : u.id === 'chinese-16' ? `<a class="btn sm lime" href="../#/writing">✍️ 進入會考寫作演練</a>` : `<a class="btn sm ghost" href="../#/lesson/${u.id}#step-exam-drills">📝 段考／應用練習</a>`}
+        ${u.ch ? `<a class="btn sm ghost" href="../notes/chapters/${u.id}.html">📖 重點筆記</a>` : ''}
+        ${u.h ? `<a class="btn sm ghost" href="../downloads/handouts/${u.id}.pdf" download="${esc(S[u.s].name)}-${esc(u.title)}-講義.pdf">⬇ 講義 PDF</a>` : ''}
+      </div>
+      ${(u.ex || u.pf) ? `<details class="preview-box"><summary>💡 課前預備／段考速覽（典範例題思路 × 易錯提醒）</summary>${u.ex ? `<p><b>典範例題：</b>${esc(u.ex)}</p>` : ''}${u.pf ? `<p><b>易錯避坑：</b>${esc(u.pf)}</p>` : ''}</details>` : ''}
+    </div></article>`;
 }
 
 function renderContent() {
   let list = DATA.units;
   if (grade !== 'all') list = list.filter(u => u.g === Number(grade));
+  if (hotOnly) list = list.filter(u => (u.cap || 0) >= 8);
   let title, head = '';
   if (query) {
-    list = list.filter(u => (u.title + u.c).includes(query));
+    list = list.filter(u => (u.title + u.c + (u.codes || []).join(' ')).includes(query));
     title = `搜尋「${esc(query)}」：${list.length} 個單元`;
   } else {
     list = list.filter(u => u.s === subj);
     const s = S[subj];
     const all = DATA.units.filter(u => u.s === subj);
     const d = all.filter(u => done.has(u.id)).length;
+    const capTotal = all.reduce((n, u) => n + (u.cap || 0), 0);
     title = `${esc(s.name)}`;
-    head = `<div class="prog"><span class="muted">${s.domain}領域・${all.length} 單元</span><div class="bar"><i style="width:${d / all.length * 100}%"></i></div><b>${d}/${all.length}</b></div>
+    head = `<div class="prog"><span class="muted">${s.domain}領域・${all.length} 單元${capTotal ? `・近七年會考對照 ${capTotal} 題次` : ''}</span><div class="bar"><i style="width:${d / all.length * 100}%"></i></div><b>${d}/${all.length}</b></div>
       <div class="acts" style="margin-top:10px">${s.sum ? `<a class="btn sm ghost" href="../notes/pdf/subject-${s.id}.pdf" target="_blank" rel="noopener">📘 ${esc(s.name)}三年總整理 PDF</a>` : ''}
-      ${CAP_SUBJECT_OF[subj] ? `<a class="btn sm" href="../practice/?subject=${CAP_SUBJECT_OF[subj]}">🎯 練${CAP_NAME[CAP_SUBJECT_OF[subj]]}歷屆會考題</a><a class="btn sm ghost" href="../papers/">📄 ${CAP_NAME[CAP_SUBJECT_OF[subj]]}考古題 PDF</a>` : '<span class="muted small">本科不在會考範圍，著重平時學習與實作。</span>'}</div>`;
+      ${CAP_SUBJECT_OF[subj] ? `<a class="btn sm lime" href="../practice/?subject=${CAP_SUBJECT_OF[subj]}">🎯 練${CAP_NAME[CAP_SUBJECT_OF[subj]]}歷屆會考題</a><a class="btn sm ghost" href="../papers/">📄 ${CAP_NAME[CAP_SUBJECT_OF[subj]]}考古題 PDF</a>` : '<span class="muted small">本科不在會考範圍，著重平時學習、素養探究與實作應用。</span>'}
+      <a class="btn sm ghost" href="../#/periodic-exams">📝 段考預備講義</a></div>`;
   }
   const groups = {};
   list.forEach(u => (groups[u.g + '-' + u.t] ||= []).push(u));
   const topics = !query ? DATA.topics.filter(t => t.s === subj) : [];
   $('#content').innerHTML = `<div class="subj-head"><h2>${title}</h2></div>${head}
-    ${Object.keys(groups).sort().map(k => `<div class="term"><h3>${TERM[k] || k}</h3>${groups[k].map(u => query ? unitRow(u).replace('<h4>', `<h4><span class="tag">${esc(S[u.s].name)}・${TERM[u.g + '-' + u.t]?.slice(0, 2)}${u.t === 1 ? '上' : '下'}</span> `) : unitRow(u)).join('')}</div>`).join('') || '<div class="empty">沒有符合的單元，試試其他關鍵字或年級。</div>'}
+    ${Object.keys(groups).sort().map(k => {
+      const termCap = groups[k].reduce((n, u) => n + (u.cap || 0), 0);
+      return `<div class="term"><h3>${TERM[k] || k}${termCap ? `<span class="tag">本學期單元對應會考 ${termCap} 題次</span>` : ''}</h3>${groups[k].map(u => query ? unitRow(u).replace('<h4>', `<h4><span class="tag">${esc(S[u.s].name)}・${TERM[u.g + '-' + u.t]?.slice(0, 2)}${u.t === 1 ? '上' : '下'}</span> `) : unitRow(u)).join('')}</div>`;
+    }).join('') || '<div class="empty">沒有符合的單元，試試放寬關鍵字、年級或關閉高頻篩選。</div>'}
     ${topics.length ? `<div class="term"><h3>專題補強筆記（跨單元、易錯觀念）</h3><div class="res">${topics.map(t => `<a href="../notes/${t.ch ? `chapters/${t.id}.html` : `pdf/${t.id}.pdf`}"><b>${esc(t.title)}</b><span class="muted">線上閱讀・可列印</span></a>`).join('')}</div></div>` : ''}`;
   $$('#content input[data-u]').forEach(c => c.onchange = () => {
     c.checked ? done.add(c.dataset.u) : done.delete(c.dataset.u);
@@ -142,14 +164,16 @@ function renderContent() {
 
 $('#subjects').onclick = e => { const b = e.target.closest('[data-s]'); if (!b) return; subj = b.dataset.s; query = ''; $('#q').value = ''; store.set('syl-subject', subj); renderSide(); renderContent(); if (innerWidth < 860) $('#content').scrollIntoView({ behavior: 'smooth' }); };
 $('#grade').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; grade = b.dataset.v; store.set('syl-grade', grade); renderSide(); renderContent(); };
+$('#hot-filter').onclick = e => { const b = e.target.closest('[data-hot]'); if (!b) return; hotOnly = !hotOnly; store.set('syl-hot', hotOnly); renderSide(); renderContent(); };
 let deb; $('#q').oninput = e => { clearTimeout(deb); deb = setTimeout(() => { query = e.target.value.trim(); renderSide(); renderContent(); }, 150); };
 
 const semName = (g, t) => `${'七八九'[g - 7]}年級${t === 1 ? '上' : '下'}`;
 $('#resources').innerHTML = [
   ...DATA.semesters.map(s => `<a href="../${s.path}" target="_blank" rel="noopener"><b>${semName(s.g, s.t)}・全科複習講義</b><span class="muted">PDF・${fmtSize(s.bytes)}</span></a>`),
   DATA.capGuide ? `<a href="../${DATA.capGuide}" target="_blank" rel="noopener"><b>會考題型與應考策略</b><span class="muted">PDF 指南</span></a>` : '',
+  `<a href="../#/periodic-exams"><b>17 次段考預備講義</b><span class="muted">七上～九下每次段考考點</span></a>`,
   `<a href="../papers/"><b>歷屆會考試題下載</b><span class="muted">102–115 年全科 PDF</span></a>`,
-  `<a href="../practice/"><b>歷屆會考隨機練習</b><span class="muted">1,660 題・自動錯題本</span></a>`,
+  `<a href="../practice/"><b>依課綱單元練會考題</b><span class="muted">1,660 題・自動弱點診斷</span></a>`,
   `<a href="../notes/"><b>課綱重點筆記總目錄</b><span class="muted">A4／A3 可列印版本</span></a>`
 ].join('');
 

@@ -92,7 +92,7 @@
     },
     "trap": "共同點不必是兩文立場完全一致。",
     "unitIds": [
-      "chinese-1"
+      "chinese-5"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -287,7 +287,7 @@
     },
     "trap": "注意原因與結果的先後方向。",
     "unitIds": [
-      "chinese-1"
+      "chinese-4"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -326,8 +326,7 @@
     },
     "trap": "比喻的主體須隨上下句追蹤。",
     "unitIds": [
-      "chinese-2",
-      "chinese-14"
+      "chinese-9"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -366,7 +365,7 @@
     },
     "trap": "根據圖形特徵作辨識，不僅憑三種字體的名稱猜測。",
     "unitIds": [
-      "chinese-1"
+      "chinese-7"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -483,8 +482,7 @@
     },
     "trap": "區分人物對話與作者旁白。",
     "unitIds": [
-      "chinese-2",
-      "chinese-14"
+      "chinese-3"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -523,8 +521,7 @@
     },
     "trap": "不能把 2030 目標年與 2022 開會年混淆。",
     "unitIds": [
-      "chinese-2",
-      "chinese-14"
+      "chinese-15"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -563,8 +560,7 @@
     },
     "trap": "本題問最不可能，須比較理由與指定效果的關聯。",
     "unitIds": [
-      "chinese-2",
-      "chinese-14"
+      "chinese-10"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -603,7 +599,7 @@
     },
     "trap": "既要判斷敬謙，也要判斷親屬關係。",
     "unitIds": [
-      "chinese-1"
+      "chinese-12"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -642,7 +638,7 @@
     },
     "trap": "時間在先不等於形成啟蒙關係。",
     "unitIds": [
-      "chinese-1"
+      "chinese-4"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -681,8 +677,7 @@
     },
     "trap": "不要把良好治績自動補成某種未寫出的政策。",
     "unitIds": [
-      "chinese-2",
-      "chinese-14"
+      "chinese-3"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -760,8 +755,7 @@
     },
     "trap": "追蹤「令」「之」及最後名臣的指涉。",
     "unitIds": [
-      "chinese-2",
-      "chinese-14"
+      "chinese-3"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -800,8 +794,7 @@
     },
     "trap": "題目指定鬚者立場，要看最後回嘲。",
     "unitIds": [
-      "chinese-2",
-      "chinese-14"
+      "chinese-3"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -840,8 +833,7 @@
     },
     "trap": "不可把反諷字面當成真誠工程建議。",
     "unitIds": [
-      "chinese-2",
-      "chinese-14"
+      "chinese-3"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -919,7 +911,7 @@
     },
     "trap": "象徵推論須有後文線索，不能看到內臟就補出陰暗寓意。",
     "unitIds": [
-      "chinese-1"
+      "chinese-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -958,7 +950,7 @@
     },
     "trap": "共同點必須兩節都具備。",
     "unitIds": [
-      "chinese-1"
+      "chinese-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -997,7 +989,7 @@
     },
     "trap": "推論須維持原文範圍，避免把較少變成完全不受。",
     "unitIds": [
-      "chinese-1"
+      "chinese-4"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -1075,8 +1067,7 @@
     },
     "trap": "題目問特定研究者那句話的原因，不是整篇所有限制。",
     "unitIds": [
-      "chinese-2",
-      "chinese-14"
+      "chinese-4"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -1115,7 +1106,7 @@
     },
     "trap": "共同特點需同時有兩篇支持。",
     "unitIds": [
-      "chinese-1"
+      "chinese-5"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -1194,8 +1185,7 @@
     },
     "trap": "不能把鄰居宗教或比喻船貨當成真實職業。",
     "unitIds": [
-      "chinese-2",
-      "chinese-14"
+      "chinese-2"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -1234,7 +1224,7 @@
     },
     "trap": "同一意象的情感作用需依作者實際用語判斷。",
     "unitIds": [
-      "chinese-1"
+      "chinese-14"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -1273,8 +1263,7 @@
     },
     "trap": "三種翰林資訊容易互換，需逐欄對照。",
     "unitIds": [
-      "chinese-2",
-      "chinese-14"
+      "chinese-3"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -1313,7 +1302,7 @@
     },
     "trap": "「學士常兼尚書」不能顛倒成「尚書通常兼供奉」。",
     "unitIds": [
-      "chinese-1"
+      "chinese-2"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -1352,8 +1341,7 @@
     },
     "trap": "禮讓與讓分、局勝與總分是不同概念。",
     "unitIds": [
-      "chinese-2",
-      "chinese-14"
+      "chinese-10"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -1432,8 +1420,7 @@
     },
     "trap": "生物數量變少與行為改變要分開。",
     "unitIds": [
-      "chinese-2",
-      "chinese-14"
+      "chinese-4"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -1472,7 +1459,7 @@
     },
     "trap": "研究地點是保護區，不代表研究了保護區政策效果。",
     "unitIds": [
-      "chinese-1"
+      "chinese-4"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -1550,8 +1537,7 @@
     },
     "trap": "主母與生母、記載與推測必須區分。",
     "unitIds": [
-      "chinese-2",
-      "chinese-14"
+      "chinese-3"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -1590,7 +1576,7 @@
     },
     "trap": "見有看見與被動兩種用法，須依句法判斷。",
     "unitIds": [
-      "chinese-1"
+      "chinese-3"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -1629,8 +1615,7 @@
     },
     "trap": "重點是用人的遠近偏見，不是雞或鳥真的更有價值。",
     "unitIds": [
-      "chinese-2",
-      "chinese-14"
+      "chinese-3"
     ],
     "gap": "",
     "skill": "文意理解",

@@ -4,24 +4,40 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#193e35">
-<meta name="description" content="國中教育會考歷屆選擇題隨機練習：109–115 年國文、英語、英聽、數學、社會、自然 1,660 題原卷題目，即時對答、錯題本、依課綱單元練習。">
-<title>會考歷屆題隨機練習｜知行學院</title>
+<meta name="description" content="國中教育會考歷屆題庫：109–115 年 1,660 題原卷選擇題，完整對照 108 課綱 153 個考科單元，支援依單元練會考題、預備/段考/會考三階篩選、逐題解析、單元觀念速補與自動錯題本。">
+<title>依單元練會考題・歷屆題庫實戰｜知行學院</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23193e35'/%3E%3Cpath d='M10 11h8l3 4 3-4h6v19h-8l-2 3-2-3h-8z' fill='%23d6fa77'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../lite/lite.css">
 <style>
-.wrap{max-width:920px}
-.setup-grid{display:grid;grid-template-columns:1fr 280px;gap:16px;align-items:start}
+.wrap{max-width:980px}
+.setup-grid{display:grid;grid-template-columns:1fr 290px;gap:16px;align-items:start}
 .setup-grid .card{margin-top:0}
-@media (max-width:760px){.setup-grid{grid-template-columns:1fr}}
+@media (max-width:820px){.setup-grid{grid-template-columns:1fr}}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tab-btn{flex:1;min-width:150px;padding:11px 14px;border-radius:12px;border:2px solid var(--line);background:var(--card);font-weight:700;cursor:pointer;text-align:center;transition:all .15s}
+.tab-btn[aria-selected=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.tab-btn[aria-selected=true]{color:#10201a}}
+.tier-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}
+@media (max-width:600px){.tier-grid{grid-template-columns:1fr}}
+.tier-card{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--bg);cursor:pointer;text-align:left;transition:border-color .15s}
+.tier-card:hover,.tier-card.active{border-color:var(--brand);background:var(--ok-bg)}
+.tier-card b{display:block;font-size:15px}
+.tier-card small{color:var(--muted);font-size:12px;display:block;margin-top:2px}
 .kpi{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .kpi div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
 .kpi b{display:block;font-size:24px}
 .subj-acc{display:grid;gap:8px;margin-top:12px;font-size:14px}
 .subj-acc .row{gap:8px}.subj-acc .bar{flex:1}
-.banner{background:var(--ok-bg);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:14px}
+/* 依單元選擇清單 */
+.unit-list{display:grid;gap:8px;max-height:520px;overflow-y:auto;padding-right:4px;margin-top:12px}
+.unit-pick{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--bg)}
+.unit-pick .uinfo{flex:1;min-width:210px}
+.unit-pick h4{margin:0 0 2px;font-size:15px}
+.unit-pick p{margin:0;font-size:13px;color:var(--muted)}
+.unit-pick .uacts{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 /* 作答畫面 */
-.qhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
-.qhead .bar{flex:1;min-width:120px}
+.qhead{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.qhead .bar{flex:1;min-width:100px}
 .timer{font-variant-numeric:tabular-nums;color:var(--muted);font-size:14px}
 .paper{background:#fff;border-radius:12px;border:1px solid var(--line);padding:10px;overflow:auto}
 .paper img{display:block;margin:0 auto;width:100%;max-width:760px}
@@ -36,33 +52,60 @@ details.group summary{cursor:pointer;font-weight:700;padding:6px 0}
 .opt.picked{border-color:var(--brand);background:var(--bg)}
 .opt.right{border-color:var(--ok);background:var(--ok-bg);color:var(--ok)}
 .opt.wrong{border-color:var(--bad);background:var(--bad-bg);color:var(--bad)}
-.feedback{border-radius:14px;padding:14px 16px;margin-bottom:12px}
+/* 回饋與解析面板 */
+.feedback{border-radius:14px;padding:16px 18px;margin-bottom:14px;border:1px solid var(--line)}
 .feedback.ok{background:var(--ok-bg)}.feedback.no{background:var(--bad-bg)}
-.feedback h3{margin:0 0 4px;font-size:18px}
-.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.feedback h3{margin:0 0 6px;font-size:19px}
+.unit-badges{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.unit-pill{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--card);border:1px solid var(--accent);color:var(--ink);text-decoration:none}
+.unit-pill:hover{background:var(--brand);color:#fff}
+.explain-box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:10px;font-size:14px;line-height:1.65}
+.explain-box h4{margin:0 0 6px;font-size:15px;color:var(--accent)}
+.explain-box ol{margin:4px 0 10px;padding-left:20px}
+.explain-box li{margin-bottom:4px}
+.opt-diag{display:grid;gap:6px;margin:8px 0}
+.opt-diag div{padding:6px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line);font-size:13px}
+.opt-diag div.ans-row{border-color:var(--ok);background:var(--ok-bg);font-weight:600}
+.trap-note{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--bad-bg);color:var(--bad);font-size:13px}
+.dist-bars{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.dist-bars.three{grid-template-columns:repeat(3,1fr)}
+.dist-item{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:12px;text-align:center}
+.dist-item.ans{border-color:var(--ok);font-weight:700}
+.mini-teach{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:10px;font-size:14px}
+.mini-teach summary{cursor:pointer;font-weight:700;color:var(--accent)}
+.mini-teach p{margin:6px 0}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .navbtns{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}
 .kbd{font-size:12px;color:var(--muted)}
 kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 5px;font-size:12px;background:var(--card)}
 .dots{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
 .dot{width:32px;height:32px;border-radius:8px;border:1px solid var(--line);background:var(--card);font-size:13px;cursor:pointer}
 .dot.done{background:var(--bg);font-weight:700}.dot.cur{outline:2px solid var(--brand)}
-.dot.right{background:var(--ok-bg);color:var(--ok);border-color:var(--ok)}.dot.wrong{background:var(--bad-bg);color:var(--bad);border-color:var(--bad)}
 .score{font-size:56px;font-weight:900;line-height:1;margin:6px 0}
+.weak-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-top:10px}
+.weak-card{border:1px solid var(--line);border-left:4px solid var(--bad);border-radius:12px;padding:12px;background:var(--bg)}
+.weak-card h4{margin:4px 0;font-size:15px}
 .review-list{display:grid;gap:10px}
 .review-item{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:8px;background:var(--bg);cursor:pointer;text-align:left;width:100%}
 .review-item img{width:120px;height:64px;object-fit:cover;object-position:top;border-radius:8px;background:#fff;flex:none}
+.banner{background:var(--ok-bg);border:1px solid var(--accent);border-radius:12px;padding:12px 14px;margin-bottom:14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
 .hidden{display:none!important}
 </style>
 </head>
 <body>
-<main id="main" class="wrap" tabindex="-1"><div class="card empty">題庫載入中…</div></main>
+<main id="main" class="wrap" tabindex="-1"><div class="card empty">題庫與 108 課綱對照資料載入中…</div></main>
 <script type="module">
 import { DATA } from '../lite/data.js';
 import { mountShell, $, $$, esc, toast, store, shuffle, CAP_SUBJECT_OF } from '../lite/shell.js';
 mountShell(new URLSearchParams(location.search).get('mode') === 'wrong' ? 'review' : 'practice');
 
 const SUBJ = { chinese: '國文', english: '英語閱讀', listening: '英語聽力', math: '數學', social: '社會', science: '自然' };
+const CORE_SUBJS = ['math', 'chinese', 'english', 'biology', 'physics', 'chemistry', 'earth', 'history', 'geography', 'civics'];
 const YEARS = [115, 114, 113, 112, 111, 110, 109];
+const TERMS = ['all', '7-1', '7-2', '8-1', '8-2', '9-1', '9-2'];
+const TERM_LABEL = { all: '全學期', '7-1': '七上', '7-2': '七下', '8-1': '八上', '8-2': '八下', '9-1': '九上', '9-2': '九下' };
+const UMAP = Object.fromEntries(DATA.units.map(u => [u.id, u]));
+const SMAP = Object.fromEntries(DATA.subjects.map(s => [s.id, s]));
 const hasAnalysis = new Set(DATA.analysis.map(a => a.year + '-' + a.s));
 const main = $('#main');
 const params = new URLSearchParams(location.search);
@@ -72,71 +115,352 @@ try { BANK = await (await fetch('./bank.json')).json(); }
 catch { main.innerHTML = '<div class="card empty">題庫載入失敗，請確認網路後重新整理。</div>'; throw new Error('bank'); }
 const Q = Object.fromEntries(BANK.questions.map(q => [q.id, q]));
 
+// Pre-index questions by curriculum unitId
+const BY_UNIT = new Map();
+for (const q of BANK.questions) {
+  for (const uid of (q.u || [])) {
+    if (!BY_UNIT.has(uid)) BY_UNIT.set(uid, []);
+    BY_UNIT.get(uid).push(q);
+  }
+}
+
 // ---------- 紀錄 ----------
 const getWrong = () => store.get('wrong', []).filter(id => Q[id]);
 const setWrong = a => store.set('wrong', [...new Set(a)]);
 const seen = store.get('seen', {});
 const stats = store.get('stats', {});
+const unitStats = store.get('unit-stats', {});
+const masteredUnits = () => new Set(store.get('mastered', []));
+
 function record(q, ok) {
   seen[q.id] = (seen[q.id] || 0) + 1; store.set('seen', seen);
   const s = stats[q.s] || (stats[q.s] = { n: 0, c: 0 }); s.n++; if (ok) s.c++; store.set('stats', stats);
+  for (const uid of (q.u || [])) {
+    const us = unitStats[uid] || (unitStats[uid] = { n: 0, c: 0 });
+    us.n++; if (ok) us.c++;
+  }
+  store.set('unit-stats', unitStats);
   const w = getWrong();
   if (!ok) setWrong([...w, q.id]);
   else if (w.includes(q.id) && session.mode === 'wrong') setWrong(w.filter(x => x !== q.id));
 }
 
-// ---------- 設定畫面 ----------
-const cfg = Object.assign({ subjects: ['chinese', 'english', 'math', 'social', 'science'], years: [...YEARS], count: 10, instant: true }, store.get('cfg', {}));
+// ---------- 設定狀態 ----------
+const cfg = Object.assign({
+  tab: 'unit',
+  unitSubj: 'math',
+  unitTerm: 'all',
+  unitSearch: '',
+  subjects: ['chinese', 'english', 'math', 'social', 'science'],
+  years: [...YEARS],
+  termFilter: 'all',
+  diffTier: 'all', // all | prep (>=65%) | midterm (45-64%) | hard (<45%)
+  count: 10,
+  instant: true,
+  blindUnit: false,
+}, store.get('cfg', {}));
 const saveCfg = () => store.set('cfg', cfg);
 
-function pool(c = cfg) {
-  return BANK.questions.filter(q => c.subjects.includes(q.s) && c.years.includes(q.y));
+function filterByTermAndTier(list, termFilter = cfg.termFilter, diffTier = cfg.diffTier) {
+  return list.filter(q => {
+    if (termFilter !== 'all') {
+      const unitsOk = (q.u || []).some(uid => {
+        const u = UMAP[uid];
+        return u && `${u.g}-${u.t}` === termFilter;
+      });
+      if (!unitsOk) return false;
+    }
+    if (diffTier === 'prep') return q.pr != null && q.pr >= 65;
+    if (diffTier === 'midterm') return q.pr != null && q.pr >= 45 && q.pr < 65;
+    if (diffTier === 'hard') return q.pr != null && q.pr < 45;
+    return true;
+  });
 }
 
+function pool(c = cfg) {
+  const base = BANK.questions.filter(q => c.subjects.includes(q.s) && c.years.includes(q.y));
+  return filterByTermAndTier(base, c.termFilter, c.diffTier);
+}
+
+function unitTagText(uid) {
+  const u = UMAP[uid];
+  if (!u) return uid;
+  const s = SMAP[u.s]?.name || u.s;
+  return `${s}・${TERM_LABEL[`${u.g}-${u.t}`] || ''} ${u.title}`;
+}
+
+function startUnitPractice(uid, countOverride) {
+  const u = UMAP[uid];
+  const qs = BY_UNIT.get(uid) || [];
+  if (!qs.length) return toast('此單元暫無歷屆單選會考題，請從課綱單元頁進入段考／素養模擬練習。');
+  const picked = pick(qs, countOverride || Math.min(qs.length, Math.max(cfg.count, 10)));
+  start(picked, 'unit', u ? `單元專練：${u.title}` : uid, uid);
+}
+
+// ---------- 設定畫面 ----------
 function setup() {
   stopTimer();
-  const only = params.get('subject');
-  if (only && SUBJ[only]) { cfg.subjects = [only]; saveCfg(); params.delete('subject'); history.replaceState(null, '', location.pathname); }
+  const onlyUnit = params.get('unit');
+  if (onlyUnit && UMAP[onlyUnit]) {
+    params.delete('unit');
+    history.replaceState(null, '', location.pathname);
+    const qs = BY_UNIT.get(onlyUnit) || [];
+    if (qs.length) {
+      cfg.tab = 'unit';
+      cfg.unitSubj = UMAP[onlyUnit].s;
+      saveCfg();
+      return startUnitPractice(onlyUnit, qs.length <= 20 ? qs.length : 15);
+    }
+  }
+  const onlySubj = params.get('subject');
+  if (onlySubj && SUBJ[onlySubj]) {
+    cfg.subjects = [onlySubj];
+    cfg.tab = 'random';
+    saveCfg();
+    params.delete('subject');
+    history.replaceState(null, '', location.pathname);
+  }
   const wrong = getWrong();
+  if (params.get('mode') === 'wrong') {
+    params.delete('mode');
+    history.replaceState(null, '', location.pathname);
+    if (wrong.length) return start(shuffle(wrong.map(id => Q[id])), 'wrong', '錯題本重練');
+  }
+
   const total = Object.values(stats).reduce((a, s) => ({ n: a.n + s.n, c: a.c + s.c }), { n: 0, c: 0 });
-  if (params.get('mode') === 'wrong') { params.delete('mode'); history.replaceState(null, '', location.pathname); if (wrong.length) return start(shuffle(wrong.map(id => Q[id])), 'wrong'); }
+  const weakUnits = Object.entries(unitStats)
+    .filter(([uid, st]) => UMAP[uid] && st.n >= 2 && (st.c / st.n) < 0.7)
+    .sort((a, b) => (a[1].c / a[1].n) - (b[1].c / b[1].n))
+    .slice(0, 4);
+
   main.innerHTML = `
-  <section class="hero"><h1>會考歷屆題・隨機練習</h1><p>從 109–115 年會考 <b>${BANK.questions.length.toLocaleString()}</b> 題原卷選擇題中隨機抽題。答錯自動收進錯題本，優先抽你還沒做過的題目。</p></section>
+  <section class="hero">
+    <h1>會考歷屆題・依課綱單元精練</h1>
+    <p>收錄 109–115 年會考 <b>${BANK.questions.length.toLocaleString()}</b> 題原卷選擇題，已全數校核對照 108 課綱 <b>${DATA.stats.mappedUnits}</b> 個考科單元。支援「依課綱單元專練」、「預備／段考／會考三階篩選」，每題作答後直通單元教學與詳解。</p>
+    <div class="stats">
+      <span><b>${DATA.stats.mappedUnits}</b> 課綱單元可直練</span>
+      <span><b>${BANK.questions.length.toLocaleString()}</b> 題完整對照</span>
+      <span><b>${DATA.stats.aiQuestions}</b> 題完整逐題詳解</span>
+      <span><b>${wrong.length}</b> 題錯題待清零</span>
+    </div>
+  </section>
+
+  <div class="tabs" role="tablist" aria-label="練習方式">
+    <button class="tab-btn" role="tab" data-tab="unit" aria-selected="${cfg.tab === 'unit'}">🎯 依課綱單元練會考題</button>
+    <button class="tab-btn" role="tab" data-tab="random" aria-selected="${cfg.tab === 'random'}">🎲 跨單元隨機／三階備戰</button>
+    <button class="tab-btn" role="tab" data-tab="wrong" aria-selected="${cfg.tab === 'wrong'}">📕 錯題本弱點攻堅（${wrong.length}）</button>
+  </div>
+
   <div class="setup-grid">
-    <section class="card">
-      <h2>1．選擇科目</h2>
-      <div class="chips" id="c-subj" role="group" aria-label="科目">${Object.entries(SUBJ).map(([k, t]) => `<button type="button" class="chip" data-v="${k}" aria-pressed="${cfg.subjects.includes(k)}">${t}</button>`).join('')}</div>
-      <h2 style="margin-top:18px">2．選擇年度</h2>
-      <div class="chips" id="c-year" role="group" aria-label="年度"><button type="button" class="chip" data-v="all" aria-pressed="${cfg.years.length === YEARS.length}">全部七年</button>${YEARS.map(y => `<button type="button" class="chip" data-v="${y}" aria-pressed="${cfg.years.includes(y) && cfg.years.length !== YEARS.length}">${y}</button>`).join('')}</div>
-      <h2 style="margin-top:18px">3．題數與模式</h2>
-      <div class="chips" id="c-count" role="group" aria-label="題數">${[5, 10, 20, 30].map(n => `<button type="button" class="chip" data-v="${n}" aria-pressed="${cfg.count === n}">${n} 題</button>`).join('')}</div>
-      <div class="chips" id="c-mode" role="group" aria-label="模式" style="margin-top:10px"><button type="button" class="chip" data-v="1" aria-pressed="${cfg.instant}">✅ 每題立即對答</button><button type="button" class="chip" data-v="0" aria-pressed="${!cfg.instant}">⏱ 模擬考（交卷後對答）</button></div>
-      <p class="muted small" id="pool-info" style="margin:14px 0 10px"></p>
-      <div class="row"><button class="btn lime" id="go" type="button">🎲 開始隨機練習</button>
-      <button class="btn ghost" id="go-wrong" type="button" ${wrong.length ? '' : 'disabled'}>📕 錯題本重練（${wrong.length}）</button></div>
-    </section>
+    <section class="card" id="setup-panel"></section>
     <aside class="card">
       <h2>我的練習紀錄</h2>
-      <div class="kpi"><div><b>${total.n}</b><span class="small muted">累計作答</span></div><div><b>${total.n ? Math.round(total.c / total.n * 100) : 0}%</b><span class="small muted">正確率</span></div></div>
-      <div class="subj-acc">${Object.entries(SUBJ).map(([k, t]) => { const s = stats[k]; const p = s?.n ? Math.round(s.c / s.n * 100) : 0; return `<div class="row"><span style="width:64px">${t}</span><div class="bar"><i style="width:${p}%"></i></div><span style="width:72px;text-align:right" class="muted">${s?.n ? p + '%・' + s.n : '—'}</span></div>`; }).join('')}</div>
-      <p class="muted small" style="margin-bottom:0">紀錄只存在這台裝置的瀏覽器。<button class="btn sm ghost" id="reset" type="button" style="margin-top:8px">清除紀錄</button></p>
+      <div class="kpi">
+        <div><b>${total.n}</b><span class="small muted">累計作答</span></div>
+        <div><b>${total.n ? Math.round(total.c / total.n * 100) : 0}%</b><span class="small muted">總正確率</span></div>
+      </div>
+      <div class="subj-acc">${Object.entries(SUBJ).map(([k, t]) => {
+        const s = stats[k]; const p = s?.n ? Math.round(s.c / s.n * 100) : 0;
+        return `<div class="row"><span style="width:64px">${t}</span><div class="bar"><i style="width:${p}%"></i></div><span style="width:72px;text-align:right" class="muted">${s?.n ? p + '%・' + s.n : '—'}</span></div>`;
+      }).join('')}</div>
+      ${weakUnits.length ? `
+        <h3 style="font-size:15px;margin:16px 0 6px;color:var(--bad)">⚠️ 優先補強課綱單元</h3>
+        <div style="display:grid;gap:6px">${weakUnits.map(([uid, st]) => {
+          const u = UMAP[uid];
+          const pct = Math.round(st.c / st.n * 100);
+          return `<div style="border:1px solid var(--line);border-radius:10px;padding:8px;background:var(--bg);font-size:13px">
+            <b>${esc(u.title)}</b> <span class="muted">(${pct}%・${st.c}/${st.n})</span>
+            <div class="row" style="margin-top:6px;gap:6px">
+              <button class="btn sm lime" type="button" data-quick-unit="${uid}">🎯 再練</button>
+              <a class="btn sm ghost" href="../#/lesson/${uid}">📖 補課</a>
+            </div>
+          </div>`;
+        }).join('')}</div>
+      ` : ''}
+      <p class="muted small" style="margin:14px 0 0">紀錄僅存於這台裝置的瀏覽器。<button class="btn sm ghost" id="reset" type="button" style="margin-top:8px">清除紀錄</button></p>
     </aside>
   </div>`;
-  const info = () => { const n = pool().length; $('#pool-info').textContent = n ? `符合條件的題目共 ${n} 題，本次抽 ${Math.min(cfg.count, n)} 題。` : '請至少選擇一個科目與年度。'; $('#go').disabled = !n; };
+
+  $$('.tab-btn').forEach(b => b.onclick = () => { cfg.tab = b.dataset.tab; saveCfg(); renderSetupPanel(); $$('.tab-btn').forEach(x => x.setAttribute('aria-selected', x.dataset.tab === cfg.tab)); });
+  $$('[data-quick-unit]').forEach(b => b.onclick = () => startUnitPractice(b.dataset.quickUnit));
+  $('#reset').onclick = () => { if (confirm('確定清除這台裝置上的練習紀錄與錯題本嗎？此動作無法復原。')) { ['wrong', 'seen', 'stats', 'unit-stats'].forEach(k => store.set(k, k === 'wrong' ? [] : {})); location.reload(); } };
+  renderSetupPanel();
+}
+
+function renderSetupPanel() {
+  const panel = $('#setup-panel');
+  if (cfg.tab === 'unit') {
+    const mastered = masteredUnits();
+    const qText = (cfg.unitSearch || '').trim();
+    const list = DATA.units.filter(u => {
+      if (!CORE_SUBJS.includes(u.s)) return false;
+      if (qText) return (u.title + u.c + (u.codes || []).join(' ') + (SMAP[u.s]?.name || '')).includes(qText);
+      if (u.s !== cfg.unitSubj) return false;
+      if (cfg.unitTerm !== 'all' && `${u.g}-${u.t}` !== cfg.unitTerm) return false;
+      return true;
+    });
+    const totalInList = list.reduce((n, u) => n + (BY_UNIT.get(u.id)?.length || 0), 0);
+
+    panel.innerHTML = `
+      <h2>依 108 課綱單元精練歷屆會考題</h2>
+      <p class="muted small" style="margin-top:0">選擇科目與學期，直接對準段考或複習進度練歷屆真實會考題；每題答完立刻連結本單元觀念、例題與解析。</p>
+      <input class="input" id="u-search" type="search" value="${esc(cfg.unitSearch || '')}" placeholder="搜尋單元名稱或 108 課綱代碼（例如：二次函數、光合作用、N-7-5）" aria-label="搜尋課綱單元">
+      <div class="chips" id="u-subj" role="group" aria-label="考科" style="margin-top:10px">
+        ${CORE_SUBJS.map(id => `<button type="button" class="chip" data-s="${id}" aria-pressed="${!qText && cfg.unitSubj === id}">${esc(SMAP[id]?.name || id)}</button>`).join('')}
+      </div>
+      <div class="chips" id="u-term" role="group" aria-label="學期" style="margin-top:8px">
+        ${TERMS.map(t => `<button type="button" class="chip" data-t="${t}" aria-pressed="${cfg.unitTerm === t}">${TERM_LABEL[t]}</button>`).join('')}
+      </div>
+      <div class="row" style="margin-top:12px">
+        <span class="muted small">顯示 ${list.length} 個單元・共 ${totalInList} 題對應會考題</span>
+        <span class="spacer"></span>
+        ${totalInList ? `<button class="btn sm lime" id="go-subj-term" type="button">🎲 綜合抽練這批單元（${Math.min(cfg.count, totalInList)} 題）</button>` : ''}
+      </div>
+      <div class="unit-list">
+        ${list.map(u => {
+          const qs = BY_UNIT.get(u.id) || [];
+          const us = unitStats[u.id];
+          const acc = us?.n ? `・正確率 ${Math.round(us.c / us.n * 100)}%` : '';
+          const codes = (u.codes || []).slice(0, 3).join(' / ');
+          return `<div class="unit-pick">
+            <div class="uinfo">
+              <h4>${mastered.has(u.id) ? '✅ ' : ''}<span class="tag">${esc(SMAP[u.s]?.name || u.s)}・${TERM_LABEL[`${u.g}-${u.t}`]}</span> ${esc(u.title)}</h4>
+              <p>${esc(u.c)}${codes ? ` <span class="tag">${esc(codes)}</span>` : ''}${acc}</p>
+            </div>
+            <div class="uacts">
+              ${qs.length ? `<button class="btn sm" type="button" data-start-unit="${u.id}">🎯 練 ${qs.length} 題</button>` : `<a class="btn sm ghost" href="../#/writing">✍️ 練寫作</a>`}
+              <a class="btn sm ghost" href="../#/lesson/${u.id}" title="線上教學與例題">📖 教學</a>
+            </div>
+          </div>`;
+        }).join('') || '<div class="empty">此條件沒有符合的課綱單元，請調整搜尋詞或學期篩選。</div>'}
+      </div>`;
+
+    $('#u-search').oninput = e => { cfg.unitSearch = e.target.value; saveCfg(); renderSetupPanel(); $('#u-search').focus(); const len = $('#u-search').value.length; $('#u-search').setSelectionRange(len, len); };
+    $('#u-subj').onclick = e => { const b = e.target.closest('[data-s]'); if (!b) return; cfg.unitSubj = b.dataset.s; cfg.unitSearch = ''; saveCfg(); renderSetupPanel(); };
+    $('#u-term').onclick = e => { const b = e.target.closest('[data-t]'); if (!b) return; cfg.unitTerm = b.dataset.t; saveCfg(); renderSetupPanel(); };
+    $$('[data-start-unit]').forEach(b => b.onclick = () => startUnitPractice(b.dataset.startUnit));
+    if ($('#go-subj-term')) {
+      $('#go-subj-term').onclick = () => {
+        const seenIds = new Set();
+        const combined = [];
+        for (const u of list) for (const q of (BY_UNIT.get(u.id) || [])) if (!seenIds.has(q.id)) { seenIds.add(q.id); combined.push(q); }
+        start(pick(combined, cfg.count), 'unit', `${SMAP[cfg.unitSubj]?.name || ''} ${TERM_LABEL[cfg.unitTerm]}會考綜合練`);
+      };
+    }
+    return;
+  }
+
+  if (cfg.tab === 'wrong') {
+    const wrong = getWrong();
+    if (!wrong.length) {
+      panel.innerHTML = `<h2>📕 錯題本弱點攻堅</h2><div class="empty">目前錯題本是空的！先從「依課綱單元練會考題」或「跨單元隨機」開始作答，答錯的題目會自動歸類到對應的 108 課綱單元。</div>`;
+      return;
+    }
+    const grouped = new Map();
+    for (const id of wrong) {
+      const q = Q[id];
+      const uid = q.u?.[0] || 'other';
+      if (!grouped.has(uid)) grouped.set(uid, []);
+      grouped.get(uid).push(q);
+    }
+    const sortedGroups = [...grouped.entries()].sort((a, b) => b[1].length - a[1].length);
+    panel.innerHTML = `
+      <div class="row"><h2>📕 錯題本（依 108 課綱單元歸類・共 ${wrong.length} 題）</h2><span class="spacer"></span>
+      <button class="btn lime" id="go-all-wrong" type="button">🔥 全部錯題重練</button></div>
+      <p class="muted small">答對就會自動移出錯題本。建議先點「補觀念」看懂該單元核心思維，再一口氣清零錯題！</p>
+      <div class="unit-list">
+        ${sortedGroups.map(([uid, qs]) => {
+          const u = UMAP[uid];
+          return `<div class="unit-pick">
+            <div class="uinfo">
+              <h4>${u ? `<span class="tag">${esc(SMAP[u.s]?.name || u.s)}・${TERM_LABEL[`${u.g}-${u.t}`]}</span> ${esc(u.title)}` : '其他題目'}</h4>
+              <p>待清零 <b>${qs.length}</b> 題：${qs.slice(0, 4).map(q => `${q.y}年#${q.n}`).join('、')}${qs.length > 4 ? '…' : ''}</p>
+            </div>
+            <div class="uacts">
+              <button class="btn sm lime" type="button" data-wrong-unit="${uid}">🎯 重練這 ${qs.length} 題</button>
+              ${u ? `<a class="btn sm ghost" href="../#/lesson/${uid}">📖 補觀念</a>` : ''}
+            </div>
+          </div>`;
+        }).join('')}
+      </div>`;
+    $('#go-all-wrong').onclick = () => start(shuffle(wrong.map(id => Q[id])).slice(0, Math.max(cfg.count, 15)), 'wrong', '錯題本總複習');
+    $$('[data-wrong-unit]').forEach(b => b.onclick = () => {
+      const uid = b.dataset.wrongUnit;
+      const qs = grouped.get(uid) || [];
+      start(shuffle(qs), 'wrong', `錯題清零：${UMAP[uid]?.title || ''}`, uid);
+    });
+    return;
+  }
+
+  // Random / Three-stage prep tab
+  panel.innerHTML = `
+    <h2>三階備考快捷方案（預備・段考・會考）</h2>
+    <div class="tier-grid">
+      <button type="button" class="tier-card ${cfg.diffTier === 'prep' ? 'active' : ''}" data-preset="prep">
+        <b>🌱 預備打底模式</b>
+        <small>挑官方通過率 ≥65% 基礎題・即時對答＋教學</small>
+      </button>
+      <button type="button" class="tier-card ${cfg.diffTier === 'midterm' ? 'active' : ''}" data-preset="midterm">
+        <b>📝 段考精熟模式</b>
+        <small>挑通過率 45–64% 鑑別題・可鎖定學期範圍</small>
+      </button>
+      <button type="button" class="tier-card ${cfg.diffTier === 'hard' ? 'active' : ''}" data-preset="hard">
+        <b>🏆 會考壓軸挑戰</b>
+        <small>挑通過率 &lt;45% 高難度題・衝刺 5A++</small>
+      </button>
+    </div>
+    <h2>1．選擇會考科目</h2>
+    <div class="chips" id="c-subj" role="group" aria-label="科目">${Object.entries(SUBJ).map(([k, t]) => `<button type="button" class="chip" data-v="${k}" aria-pressed="${cfg.subjects.includes(k)}">${t}</button>`).join('')}</div>
+    <h2 style="margin-top:16px">2．課綱學期與難度篩選</h2>
+    <div class="chips" id="c-term" role="group" aria-label="學期">${TERMS.map(t => `<button type="button" class="chip" data-v="${t}" aria-pressed="${cfg.termFilter === t}">${TERM_LABEL[t]}</button>`).join('')}</div>
+    <div class="chips" id="c-tier" role="group" aria-label="難度" style="margin-top:8px">
+      ${[['all', '不限難度'], ['prep', '🌱 基礎 ≥65%'], ['midterm', '📝 中等 45–64%'], ['hard', '🔥 壓軸 <45%']].map(([k, l]) => `<button type="button" class="chip" data-v="${k}" aria-pressed="${cfg.diffTier === k}">${l}</button>`).join('')}
+    </div>
+    <h2 style="margin-top:16px">3．選擇年度與題數</h2>
+    <div class="chips" id="c-year" role="group" aria-label="年度"><button type="button" class="chip" data-v="all" aria-pressed="${cfg.years.length === YEARS.length}">全部七年</button>${YEARS.map(y => `<button type="button" class="chip" data-v="${y}" aria-pressed="${cfg.years.includes(y) && cfg.years.length !== YEARS.length}">${y}</button>`).join('')}</div>
+    <div class="chips" id="c-count" role="group" aria-label="題數" style="margin-top:8px">${[5, 10, 20, 30].map(n => `<button type="button" class="chip" data-v="${n}" aria-pressed="${cfg.count === n}">${n} 題</button>`).join('')}</div>
+    <div class="chips" id="c-mode" role="group" aria-label="模式" style="margin-top:8px">
+      <button type="button" class="chip" data-v="1" aria-pressed="${cfg.instant}">✅ 每題立即對答與教學</button>
+      <button type="button" class="chip" data-v="0" aria-pressed="${!cfg.instant}">⏱ 模擬考（交卷後對答）</button>
+      <button type="button" class="chip" data-v="blind" aria-pressed="${cfg.blindUnit}">🙈 作答前隱藏單元標籤</button>
+    </div>
+    <p class="muted small" id="pool-info" style="margin:14px 0 10px"></p>
+    <div class="row">
+      <button class="btn lime" id="go" type="button">🎲 開始練習</button>
+      <button class="btn ghost" id="go-wrong" type="button" ${getWrong().length ? '' : 'disabled'}>📕 錯題本重練（${getWrong().length}）</button>
+    </div>`;
+
+  const info = () => {
+    const n = pool().length;
+    $('#pool-info').textContent = n ? `符合條件的歷屆會考題共 ${n} 題，本次優先抽未做過的 ${Math.min(cfg.count, n)} 題。` : '此條件沒有題目，請放寬學期、難度或年度篩選（109–110 年無官方通過率數據，選難度篩選時僅含 111–115 年）。';
+    $('#go').disabled = !n;
+  };
+  $$('[data-preset]').forEach(b => b.onclick = () => {
+    const p = b.dataset.preset;
+    cfg.diffTier = cfg.diffTier === p ? 'all' : p;
+    cfg.instant = p !== 'hard';
+    saveCfg();
+    renderSetupPanel();
+  });
   $('#c-subj').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; const v = b.dataset.v; cfg.subjects = cfg.subjects.includes(v) ? cfg.subjects.filter(x => x !== v) : [...cfg.subjects, v]; b.setAttribute('aria-pressed', cfg.subjects.includes(v)); saveCfg(); info(); };
+  $('#c-term').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; cfg.termFilter = b.dataset.v; $$('#c-term .chip').forEach(c => c.setAttribute('aria-pressed', c === b)); saveCfg(); info(); };
+  $('#c-tier').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; cfg.diffTier = b.dataset.v; $$('#c-tier .chip').forEach(c => c.setAttribute('aria-pressed', c === b)); saveCfg(); info(); };
   $('#c-year').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; const v = b.dataset.v;
     if (v === 'all') cfg.years = [...YEARS];
     else { const y = Number(v); const cur = cfg.years.length === YEARS.length ? [] : cfg.years; cfg.years = cur.includes(y) ? cur.filter(x => x !== y) : [...cur, y]; if (!cfg.years.length) cfg.years = [...YEARS]; }
     $$('#c-year .chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.v === 'all' ? cfg.years.length === YEARS.length : cfg.years.includes(Number(c.dataset.v)) && cfg.years.length !== YEARS.length)); saveCfg(); info(); };
   $('#c-count').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; cfg.count = Number(b.dataset.v); $$('#c-count .chip').forEach(c => c.setAttribute('aria-pressed', c === b)); saveCfg(); info(); };
-  $('#c-mode').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; cfg.instant = b.dataset.v === '1'; $$('#c-mode .chip').forEach(c => c.setAttribute('aria-pressed', c === b)); saveCfg(); };
-  $('#go').onclick = () => start(pick(pool(), cfg.count), 'random');
-  $('#go-wrong').onclick = () => start(shuffle(getWrong().map(id => Q[id])).slice(0, Math.max(cfg.count, 10)), 'wrong');
-  $('#reset').onclick = () => { if (confirm('確定清除這台裝置上的練習紀錄與錯題本嗎？此動作無法復原。')) { ['wrong', 'seen', 'stats'].forEach(k => store.set(k, k === 'wrong' ? [] : {})); location.reload(); } };
+  $('#c-mode').onclick = e => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    if (b.dataset.v === 'blind') { cfg.blindUnit = !cfg.blindUnit; b.setAttribute('aria-pressed', cfg.blindUnit); }
+    else { cfg.instant = b.dataset.v === '1'; $$('#c-mode .chip').forEach(c => { if (c.dataset.v !== 'blind') c.setAttribute('aria-pressed', c === b); }); }
+    saveCfg();
+  };
+  $('#go').onclick = () => start(pick(pool(), cfg.count), 'random', '跨單元會考練習');
+  $('#go-wrong').onclick = () => start(shuffle(getWrong().map(id => Q[id])).slice(0, Math.max(cfg.count, 10)), 'wrong', '錯題本重練');
   info();
 }
 
-// 優先抽沒做過的題目，再依做過次數少到多
 function pick(list, n) {
   return shuffle(list).sort((a, b) => (seen[a.id] || 0) - (seen[b.id] || 0)).slice(0, n).sort(() => Math.random() - .5);
 }
@@ -144,11 +468,12 @@ function pick(list, n) {
 // ---------- 作答 ----------
 let session, tick;
 function stopTimer() { clearInterval(tick); }
-function start(list, mode) {
+function start(list, mode, label = '', unitId = null) {
   if (!list.length) return toast('沒有可練習的題目');
-  session = { list, mode, i: 0, ans: {}, instant: mode === 'wrong' || cfg.instant, t0: Date.now(), done: false };
+  session = { list, mode, label, unitId, i: 0, ans: {}, instant: mode === 'wrong' || mode === 'unit' || cfg.instant, t0: Date.now(), done: false };
   stopTimer(); tick = setInterval(() => { const el = $('#timer'); if (el) el.textContent = clock(); }, 1000);
   show();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 const clock = () => { const s = Math.floor((Date.now() - session.t0) / 1000); return `⏱ ${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`; };
 const pdfOf = q => `../downloads/cap/${q.y}-${q.s}.pdf`;
@@ -159,14 +484,27 @@ function show() {
   const g = q.g && BANK.groups[q.g];
   const letters = q.opt.split('');
   const answered = Object.keys(session.ans).length;
+  const primaryUid = q.u?.[0];
+  const primaryUnit = primaryUid ? UMAP[primaryUid] : null;
+  const showPreTag = !cfg.blindUnit && primaryUnit;
+
   main.innerHTML = `
+  ${session.unitId && UMAP[session.unitId] ? `<div class="banner"><div><b>🎯 課綱單元專練：${esc(UMAP[session.unitId].title)}</b><div class="small muted">${esc(UMAP[session.unitId].c)}</div></div><a class="btn sm ghost" href="../#/lesson/${session.unitId}">📖 先看本單元教學</a></div>` : ''}
   <section class="card">
-    <div class="qhead"><b>第 ${i + 1} / ${list.length} 題</b><span class="tag">${q.y} 年・${SUBJ[q.s]}・第 ${q.n} 題</span><div class="bar" aria-hidden="true"><i style="width:${answered / list.length * 100}%"></i></div><span class="timer" id="timer">${clock()}</span>
-    <button class="btn sm ghost" id="quit" type="button">${session.done ? '回到設定' : '結束'}</button></div>
-    ${session.mode === 'wrong' ? '<p class="muted small" style="margin:0 0 8px">📕 錯題本模式：答對就會從錯題本移除。</p>' : ''}
+    <div class="qhead">
+      <b>第 ${i + 1} / ${list.length} 題</b>
+      <span class="tag">${q.y} 年・${SUBJ[q.s]}・第 ${q.n} 題</span>
+      ${q.pr != null ? `<span class="tag" title="心測中心全國考生通過率">通過率 ${q.pr}%</span>` : ''}
+      ${showPreTag ? `<span class="tag hot" title="對照 108 課綱單元">📚 ${esc(primaryUnit.title)}</span>` : ''}
+      <div class="bar" aria-hidden="true"><i style="width:${answered / list.length * 100}%"></i></div>
+      <span class="timer" id="timer">${clock()}</span>
+      <button class="btn sm ghost" id="quit" type="button">${session.done ? '回到設定' : '結束'}</button>
+    </div>
+    ${session.mode === 'wrong' ? '<p class="muted small" style="margin:0 0 8px">📕 錯題本模式：答對就會自動從錯題本移除。</p>' : ''}
     ${g ? `<details class="group" open><summary>📄 題組閱讀（第 ${q.g.match(/g(\d+)-(\d+)/)?.slice(1).join('～') || ''} 題共用）</summary><div class="paper">${g.img.map(s => `<img src="../${s}" alt="題組內容" loading="lazy">`).join('')}</div></details>` : ''}
     ${q.au ? `<p><audio controls preload="none" src="../${q.au}" style="width:100%"></audio></p>` : ''}
     <div class="paper">${q.img.map(s => `<img src="../${s}" alt="${q.y} 年會考${SUBJ[q.s]}第 ${q.n} 題">`).join('')}</div>
+    ${q.ex?.h && !reveal ? `<p class="small muted" style="margin:10px 0 0">💡 思考提示：${esc(q.ex.h)}</p>` : ''}
     <div class="opts ${letters.length === 3 ? 'three' : ''}" role="group" aria-label="選擇答案">${letters.map((L, k) => {
       let cls = a === L ? 'picked' : '';
       if (reveal) cls = L === q.a ? 'right' : a === L ? 'wrong' : '';
@@ -174,10 +512,11 @@ function show() {
     ${reveal ? feedback(q, a) : ''}
     <div class="navbtns"><button class="btn ghost" id="prev" type="button" ${i ? '' : 'disabled'}>← 上一題</button>
       ${!session.done && !session.instant && answered === list.length ? '<button class="btn lime" id="submit" type="button">交卷看成績</button>' : ''}
-      ${i < list.length - 1 ? `<button class="btn" id="next" type="button">${!a && !session.done ? '跳過' : '下一題'} →</button>` : session.done ? '<button class="btn" id="toresult" type="button">回成績單</button>' : session.instant ? `<button class="btn lime" id="submit" type="button" ${a ? '' : 'disabled'}>看成績</button>` : answered < list.length ? `<button class="btn" id="submit" type="button">交卷（尚有 ${list.length - answered} 題未答）</button>` : ''}</div>
+      ${i < list.length - 1 ? `<button class="btn" id="next" type="button">${!a && !session.done ? '跳過' : '下一題'} →</button>` : session.done ? '<button class="btn" id="toresult" type="button">回成績單</button>' : session.instant ? `<button class="btn lime" id="submit" type="button" ${a ? '' : 'disabled'}>看成績與弱點診斷</button>` : answered < list.length ? `<button class="btn" id="submit" type="button">交卷（尚有 ${list.length - answered} 題未答）</button>` : ''}</div>
     ${!session.instant && !session.done ? `<div class="dots" aria-label="題目導覽">${list.map((x, k) => `<button class="dot ${session.ans[x.id] ? 'done' : ''} ${k === i ? 'cur' : ''}" data-k="${k}" type="button">${k + 1}</button>`).join('')}</div>` : ''}
     <p class="kbd">快速鍵：<kbd>1</kbd>–<kbd>4</kbd> 或 <kbd>A</kbd>–<kbd>D</kbd> 作答・<kbd>→</kbd>/<kbd>Enter</kbd> 下一題・<kbd>←</kbd> 上一題</p>
   </section>`;
+
   $$('.opt').forEach(b => b.onclick = () => choose(b.dataset.l));
   $('#prev').onclick = () => go(-1);
   if ($('#next')) $('#next').onclick = () => go(1);
@@ -185,13 +524,60 @@ function show() {
   if ($('#toresult')) $('#toresult').onclick = result;
   $('#quit').onclick = () => { if (session.done || !answered || confirm('確定結束這次練習嗎？已作答的題目會計入紀錄。')) { if (!session.done && answered) finish(); else setup(); } };
   $$('.dot').forEach(d => d.onclick = () => { session.i = Number(d.dataset.k); show(); });
+  $$('[data-drill-unit]').forEach(b => b.onclick = () => startUnitPractice(b.dataset.drillUnit));
 }
 
 function feedback(q, a) {
   const ok = a === q.a;
-  return `<div class="feedback ${ok ? 'ok' : 'no'}" role="status"><h3>${ok ? '✅ 答對了！' : `❌ 正確答案是 ${q.a}`}</h3>
-    <div class="small">${q.k ? `考點：<b>${esc(q.k)}</b>` : ''}${!ok ? `${q.k ? '　' : ''}已加入錯題本` : ''}</div>
-    <div class="links"><a class="btn sm ghost" href="${pdfOf(q)}" target="_blank" rel="noopener">📄 看原卷</a><a class="btn sm ghost" href="../downloads/cap/${q.y}-answers.pdf" target="_blank" rel="noopener">✔ 官方答案</a>${hasAnalysis.has(q.y + '-' + q.s) ? `<a class="btn sm ghost" href="../downloads/cap-analysis/${q.y}-${q.s}.pdf" target="_blank" rel="noopener" title="心測中心逐題說明與全國答對率">📊 官方試題分析（第 ${q.n} 題）</a>` : ''}<a class="btn sm ghost" href="../syllabus/">📚 回課綱單元補觀念</a></div></div>`;
+  const linkedUnits = (q.u || []).map(uid => UMAP[uid]).filter(Boolean);
+  const primary = linkedUnits[0];
+  const letters = q.opt.split('');
+  const opEntries = q.op ? letters.filter(L => Number.isFinite(q.op[L])).map(L => [L, q.op[L]]) : [];
+
+  return `<div class="feedback ${ok ? 'ok' : 'no'}" role="status">
+    <h3>${ok ? '✅ 答對了！' : `❌ 正確答案是 (${q.a})`}</h3>
+    <div class="small">${!ok ? '已自動加入錯題本並歸檔至對應課綱單元。' : '掌握良好！可進一步查看詳解或對應課綱延伸例題。'}</div>
+
+    ${linkedUnits.length ? `<div class="unit-badges">
+      ${linkedUnits.map((u, idx) => `<a class="unit-pill" href="../#/lesson/${u.id}">📚 ${idx === 0 ? '主對應' : '相關'}：${esc(unitTagText(u.id))}</a>`).join('')}
+      ${q.oc?.length ? `<span class="tag">108 課綱代碼：${esc(q.oc.join('、'))}</span>` : ''}
+    </div>` : ''}
+
+    <div class="explain-box">
+      <h4>🎯 ${q.ex?.ai ? '解題關鍵與逐步解析（已核對官方答案）' : '官方評量目標與考情分析'}</h4>
+      ${q.k ? `<p style="margin:0 0 6px"><b>核心考點：</b>${esc(q.k)}</p>` : ''}
+      ${q.ex?.ai ? `
+        <ol>${(q.ex.s || []).map(st => `<li>${esc(st)}</li>`).join('')}</ol>
+        ${Object.keys(q.ex.o || {}).length ? `<div class="opt-diag">${letters.filter(L => q.ex.o[L]).map(L => `<div class="${L === q.a ? 'ans-row' : ''}"><b>(${L})</b> ${esc(q.ex.o[L])}</div>`).join('')}</div>` : ''}
+        ${q.ex.t ? `<div class="trap-note">🛡️ <b>易錯陷阱：</b>${esc(q.ex.t)}</div>` : ''}
+      ` : `<p class="muted small" style="margin:4px 0 0">本題完整詳解可搭配下方「本單元核心觀念速補」與官方試題分析 PDF 核對。</p>`}
+      ${opEntries.length ? `
+        <div style="margin-top:10px">
+          <div class="small muted">📊 全國考生作答分布${q.pr != null ? `（全體通過率 <b>${q.pr}%</b>${q.disc != null ? `・鑑別度 <b>${q.disc}</b>` : ''}）` : ''}：</div>
+          <div class="dist-bars ${letters.length === 3 ? 'three' : ''}">
+            ${opEntries.map(([L, pct]) => `<div class="dist-item ${L === q.a ? 'ans' : ''}">(${L}) ${pct}%${L === q.a ? ' ✓' : ''}</div>`).join('')}
+          </div>
+        </div>
+      ` : ''}
+    </div>
+
+    ${primary ? `
+      <details class="mini-teach" ${!ok ? 'open' : ''}>
+        <summary>📖 隨堂速補：「${esc(primary.title)}」核心觀念・典範例題・避坑提醒</summary>
+        <p><b>核心觀念：</b>${esc(primary.c)}</p>
+        ${primary.ex ? `<p><b>典範例題思路：</b>${esc(primary.ex)}</p>` : ''}
+        ${primary.pf ? `<p><b>常見易錯避坑：</b>${esc(primary.pf)}</p>` : ''}
+      </details>
+    ` : ''}
+
+    <div class="links">
+      ${primary ? `<a class="btn sm" href="../#/lesson/${primary.id}">▶ 完整教學＋段考／會考例題</a>` : ''}
+      ${primary?.ch ? `<a class="btn sm ghost" href="../notes/chapters/${primary.id}.html">📖 單元重點筆記</a>` : ''}
+      ${primary && (BY_UNIT.get(primary.id)?.length || 0) > 1 && session.unitId !== primary.id ? `<button class="btn sm lime" type="button" data-drill-unit="${primary.id}">🎯 再練本單元其他會考題（${BY_UNIT.get(primary.id).length} 題）</button>` : ''}
+      <a class="btn sm ghost" href="${pdfOf(q)}" target="_blank" rel="noopener">📄 原卷 PDF</a>
+      ${hasAnalysis.has(q.y + '-' + q.s) ? `<a class="btn sm ghost" href="../downloads/cap-analysis/${q.y}-${q.s}.pdf${q.ap ? `#page=${q.ap}` : ''}" target="_blank" rel="noopener">📊 官方試題分析（第 ${q.n} 題）</a>` : ''}
+    </div>
+  </div>`;
 }
 
 function choose(L) {
@@ -216,18 +602,69 @@ function result() {
   const wrongQs = list.filter(q => ans[q.id] !== q.a);
   const pct = Math.round(right.length / list.length * 100);
   const by = {};
-  list.forEach(q => { const s = by[q.s] || (by[q.s] = { n: 0, c: 0 }); s.n++; if (ans[q.id] === q.a) s.c++; });
-  const msg = pct >= 90 ? '太強了！保持手感 🎉' : pct >= 70 ? '很穩！把錯題弄懂就更上一層 💪' : pct >= 50 ? '有基礎了，錯題是最好的老師 📘' : '別灰心，先回單元補觀念再來 🌱';
+  const wrongByUnit = new Map();
+  list.forEach(q => {
+    const s = by[q.s] || (by[q.s] = { n: 0, c: 0 }); s.n++;
+    if (ans[q.id] === q.a) s.c++;
+    else {
+      const uid = q.u?.[0];
+      if (uid && UMAP[uid]) {
+        if (!wrongByUnit.has(uid)) wrongByUnit.set(uid, []);
+        wrongByUnit.get(uid).push(q);
+      }
+    }
+  });
+  const msg = pct >= 90 ? '太強了！穩居精熟水準，保持手感 🎉' : pct >= 70 ? '很穩！把下面弱點課綱單元補起來就衝 A++ 💪' : pct >= 50 ? '有基礎了，依弱點單元對症下藥最有效率 📘' : '別灰心，點開對應課綱單元把核心觀念＋例題看懂再挑戰 🌱';
+
   main.innerHTML = `
-  <section class="card" style="text-align:center"><p class="muted" style="margin:0">本次成績</p><div class="score">${pct}<small style="font-size:24px">%</small></div>
-    <p style="margin:0">答對 <b>${right.length}</b> / ${list.length} 題・用時 ${Math.floor(session.sec / 60)} 分 ${session.sec % 60} 秒</p><p class="muted">${msg}</p>
-    <div class="row" style="justify-content:center">${wrongQs.length ? `<button class="btn lime" id="again-wrong" type="button">📕 重練這次錯的 ${wrongQs.length} 題</button>` : ''}<button class="btn" id="again" type="button">🎲 再來一組</button><button class="btn ghost" id="back" type="button">調整設定</button></div></section>
+  <section class="card" style="text-align:center">
+    <p class="muted" style="margin:0">${esc(session.label || '本次練習成績')}</p>
+    <div class="score">${pct}<small style="font-size:24px">%</small></div>
+    <p style="margin:0">答對 <b>${right.length}</b> / ${list.length} 題・用時 ${Math.floor(session.sec / 60)} 分 ${session.sec % 60} 秒</p>
+    <p class="muted">${msg}</p>
+    <div class="row" style="justify-content:center">
+      ${wrongQs.length ? `<button class="btn lime" id="again-wrong" type="button">📕 重練這次錯的 ${wrongQs.length} 題</button>` : ''}
+      <button class="btn" id="again" type="button">🎲 再來一組</button>
+      <button class="btn ghost" id="back" type="button">回到單元與設定</button>
+    </div>
+  </section>
+
+  ${wrongByUnit.size ? `
+    <section class="card">
+      <h2>🎯 108 課綱弱點單元診斷與補強路徑</h2>
+      <p class="muted small" style="margin-top:0">系統已將本次錯題精準定位到對應的 108 課綱單元，建議先補觀念與段考例題，再專練同單元會考題。</p>
+      <div class="weak-grid">
+        ${[...wrongByUnit.entries()].sort((a, b) => b[1].length - a[1].length).map(([uid, qs]) => {
+          const u = UMAP[uid];
+          return `<div class="weak-card">
+            <span class="tag">${esc(SMAP[u.s]?.name || u.s)}・${TERM_LABEL[`${u.g}-${u.t}`]}</span> <span class="small" style="color:var(--bad);font-weight:700">錯 ${qs.length} 題</span>
+            <h4>${esc(u.title)}</h4>
+            <p class="small muted" style="margin:0 0 8px">${esc(u.c)}</p>
+            <div class="row" style="gap:6px">
+              <a class="btn sm" href="../#/lesson/${uid}">📖 進單元補觀念</a>
+              <button class="btn sm ghost" type="button" data-drill-unit="${uid}">🎯 專練此單元 (${BY_UNIT.get(uid)?.length || 0})</button>
+            </div>
+          </div>`;
+        }).join('')}
+      </div>
+    </section>
+  ` : ''}
+
   <section class="card"><h2>各科表現</h2><div class="subj-acc">${Object.entries(by).map(([k, s]) => `<div class="row"><span style="width:72px">${SUBJ[k]}</span><div class="bar"><i style="width:${s.c / s.n * 100}%"></i></div><span class="muted" style="width:56px;text-align:right">${s.c}/${s.n}</span></div>`).join('')}</div></section>
-  ${wrongQs.length ? `<section class="card"><h2>需要再看一次的題目</h2><div class="review-list">${wrongQs.map(q => `<button class="review-item" type="button" data-id="${q.id}"><img src="../${q.img[0]}" alt="" loading="lazy"><span><b>${q.y} 年${SUBJ[q.s]}第 ${q.n} 題</b><br><span class="small muted">你的答案：${ans[q.id] || '未作答'}・正解：${q.a}${q.k ? '・' + esc(q.k) : ''}</span></span></button>`).join('')}</div></section>` : ''}`;
-  $('#again').onclick = () => start(session.mode === 'wrong' ? shuffle(getWrong().map(id => Q[id])).slice(0, Math.max(cfg.count, 10)) : pick(pool(), cfg.count), session.mode === 'wrong' ? 'wrong' : 'random');
+  ${wrongQs.length ? `<section class="card"><h2>需要再看一次的題目（點擊回原題與解析）</h2><div class="review-list">${wrongQs.map(q => {
+    const u = q.u?.[0] ? UMAP[q.u[0]] : null;
+    return `<button class="review-item" type="button" data-id="${q.id}"><img src="../${q.img[0]}" alt="" loading="lazy"><span><b>${q.y} 年${SUBJ[q.s]}第 ${q.n} 題</b>${u ? ` <span class="tag">${esc(u.title)}</span>` : ''}<br><span class="small muted">你的答案：${ans[q.id] || '未作答'}・正解：${q.a}${q.k ? '・' + esc(q.k) : ''}</span></span></button>`;
+  }).join('')}</div></section>` : ''}`;
+
+  $('#again').onclick = () => {
+    if (session.mode === 'unit' && session.unitId) return startUnitPractice(session.unitId);
+    if (session.mode === 'wrong') return start(shuffle(getWrong().map(id => Q[id])).slice(0, Math.max(cfg.count, 10)), 'wrong', '錯題本重練');
+    start(pick(pool(), cfg.count), 'random', '跨單元會考練習');
+  };
   $('#back').onclick = setup;
-  if ($('#again-wrong')) $('#again-wrong').onclick = () => start(shuffle(wrongQs), 'retry');
+  if ($('#again-wrong')) $('#again-wrong').onclick = () => start(shuffle(wrongQs), 'retry', '錯題立即重練', session.unitId);
   $$('.review-item').forEach(b => b.onclick = () => { session.i = list.findIndex(q => q.id === b.dataset.id); show(); });
+  $$('[data-drill-unit]').forEach(b => b.onclick = () => startUnitPractice(b.dataset.drillUnit));
   window.scrollTo(0, 0);
 }
 

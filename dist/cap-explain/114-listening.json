@@ -13,7 +13,7 @@
     },
     "trap": "不能只聽到動物或拍照動作就選，要同時核對兩者。",
     "unitIds": [
-      "english-1"
+      "english-2"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -51,7 +51,8 @@
     },
     "trap": "movie 不一定在電影院觀看，後面的 on her computer 限定媒介。",
     "unitIds": [
-      "english-8"
+      "english-13",
+      "english-2"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -90,7 +91,8 @@
     },
     "trap": "before noon 只表示中午以前，不能忽略圖上的 AM、PM。",
     "unitIds": [
-      "english-8"
+      "english-13",
+      "english-2"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -128,7 +130,8 @@
     },
     "trap": "同樣包含 usually 不代表答對；須看回答的是方式還是時間。",
     "unitIds": [
-      "english-1"
+      "english-8",
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -166,7 +169,8 @@
     },
     "trap": "put 是詢問接下來如何放置，並不是找遺失物的位置。",
     "unitIds": [
-      "english-12"
+      "english-8",
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -204,7 +208,8 @@
     },
     "trap": "要結合第二句的氣味線索，不能只找與廚房有關的物品。",
     "unitIds": [
-      "english-1"
+      "english-13",
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -242,7 +247,7 @@
     },
     "trap": "crazy 的字面重複不能取代對話功能的判斷。",
     "unitIds": [
-      "english-1"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -280,7 +285,8 @@
     },
     "trap": "注意 missed 是已發生的事，不是公車即將到站。",
     "unitIds": [
-      "english-1"
+      "english-3",
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -318,7 +324,8 @@
     },
     "trap": "英文 Yes、No 依實際肯定或否定狀態，不照中文反問語氣機械對應。",
     "unitIds": [
-      "english-1"
+      "english-5",
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -356,7 +363,7 @@
     },
     "trap": "稱讚只是前提，真正的問題是最後一句。",
     "unitIds": [
-      "english-11"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -394,7 +401,8 @@
     },
     "trap": "不能只看 Yes 或 No，還須判斷後面的句子是否解決尋人需求。",
     "unitIds": [
-      "english-8"
+      "english-5",
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -432,7 +440,7 @@
     },
     "trap": "聽到第一個活動名稱就選，會忽略後續否決與結論。",
     "unitIds": [
-      "english-8"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -471,7 +479,8 @@
     },
     "trap": "購物清單以最後更正為準，提到的所有食品不一定都要買。",
     "unitIds": [
-      "english-8"
+      "english-16",
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -509,7 +518,8 @@
     },
     "trap": "對話提到的地名不一定是當下位置。",
     "unitIds": [
-      "english-8"
+      "english-16",
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -547,7 +557,8 @@
     },
     "trap": "close call 中的 call 不可只按電話的常用意思直譯。",
     "unitIds": [
-      "english-8"
+      "english-16",
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -585,7 +596,8 @@
     },
     "trap": "對話中有三組人，不能混淆 yours、your class 與 Lily’s class。",
     "unitIds": [
-      "english-8"
+      "english-16",
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -623,7 +635,7 @@
     },
     "trap": "Why 問原因，不能僅找最後出現的家事能力敘述。",
     "unitIds": [
-      "english-8"
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -662,7 +674,7 @@
     },
     "trap": "dream job 仍可能被拒絕；須追蹤能力聲明與事實不符造成的擔憂。",
     "unitIds": [
-      "english-8"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -700,7 +712,7 @@
     },
     "trap": "主旨題應概括整段內容，不是只抓開頭出現的音樂。",
     "unitIds": [
-      "english-8"
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -739,7 +751,8 @@
     },
     "trap": "說話者提到明年，可能是在諷刺或預測落空，而非宣布日期。",
     "unitIds": [
-      "english-1"
+      "english-16",
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -778,7 +791,8 @@
     },
     "trap": "分清免費飲料與免費點心；預估雨停時間不等於保證開賽時間。",
     "unitIds": [
-      "english-8"
+      "english-16",
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",

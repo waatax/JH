@@ -14,7 +14,7 @@
     },
     "trap": "歸零要調整校準螺絲，不能靠外力把指針暫時移到中央。",
     "unitIds": [
-      "physics-1"
+      "physics-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -53,7 +53,7 @@
     },
     "trap": "區分元素本身與含有該元素的天然化合物。",
     "unitIds": [
-      "chemistry-2"
+      "chemistry-1"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -171,8 +171,7 @@
     },
     "trap": "牆壁長度有限；反射線通過牆壁所在直線，不代表碰到實際牆面。",
     "unitIds": [
-      "physics-3",
-      "physics-14"
+      "physics-3"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -211,7 +210,7 @@
     },
     "trap": "1 μm＝1000 nm，不可忽略單位差。",
     "unitIds": [
-      "biology-1"
+      "physics-1"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -289,8 +288,7 @@
     },
     "trap": "震度、規模與預警時間是不同資訊。",
     "unitIds": [
-      "earth-1",
-      "earth-7"
+      "earth-11"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -329,7 +327,8 @@
     },
     "trap": "水珠來自空氣中的水蒸氣，不是牆面自行產水。",
     "unitIds": [
-      "physics-4"
+      "chemistry-8",
+      "chemistry-1"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -368,7 +367,6 @@
     },
     "trap": "先辨認圖的標號再配功能。",
     "unitIds": [
-      "biology-4",
       "biology-13"
     ],
     "gap": "",
@@ -408,7 +406,7 @@
     },
     "trap": "圖表示動作後的氣量，須先轉換成動作種類。",
     "unitIds": [
-      "physics-5"
+      "biology-9"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -447,7 +445,8 @@
     },
     "trap": "產量和速率是不同量。",
     "unitIds": [
-      "chemistry-7"
+      "chemistry-7",
+      "chemistry-11"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -486,8 +485,8 @@
     },
     "trap": "「雜交」和扦插、分株等無性繁殖不同。",
     "unitIds": [
-      "biology-5",
-      "biology-11"
+      "biology-11",
+      "biology-5"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -526,8 +525,7 @@
     },
     "trap": "依亮面寬度的增減與左右方向一起判斷。",
     "unitIds": [
-      "earth-4",
-      "earth-10"
+      "earth-4"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -566,7 +564,6 @@
     },
     "trap": "同一天與隔天滿潮時間略有延後。",
     "unitIds": [
-      "earth-4",
       "earth-10"
     ],
     "gap": "",
@@ -645,7 +642,7 @@
     },
     "trap": "被另一星體繞行，不一定是恆星。",
     "unitIds": [
-      "earth-12"
+      "earth-5"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -684,7 +681,7 @@
     },
     "trap": "排水法不適合所有不規則固體。",
     "unitIds": [
-      "physics-1"
+      "chemistry-1"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -723,7 +720,8 @@
     },
     "trap": "二氧化碳的氧來自外界氧氣，產物質量可超過甲烷質量。",
     "unitIds": [
-      "chemistry-6"
+      "chemistry-14",
+      "chemistry-3"
     ],
     "gap": "",
     "skill": "運算求解",
@@ -762,7 +760,7 @@
     },
     "trap": "排泄器官與排泄物通道功能不同。",
     "unitIds": [
-      "physics-10"
+      "biology-9"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -801,7 +799,7 @@
     },
     "trap": "抽樣估計有不確定性，且總數不等於黑魚數。",
     "unitIds": [
-      "biology-14"
+      "biology-6"
     ],
     "gap": "",
     "skill": "運算求解",
@@ -840,7 +838,7 @@
     },
     "trap": "「若條件成立則平衡」不能倒推成「只有這種條件才平衡」。",
     "unitIds": [
-      "physics-1"
+      "physics-6"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -879,7 +877,7 @@
     },
     "trap": "對照實驗須控制其餘條件。",
     "unitIds": [
-      "physics-8"
+      "physics-1"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -918,7 +916,8 @@
     },
     "trap": "同一物質在兩個作用中的反應物、產物位置不同。",
     "unitIds": [
-      "biology-2"
+      "biology-2",
+      "biology-8"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -957,7 +956,6 @@
     },
     "trap": "3：1 是機率預期，抽 100 次不必剛好 75：25。",
     "unitIds": [
-      "biology-5",
       "biology-11"
     ],
     "gap": "",
@@ -997,8 +995,7 @@
     },
     "trap": "擴張與隱沒的地形不可混淆。",
     "unitIds": [
-      "earth-1",
-      "earth-7"
+      "earth-8"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1037,7 +1034,7 @@
     },
     "trap": "分層主要看溫度分布，不是氣壓停止下降。",
     "unitIds": [
-      "earth-5"
+      "earth-3"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1076,7 +1073,7 @@
     },
     "trap": "每個電器都正常運作，總電流仍可能使延長線超載。",
     "unitIds": [
-      "physics-10"
+      "physics-7"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1115,8 +1112,7 @@
     },
     "trap": "種子有翅不等於松柏類，花才是關鍵分類線索。",
     "unitIds": [
-      "biology-6",
-      "biology-12"
+      "biology-6"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -1156,7 +1152,7 @@
     },
     "trap": "必須扣掉初溫再比較。",
     "unitIds": [
-      "physics-1"
+      "physics-4"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1195,7 +1191,7 @@
     },
     "trap": "要同時核對電源正負及離子方向。",
     "unitIds": [
-      "chemistry-7"
+      "chemistry-9"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1273,7 +1269,7 @@
     },
     "trap": "浮碗外水面應比內水面高，差額排水用來支撐碗體重量。",
     "unitIds": [
-      "physics-1"
+      "physics-8"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1312,8 +1308,8 @@
     },
     "trap": "冷鋒會推進，不能只因出現冷空氣就選冷鋒。",
     "unitIds": [
-      "earth-3",
-      "earth-9"
+      "earth-9",
+      "earth-3"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1353,7 +1349,7 @@
     },
     "trap": "有電流磁場不保證磁針一定改變方向。",
     "unitIds": [
-      "physics-13"
+      "physics-12"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1431,7 +1427,8 @@
     },
     "trap": "產物增加不等於反應被分類為合成作用。",
     "unitIds": [
-      "biology-2"
+      "biology-14",
+      "biology-7"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1470,7 +1467,7 @@
     },
     "trap": "高緯度不是全年都較短或較長。",
     "unitIds": [
-      "earth-9"
+      "earth-4"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1509,7 +1506,7 @@
     },
     "trap": "題目問最先進入的心腔，不能跳過心房。",
     "unitIds": [
-      "biology-4"
+      "biology-3"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -1548,7 +1545,7 @@
     },
     "trap": "總量與濃度必須分開。",
     "unitIds": [
-      "chemistry-4",
+      "chemistry-10",
       "chemistry-5"
     ],
     "gap": "",
@@ -1627,7 +1624,7 @@
     },
     "trap": "平均值須連同取樣方式閱讀。",
     "unitIds": [
-      "biology-1"
+      "chemistry-5"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1666,7 +1663,7 @@
     },
     "trap": "研究問題要與分組依據及實際測量欄位一致。",
     "unitIds": [
-      "biology-1"
+      "chemistry-5"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1705,7 +1702,7 @@
     },
     "trap": "記錄時間是區間終點，13 時柱不是 13～14 時。",
     "unitIds": [
-      "biology-1"
+      "biology-8"
     ],
     "gap": "",
     "skill": "圖表判讀",
@@ -1744,7 +1741,7 @@
     },
     "trap": "題目問最不可能；不能將合理的環境變異都當成錯誤。",
     "unitIds": [
-      "earth-6"
+      "biology-8"
     ],
     "gap": "",
     "skill": "實驗探究",
@@ -1783,7 +1780,8 @@
     },
     "trap": "不計阻力時，重物不會因較重而落得更快。",
     "unitIds": [
-      "physics-5"
+      "physics-15",
+      "physics-6"
     ],
     "gap": "",
     "skill": "實驗探究",
@@ -1861,7 +1859,7 @@
     },
     "trap": "鹽酸與金屬、與碳酸鹽的產氣種類不同。",
     "unitIds": [
-      "biology-1"
+      "chemistry-13"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -1900,7 +1898,7 @@
     },
     "trap": "分母有「全部空氣」與「原氧氣」兩種，需分清。",
     "unitIds": [
-      "physics-1"
+      "chemistry-13"
     ],
     "gap": "",
     "skill": "概念辨析",

@@ -13,7 +13,8 @@
     },
     "trap": "不能只聽 weather 就忽略正在進行的動作。",
     "unitIds": [
-      "english-1"
+      "english-13",
+      "english-2"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -51,7 +52,8 @@
     },
     "trap": "seventeen 與 seventy-seven 要分辨清楚。",
     "unitIds": [
-      "english-1"
+      "english-13",
+      "english-2"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -89,7 +91,8 @@
     },
     "trap": "圖中的想像泡泡不等於正在進行的動作。",
     "unitIds": [
-      "english-8"
+      "english-2",
+      "english-7"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -127,7 +130,7 @@
     },
     "trap": "holiday 與 birthday gift 不是同一個提問。",
     "unitIds": [
-      "english-1"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -165,7 +168,7 @@
     },
     "trap": "不要將對電影的評價誤當成接受邀請。",
     "unitIds": [
-      "english-1"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -203,7 +206,8 @@
     },
     "trap": "bring 與 invite 的受詞不同。",
     "unitIds": [
-      "english-12"
+      "english-8",
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -241,7 +245,8 @@
     },
     "trap": "morning 是下一次見面的時間，不是現在。",
     "unitIds": [
-      "english-1"
+      "english-3",
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -279,7 +284,8 @@
     },
     "trap": "under the table 是背景資訊，並非問桌子歸誰。",
     "unitIds": [
-      "english-1"
+      "english-13",
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -317,7 +323,8 @@
     },
     "trap": "相機不代表對方已經拿出照片給人看。",
     "unitIds": [
-      "english-8"
+      "english-5",
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -355,7 +362,8 @@
     },
     "trap": "finished 是完成，不能誤聽成尚未開始。",
     "unitIds": [
-      "english-1"
+      "english-8",
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -393,7 +401,8 @@
     },
     "trap": "look like 是看起來像，不是想成為。",
     "unitIds": [
-      "english-8"
+      "english-3",
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -431,7 +440,8 @@
     },
     "trap": "題目問接下來要做什麼，不能選已完成的工作。",
     "unitIds": [
-      "english-1"
+      "english-16",
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -469,7 +479,8 @@
     },
     "trap": "對話中出現的時間選項可能是被否決的方案。",
     "unitIds": [
-      "english-8"
+      "english-16",
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -507,7 +518,8 @@
     },
     "trap": "開場的生活忙碌是背景，主題在後面的健康呼籲。",
     "unitIds": [
-      "english-8"
+      "english-16",
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -545,7 +557,7 @@
     },
     "trap": "kiss that cellphone goodbye 是與獎勵告別，不能按字面理解。",
     "unitIds": [
-      "english-8"
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -583,7 +595,7 @@
     },
     "trap": "不能把提問者的看法直接當成受訪者的感受。",
     "unitIds": [
-      "english-8"
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -621,7 +633,7 @@
     },
     "trap": "不熟的片語可由後文例子推義，無須照字面翻成鳥。",
     "unitIds": [
-      "english-8"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -659,7 +671,7 @@
     },
     "trap": "題目問女子會做什麼，不能選另一人的建議。",
     "unitIds": [
-      "english-8"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -697,7 +709,8 @@
     },
     "trap": "男孩說的讀書計畫不等於女子相信的結果。",
     "unitIds": [
-      "english-8"
+      "english-16",
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -735,7 +748,7 @@
     },
     "trap": "對話最後可能改變最初態度。",
     "unitIds": [
-      "english-8"
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -773,7 +786,8 @@
     },
     "trap": "不同的支持理由不代表對計畫持不同立場。",
     "unitIds": [
-      "english-8"
+      "english-16",
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",

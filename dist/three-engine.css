@@ -1032,6 +1032,7 @@ html[data-theme="dark"] .te-ret-pill.st-overlearned { background: #10333b; color
 .lesson[data-cognitive-mode="prune"] #step-kp-playground,
 .lesson[data-cognitive-mode="prune"] #step-realworld,
 .lesson[data-cognitive-mode="prune"] #step-mastery-2026,
+.lesson[data-cognitive-mode="prune"] #step-prep-mastery-2026,
 .lesson[data-cognitive-mode="prune"] #step-tve-periodic,
 .lesson[data-cognitive-mode="prune"] #step-exam-types,
 .lesson[data-cognitive-mode="prune"] #step-exam-drills,
@@ -1041,6 +1042,7 @@ html[data-theme="dark"] .te-ret-pill.st-overlearned { background: #10333b; color
 }
 .lesson[data-cognitive-mode="see"] #step-drill-lab,
 .lesson[data-cognitive-mode="see"] #step-mastery-2026,
+.lesson[data-cognitive-mode="see"] #step-prep-mastery-2026,
 .lesson[data-cognitive-mode="see"] #step-tve-periodic {
   display: none !important;
 }

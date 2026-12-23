@@ -457,8 +457,8 @@
         "english-1:mastery": [
           "info.english-1.kp3",
           "q.english-1.pitfall",
-          "cap.109-english-1",
-          "cap.109-english-4",
+          "cap.109-english-38",
+          "cap.114-english-17",
           "q.english-1.cap.example",
           "q.english-1.cap.followup",
           "q.english-1.archetype.TypeC"
@@ -477,8 +477,8 @@
           "enrich.english-1.0",
           "enrich.english-1.1",
           "q.english-1.pitfall",
-          "cap.109-english-1",
-          "cap.109-english-4",
+          "cap.109-english-38",
+          "cap.114-english-17",
           "q.english-1.cap.example",
           "q.english-1.cap.followup",
           "q.english-1.archetype.TypeC"
@@ -940,6 +940,8 @@
         "english-2:mastery": [
           "info.english-2.kp3",
           "q.english-2.pitfall",
+          "cap.110-listening-1",
+          "cap.110-listening-2",
           "q.english-2.cap.example",
           "q.english-2.cap.followup",
           "q.english-2.archetype.TypeC"
@@ -958,6 +960,8 @@
           "enrich.english-2.0",
           "enrich.english-2.1",
           "q.english-2.pitfall",
+          "cap.110-listening-1",
+          "cap.110-listening-2",
           "q.english-2.cap.example",
           "q.english-2.cap.followup",
           "q.english-2.archetype.TypeC"
@@ -1419,6 +1423,8 @@
         "english-3:mastery": [
           "info.english-3.kp3",
           "q.english-3.pitfall",
+          "cap.109-english-7",
+          "cap.109-english-14",
           "q.english-3.cap.example",
           "q.english-3.cap.followup",
           "q.english-3.archetype.TypeC"
@@ -1437,6 +1443,8 @@
           "enrich.english-3.0",
           "enrich.english-3.1",
           "q.english-3.pitfall",
+          "cap.109-english-7",
+          "cap.109-english-14",
           "q.english-3.cap.example",
           "q.english-3.cap.followup",
           "q.english-3.archetype.TypeC"
@@ -1898,6 +1906,8 @@
         "english-4:mastery": [
           "info.english-4.kp3",
           "q.english-4.pitfall",
+          "cap.109-english-4",
+          "cap.109-english-13",
           "q.english-4.cap.example",
           "q.english-4.cap.followup",
           "q.english-4.archetype.TypeC"
@@ -1916,6 +1926,8 @@
           "enrich.english-4.0",
           "enrich.english-4.1",
           "q.english-4.pitfall",
+          "cap.109-english-4",
+          "cap.109-english-13",
           "q.english-4.cap.example",
           "q.english-4.cap.followup",
           "q.english-4.archetype.TypeC"
@@ -2377,6 +2389,8 @@
         "english-5:mastery": [
           "info.english-5.kp3",
           "q.english-5.pitfall",
+          "cap.110-english-5",
+          "cap.110-english-36",
           "q.english-5.cap.example",
           "q.english-5.cap.followup",
           "q.english-5.archetype.TypeC"
@@ -2395,6 +2409,8 @@
           "enrich.english-5.0",
           "enrich.english-5.1",
           "q.english-5.pitfall",
+          "cap.110-english-5",
+          "cap.110-english-36",
           "q.english-5.cap.example",
           "q.english-5.cap.followup",
           "q.english-5.archetype.TypeC"
@@ -2861,8 +2877,8 @@
         "english-6:mastery": [
           "info.english-6.kp3",
           "q.english-6.pitfall",
-          "cap.111-english-1",
-          "cap.111-english-23",
+          "cap.109-english-2",
+          "cap.109-english-3",
           "q.english-6.cap.example",
           "q.english-6.cap.followup",
           "q.english-6.archetype.TypeC"
@@ -2881,8 +2897,8 @@
           "enrich.english-6.0",
           "enrich.english-6.1",
           "q.english-6.pitfall",
-          "cap.111-english-1",
-          "cap.111-english-23",
+          "cap.109-english-2",
+          "cap.109-english-3",
           "q.english-6.cap.example",
           "q.english-6.cap.followup",
           "q.english-6.archetype.TypeC"
@@ -3344,6 +3360,8 @@
         "english-7:mastery": [
           "info.english-7.kp3",
           "q.english-7.pitfall",
+          "cap.109-english-6",
+          "cap.110-listening-3",
           "q.english-7.cap.example",
           "q.english-7.cap.followup",
           "q.english-7.archetype.TypeC"
@@ -3362,6 +3380,8 @@
           "enrich.english-7.0",
           "enrich.english-7.1",
           "q.english-7.pitfall",
+          "cap.109-english-6",
+          "cap.110-listening-3",
           "q.english-7.cap.example",
           "q.english-7.cap.followup",
           "q.english-7.archetype.TypeC"
@@ -3823,8 +3843,8 @@
         "english-8:mastery": [
           "info.english-8.kp3",
           "q.english-8.pitfall",
-          "cap.109-english-2",
-          "cap.109-english-3",
+          "cap.111-listening-4",
+          "cap.111-listening-7",
           "q.english-8.cap.example",
           "q.english-8.cap.followup",
           "q.english-8.archetype.TypeC"
@@ -3843,8 +3863,8 @@
           "enrich.english-8.0",
           "enrich.english-8.1",
           "q.english-8.pitfall",
-          "cap.109-english-2",
-          "cap.109-english-3",
+          "cap.111-listening-4",
+          "cap.111-listening-7",
           "q.english-8.cap.example",
           "q.english-8.cap.followup",
           "q.english-8.archetype.TypeC"
@@ -4306,6 +4326,8 @@
         "english-9:mastery": [
           "info.english-9.kp3",
           "q.english-9.pitfall",
+          "cap.110-english-14",
+          "cap.110-english-41",
           "q.english-9.cap.example",
           "q.english-9.cap.followup",
           "q.english-9.archetype.TypeC"
@@ -4324,6 +4346,8 @@
           "enrich.english-9.0",
           "enrich.english-9.1",
           "q.english-9.pitfall",
+          "cap.110-english-14",
+          "cap.110-english-41",
           "q.english-9.cap.example",
           "q.english-9.cap.followup",
           "q.english-9.archetype.TypeC"
@@ -4785,6 +4809,8 @@
         "english-10:mastery": [
           "info.english-10.kp3",
           "q.english-10.pitfall",
+          "cap.109-english-15",
+          "cap.110-english-2",
           "q.english-10.cap.example",
           "q.english-10.cap.followup",
           "q.english-10.archetype.TypeC"
@@ -4803,6 +4829,8 @@
           "enrich.english-10.0",
           "enrich.english-10.1",
           "q.english-10.pitfall",
+          "cap.109-english-15",
+          "cap.110-english-2",
           "q.english-10.cap.example",
           "q.english-10.cap.followup",
           "q.english-10.archetype.TypeC"
@@ -5264,8 +5292,7 @@
         "english-11:mastery": [
           "info.english-11.kp3",
           "q.english-11.pitfall",
-          "cap.109-english-8",
-          "cap.109-english-20",
+          "cap.113-english-21",
           "q.english-11.cap.example",
           "q.english-11.cap.followup",
           "q.english-11.archetype.TypeC"
@@ -5284,8 +5311,7 @@
           "enrich.english-11.0",
           "enrich.english-11.1",
           "q.english-11.pitfall",
-          "cap.109-english-8",
-          "cap.109-english-20",
+          "cap.113-english-21",
           "q.english-11.cap.example",
           "q.english-11.cap.followup",
           "q.english-11.archetype.TypeC"
@@ -5746,8 +5772,8 @@
         "english-12:mastery": [
           "info.english-12.kp3",
           "q.english-12.pitfall",
-          "cap.109-english-18",
-          "cap.109-english-21",
+          "cap.109-english-14",
+          "cap.109-english-35",
           "q.english-12.cap.example",
           "q.english-12.cap.followup",
           "q.english-12.archetype.TypeC"
@@ -5766,8 +5792,8 @@
           "enrich.english-12.0",
           "enrich.english-12.1",
           "q.english-12.pitfall",
-          "cap.109-english-18",
-          "cap.109-english-21",
+          "cap.109-english-14",
+          "cap.109-english-35",
           "q.english-12.cap.example",
           "q.english-12.cap.followup",
           "q.english-12.archetype.TypeC"
@@ -6229,6 +6255,8 @@
         "english-13:mastery": [
           "info.english-13.kp3",
           "q.english-13.pitfall",
+          "cap.110-english-13",
+          "cap.110-listening-2",
           "q.english-13.cap.example",
           "q.english-13.cap.followup",
           "q.english-13.archetype.TypeC"
@@ -6247,6 +6275,8 @@
           "enrich.english-13.0",
           "enrich.english-13.1",
           "q.english-13.pitfall",
+          "cap.110-english-13",
+          "cap.110-listening-2",
           "q.english-13.cap.example",
           "q.english-13.cap.followup",
           "q.english-13.archetype.TypeC"
@@ -6708,6 +6738,8 @@
         "english-14:mastery": [
           "info.english-14.kp3",
           "q.english-14.pitfall",
+          "cap.109-english-41",
+          "cap.110-english-10",
           "q.english-14.cap.example",
           "q.english-14.cap.followup",
           "q.english-14.archetype.TypeC"
@@ -6726,6 +6758,8 @@
           "enrich.english-14.0",
           "enrich.english-14.1",
           "q.english-14.pitfall",
+          "cap.109-english-41",
+          "cap.110-english-10",
           "q.english-14.cap.example",
           "q.english-14.cap.followup",
           "q.english-14.archetype.TypeC"
@@ -7187,6 +7221,8 @@
         "english-15:mastery": [
           "info.english-15.kp3",
           "q.english-15.pitfall",
+          "cap.109-english-37",
+          "cap.110-english-12",
           "q.english-15.cap.example",
           "q.english-15.cap.followup",
           "q.english-15.archetype.TypeC"
@@ -7205,6 +7241,8 @@
           "enrich.english-15.0",
           "enrich.english-15.1",
           "q.english-15.pitfall",
+          "cap.109-english-37",
+          "cap.110-english-12",
           "q.english-15.cap.example",
           "q.english-15.cap.followup",
           "q.english-15.archetype.TypeC"
@@ -7671,8 +7709,8 @@
         "english-16:mastery": [
           "info.english-16.kp3",
           "q.english-16.pitfall",
-          "cap.111-english-1",
-          "cap.111-english-23",
+          "cap.109-english-1",
+          "cap.109-english-16",
           "q.english-16.cap.example",
           "q.english-16.cap.followup",
           "q.english-16.archetype.TypeC"
@@ -7691,8 +7729,8 @@
           "enrich.english-16.0",
           "enrich.english-16.1",
           "q.english-16.pitfall",
-          "cap.111-english-1",
-          "cap.111-english-23",
+          "cap.109-english-1",
+          "cap.109-english-16",
           "q.english-16.cap.example",
           "q.english-16.cap.followup",
           "q.english-16.archetype.TypeC"

@@ -555,8 +555,8 @@
         "math-13:mastery": [
           "info.math-13.kp3",
           "q.math-13.pitfall",
+          "cap.109-math-23",
           "cap.110-math-13",
-          "cap.111-math-16",
           "q.math-13.cap.example",
           "q.math-13.cap.followup",
           "q.math-13.archetype.TypeC"
@@ -575,8 +575,8 @@
           "enrich.math-13.0",
           "enrich.math-13.1",
           "q.math-13.pitfall",
+          "cap.109-math-23",
           "cap.110-math-13",
-          "cap.111-math-16",
           "q.math-13.cap.example",
           "q.math-13.cap.followup",
           "q.math-13.archetype.TypeC"
@@ -1162,8 +1162,8 @@
         "math-14:mastery": [
           "info.math-14.kp3",
           "q.math-14.pitfall",
-          "cap.110-math-19",
-          "cap.111-math-23",
+          "cap.109-math-20",
+          "cap.110-math-15",
           "q.math-14.cap.example",
           "q.math-14.cap.followup",
           "q.math-14.archetype.TypeC"
@@ -1182,8 +1182,8 @@
           "enrich.math-14.0",
           "enrich.math-14.1",
           "q.math-14.pitfall",
-          "cap.110-math-19",
-          "cap.111-math-23",
+          "cap.109-math-20",
+          "cap.110-math-15",
           "q.math-14.cap.example",
           "q.math-14.cap.followup",
           "q.math-14.archetype.TypeC"
@@ -1718,8 +1718,8 @@
         "math-15:mastery": [
           "info.math-15.kp3",
           "q.math-15.pitfall",
-          "cap.112-math-3",
-          "cap.112-math-23",
+          "cap.109-math-17",
+          "cap.110-math-19",
           "q.math-15.cap.example",
           "q.math-15.cap.followup",
           "q.math-15.archetype.TypeC"
@@ -1738,8 +1738,8 @@
           "enrich.math-15.0",
           "enrich.math-15.1",
           "q.math-15.pitfall",
-          "cap.112-math-3",
-          "cap.112-math-23",
+          "cap.109-math-17",
+          "cap.110-math-19",
           "q.math-15.cap.example",
           "q.math-15.cap.followup",
           "q.math-15.archetype.TypeC"
@@ -2206,8 +2206,8 @@
         "chinese-4:mastery": [
           "info.chinese-4.kp3",
           "q.chinese-4.pitfall",
-          "cap.111-chinese-1",
-          "cap.111-chinese-10",
+          "cap.109-chinese-1",
+          "cap.109-chinese-14",
           "q.chinese-4.cap.example",
           "q.chinese-4.cap.followup",
           "q.chinese-4.archetype.TypeC"
@@ -2226,8 +2226,8 @@
           "enrich.chinese-4.0",
           "enrich.chinese-4.1",
           "q.chinese-4.pitfall",
-          "cap.111-chinese-1",
-          "cap.111-chinese-10",
+          "cap.109-chinese-1",
+          "cap.109-chinese-14",
           "q.chinese-4.cap.example",
           "q.chinese-4.cap.followup",
           "q.chinese-4.archetype.TypeC"
@@ -2689,6 +2689,8 @@
         "english-4:mastery": [
           "info.english-4.kp3",
           "q.english-4.pitfall",
+          "cap.109-english-4",
+          "cap.109-english-13",
           "q.english-4.cap.example",
           "q.english-4.cap.followup",
           "q.english-4.archetype.TypeC"
@@ -2707,6 +2709,8 @@
           "enrich.english-4.0",
           "enrich.english-4.1",
           "q.english-4.pitfall",
+          "cap.109-english-4",
+          "cap.109-english-13",
           "q.english-4.cap.example",
           "q.english-4.cap.followup",
           "q.english-4.archetype.TypeC"
@@ -3173,6 +3177,8 @@
         "chinese-10:mastery": [
           "info.chinese-10.kp3",
           "q.chinese-10.pitfall",
+          "cap.109-chinese-7",
+          "cap.112-chinese-19",
           "q.chinese-10.cap.example",
           "q.chinese-10.cap.followup",
           "q.chinese-10.archetype.TypeC"
@@ -3191,6 +3197,8 @@
           "enrich.chinese-10.0",
           "enrich.chinese-10.1",
           "q.chinese-10.pitfall",
+          "cap.109-chinese-7",
+          "cap.112-chinese-19",
           "q.chinese-10.cap.example",
           "q.chinese-10.cap.followup",
           "q.chinese-10.archetype.TypeC"
@@ -3652,6 +3660,8 @@
         "english-10:mastery": [
           "info.english-10.kp3",
           "q.english-10.pitfall",
+          "cap.109-english-15",
+          "cap.110-english-2",
           "q.english-10.cap.example",
           "q.english-10.cap.followup",
           "q.english-10.archetype.TypeC"
@@ -3670,6 +3680,8 @@
           "enrich.english-10.0",
           "enrich.english-10.1",
           "q.english-10.pitfall",
+          "cap.109-english-15",
+          "cap.110-english-2",
           "q.english-10.cap.example",
           "q.english-10.cap.followup",
           "q.english-10.archetype.TypeC"
@@ -4224,8 +4236,7 @@
         "math-22:mastery": [
           "info.math-22.kp3",
           "q.math-22.pitfall",
-          "cap.110-math-26",
-          "cap.111-math-16",
+          "cap.113-math-5",
           "q.math-22.cap.example",
           "q.math-22.cap.followup",
           "q.math-22.archetype.TypeC"
@@ -4244,8 +4255,7 @@
           "enrich.math-22.0",
           "enrich.math-22.1",
           "q.math-22.pitfall",
-          "cap.110-math-26",
-          "cap.111-math-16",
+          "cap.113-math-5",
           "q.math-22.cap.example",
           "q.math-22.cap.followup",
           "q.math-22.archetype.TypeC"
@@ -4748,8 +4758,8 @@
         "math-23:mastery": [
           "info.math-23.kp3",
           "q.math-23.pitfall",
-          "cap.109-math-5",
-          "cap.109-math-15",
+          "cap.109-math-22",
+          "cap.112-math-20",
           "q.math-23.cap.example",
           "q.math-23.cap.followup",
           "q.math-23.archetype.TypeC"
@@ -4768,8 +4778,8 @@
           "enrich.math-23.0",
           "enrich.math-23.1",
           "q.math-23.pitfall",
-          "cap.109-math-5",
-          "cap.109-math-15",
+          "cap.109-math-22",
+          "cap.112-math-20",
           "q.math-23.cap.example",
           "q.math-23.cap.followup",
           "q.math-23.archetype.TypeC"
@@ -5307,8 +5317,8 @@
         "math-24:mastery": [
           "info.math-24.kp3",
           "q.math-24.pitfall",
-          "cap.111-math-17",
-          "cap.112-math-8",
+          "cap.109-math-5",
+          "cap.109-math-15",
           "q.math-24.cap.example",
           "q.math-24.cap.followup",
           "q.math-24.archetype.TypeC"
@@ -5327,8 +5337,8 @@
           "enrich.math-24.0",
           "enrich.math-24.1",
           "q.math-24.pitfall",
-          "cap.111-math-17",
-          "cap.112-math-8",
+          "cap.109-math-5",
+          "cap.109-math-15",
           "q.math-24.cap.example",
           "q.math-24.cap.followup",
           "q.math-24.archetype.TypeC"
@@ -5795,8 +5805,8 @@
         "chinese-14:mastery": [
           "info.chinese-14.kp3",
           "q.chinese-14.pitfall",
-          "cap.111-chinese-8",
-          "cap.111-chinese-13",
+          "cap.109-chinese-38",
+          "cap.110-chinese-41",
           "q.chinese-14.cap.example",
           "q.chinese-14.cap.followup",
           "q.chinese-14.archetype.TypeC"
@@ -5815,8 +5825,8 @@
           "enrich.chinese-14.0",
           "enrich.chinese-14.1",
           "q.chinese-14.pitfall",
-          "cap.111-chinese-8",
-          "cap.111-chinese-13",
+          "cap.109-chinese-38",
+          "cap.110-chinese-41",
           "q.chinese-14.cap.example",
           "q.chinese-14.cap.followup",
           "q.chinese-14.archetype.TypeC"
@@ -6293,8 +6303,8 @@
         "physics-4:mastery": [
           "info.physics-4.kp3",
           "q.physics-4.pitfall",
-          "cap.109-science-8",
-          "cap.109-science-15",
+          "cap.109-science-19",
+          "cap.109-science-39",
           "q.physics-4.cap.example",
           "q.physics-4.cap.followup",
           "q.physics-4.archetype.TypeC"
@@ -6313,8 +6323,8 @@
           "enrich.physics-4.0",
           "enrich.physics-4.1",
           "q.physics-4.pitfall",
-          "cap.109-science-8",
-          "cap.109-science-15",
+          "cap.109-science-19",
+          "cap.109-science-39",
           "q.physics-4.cap.example",
           "q.physics-4.cap.followup",
           "q.physics-4.archetype.TypeC"
@@ -6791,8 +6801,8 @@
         "chemistry-3:mastery": [
           "info.chemistry-3.kp3",
           "q.chemistry-3.pitfall",
-          "cap.109-science-23",
-          "cap.110-science-12",
+          "cap.109-science-25",
+          "cap.109-science-54",
           "q.chemistry-3.cap.example",
           "q.chemistry-3.cap.followup",
           "q.chemistry-3.archetype.TypeC"
@@ -6811,8 +6821,8 @@
           "enrich.chemistry-3.0",
           "enrich.chemistry-3.1",
           "q.chemistry-3.pitfall",
-          "cap.109-science-23",
-          "cap.110-science-12",
+          "cap.109-science-25",
+          "cap.109-science-54",
           "q.chemistry-3.cap.example",
           "q.chemistry-3.cap.followup",
           "q.chemistry-3.archetype.TypeC"
@@ -7284,8 +7294,8 @@
         "chemistry-4:mastery": [
           "info.chemistry-4.kp3",
           "q.chemistry-4.pitfall",
-          "cap.109-science-14",
-          "cap.109-science-31",
+          "cap.109-science-13",
+          "cap.109-science-15",
           "q.chemistry-4.cap.example",
           "q.chemistry-4.cap.followup",
           "q.chemistry-4.archetype.TypeC"
@@ -7304,8 +7314,8 @@
           "enrich.chemistry-4.0",
           "enrich.chemistry-4.1",
           "q.chemistry-4.pitfall",
-          "cap.109-science-14",
-          "cap.109-science-31",
+          "cap.109-science-13",
+          "cap.109-science-15",
           "q.chemistry-4.cap.example",
           "q.chemistry-4.cap.followup",
           "q.chemistry-4.archetype.TypeC"
@@ -7772,8 +7782,8 @@
         "chemistry-5:mastery": [
           "info.chemistry-5.kp3",
           "q.chemistry-5.pitfall",
-          "cap.111-science-29",
-          "cap.111-science-41",
+          "cap.109-science-11",
+          "cap.109-science-13",
           "q.chemistry-5.cap.example",
           "q.chemistry-5.cap.followup",
           "q.chemistry-5.archetype.TypeC"
@@ -7792,8 +7802,8 @@
           "enrich.chemistry-5.0",
           "enrich.chemistry-5.1",
           "q.chemistry-5.pitfall",
-          "cap.111-science-29",
-          "cap.111-science-41",
+          "cap.109-science-11",
+          "cap.109-science-13",
           "q.chemistry-5.cap.example",
           "q.chemistry-5.cap.followup",
           "q.chemistry-5.archetype.TypeC"
@@ -8270,8 +8280,8 @@
         "physics-10:mastery": [
           "info.physics-10.kp3",
           "q.physics-10.pitfall",
-          "cap.109-science-37",
-          "cap.110-science-20",
+          "cap.110-science-16",
+          "cap.110-science-27",
           "q.physics-10.cap.example",
           "q.physics-10.cap.followup",
           "q.physics-10.archetype.TypeC"
@@ -8290,8 +8300,8 @@
           "enrich.physics-10.0",
           "enrich.physics-10.1",
           "q.physics-10.pitfall",
-          "cap.109-science-37",
-          "cap.110-science-20",
+          "cap.110-science-16",
+          "cap.110-science-27",
           "q.physics-10.cap.example",
           "q.physics-10.cap.followup",
           "q.physics-10.archetype.TypeC"
@@ -8753,8 +8763,8 @@
         "chemistry-7:mastery": [
           "info.chemistry-7.kp3",
           "q.chemistry-7.pitfall",
-          "cap.109-science-32",
-          "cap.112-science-3",
+          "cap.109-science-11",
+          "cap.110-science-22",
           "q.chemistry-7.cap.example",
           "q.chemistry-7.cap.followup",
           "q.chemistry-7.archetype.TypeC"
@@ -8773,8 +8783,8 @@
           "enrich.chemistry-7.0",
           "enrich.chemistry-7.1",
           "q.chemistry-7.pitfall",
-          "cap.109-science-32",
-          "cap.112-science-3",
+          "cap.109-science-11",
+          "cap.110-science-22",
           "q.chemistry-7.cap.example",
           "q.chemistry-7.cap.followup",
           "q.chemistry-7.archetype.TypeC"
@@ -9241,8 +9251,8 @@
         "chemistry-8:mastery": [
           "info.chemistry-8.kp3",
           "q.chemistry-8.pitfall",
-          "cap.110-science-5",
-          "cap.110-science-13",
+          "cap.112-science-25",
+          "cap.113-science-11",
           "q.chemistry-8.cap.example",
           "q.chemistry-8.cap.followup",
           "q.chemistry-8.archetype.TypeC"
@@ -9261,8 +9271,8 @@
           "enrich.chemistry-8.0",
           "enrich.chemistry-8.1",
           "q.chemistry-8.pitfall",
-          "cap.110-science-5",
-          "cap.110-science-13",
+          "cap.112-science-25",
+          "cap.113-science-11",
           "q.chemistry-8.cap.example",
           "q.chemistry-8.cap.followup",
           "q.chemistry-8.archetype.TypeC"
@@ -9729,6 +9739,8 @@
         "chemistry-9:mastery": [
           "info.chemistry-9.kp3",
           "q.chemistry-9.pitfall",
+          "cap.109-science-26",
+          "cap.111-science-30",
           "q.chemistry-9.cap.example",
           "q.chemistry-9.cap.followup",
           "q.chemistry-9.archetype.TypeC"
@@ -9747,6 +9759,8 @@
           "enrich.chemistry-9.0",
           "enrich.chemistry-9.1",
           "q.chemistry-9.pitfall",
+          "cap.109-science-26",
+          "cap.111-science-30",
           "q.chemistry-9.cap.example",
           "q.chemistry-9.cap.followup",
           "q.chemistry-9.archetype.TypeC"
@@ -10213,8 +10227,8 @@
         "chemistry-10:mastery": [
           "info.chemistry-10.kp3",
           "q.chemistry-10.pitfall",
-          "cap.110-science-45",
-          "cap.111-science-29",
+          "cap.109-science-2",
+          "cap.110-science-15",
           "q.chemistry-10.cap.example",
           "q.chemistry-10.cap.followup",
           "q.chemistry-10.archetype.TypeC"
@@ -10233,8 +10247,8 @@
           "enrich.chemistry-10.0",
           "enrich.chemistry-10.1",
           "q.chemistry-10.pitfall",
-          "cap.110-science-45",
-          "cap.111-science-29",
+          "cap.109-science-2",
+          "cap.110-science-15",
           "q.chemistry-10.cap.example",
           "q.chemistry-10.cap.followup",
           "q.chemistry-10.archetype.TypeC"
@@ -10711,8 +10725,8 @@
         "chemistry-14:mastery": [
           "info.chemistry-14.kp3",
           "q.chemistry-14.pitfall",
-          "cap.112-science-27",
-          "cap.114-science-32",
+          "cap.109-science-26",
+          "cap.109-science-44",
           "q.chemistry-14.cap.example",
           "q.chemistry-14.cap.followup",
           "q.chemistry-14.archetype.TypeC"
@@ -10731,8 +10745,8 @@
           "enrich.chemistry-14.0",
           "enrich.chemistry-14.1",
           "q.chemistry-14.pitfall",
-          "cap.112-science-27",
-          "cap.114-science-32",
+          "cap.109-science-26",
+          "cap.109-science-44",
           "q.chemistry-14.cap.example",
           "q.chemistry-14.cap.followup",
           "q.chemistry-14.archetype.TypeC"
@@ -11204,6 +11218,8 @@
         "history-6:mastery": [
           "info.history-6.kp3",
           "q.history-6.pitfall",
+          "cap.109-social-22",
+          "cap.109-social-24",
           "q.history-6.cap.example",
           "q.history-6.cap.followup",
           "q.history-6.archetype.TypeC"
@@ -11222,6 +11238,8 @@
           "enrich.history-6.0",
           "enrich.history-6.1",
           "q.history-6.pitfall",
+          "cap.109-social-22",
+          "cap.109-social-24",
           "q.history-6.cap.example",
           "q.history-6.cap.followup",
           "q.history-6.archetype.TypeC"
@@ -11693,8 +11711,8 @@
         "geography-5:mastery": [
           "info.geography-5.kp3",
           "q.geography-5.pitfall",
-          "cap.111-social-26",
-          "cap.111-social-40",
+          "cap.109-social-16",
+          "cap.109-social-23",
           "q.geography-5.cap.example",
           "q.geography-5.cap.followup",
           "q.geography-5.archetype.TypeC"
@@ -11713,8 +11731,8 @@
           "enrich.geography-5.0",
           "enrich.geography-5.1",
           "q.geography-5.pitfall",
-          "cap.111-social-26",
-          "cap.111-social-40",
+          "cap.109-social-16",
+          "cap.109-social-23",
           "q.geography-5.cap.example",
           "q.geography-5.cap.followup",
           "q.geography-5.archetype.TypeC"
@@ -12181,8 +12199,8 @@
         "civics-4:mastery": [
           "info.civics-4.kp3",
           "q.civics-4.pitfall",
-          "cap.109-social-30",
-          "cap.109-social-42",
+          "cap.109-social-12",
+          "cap.109-social-13",
           "q.civics-4.cap.example",
           "q.civics-4.cap.followup",
           "q.civics-4.archetype.TypeC"
@@ -12201,8 +12219,8 @@
           "enrich.civics-4.0",
           "enrich.civics-4.1",
           "q.civics-4.pitfall",
-          "cap.109-social-30",
-          "cap.109-social-42",
+          "cap.109-social-12",
+          "cap.109-social-13",
           "q.civics-4.cap.example",
           "q.civics-4.cap.followup",
           "q.civics-4.archetype.TypeC"
@@ -12674,8 +12692,8 @@
         "history-11:mastery": [
           "info.history-11.kp3",
           "q.history-11.pitfall",
-          "cap.111-social-44",
-          "cap.111-social-45",
+          "cap.110-social-39",
+          "cap.111-social-21",
           "q.history-11.cap.example",
           "q.history-11.cap.followup",
           "q.history-11.archetype.TypeC"
@@ -12694,8 +12712,8 @@
           "enrich.history-11.0",
           "enrich.history-11.1",
           "q.history-11.pitfall",
-          "cap.111-social-44",
-          "cap.111-social-45",
+          "cap.110-social-39",
+          "cap.111-social-21",
           "q.history-11.cap.example",
           "q.history-11.cap.followup",
           "q.history-11.archetype.TypeC"
@@ -13167,6 +13185,8 @@
         "civics-8:mastery": [
           "info.civics-8.kp3",
           "q.civics-8.pitfall",
+          "cap.109-social-13",
+          "cap.109-social-26",
           "q.civics-8.cap.example",
           "q.civics-8.cap.followup",
           "q.civics-8.archetype.TypeC"
@@ -13185,6 +13205,8 @@
           "enrich.civics-8.0",
           "enrich.civics-8.1",
           "q.civics-8.pitfall",
+          "cap.109-social-13",
+          "cap.109-social-26",
           "q.civics-8.cap.example",
           "q.civics-8.cap.followup",
           "q.civics-8.archetype.TypeC"
@@ -13656,8 +13678,8 @@
         "history-14:mastery": [
           "info.history-14.kp3",
           "q.history-14.pitfall",
-          "cap.113-social-31",
-          "cap.115-social-31",
+          "cap.109-social-22",
+          "cap.109-social-24",
           "q.history-14.cap.example",
           "q.history-14.cap.followup",
           "q.history-14.archetype.TypeC"
@@ -13676,8 +13698,8 @@
           "enrich.history-14.0",
           "enrich.history-14.1",
           "q.history-14.pitfall",
-          "cap.113-social-31",
-          "cap.115-social-31",
+          "cap.109-social-22",
+          "cap.109-social-24",
           "q.history-14.cap.example",
           "q.history-14.cap.followup",
           "q.history-14.archetype.TypeC"
@@ -14149,8 +14171,8 @@
         "geography-12:mastery": [
           "info.geography-12.kp3",
           "q.geography-12.pitfall",
-          "cap.113-social-7",
-          "cap.114-social-49",
+          "cap.110-social-20",
+          "cap.110-social-51",
           "q.geography-12.cap.example",
           "q.geography-12.cap.followup",
           "q.geography-12.archetype.TypeC"
@@ -14169,8 +14191,8 @@
           "enrich.geography-12.0",
           "enrich.geography-12.1",
           "q.geography-12.pitfall",
-          "cap.113-social-7",
-          "cap.114-social-49",
+          "cap.110-social-20",
+          "cap.110-social-51",
           "q.geography-12.cap.example",
           "q.geography-12.cap.followup",
           "q.geography-12.archetype.TypeC"

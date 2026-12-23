@@ -467,8 +467,8 @@
         "chinese-1:mastery": [
           "info.chinese-1.kp3",
           "q.chinese-1.pitfall",
-          "cap.109-chinese-1",
-          "cap.109-chinese-2",
+          "cap.109-chinese-6",
+          "cap.109-chinese-10",
           "q.chinese-1.cap.example",
           "q.chinese-1.cap.followup",
           "q.chinese-1.archetype.TypeC"
@@ -487,8 +487,8 @@
           "enrich.chinese-1.0",
           "enrich.chinese-1.1",
           "q.chinese-1.pitfall",
-          "cap.109-chinese-1",
-          "cap.109-chinese-2",
+          "cap.109-chinese-6",
+          "cap.109-chinese-10",
           "q.chinese-1.cap.example",
           "q.chinese-1.cap.followup",
           "q.chinese-1.archetype.TypeC"
@@ -960,8 +960,8 @@
         "chinese-2:mastery": [
           "info.chinese-2.kp3",
           "q.chinese-2.pitfall",
-          "cap.111-chinese-8",
-          "cap.111-chinese-13",
+          "cap.109-chinese-37",
+          "cap.109-chinese-41",
           "q.chinese-2.cap.example",
           "q.chinese-2.cap.followup",
           "q.chinese-2.archetype.TypeC"
@@ -980,8 +980,8 @@
           "enrich.chinese-2.0",
           "enrich.chinese-2.1",
           "q.chinese-2.pitfall",
-          "cap.111-chinese-8",
-          "cap.111-chinese-13",
+          "cap.109-chinese-37",
+          "cap.109-chinese-41",
           "q.chinese-2.cap.example",
           "q.chinese-2.cap.followup",
           "q.chinese-2.archetype.TypeC"
@@ -1448,8 +1448,8 @@
         "chinese-3:mastery": [
           "info.chinese-3.kp3",
           "q.chinese-3.pitfall",
-          "cap.111-chinese-14",
-          "cap.112-chinese-12",
+          "cap.109-chinese-5",
+          "cap.109-chinese-18",
           "q.chinese-3.cap.example",
           "q.chinese-3.cap.followup",
           "q.chinese-3.archetype.TypeC"
@@ -1468,8 +1468,8 @@
           "enrich.chinese-3.0",
           "enrich.chinese-3.1",
           "q.chinese-3.pitfall",
-          "cap.111-chinese-14",
-          "cap.112-chinese-12",
+          "cap.109-chinese-5",
+          "cap.109-chinese-18",
           "q.chinese-3.cap.example",
           "q.chinese-3.cap.followup",
           "q.chinese-3.archetype.TypeC"
@@ -1936,8 +1936,8 @@
         "chinese-4:mastery": [
           "info.chinese-4.kp3",
           "q.chinese-4.pitfall",
-          "cap.111-chinese-1",
-          "cap.111-chinese-10",
+          "cap.109-chinese-1",
+          "cap.109-chinese-14",
           "q.chinese-4.cap.example",
           "q.chinese-4.cap.followup",
           "q.chinese-4.archetype.TypeC"
@@ -1956,8 +1956,8 @@
           "enrich.chinese-4.0",
           "enrich.chinese-4.1",
           "q.chinese-4.pitfall",
-          "cap.111-chinese-1",
-          "cap.111-chinese-10",
+          "cap.109-chinese-1",
+          "cap.109-chinese-14",
           "q.chinese-4.cap.example",
           "q.chinese-4.cap.followup",
           "q.chinese-4.archetype.TypeC"
@@ -2424,8 +2424,8 @@
         "chinese-5:mastery": [
           "info.chinese-5.kp3",
           "q.chinese-5.pitfall",
-          "cap.111-chinese-9",
-          "cap.111-chinese-23",
+          "cap.109-chinese-2",
+          "cap.109-chinese-3",
           "q.chinese-5.cap.example",
           "q.chinese-5.cap.followup",
           "q.chinese-5.archetype.TypeC"
@@ -2444,8 +2444,8 @@
           "enrich.chinese-5.0",
           "enrich.chinese-5.1",
           "q.chinese-5.pitfall",
-          "cap.111-chinese-9",
-          "cap.111-chinese-23",
+          "cap.109-chinese-2",
+          "cap.109-chinese-3",
           "q.chinese-5.cap.example",
           "q.chinese-5.cap.followup",
           "q.chinese-5.archetype.TypeC"
@@ -2926,8 +2926,8 @@
         "chinese-6:mastery": [
           "info.chinese-6.kp3",
           "q.chinese-6.pitfall",
-          "cap.109-chinese-6",
-          "cap.109-chinese-21",
+          "cap.110-chinese-6",
+          "cap.111-chinese-16",
           "q.chinese-6.cap.example",
           "q.chinese-6.cap.followup",
           "q.chinese-6.archetype.TypeC"
@@ -2946,8 +2946,8 @@
           "enrich.chinese-6.0",
           "enrich.chinese-6.1",
           "q.chinese-6.pitfall",
-          "cap.109-chinese-6",
-          "cap.109-chinese-21",
+          "cap.110-chinese-6",
+          "cap.111-chinese-16",
           "q.chinese-6.cap.example",
           "q.chinese-6.cap.followup",
           "q.chinese-6.archetype.TypeC"
@@ -3409,7 +3409,7 @@
         "chinese-7:mastery": [
           "info.chinese-7.kp3",
           "q.chinese-7.pitfall",
-          "cap.109-chinese-17",
+          "cap.111-chinese-4",
           "cap.111-chinese-21",
           "q.chinese-7.cap.example",
           "q.chinese-7.cap.followup",
@@ -3429,7 +3429,7 @@
           "enrich.chinese-7.0",
           "enrich.chinese-7.1",
           "q.chinese-7.pitfall",
-          "cap.109-chinese-17",
+          "cap.111-chinese-4",
           "cap.111-chinese-21",
           "q.chinese-7.cap.example",
           "q.chinese-7.cap.followup",
@@ -3898,7 +3898,7 @@
           "info.chinese-8.kp3",
           "q.chinese-8.pitfall",
           "cap.109-chinese-9",
-          "cap.111-chinese-7",
+          "cap.110-chinese-1",
           "q.chinese-8.cap.example",
           "q.chinese-8.cap.followup",
           "q.chinese-8.archetype.TypeC"
@@ -3918,7 +3918,7 @@
           "enrich.chinese-8.1",
           "q.chinese-8.pitfall",
           "cap.109-chinese-9",
-          "cap.111-chinese-7",
+          "cap.110-chinese-1",
           "q.chinese-8.cap.example",
           "q.chinese-8.cap.followup",
           "q.chinese-8.archetype.TypeC"
@@ -4394,8 +4394,8 @@
         "chinese-9:mastery": [
           "info.chinese-9.kp3",
           "q.chinese-9.pitfall",
-          "cap.111-chinese-2",
-          "cap.112-chinese-9",
+          "cap.109-chinese-16",
+          "cap.109-chinese-27",
           "q.chinese-9.cap.example",
           "q.chinese-9.cap.followup",
           "q.chinese-9.archetype.TypeC"
@@ -4414,8 +4414,8 @@
           "enrich.chinese-9.0",
           "enrich.chinese-9.1",
           "q.chinese-9.pitfall",
-          "cap.111-chinese-2",
-          "cap.112-chinese-9",
+          "cap.109-chinese-16",
+          "cap.109-chinese-27",
           "q.chinese-9.cap.example",
           "q.chinese-9.cap.followup",
           "q.chinese-9.archetype.TypeC"
@@ -4882,6 +4882,8 @@
         "chinese-10:mastery": [
           "info.chinese-10.kp3",
           "q.chinese-10.pitfall",
+          "cap.109-chinese-7",
+          "cap.112-chinese-19",
           "q.chinese-10.cap.example",
           "q.chinese-10.cap.followup",
           "q.chinese-10.archetype.TypeC"
@@ -4900,6 +4902,8 @@
           "enrich.chinese-10.0",
           "enrich.chinese-10.1",
           "q.chinese-10.pitfall",
+          "cap.109-chinese-7",
+          "cap.112-chinese-19",
           "q.chinese-10.cap.example",
           "q.chinese-10.cap.followup",
           "q.chinese-10.archetype.TypeC"
@@ -5361,6 +5365,8 @@
         "chinese-11:mastery": [
           "info.chinese-11.kp3",
           "q.chinese-11.pitfall",
+          "cap.109-chinese-39",
+          "cap.109-chinese-40",
           "q.chinese-11.cap.example",
           "q.chinese-11.cap.followup",
           "q.chinese-11.archetype.TypeC"
@@ -5379,6 +5385,8 @@
           "enrich.chinese-11.0",
           "enrich.chinese-11.1",
           "q.chinese-11.pitfall",
+          "cap.109-chinese-39",
+          "cap.109-chinese-40",
           "q.chinese-11.cap.example",
           "q.chinese-11.cap.followup",
           "q.chinese-11.archetype.TypeC"
@@ -5840,6 +5848,8 @@
         "chinese-12:mastery": [
           "info.chinese-12.kp3",
           "q.chinese-12.pitfall",
+          "cap.109-chinese-21",
+          "cap.110-chinese-11",
           "q.chinese-12.cap.example",
           "q.chinese-12.cap.followup",
           "q.chinese-12.archetype.TypeC"
@@ -5858,6 +5868,8 @@
           "enrich.chinese-12.0",
           "enrich.chinese-12.1",
           "q.chinese-12.pitfall",
+          "cap.109-chinese-21",
+          "cap.110-chinese-11",
           "q.chinese-12.cap.example",
           "q.chinese-12.cap.followup",
           "q.chinese-12.archetype.TypeC"
@@ -6324,6 +6336,8 @@
         "chinese-13:mastery": [
           "info.chinese-13.kp3",
           "q.chinese-13.pitfall",
+          "cap.111-chinese-23",
+          "cap.111-chinese-38",
           "q.chinese-13.cap.example",
           "q.chinese-13.cap.followup",
           "q.chinese-13.archetype.TypeC"
@@ -6342,6 +6356,8 @@
           "enrich.chinese-13.0",
           "enrich.chinese-13.1",
           "q.chinese-13.pitfall",
+          "cap.111-chinese-23",
+          "cap.111-chinese-38",
           "q.chinese-13.cap.example",
           "q.chinese-13.cap.followup",
           "q.chinese-13.archetype.TypeC"
@@ -6808,8 +6824,8 @@
         "chinese-14:mastery": [
           "info.chinese-14.kp3",
           "q.chinese-14.pitfall",
-          "cap.111-chinese-8",
-          "cap.111-chinese-13",
+          "cap.109-chinese-38",
+          "cap.110-chinese-41",
           "q.chinese-14.cap.example",
           "q.chinese-14.cap.followup",
           "q.chinese-14.archetype.TypeC"
@@ -6828,8 +6844,8 @@
           "enrich.chinese-14.0",
           "enrich.chinese-14.1",
           "q.chinese-14.pitfall",
-          "cap.111-chinese-8",
-          "cap.111-chinese-13",
+          "cap.109-chinese-38",
+          "cap.110-chinese-41",
           "q.chinese-14.cap.example",
           "q.chinese-14.cap.followup",
           "q.chinese-14.archetype.TypeC"
@@ -7291,8 +7307,8 @@
         "chinese-15:mastery": [
           "info.chinese-15.kp3",
           "q.chinese-15.pitfall",
-          "cap.109-chinese-42",
-          "cap.111-chinese-3",
+          "cap.109-chinese-12",
+          "cap.109-chinese-43",
           "q.chinese-15.cap.example",
           "q.chinese-15.cap.followup",
           "q.chinese-15.archetype.TypeC"
@@ -7311,8 +7327,8 @@
           "enrich.chinese-15.0",
           "enrich.chinese-15.1",
           "q.chinese-15.pitfall",
-          "cap.109-chinese-42",
-          "cap.111-chinese-3",
+          "cap.109-chinese-12",
+          "cap.109-chinese-43",
           "q.chinese-15.cap.example",
           "q.chinese-15.cap.followup",
           "q.chinese-15.archetype.TypeC"

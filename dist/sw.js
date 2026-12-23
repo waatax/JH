@@ -1,5 +1,5 @@
 // Service Worker for Zhixing Junior Academy (知行學院)
-const CACHE_NAME = 'zhixing-cache-v46';
+const CACHE_NAME = 'zhixing-cache-v47';
 
 const STATIC_ASSETS = [
   './',
@@ -12,6 +12,8 @@ const STATIC_ASSETS = [
   './mastery-2026.css',
   './mastery-2026.js',
   './mastery-2026-data.js',
+  './prep-mastery-2026.css',
+  './prep-mastery-2026.js',
   './three-engine.css',
   './three-engine-data.js',
   './three-engine-os.js',
@@ -134,7 +136,7 @@ self.addEventListener('fetch', event => {
 
   // Revalidate lesson modules on navigation/reload, with an offline fallback.
   // Otherwise a new worker can copy stale HTTP-cache responses into its new cache.
-  const freshBank = /\/practice\/bank\.json$/.test(url.pathname) || /\/(?:cap-bank|cap-ai-coverage|cap-historical-manifest|cap-manifest)\.json$/.test(url.pathname) || /\/cap-explain\/[^/]+\.json$/.test(url.pathname) || /\/quest\/course\/[^/]+\.json$/.test(url.pathname);
+  const freshBank = /\/practice\/bank\.json$/.test(url.pathname) || /\/(?:cap-bank|cap-ai-coverage|cap-historical-manifest|cap-manifest)\.json$/.test(url.pathname) || /\/cap-explain\/[^/]+\.json$/.test(url.pathname) || /\/prep-mastery\/[^/]+\.json$/.test(url.pathname) || /\/quest\/course\/[^/]+\.json$/.test(url.pathname);
   if (url.origin === self.location.origin && (event.request.mode === 'navigate' || /\.(?:js|mjs|css)$/.test(url.pathname) || freshBank)) {
     event.respondWith((async () => {
       const cache = await caches.open(CACHE_NAME);

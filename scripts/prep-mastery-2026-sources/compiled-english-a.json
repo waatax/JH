@@ -1,0 +1,1548 @@
+{
+  "english-1": {
+    "prepBridge": {
+      "prerequisite": "「句子骨架與現在式」是七年級上學期英語文的關鍵奠基起點，直接承接國小生活與操作經驗，更是國中三年後續進階章節的共同語言。依教育部官方課綱對應，本單元落點為：Ad-IV-1（學習內容，十二年國教英語文課程綱要第 19 頁）；3-IV-6（學習表現，十二年國教英語文課程綱要第 13 頁）。在跨領域連結方面，本單元與「語言對比《字詞、語境與修辭》（英漢雙語語法對比：主詞受詞順序與修飾語前置後置結構）；國際視野《歐洲、美洲與大洋洲》（英語為國際溝通共通語，連結全球文化地景與跨國交流）」深度呼應，課前預備應先把符號意義、比較基準與適用前提一次對齊。對照各版教科書章節順序，建議課前先用 5 分鐘核對本課「五大句型、現在簡單式、三單動詞變化」基礎要素，再實測下方課前診斷題確認起點。",
+      "coreIntuition": "學英文句子先別急著逐字從中文直譯，而是先搭好「主詞（誰）＋動詞（是誰／在做什麼）」的鋼骨結構！英文一個簡單句裡「be 動詞（am/is/are）」與「一般動作動詞（play/study/go）」原則上王不見王；be 動詞負責描述身分、狀態與位置，一般動詞負責表達日常習慣與事實，且第三人稱單數主詞（he/she/it/單數名詞）要記得幫動詞穿上 -s/-es 外衣，一旦搬出助動詞 does 幫忙，主要動詞就必須脫回原形。沿著核心歷程「句子骨架與現在式：推理與檢核流程（主詞 Mia 是第三人稱單數，所以原肯定句使用 walks；every day 提示日常習慣。 → 否定句為 Mia does not walk to school every day.；問句為 Does Mia walk to school every day?，兩者 walk 都不再加 s。 → 回答可寫 She takes the bus on weekends.；若只否定每天都走路，不代表她從不走路，需注意 every day 的否定範圍。）」逐步推進，能清楚辨識每一階段的因果轉換點：對照 She is a student. → Is she a student?，此處主要動詞是 be，不能寫 Does she is a student?。再把 Mia 換成 Mia and Leo，應改為 walk、do not walk 與 Do，確認主詞數量會影響形式。特別注意本單元最常見的直覺盲點集中在「does 後面的主要動詞回原形，不寫 does not plays」。",
+      "conceptContrasts": [
+        {
+          "concept": "be 動詞（am / is / are）vs. 一般動作動詞（do / does 系統）",
+          "difference": "be 動詞後面常接名詞（身分）、形容詞（狀態）或介系詞片語（地點），變否定直接加 not、變問句直接把 be 提到主詞前；一般動詞後面則是真實動作，變否定與問句絕不能自己往前跑，必須借用助動詞 do / does，且不可把 be 動詞和原形一般動詞硬湊在同一句。",
+          "example": "正確：She is happy today. / She goes to cram school on Fridays. / Does she go there? 錯誤示範：She is go to school.（be 與原形動詞混用）或 Is she play tennis?"
+        },
+        {
+          "concept": "第三人稱單數動詞變化規則 vs. 助動詞 does 後必還原原形",
+          "difference": "肯定句中，當主詞是 he / she / it 或單數名詞（如 My brother、The bus、Everyone），現在簡單式一般動詞要加 -s / -es（去 y 改 ies 如 studies，特殊變化 have → has）；但進入否定句 doesn’t 或疑問句 Does...? 時，三單標記已經由 does 扛走了，主要動詞必須變回原形，絕不可重複加 s。",
+          "example": "肯定：Kevin studies math and has lunch at 12:00. 否定：Kevin doesn’t study math or have lunch at 12:00.（不可寫 doesn’t studies 或 doesn’t has）。"
+        },
+        {
+          "concept": "「主詞看似複數、實為單數」的長主詞一致陷阱",
+          "difference": "英文動詞單複數取決於真正的「核心主詞（head noun）」，而不是離動詞最近的那個名詞！當主詞後面帶著介系詞片語（如 of / with / in / on）修飾時，要先把介系詞片語括號遮住，只看最前面的真正主詞來決定 is/are 或 V/V-s。",
+          "example": "The color of these two jackets is dark blue.（核心主詞是單數 color，不是 jackets，故用 is）；One of my classmates plays the violin very well.（核心主詞是單數 One，故用 plays）。"
+        },
+        {
+          "concept": "「句子骨架與現在式」基本直球題 vs. 會考高鑑別素養題",
+          "difference": "基本直球題僅測驗單一規則辨識或一次代入，條件直接攤開在題幹中；會考高鑑別題則把同一核心概念藏進生活情境、圖表數據或多重限制裡，要求先自行轉譯條件再排除誘答選項。",
+          "example": "依 109–115 年會考實測數據：只要先掌握單一基礎定義，即可先穩拿基本分；但難題如 114 年英語閱讀第 17 題（通過率僅 48%，評量目標：指出句中正確的文法（單題）），其中最具殺傷力的誘答為選項 (C)（占 21% 考生誤選），務必搭配本課解題架構逐項驗證。"
+        }
+      ],
+      "preCheck": {
+        "q": "Choose the grammatically correct sentence for daily habits: \"My cousin Lisa ____ in Kaohsiung, and she ____ to work by MRT every morning.\"",
+        "options": [
+          "live; go",
+          "lives; goes",
+          "is live; is go",
+          "lives; doesn’t goes"
+        ],
+        "answer": 1,
+        "steps": [
+          "步驟 1：時間提示 every morning 表示日常習慣，應使用現在簡單式。",
+          "步驟 2：主詞 My cousin Lisa 與 she 皆為第三人稱單數，肯定句中一般動詞須加 -s/-es，故 live → lives、go → goes。",
+          "步驟 3：(C) 犯了 be 動詞與原形動作動詞混用錯誤；(D) 犯了 doesn’t 後未回原形錯誤，故唯一正解為 (B)。"
+        ],
+        "optionNotes": [
+          "【誤區】誤把第三人稱單數主詞當複數，漏加 -s 與 -es。",
+          "【正確】完全正確：三單主詞配 lives 與 goes，符合現在簡單式習慣用法。",
+          "【誤區】誤把中文「是」直譯進去，形成 is live / is go 的嚴重文法錯誤。",
+          "【誤區】doesn’t 之後必須接原形動詞 go，不可寫 doesn’t goes。"
+        ],
+        "takeaway": "現在簡單式三單肯定句加 s/es，一出現 doesn’t 就立刻還原原形，且絕不把 be 和原形動詞寫在一起。"
+      }
+    },
+    "teachingDeepDive": {
+      "keyFrameworks": [
+        {
+          "name": "英文句子「找主詞 → 鎖動詞 → 驗人稱」三步掃描法",
+          "whenToUse": "面對現在簡單式單選填空、克漏字或造句改錯題時使用",
+          "procedure": "第一步先劃出句子真正的核心主詞（遮掉 of/with/in 後面的修飾名詞），判斷它是「第一／二人稱／複數」還是「第三人稱單數」；第二步看空格後面是否已有一般動詞或形容詞，決定要填 be 動詞還是助動詞 do/does；第三步檢查是否出現頻率詞（every day, always）確認現在簡單式，並核對助動詞後動詞是否已退回原形。",
+          "pitfallGuard": "看到句中出現 doesn’t 或 Does 時，手要像裝了彈簧一樣立刻檢查後面動詞有沒有多餘的 -s / -es，也別忘了不規則三單 has 要還原成 have！"
+        },
+        {
+          "name": "中英結構防直譯「去多餘 be 動詞」檢查法",
+          "whenToUse": "臺灣學生最常把中文「我『是』喜歡音樂」直譯成 I am like music，寫作與單選皆易中招",
+          "procedure": "每當想在句中寫 am / is / are 之前，先問自己一個問題：「這句後面有沒有已經站著一個原形動作動詞（like, want, know, live, play）？」如果有，立刻把 am / is / are 刪掉！只有在後面是「形容詞、名詞、地點」或「進行式 V-ing／被動 p.p.」時，be 動詞才能登場。",
+          "pitfallGuard": "記住口訣：「形容名詞地點用 be，日常動作直接上場；否定問句找 do/does，後頭動詞立刻變原形」。"
+        },
+        {
+          "name": "長題幹「簡答呼應」一致性對照法",
+          "whenToUse": "面對英語聽力或閱讀對話的 Yes/No 問答與簡答題時使用",
+          "procedure": "第一步看問句開頭的第一個字（Is/Are 問就用 am/is/are 答；Do/Does 問就用 do/does 答）；第二步確認答句主詞必須換成對應代名詞（如 Does your sister...? → Yes, she does.，不可照抄名詞）；第三步核對肯定簡答不可縮寫（Yes, he is. 不可寫 Yes, he’s.）。",
+          "pitfallGuard": "特別注意 Are you...? 問單數「你」答 Yes, I am.；問複數「你們」答 Yes, we are.，必須依據上下文情境判斷單複數！"
+        },
+        {
+          "name": "會考實戰「審題抽條件 → 排除誘答」四步檢核 SOP",
+          "whenToUse": "面對「句子骨架與現在式」跨頁長情境題組、多組實驗／統計圖表，或四個選項極為相似的段考與會考高難度選擇題時使用。",
+          "procedure": "第一步花 10 秒先看最後一行的「提問目標」與單位；第二步回頭圈出題幹與圖表中的不變量、比較基準與限制範圍；第三步對應本課「英文句子「找主詞 → 鎖動詞 → 驗人稱」三步掃描法」、「中英結構防直譯「去多餘 be 動詞」檢查法」、「長題幹「簡答呼應」一致性對照法」架構建立推論鏈；第四步不直接停在看似合理的選項，而是用反例逐一刪去三個錯誤誘答，確認唯一無矛盾選項。",
+          "pitfallGuard": "在 114 年英語閱讀第 17 題（通過率 48%）中，有高達 21% 考生誤選 (C)，正是未先做條件核對所致。答完後務必確認沒有犯「答非所問、漏看否定詞或偷換比較對象」三種會考頭號失分錯。"
+        }
+      ],
+      "examSpectrum": {
+        "prepFocus": "先讀懂「句子骨架與現在式」的核心語彙「五大句型」、「現在簡單式」、「三單動詞變化」與各自的成立條件。① 回顧前置單元，釐清符號與單位；② 逐條讀「易混觀念辨析」，用自己的話說出兩者分界；③ 不看解析完成課前診斷題與第 1 題。",
+        "midtermFocus": "對應國一上 · 第一次段考（期中考）（校考跨版對應：康軒：Unit 1 Nice to Meet You ~ Unit 2 Welcome to My Family；翰林：Unit 1 Greetings & N）。同一次段考範圍的常見失分：肯定簡答不可縮寫禁忌——Yes, I am. / Yes, he is. / Yes, they are. 絕對不能縮寫成 Yes, I'm. 或 Yes, he's。練習順序：先熟練「英文句子「找主詞 → 鎖動詞 → 驗人稱」三步掃描法、中英結構防直譯「去多餘 be 動詞」檢查法、長題幹「簡答呼應」一致性對照法」，再手寫第 2 題的完整推理；接著用逐選項診斷替自己的錯因分類；考前一天只重看錯過的觀念與防錯檢核。",
+        "capFocus": "依 109–115 年會考題目與單元對應整理，本單元「句子骨架與現在式」七年累計出題 2 題（111–115 年官方統計平均通過率約 48%），年度分布為 109年1題、114年1題，代表真題包括：114 年英語閱讀第 17 題（官方通過率 48%，評量目標：指出句中正確的文法（單題））；109 年英語閱讀第 38 題（官方原卷真題）。歷年高鑑別壓軸代表題如 114 年第 17 題（通過率 48%，最多考生誤選 (C) 占 21%），皆考驗長題幹條件擷取與多步驟檢驗。先完成下方會考層級例題，再用「練本單元歷屆會考題」逐題實測。"
+      }
+    },
+    "workedExamples": [
+      {
+        "tier": "預備打底例題",
+        "title": "對話簡答與助動詞原形辨識（預備打底）",
+        "stem": "Read the dialogue: Amy: \"Does your brother play on the school basketball team?\" Ben: \"No, he ____. He ____ table tennis with his friends after school instead.\"",
+        "options": [
+          "isn’t; play",
+          "doesn’t; plays",
+          "don’t; plays",
+          "doesn’t; play"
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【呼應問句助動詞】：問句以 Does 開頭詢問一般動作，否定簡答必須沿用同一助動詞，故第一格填 doesn’t（排除 isn’t 與 don’t）。",
+          "步驟 2【判斷第二句主詞與句型】：第二句「He ____ table tennis...」為肯定句，沒有助動詞幫忙，主詞 He 為第三人稱單數。",
+          "步驟 3【套用三單動詞變化】：肯定句中三單主詞搭配現在習慣，故 play 須加 -s 成為 plays。",
+          "步驟 4【綜合核對】：填入 doesn’t 與 plays 語意與文法完全無懈可擊，選 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：問句用 Does，簡答不可換成 isn’t，且第二句三單肯定漏加 -s。",
+          "正確：Does 問用 doesn’t 答，接著肯定句三單主詞 He 搭配 plays。",
+          "錯誤：主詞 he 不可用複數／一二人稱助動詞 don’t。",
+          "錯誤：第二句是肯定句而非否定句，沒有 does 分擔三單，故不可用原形 play。"
+        ],
+        "commonMistake": "許多學生看到前面剛寫完 doesn’t 就順手把下一句肯定句的動詞也寫成原形！切記：助動詞的影響力只到該句句點為止，新的一句要重新檢查主詞人稱！"
+      },
+      {
+        "tier": "段考精熟應用例題",
+        "title": "長主詞「介系詞片語遮蔽」主詞動詞一致（段考精熟）",
+        "stem": "Choose the best answer: \"The price of these fresh strawberries ____ quite high in winter, so my mom usually ____ apples and bananas instead.\"",
+        "options": [
+          "are; buy",
+          "is; buys",
+          "are; buys",
+          "is; buy"
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【遮蔽介系詞片語找核心主詞】：將「of these fresh strawberries」括號遮起，真正的主詞是單數不可數概念名詞 The price（價格），而非複數 strawberries。",
+          "步驟 2【搭配第一格 be 動詞】：形容詞 high 前需配 be 動詞，對應單數主詞 The price 應選 is。",
+          "步驟 3【判定第二格主詞與時態】：頻率副詞 usually 表達平常習慣，主詞 my mom 為第三人稱單數肯定句，動詞 buy 應加 -s 成為 buys。",
+          "步驟 4【代入通讀驗證】：\"The price ... is quite high ..., so my mom usually buys ...\" 主詞與動詞完全一致，故選 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：被緊鄰空格的複數名詞 strawberries 騙走誤選 are，且 my mom 漏加 -s。",
+          "正確：核心主詞 The price 為單數用 is，後半 my mom 為三單肯定用 buys。",
+          "錯誤：第一格誤把 strawberries 當成主詞而誤選複數 are。",
+          "錯誤：第一格正確，但第二格 my mom 為三單肯定句，不可用原形 buy。"
+        ],
+        "commonMistake": "會考與段考單題最愛把「單數主詞＋of＋複數名詞」擺在空格前面當視覺干擾！記得永遠抓介系詞 of / with / in **前面**的核心名詞來決定單複數。"
+      },
+      {
+        "tier": "會考素養壓軸例題",
+        "title": "跨句時態與身分狀態綜合判讀（會考素養）",
+        "stem": "Read the short notice from a community center:\n\"Welcome to Sunny Community Library! Every Sunday morning, a volunteer teacher reads picture books to young kids in Room 201. The story hour starts at 10:00 and ____ at 11:30. Parents don’t need to pay any fee, and everyone in the neighborhood ____ welcome to join us!\"\nWhich pair best completes the notice?",
+        "options": [
+          "end; are",
+          "ends; is",
+          "ending; is",
+          "ends; are"
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【分析第一格對等結構】：句中「starts at 10:00 and ____ at 11:30」以對等連接詞 and 連接兩個共享主詞 The story hour（單數）的現在簡單式動詞，故須與 starts 平行填入 ends。",
+          "步驟 2【判定第二格不定代名詞單複數】：第二句主詞為 everyone（每一個人），雖含「所有」語意，在英文文法中永遠視為「第三人稱單數」！",
+          "步驟 3【遮蔽修飾語驗證】：把介系詞片語「in the neighborhood」括號略過，主詞 everyone 搭配形容詞 welcome 必須用單數 be 動詞 is。",
+          "步驟 4【檢核整體語氣】：公告說明固定每週日規則皆用現在簡單式，填入 ends 與 is 完全準確，選 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：第一格漏了與 starts 並列的 -s；第二格誤把 everyone 當複數用 are。",
+          "正確：starts and ends 平行對稱；不定代名詞 everyone 永遠配單數動詞 is。",
+          "錯誤：and 前為第三人稱單數動詞 starts，後面不可突兀改用分詞 ending。",
+          "錯誤：誤依中文「每一個人＝很多人」把 everyone 配上複數 are。"
+        ],
+        "commonMistake": "不定代名詞 everyone / everybody / someone / nobody / each 雖然中文聽起來像「大家」，在英文文法裡 100% 是**單數主詞**，後面必配 is / has / V-s！"
+      }
+    ],
+    "appliedLab": {
+      "scenarioTitle": "雙語校園社團海報「文法除錯與黃金句型工坊」",
+      "context": "英語社團準備在國際交流週張貼「臺灣國中生日常與社團介紹」雙語海報，但初稿裡混入了幾個常見的中式英文文法錯誤（如多餘的 be 動詞、漏加三單 -s、主詞單複數誤判）。請你化身英文校對總編進行全面把關。",
+      "guidedTasks": [
+        {
+          "task": "揪出 4 個經典中式英文病句並改寫",
+          "guide": "試著自己修正這四句常見錯誤：① \"He is like play basketball.\" ② \"Does your sister has a pet?\" ③ \"Everyone in our class love music.\" ④ \"One of the books are on the desk.\" 寫下正確句並用 10 字註明違反哪條規則。"
+        },
+        {
+          "task": "撰寫 4 句社團介紹現在簡單式短文",
+          "guide": "用現在簡單式寫 4 句介紹你最喜歡的一堂課或社團：包含 1 句 be 動詞描述特色、1 句三單肯定句（描述老師或社長）、1 句否定句（doesn’t/don’t）與 1 句問句邀請外國筆友參加。"
+        },
+        {
+          "task": "練習 30 秒口說「快問快答一致度」",
+          "guide": "對鏡子或與同學互問 3 個以 Is/Are 或 Do/Does 開頭的日常問題，要求 2 秒內說出助動詞與人稱完全對應的簡答加完整句（如 Does our school have a library? Yes, it does. It opens at 7:30.）。"
+        },
+        {
+          "task": "跨章遷移與高階實戰延伸檢核（對應 Ad-IV-1、3-IV-6）",
+          "guide": "嘗試將本情境連結至「語言對比《字詞、語境與修辭》、國際視野《歐洲、美洲與大洋洲》」，檢驗原本的結論是否仍成立或需要修正參數。接著打開本單元的歷屆會考題庫（共 2 題），任挑 2 題通過率低於 60% 的題目，把題幹情境改寫成「已知條件 → 對應本課原理 → 排除誘答理由」三欄筆記。"
+        }
+      ],
+      "selfEvalRubric": [
+        "能清楚區辨 be 動詞與一般動詞的句型分工，絕不再寫出 is go / am like 病句。",
+        "能在肯定、否定、疑問三種句型中準確切換第三人稱單數 -s/-es 與助動詞後原形。",
+        "能識破介系詞片語與不定代名詞（everyone/one of...）的主詞單複數陷阱。"
+      ]
+    }
+  },
+  "english-2": {
+    "prepBridge": {
+      "prerequisite": "「現在進行式與時間表達」是七年級下學期英語文的關鍵奠基起點，直接承接國小生活與操作經驗，更是國中三年後續進階章節的共同語言。依教育部官方課綱對應，本單元落點為：Ad-IV-1（學習內容，十二年國教英語文課程綱要第 19 頁）；3-IV-6（學習表現，十二年國教英語文課程綱要第 13 頁）。在跨領域連結方面，本單元與「語言對比《字詞、語境與修辭》（英漢雙語語法對比：主詞受詞順序與修飾語前置後置結構）；國際視野《歐洲、美洲與大洋洲》（英語為國際溝通共通語，連結全球文化地景與跨國交流）」深度呼應，課前預備應先把符號意義、比較基準與適用前提一次對齊。對照各版教科書章節順序，建議課前先用 5 分鐘核對本課「肯定句、否定句、疑問句」基礎要素，再實測下方課前診斷題確認起點。",
+      "coreIntuition": "現在簡單式像「行事曆上的固定行程表」（描述習慣、規律、不變事實），而現在進行式「be＋V-ing」像「手機此刻正在錄影的即時直播」（描述說話當下正在進行，或這陣子暫時進行中的動作）。記住關鍵兩條線：be 和 V-ing 是連體嬰缺一不可，而且像 know、like、have（擁有）這類「心理狀態動詞」通常不能拍成進行式直播！沿著核心歷程「現在進行式與時間表達：推理與檢核流程（usually 描述習慣，主詞 Ben 是單數，第一格用 studies；字尾子音加 y 的 study 改成 studies。 → today 此處搭配當下正在圖書館讀書的情境，第二格用 is studying；study 加 ing 不把 y 改成 i。 → 問句為 Is he studying at the library today?，把 be 移到主詞前，不加入 does。）」逐步推進，能清楚辨識每一階段的因果轉換點：完整句為 Ben usually studies at home, but today he is studying at the library.。不能只看到 today 就保證用進行式，仍需看句意是否在描述正在進行的動作；時間詞是線索，不是唯一規則。特別注意本單元最常見的直覺盲點集中在「be 和 V-ing 缺一不可；They playing 不是完整的現在進行式句子」。",
+      "conceptContrasts": [
+        {
+          "concept": "現在進行式（be＋V-ing：此刻直播）vs. 現在簡單式（習慣日程）",
+          "difference": "現在進行式強調「此刻、眼前、說話當下」正在發生的動作，常搭配 Look!、Listen!、now、at the moment、right now；現在簡單式強調「反覆規律與事實」，常搭配 every day、usually、often、never、on weekends。必須先判斷語境是「當下」還是「平常」，不可只背一個單字就亂猜。",
+          "example": "Look! The kids are flying kites in the park.（此刻眼前畫面）vs. The kids usually fly kites in the park on Sundays.（每週日固定習慣）。"
+        },
+        {
+          "concept": "動作動詞（可用進行式）vs. 狀態動詞（通常不用進行式）",
+          "difference": "跑、吃、寫、聽這類看得到開始與結束的動作可用 be＋V-ing；但表示「擁有（have＝own）、知道（know）、喜歡（like/love）、想要（want）、需要（need）」等靜態心理或所有權動詞，即使句尾有 now 也通常用現在簡單式！例外：當 have 表「吃／開派對／玩得開心」等動作義時才可用 having。",
+          "example": "正確：I know the answer now. / She has two cats.（擁有，不用 is having）；但 We are having dinner now.（正在吃晚餐，動作義可用進行式）。"
+        },
+        {
+          "concept": "現在分詞 V-ing 拼字規則與時間介系詞搭配",
+          "difference": "一般動詞直接加 ing；字尾無聲 e 去 e 加 ing（make → making, write → writing）；單音節「短母音＋單子音」重複字尾加 ing（run → running, swim → swimming, sit → sitting, shop → shopping）；字尾 ie 改 y 加 ing（lie → lying, die → dying）。時間表達則記住整點幾分（at 7:30 / half past seven / a quarter to eight）。",
+          "example": "常見拼字失分組：study → studying（不可去 y！）、write → writing（單 t）、plan → planning（雙 n）、open → opening（重音在第一音節不重複 n）。"
+        },
+        {
+          "concept": "「現在進行式與時間表達」基本直球題 vs. 會考高鑑別素養題",
+          "difference": "基本直球題僅測驗單一規則辨識或一次代入，條件直接攤開在題幹中；會考高鑑別題則把同一核心概念藏進生活情境、圖表數據或多重限制裡，要求先自行轉譯條件再排除誘答選項。",
+          "example": "依 109–115 年會考實測數據：反觀基本題如 111 年英語聽力第 1 題（通過率 94%），只要熟記核心定義即可直接得分；但難題如 114 年英語聽力第 3 題（通過率僅 66%，評量目標：辨認句意），其中最具殺傷力的誘答為選項 (B)（占 25% 考生誤選），務必搭配本課解題架構逐項驗證。"
+        }
+      ],
+      "preCheck": {
+        "q": "Read the conversation: Mom: \"Be quiet, Kevin! Your baby sister ____ in the bedroom right now.\" Kevin: \"Sorry, Mom. I will turn down the TV.\"",
+        "options": [
+          "sleeps",
+          "is sleeping",
+          "sleeping",
+          "are sleeping"
+        ],
+        "answer": 1,
+        "steps": [
+          "步驟 1：句首提醒「Be quiet!（小聲點！）」加上時間副詞 right now，明確指出妹妹此刻正在睡覺，應使用現在進行式。",
+          "步驟 2：現在進行式結構為 be＋V-ing，主詞 Your baby sister 為第三人稱單數，須搭配 is，合併得 is sleeping。",
+          "步驟 3：(A) 為習慣現在簡單式不符當下情境；(C) 缺少 be 動詞；(D) 單數主詞誤配複數 are，故選 (B)。"
+        ],
+        "optionNotes": [
+          "錯誤：sleeps 描述平時習慣，無法呼應 Be quiet! 與 right now 的當下情境。",
+          "正確：單數主詞配 is＋V-ing，精準表達此刻正在進行的動作。",
+          "錯誤：遺漏 be 動詞，英語進行式不可單獨用 V-ing 當主要動詞。",
+          "錯誤：Your baby sister 是單數，不可搭配複數 are。"
+        ],
+        "takeaway": "看到 Look! / Listen! / Be quiet! / right now 立刻想到「此刻直播＝be＋V-ing」，而且 be 與 V-ing 缺一不可！"
+      }
+    },
+    "teachingDeepDive": {
+      "keyFrameworks": [
+        {
+          "name": "時態現場線索「雙指標鎖定法」",
+          "whenToUse": "面對現在簡單式與現在進行式混考的段考與會考單選／對話題時使用",
+          "procedure": "第一步掃描「即時啟動詞」：句首若有 Look!、Listen!、Be quiet!、Don’t make noise! 或對話問 Where is Mom?（找人此刻行蹤），幾乎鎖定現在進行式 be＋V-ing；第二步掃描「習慣頻率詞」：always、every morning、twice a week → 鎖定現在簡單式；第三步確認動詞本身是否為狀態動詞（know/want/like）以免誤用進行式。",
+          "pitfallGuard": "會考聽力圖表題最愛考「畫面裡這個人此刻正在做什麼」，聽清楚 be＋V-ing 的核心動作動詞與人稱性別就能秒選正確圖片！"
+        },
+        {
+          "name": "現在進行式「三缺一除錯檢查」",
+          "whenToUse": "寫作、克漏字或單題選擇看到 V-ing 選項時使用",
+          "procedure": "只要決定要選進行式，立刻數兩根手指：① 前面有沒有跟主詞完全一致的 be 動詞（am/is/are）？絕不可寫 They playing 或 He is plays；② V-ing 拼字有沒有漏雙寫子音（running, sitting）或忘去無聲 e（making）？否定句只要在 be 後面加 not（isn’t/aren’t），問句把 be 移到句首即可。",
+          "pitfallGuard": "別被句中已經有其他動詞搞混：Look! The boy wearing a blue cap ____ a comic book. 這句 wearing 是修飾語，空格仍缺主要動詞 is reading！"
+        },
+        {
+          "name": "英文時間報讀「順讀 vs. 逆讀（past / to）」轉換法",
+          "whenToUse": "面對聽力或閱讀公告中的時間表達（如 a quarter to nine、half past six）時使用",
+          "procedure": "記住分鐘基準線：1–30 分用「分鐘＋past＋點鐘」（過了幾點幾分，如 7:15＝a quarter past seven，7:30＝half past seven）；31–59 分用「差幾分＋to＋下一個點鐘」（差幾分到幾點，如 7:45＝a quarter to eight，7:50＝ten to eight）。聽力遇到 to 立刻把數字往前退回到上一小時！",
+          "pitfallGuard": "最常聽錯陷阱：a quarter to nine 是 **8:45**，絕不是 9:15！看到 quarter 記住＝15 分鐘，to＝還沒到（往前減）。"
+        },
+        {
+          "name": "會考實戰「審題抽條件 → 排除誘答」四步檢核 SOP",
+          "whenToUse": "面對「現在進行式與時間表達」跨頁長情境題組、多組實驗／統計圖表，或四個選項極為相似的段考與會考高難度選擇題時使用。",
+          "procedure": "第一步花 10 秒先看最後一行的「提問目標」與單位；第二步回頭圈出題幹與圖表中的不變量、比較基準與限制範圍；第三步對應本課「時態現場線索「雙指標鎖定法」」、「現在進行式「三缺一除錯檢查」」、「英文時間報讀「順讀 vs. 逆讀（past / to）」轉換法」架構建立推論鏈；第四步不直接停在看似合理的選項，而是用反例逐一刪去三個錯誤誘答，確認唯一無矛盾選項。",
+          "pitfallGuard": "在 114 年英語聽力第 3 題（通過率 66%）中，有高達 25% 考生誤選 (B)，正是未先做條件核對所致。答完後務必確認沒有犯「答非所問、漏看否定詞或偷換比較對象」三種會考頭號失分錯。"
+        }
+      ],
+      "examSpectrum": {
+        "prepFocus": "先讀懂「現在進行式與時間表達」的核心語彙「肯定句」、「否定句」、「疑問句」與各自的成立條件。① 回顧前置單元，釐清符號與單位；② 逐條讀「易混觀念辨析」，用自己的話說出兩者分界；③ 不看解析完成課前診斷題與第 1 題。",
+        "midtermFocus": "對應國一上 · 第二次段考（期中考）（校考跨版對應：康軒：Unit 3 What are you doing? / Unit 4 There is a cat on the desk；翰林：Unit 3 Pres）。同一次段考範圍的常見失分：「有」字混淆寫出 There have 慘痛大失分——中文說「公園裡有三隻狗」，英文順手寫成 'There have three dogs in the park.'。練習順序：先熟練「時態現場線索「雙指標鎖定法」、現在進行式「三缺一除錯檢查」、英文時間報讀「順讀 vs. 逆讀（past / to）」轉換法」，再手寫第 2 題的完整推理；接著用逐選項診斷替自己的錯因分類；考前一天只重看錯過的觀念與防錯檢核。",
+        "capFocus": "依 109–115 年會考題目與單元對應整理，本單元「現在進行式與時間表達」七年累計出題 20 題（111–115 年官方統計平均通過率約 82%），年度分布為 110年3題、111年3題、112年3題、113年3題、114年4題、115年4題，代表真題包括：115 年英語聽力第 1 題（官方通過率 84%，評量目標：辨認句意）；115 年英語聽力第 2 題（官方通過率 85%，評量目標：辨認句意）；115 年英語聽力第 3 題（官方通過率 83%，評量目標：辨認句意）。歷年高鑑別壓軸代表題如 114 年第 3 題（通過率 66%，最多考生誤選 (B) 占 25%）、114 年第 10 題（通過率 68%，最多考生誤選 (B) 占 13%），皆考驗長題幹條件擷取與多步驟檢驗。先完成下方會考層級例題，再用「練本單元歷屆會考題」逐題實測。"
+      }
+    },
+    "workedExamples": [
+      {
+        "tier": "預備打底例題",
+        "title": "現在進行式 vs. 現在簡單式情境切換（預備打底）",
+        "stem": "Choose the best answer: \"Usually my dad ____ coffee after breakfast, but today he ____ green tea because his doctor told him to drink less caffeine.\"",
+        "options": [
+          "drinks; drinks",
+          "is drinking; drinks",
+          "drinks; is drinking",
+          "drink; is drinking"
+        ],
+        "answer": 2,
+        "thinkingSteps": [
+          "步驟 1【判讀前半句線索】：前半句有頻率副詞 Usually（通常），描述日常固定習慣，主詞 my dad 為第三人稱單數，故選現在簡單式 drinks。",
+          "步驟 2【抓住轉折詞 but today】：後半句用 but today 帶出與平常習慣不同的「今天暫時／當下行為」，最適合用現在進行式強調對比。",
+          "步驟 3【完成進行式結構】：主詞 he 為單數，配 is＋V-ing 得 is drinking。",
+          "步驟 4【綜合核對】：drinks 與 is drinking 完美呈現「平常習慣 vs. 今日例外進行」，故選 (C)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：後半未能凸顯 but today 正在發生的暫時變化對比。",
+          "錯誤：將習慣現在式與當下進行式的時態位置完全顛倒。",
+          "正確：Usually 配習慣現在簡單式 drinks，but today 配現在進行式 is drinking。",
+          "錯誤：第一格主詞 my dad 為三單，漏加 -s。"
+        ],
+        "commonMistake": "「Usually / Often ..., but today / right now ...」是段考與會考最經典的雙時態對比骨架，前半考習慣（簡單式）、後半考當下例外（進行式），兩格要分開判斷！"
+      },
+      {
+        "tier": "段考精熟應用例題",
+        "title": "狀態動詞例外與英文時間逆讀綜合應用（段考精熟）",
+        "stem": "Read the dialogue:\nAnna: \"What time is it now? Are you ready for the movie?\"\nBen: \"It’s a quarter to seven! Look, Tom and Jerry ____ for us at the theater gate right now, and I really ____ we can catch the 7:00 show.\"\nWhich pair best completes Ben’s reply, and what time is it?",
+        "options": [
+          "wait; am hoping（現在 7:15）",
+          "are waiting; hope（現在 6:45）",
+          "are waiting; am hoping（現在 7:15）",
+          "waiting; hope（現在 6:45）"
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【換算時間表達】：a quarter to seven＝「差 15 分鐘到 7 點」＝6:45（也因此才有可能趕上 7:00 的電影場次，若 7:15 就早已錯過了！）。",
+          "步驟 2【判定第一格時態】：Look 與 right now 明確指向眼前正在發生的動作，主詞 Tom and Jerry 為複數，故填 are waiting。",
+          "步驟 3【判定第二格動詞屬性】：hope 表達內心希望的心理狀態動詞，搭配現在事實多用現在簡單式 hope。",
+          "步驟 4【雙軌檢核】：時間 6:45 且文法為 are waiting / hope，唯一完全正確者為 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：第一格漏用進行式，且誤將 a quarter to seven 當成 7:15。",
+          "正確：a quarter to seven 是 6:45，複數主詞正在等待用 are waiting，心理狀態用 hope。",
+          "錯誤：誤將 a quarter to seven 判成 7:15（與趕 7:00 電影矛盾）。",
+          "錯誤：第一格遺漏 be 動詞 are。"
+        ],
+        "commonMistake": "時間題務必用「常理上下文」雙重驗證：既然還要趕 7:00 的電影，現在時間必然早於 7:00（6:45），立刻能反推出 a quarter to seven 絕對不是 7:15！"
+      },
+      {
+        "tier": "會考素養壓軸例題",
+        "title": "聽力圖景描述與多線並進情境判讀（會考素養）",
+        "stem": "Imagine a CAP listening picture-matching question. You hear the following script:\n\"It is half past three on Sunday afternoon at Riverside Park. A boy is riding his bicycle along the path while his mom is sitting on a bench and reading a magazine. Next to the bench, a brown dog is lying quietly on the grass, not chasing any birds.\"\nWhich description matches the exact scene you should choose?",
+        "options": [
+          "Time: 3:30 p.m.; the boy is walking his dog and his mom is riding a bike.",
+          "Time: 3:30 p.m.; the boy is biking, the mom is reading on a bench, and a dog is resting on the grass.",
+          "Time: 2:30 p.m.; the boy is biking while his dog is running after birds on the grass.",
+          "Time: 3:30 p.m.; both the boy and his mom are sitting on the bench reading magazines."
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【確認時間點】：half past three on Sunday afternoon＝週日下午 3:30（排除 2:30）。",
+          "步驟 2【逐一拆解三個角色動作】：① A boy → is riding his bicycle（騎腳踏車）；② his mom → is sitting on a bench and reading a magazine（坐長椅看雜誌）；③ a brown dog → is lying quietly on the grass（安靜趴在草地上）。",
+          "步驟 3【識破否定陷阱】：原文特別加了一句「not chasing any birds（沒有在追鳥）」，這是會考聽力最典型的「負面排除干擾語」，用來淘汰「狗在追鳥」的誘答圖 (C)！",
+          "步驟 4【核實完整畫面】：僅 (B) 的時間與三個對象的動作完全吻合，故選 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：將男孩、媽媽與狗的動作全部張冠李戴。",
+          "正確：時間 3:30 與騎車男孩、長椅閱讀媽媽、草地靜臥小狗完全對應。",
+          "錯誤：誤聽 half past three 成 2:30，且漏聽關鍵否定詞 not chasing any birds。",
+          "錯誤：男孩正在騎車，並未坐在長椅上看雜誌。"
+        ],
+        "commonMistake": "會考英語聽力「辨認句意圖表題（110–115 年每年必考第 1–3 題）」極常使用現在進行式加一個否定補充句（如 not holding an umbrella / not chasing birds），聽到 not 時務必立刻劃掉畫面裡做出該動作的干擾圖！"
+      }
+    ],
+    "appliedLab": {
+      "scenarioTitle": "「校園下課十分鐘」即時雙語實況轉播員挑戰",
+      "context": "想像你是學校英文廣播電台的現場記者，正在上午 10:15（a quarter past ten）站在教室走廊窗邊，向國際姊妹校直播臺灣國中生下課十分鐘的真實風景，並順帶介紹平時這節下課大家的習慣。",
+      "guidedTasks": [
+        {
+          "task": "撰寫 4 句「此刻直播（進行式）」播報稿",
+          "guide": "描述 4 個不同同學或老師此刻正在做的動作，刻意練習 4 種拼字規則：一般加 ing（talking）、去 e 加 ing（writing）、重複字尾（running / sitting）、ie 改 y（lying）。"
+        },
+        {
+          "task": "加入 2 句「平常習慣 vs. 此刻對比」句",
+          "guide": "套用 \"Usually..., but right now...\" 句型（例如：Usually Mia drinks water during the break, but right now she is reviewing English notes.），展現精準的雙時態掌控力。"
+        },
+        {
+          "task": "挑戰 5 組「英式逆讀時間」聽寫轉換",
+          "guide": "把 6:45、7:15、8:30、9:50、11:20 全部改寫成 past / to 英文說法，並遮住數字反推時間，確保聽力與閱讀時間題零秒失誤。"
+        },
+        {
+          "task": "跨章遷移與高階實戰延伸檢核（對應 Ad-IV-1、3-IV-6）",
+          "guide": "嘗試將本情境連結至「語言對比《字詞、語境與修辭》、國際視野《歐洲、美洲與大洋洲》」，檢驗原本的結論是否仍成立或需要修正參數。接著打開本單元的歷屆會考題庫（共 20 題），任挑 2 題通過率低於 60% 的題目，把題幹情境改寫成「已知條件 → 對應本課原理 → 排除誘答理由」三欄筆記。"
+        }
+      ],
+      "selfEvalRubric": [
+        "能依據即時情境詞與頻率習慣詞精準區辨現在進行式與現在簡單式。",
+        "能正確拼寫各類 V-ing 變化並絕不漏寫對應人稱的 be 動詞。",
+        "能無誤換算 half past / a quarter past / a quarter to 時間表達並防範聽力否定誘答。"
+      ]
+    }
+  },
+  "english-3": {
+    "prepBridge": {
+      "prerequisite": "「過去式、未來與敘事順序」是八年級上學期英語文的關鍵奠基起點，直接承接國小生活與操作經驗，更是國中三年後續進階章節的共同語言。依教育部官方課綱對應，本單元落點為：Ad-IV-1（學習內容，十二年國教英語文課程綱要第 19 頁）；3-IV-6（學習表現，十二年國教英語文課程綱要第 13 頁）。在跨領域連結方面，本單元與「語言對比《字詞、語境與修辭》（英漢雙語語法對比：主詞受詞順序與修飾語前置後置結構）；國際視野《歐洲、美洲與大洋洲》（英語為國際溝通共通語，連結全球文化地景與跨國交流）」深度呼應，課前預備應先把符號意義、比較基準與適用前提一次對齊。對照各版教科書章節順序，建議課前先用 5 分鐘核對本課「規則過去式、不規則過去式、過去時間標記」基礎要素，再實測下方課前診斷題確認起點。",
+      "coreIntuition": "敘事時態的核心是「畫一條時間軸，把事件排好先後順序」：已經結束在過去特定時間點的事，一律用「過去簡單式（V-ed／不規則過去式；否定問句用 did＋原形）」；還沒發生的計畫或預測，則看你是「早就安排好／有眼前跡象（be going to＋原形）」還是「當下臨時決定／一般客觀推測（will＋原形）」。沿著核心歷程「過去式、未來與敘事順序：推理與檢核流程（after 引導的子句表示較早完成的事，因此先完成作業，再打給 Sam。 → 問句為 Did Nora call Sam yesterday?，有 did 所以用 call，不寫 called。 → 未來計畫為 They are going to visit the museum tomorrow.，主詞是 they，所以 be 用 are。）」逐步推進，能清楚辨識每一階段的因果轉換點：可改述 First, Nora finished her homework. Then she called Sam.。若寫 She didn’t called Sam，便重複標記過去；應為 She didn’t call Sam。判斷時間時，把句型與事件順序一起核對。特別注意本單元最常見的直覺盲點集中在「Did she went? 錯誤，應為 Did she go?；went 已表示過去，不能重複標記」。",
+      "conceptContrasts": [
+        {
+          "concept": "過去簡單式否定問句「did＋原形」vs. 不規則動詞過去式",
+          "difference": "肯定句中須把動詞改成過去式（規則加 -ed，不規則如 go→went, buy→bought, teach→taught, catch→caught, read→read [rɛd]）；一旦出現助動詞 did / didn’t，過去時間標記已經交給 did 負責，主要動詞必須變回原形，絕不能寫 Did you went 或 didn’t bought。",
+          "example": "肯定：We caught the early train and saw the sunrise yesterday. 問句：Did you catch the early train? 否定：No, we didn’t see the sunrise."
+        },
+        {
+          "concept": "未來式「will＋原形」vs.「be going to＋原形」語意分工",
+          "difference": "兩者都表未來且後面都必接原形動詞，但語氣略有側重：be going to 偏重「事先計畫好的打算」或「從眼前徵兆推斷即將發生（如烏雲密布 It’s going to rain.）」；will 偏重「說話當下臨時決定、主動幫忙、承諾或客觀預測」。另外，will 與 be going to 絕不可合寫成 will going to！",
+          "example": "臨時幫忙：The box looks heavy. I will carry it for you. 事先計畫：We are going to visit Tainan next Saturday; we already booked the hotel."
+        },
+        {
+          "concept": "過去 be 動詞（was / were）vs. 助動詞 did 的選擇邊界",
+          "difference": "過去式裡同樣遵守「be 動詞與一般動詞分家」原則：問過去的「身分、情緒、地點、天氣狀態」（沒有動作動詞時）用 Was / Were；問過去「做了什麼動作」才用 Did＋原形。最常犯錯是把 Did you happy? 寫出來，應改為 Were you happy?。",
+          "example": "正確：Were you at home last night? Yes, I was. / Did you stay at home last night? Yes, I did.（stay 是動作動詞用 did；at home 是地點無動作動詞用 were）。"
+        },
+        {
+          "concept": "「過去式、未來與敘事順序」基本直球題 vs. 會考高鑑別素養題",
+          "difference": "基本直球題僅測驗單一規則辨識或一次代入，條件直接攤開在題幹中；會考高鑑別題則把同一核心概念藏進生活情境、圖表數據或多重限制裡，要求先自行轉譯條件再排除誘答選項。",
+          "example": "依 109–115 年會考實測數據：反觀基本題如 114 年英語聽力第 8 題（通過率 82%），只要熟記核心定義即可直接得分；但難題如 112 年英語閱讀第 20 題（通過率僅 36%，評量目標：指出句中正確的文法（單題）），其中最具殺傷力的誘答為選項 (A)（占 44% 考生誤選），務必搭配本課解題架構逐項驗證。"
+        }
+      ],
+      "preCheck": {
+        "q": "Read the dialogue: Tina: \"____ you go to the night market with Mark last night?\" Eric: \"No, I ____. I was too tired, so I went to bed early.\"",
+        "options": [
+          "Were; wasn’t",
+          "Did; didn’t",
+          "Do; don’t",
+          "Did; wasn’t"
+        ],
+        "answer": 1,
+        "steps": [
+          "步驟 1：時間副詞 last night 明確指向過去，且問句含有動作動詞 go，因此須用過去助動詞 Did（不可用 Were）。",
+          "步驟 2：Did 開頭的問句簡答須前後一致使用 didn’t，故第二格填 didn’t。",
+          "步驟 3：核對後句 I was too tired（形容詞配 was）與 went to bed（過去式），全段時態完全連貫，選 (B)。"
+        ],
+        "optionNotes": [
+          "錯誤：句中有動作動詞 go，不可用 Were 形成 Were you go。",
+          "正確：過去動作問句用 Did，對應否定簡答用 didn’t。",
+          "錯誤：last night 為過去時間，不可用現在式 Do / don’t。",
+          "錯誤：問句用 Did，簡答不可突然換成 be 動詞 wasn’t。"
+        ],
+        "takeaway": "看到過去時間先看後面有沒有「動作動詞」：有動作就找 Did＋原形，只有形容詞／地點才找 Was/Were！"
+      }
+    },
+    "teachingDeepDive": {
+      "keyFrameworks": [
+        {
+          "name": "時間軸標記「三區定時態」掃描法",
+          "whenToUse": "解讀敘事段落、日記、信件克漏字或單題時態判斷時使用",
+          "procedure": "第一步圈出全文所有時間副詞：yesterday、last week、two days ago、in 2019、just now → 過去區（過去簡單式）；tomorrow、next month、soon、in three days → 未來區（will / be going to＋原形）；第二步檢查「同一敘事段落是否延續同一過去時間」——即使第二句沒再寫 yesterday，只要在講同一趟昨天旅程，動詞仍須維持過去式！",
+          "pitfallGuard": "會考克漏字最愛在第一句放一個過去時間（Last summer...），後面三句全不放時間字，專門測驗考生有沒有跟著整段時間軸維持過去式！"
+        },
+        {
+          "name": "不規則動詞「高頻家族群組」防忘法",
+          "whenToUse": "整理國中必考不規則過去式以免寫錯或選錯時使用",
+          "procedure": "將易錯不規則動詞按變化規律分組記憶：① AAA 型（cost-cost, cut-cut, put-put, read-read）；② -ought / -aught 型（buy→bought, bring→brought, think→thought, catch→caught, teach→taught）；③ 元音切換型（swim→swam, begin→began, drink→drank, sing→sang, write→wrote, drive→drove）。",
+          "pitfallGuard": "特別留意 cost / put / hurt / read 四個「長得跟原形一樣」的過去式！例如 Yesterday the ticket cost me NT$200. 這裡 cost 是過去式，所以沒有加 -s，千萬別誤判成文法錯誤！"
+        },
+        {
+          "name": "「in＋一段時間」vs.「一段時間＋ago」精準判別法",
+          "whenToUse": "面對時間副詞決定過去式或未來式的高頻考點時使用",
+          "procedure": "記住黃金對照：「three days ago（三天前）」永遠配**過去簡單式**；「in three days（三天後）」搭配未來動作時永遠配**未來式**（will / be going to）！遇到這兩個片語先圈出來，就能 100% 鎖定時間軸方向。",
+          "pitfallGuard": "小心 last night / yesterday evening 要用過去式，而 tonight / this evening 則要看說話時間點——若事情還沒發生用未來式，已經結束才用過去式。"
+        },
+        {
+          "name": "會考實戰「審題抽條件 → 排除誘答」四步檢核 SOP",
+          "whenToUse": "面對「過去式、未來與敘事順序」跨頁長情境題組、多組實驗／統計圖表，或四個選項極為相似的段考與會考高難度選擇題時使用。",
+          "procedure": "第一步花 10 秒先看最後一行的「提問目標」與單位；第二步回頭圈出題幹與圖表中的不變量、比較基準與限制範圍；第三步對應本課「時間軸標記「三區定時態」掃描法」、「不規則動詞「高頻家族群組」防忘法」、「「in＋一段時間」vs.「一段時間＋ago」精準判別法」架構建立推論鏈；第四步不直接停在看似合理的選項，而是用反例逐一刪去三個錯誤誘答，確認唯一無矛盾選項。",
+          "pitfallGuard": "在 112 年英語閱讀第 20 題（通過率 36%）中，有高達 44% 考生誤選 (A)，正是未先做條件核對所致。答完後務必確認沒有犯「答非所問、漏看否定詞或偷換比較對象」三種會考頭號失分錯。"
+        }
+      ],
+      "examSpectrum": {
+        "prepFocus": "先讀懂「過去式、未來與敘事順序」的核心語彙「規則過去式」、「不規則過去式」、「過去時間標記」與各自的成立條件。① 回顧前置單元，釐清符號與單位；② 逐條讀「易混觀念辨析」，用自己的話說出兩者分界；③ 不看解析完成課前診斷題與第 1 題。",
+        "midtermFocus": "對應國一下 · 第一次段考（期中考）、國一下 · 第三次段考（期末考）（校考跨版對應：康軒：Unit 1 What Did You Do Yesterday? ~ Unit 2 How Was Your Vacation?；翰林：Unit 1 W）。同一次段考範圍的常見失分：Did / Didn't 後動詞忘記還原原形地雷——寫過去式疑問句或否定句時，常寫出 'Did you went...?' 或 'I didn't saw him.'。練習順序：先熟練「時間軸標記「三區定時態」掃描法、不規則動詞「高頻家族群組」防忘法、「in＋一段時間」vs.「一段時間＋ago」精準判別法」，再手寫第 2 題的完整推理；接著用逐選項診斷替自己的錯因分類；考前一天只重看錯過的觀念與防錯檢核。",
+        "capFocus": "依 109–115 年會考題目與單元對應整理，本單元「過去式、未來與敘事順序」七年累計出題 15 題（111–115 年官方統計平均通過率約 64%），年度分布為 109年3題、110年1題、111年1題、112年2題、113年3題、114年2題、115年3題，代表真題包括：115 年英語閱讀第 4 題（官方通過率 71%，評量目標：指出適合句中的單字或片語（單題））；115 年英語聽力第 7 題（官方通過率 72%，評量目標：指出單句的溝通功能）；115 年英語聽力第 11 題（官方通過率 61%，評量目標：指出單句的溝通功能）。歷年高鑑別壓軸代表題如 112 年第 20 題（通過率 36%，最多考生誤選 (A) 占 44%）、112 年第 23 題（通過率 45%，最多考生誤選 (A) 占 23%），皆考驗長題幹條件擷取與多步驟檢驗。先完成下方會考層級例題，再用「練本單元歷屆會考題」逐題實測。"
+      }
+    },
+    "workedExamples": [
+      {
+        "tier": "預備打底例題",
+        "title": "過去敘事連貫性與不規則動詞辨析（預備打底）",
+        "stem": "Choose the best answer: \"Two days ago, my grandpa ____ a stray puppy near the river. He ____ it home and gave it a warm bath.\"",
+        "options": [
+          "finds; brings",
+          "found; brought",
+          "did found; brought",
+          "was find; bring"
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【鎖定時間標記】：句首 Two days ago 明確指定為過去已結束事件，全段皆須用過去簡單式。",
+          "步驟 2【辨識不規則動詞過去式】：find 的過去式為 found（不是 founded，founded 是「創立」）；bring 的過去式為 brought（不是 bought，bought 是 buy 的過去式）。",
+          "步驟 3【檢驗平行結構】：第二句「He ____ it home and gave it a warm bath」中 and 後為過去式 gave，更確認前面也須為過去式 brought。",
+          "步驟 4【排除病句】：(C) did 後不可接過去式 found；(D) was 與原形 find 不可混用，故選 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：使用現在簡單式，與 Two days ago 矛盾。",
+          "正確：found 與 brought 皆為正確不規則過去式，且與後文 gave 一致。",
+          "錯誤：did found 重複標記過去式，屬嚴重文法錯誤。",
+          "錯誤：was find 混用 be 動詞與原形動作動詞。"
+        ],
+        "commonMistake": "兩組最常拼混的不規則動詞：bring → brought（帶來，有 r）vs. buy → bought（買，無 r）；find → found（找到）vs. found → founded（創辦），背熟字母 r 的差異就不會搞混！"
+      },
+      {
+        "tier": "段考精熟應用例題",
+        "title": "未來計畫（be going to）與眼前徵兆、臨時決定對比（段考精熟）",
+        "stem": "Read the conversation:\nLeo: \"Look at those dark gray clouds! It ____ rain very soon. Do you have an umbrella?\"\nMia: \"Oh no, I left mine on the school bus this morning!\"\nLeo: \"Don’t worry. I have an extra one in my locker. Wait here—I ____ get it for you right now.\"",
+        "options": [
+          "will going to; am going to",
+          "is going to; will",
+          "was going to; did",
+          "goes to; will"
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【解讀第一格眼前徵兆】：Leo 指著天上大片烏雲說「很快就要下雨了」，根據眼前明顯跡象推斷即將發生，最道地用法是 It is going to rain（且選項 A 的 will going to 是文法大忌！）。",
+          "步驟 2【解讀第二格臨時主動幫忙】：聽完 Mia 忘帶傘後，Leo 當下臨時起意主動幫忙拿備用傘，最適合使用 will＋原形（I will get it for you）。",
+          "步驟 3【檢查動詞形態】：is going to＋原形 rain、will＋原形 get，結構皆無瑕疵。",
+          "步驟 4【排除其餘選項】：(A) will 與 going to 重疊；(C) 時態錯置過去；(D) goes to 非未來式，故選 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：will 與 be going to 絕不可合併寫成 will going to。",
+          "正確：眼前烏雲徵兆用 is going to，當下臨時主動伸援手用 will。",
+          "錯誤：對話討論的是即將下雨與此刻去拿傘，皆非過去。",
+          "錯誤：goes to 表日常習慣去某處，不能與原形動詞 rain 組成未來式。"
+        ],
+        "commonMistake": "牢記絕對禁區：will 與 be going to 二選一，永遠不可寫成 will going to 或 is will！且「in＋時間段」搭配未來式，看到 soon / next week / in an hour 就要警覺未來式。"
+      },
+      {
+        "tier": "會考素養壓軸例題",
+        "title": "跨時態敘事順序與旅遊行程日誌閱讀（會考素養）",
+        "stem": "Read Ethan’s travel post:\n\"We arrived in Hualien on Friday evening and checked into a cozy guesthouse near the sea. Yesterday morning, we rented bicycles and rode along Qixingtan Beach for two hours, though we didn’t swim because the waves were too strong. Tomorrow is our last day here—we are going to take the 10:15 train back to Taipei, and my sister promises she will treat me to beef noodles near the station!\"\nAccording to Ethan’s post, which statement is TRUE?",
+        "options": [
+          "Ethan and his family swam at Qixingtan Beach yesterday morning.",
+          "Ethan is writing this travel post on Sunday.",
+          "Ethan’s family already took the train back to Taipei this morning.",
+          "Ethan promised to buy beef noodles for his sister tomorrow."
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【重建時間軸推算寫文當天】：貼文說「Friday evening（週五晚間）抵達花蓮」，又說「Yesterday morning（昨天上午）在七星潭騎腳踏車」→ 抵達的隔天上午才能在當地騎車，故「昨天」必為週六（Saturday），因此今天寫貼文當日必為**週日（Sunday）**！",
+          "步驟 2【逐一核對事實細節】：原文明確寫 didn’t swim（排除 A）；明天（Tomorrow）才要搭 10:15 火車回台北（排除 C）；是妹妹（my sister）答應要請 Ethan 吃牛肉麵，不是 Ethan 請妹妹（排除 D）。",
+          "步驟 3【複核日期推論】：週五晚間抵達 → 週六（昨天）上午海邊騎車 → 今天即為週日（明天週一回台北），時間邏輯嚴絲合縫。",
+          "步驟 4【確認唯一正解】：(B) 完全吻合時間軸與文本證據，故選 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：原文寫 we didn’t swim because the waves were too strong（沒游泳）。",
+          "正確：週五晚間抵達、昨天（週六）上午在花蓮騎車，由此推出寫文當日為週日（Sunday）。",
+          "錯誤：原文寫 Tomorrow ... we are going to take the 10:15 train，尚未搭車。",
+          "錯誤：原文是 my sister promises she will treat me，請客者是妹妹而非 Ethan。"
+        ],
+        "commonMistake": "會考英語閱讀極愛考「依據昨日／明日推算今天是星期幾」的時間軸推理題！做題時一定要在紙邊畫出「抵達日 → 昨天 → 今天 → 明天」四格格子，千萬別用腦袋硬算而差一天！"
+      }
+    ],
+    "appliedLab": {
+      "scenarioTitle": "「昨日回顧 × 明日計畫」雙語時間軸手帳任務",
+      "context": "學會過去式與未來式最有效的方法，就是拿它們記錄自己真實的一週！請為自己製作一頁「週末時光軸手帳」，左頁回顧上個週末做過與沒做的事，右頁規劃下個週末的行程與承諾。",
+      "guidedTasks": [
+        {
+          "task": "撰寫 4 句過去週末實況（含肯定、否定與 be 動詞）",
+          "guide": "寫 2 句不規則過去式肯定句（如 went, ate, bought, saw）、1 句 didn’t＋原形否定句，以及 1 句 was/were 描述當時感受或地點，檢查絕無 did＋過去式錯誤。"
+        },
+        {
+          "task": "撰寫 3 句下週末未來規劃（區分 be going to 與 will）",
+          "guide": "寫 2 句已經和家人或朋友約好的計畫（使用 be going to＋原形），再寫 1 句給自己的小承諾（使用 will＋原形），並標明時間副詞（next Sunday / in three days）。"
+        },
+        {
+          "task": "自測「15 個會考高頻不規則動詞閃卡」",
+          "guide": "挑出最易拼錯的 15 個動詞（buy/bring/catch/teach/think/fight/wear/write/read/cost/put/fall/feel/grow/throw），蓋住右欄默寫原形與過去式，連對兩輪才算過關。"
+        },
+        {
+          "task": "跨章遷移與高階實戰延伸檢核（對應 Ad-IV-1、3-IV-6）",
+          "guide": "嘗試將本情境連結至「語言對比《字詞、語境與修辭》、國際視野《歐洲、美洲與大洋洲》」，檢驗原本的結論是否仍成立或需要修正參數。接著打開本單元的歷屆會考題庫（共 15 題），任挑 2 題通過率低於 60% 的題目，把題幹情境改寫成「已知條件 → 對應本課原理 → 排除誘答理由」三欄筆記。"
+        }
+      ],
+      "selfEvalRubric": [
+        "能流暢區辨過去式動作句（did＋原形）與狀態句（was/were），絕不重複標記過去式。",
+        "能正確運用 will 與 be going to 表達未來計畫、眼前徵兆與臨時決定，絕不寫 will going to。",
+        "能在跨時態敘事閱讀中畫出時間軸，正確推論事件發生的先後順序與日期。"
+      ]
+    }
+  },
+  "english-4": {
+    "prepBridge": {
+      "prerequisite": "「比較級、不定詞與動名詞」是八年級下學期英語文的關鍵奠基起點，直接承接國小生活與操作經驗，更是國中三年後續進階章節的共同語言。依教育部官方課綱對應，本單元落點為：Ad-IV-1（學習內容，十二年國教英語文課程綱要第 19 頁）；3-IV-6（學習表現，十二年國教英語文課程綱要第 13 頁）。在跨領域連結方面，本單元與「語言對比《字詞、語境與修辭》（英漢雙語語法對比：主詞受詞順序與修飾語前置後置結構）；國際視野《歐洲、美洲與大洋洲》（英語為國際溝通共通語，連結全球文化地景與跨國交流）」深度呼應，課前預備應先把符號意義、比較基準與適用前提一次對齊。對照各版教科書章節順序，建議課前先用 5 分鐘核對本課「單音節規則變化、多音節與 -ly 副詞、不規則變化」基礎要素，再實測下方課前診斷題確認起點。",
+      "coreIntuition": "這一單元有兩把超實用武器：第一把是「比較尺」——兩者相比用「比較級＋than」，三者以上比冠亞軍用「the＋最高級＋範圍（of/in）」，且短字尾加 -er/-est、長字前加 more/most，兩者絕不可雙重疊加；第二把是「動詞後接配對」——英文一句裡接第二個動作時，有些動詞指向未來目的愛接「to V」（want/plan/decide），有些享受或結束當下動作愛接「V-ing」（enjoy/finish/practice/keep）。沿著核心歷程「比較級、不定詞與動名詞：推理與檢核流程（enjoy 後接動名詞，第一格填 reading。 → want 後接不定詞，第二格填 to buy；than 提示兩者比較，easy 改為 easier。 → 完整句為 Amy enjoys reading. She wants to buy a book that is easier than this one.，其中 this one 代替這本書，避免重複 book。）」逐步推進，能清楚辨識每一階段的因果轉換點：不能寫 enjoys to read 或 more easier；easier 已帶比較級意義。延伸比較 This book is more useful than that one.，較長形容詞常用 more；仍要查常見不規則形式，如 good → better。特別注意本單元最常見的直覺盲點集中在「不是每個動詞後都加 to；也不要寫 more taller」。",
+      "conceptContrasts": [
+        {
+          "concept": "比較級規則變化（-er / more）與「不可雙重比較」禁區",
+          "difference": "單音節及部分雙音節形容詞／副詞直接加 -er / -est（tall→taller, big→bigger, happy→happier）；兩音節以上多數長字則在前面加 more / most（more careful, more expensive）。不規則組（good/well→better→best；bad/badly→worse→worst；many/much→more→most；little→less→least）必須整組背熟，絕不可寫 more taller 或 more better！",
+          "example": "正確：This jacket is much warmer and more comfortable than that one.（可用 much / a lot / even 修飾比較級，但絕不可用 very 修飾比較級！）。"
+        },
+        {
+          "concept": "後接「to V」動詞家族 vs. 後接「V-ing」動詞家族",
+          "difference": "「計畫／意圖／決定」類動詞多接不定詞 to V：want, need, plan, decide, hope, agree, refuse, promise；「持續／完成／享受／避免」類動詞必接動名詞 V-ing：enjoy, finish, practice, keep, avoid, mind, quit；而介系詞（in, on, at, of, for, about, without, look forward to）後面若接動詞，一律 100% 用 V-ing！",
+          "example": "正確：She enjoys baking bread and plans to open a bakery. / Thank you for helping me.（介系詞 for 後必用 helping）。"
+        },
+        {
+          "concept": "「stop / remember / forget」後接 to V vs. V-ing 語意大反轉",
+          "difference": "少數動詞兩種都能接，但意思完全不同：remember/forget + to V 表示「還沒做（記得／忘了『要去』做）」；remember/forget + V-ing 表示「已經做過（記得／忘了『曾經』做過）」；stop + V-ing 是「停止原本正在做的事」，stop + to V 則是「停下手邊事『為了去』做另一件事」。",
+          "example": "He stopped smoking last year.（他去年戒菸了）vs. He stopped to smoke outside.（他停下腳步到外面抽菸）；一字之差意思天壤之別！"
+        },
+        {
+          "concept": "「比較級、不定詞與動名詞」基本直球題 vs. 會考高鑑別素養題",
+          "difference": "基本直球題僅測驗單一規則辨識或一次代入，條件直接攤開在題幹中；會考高鑑別題則把同一核心概念藏進生活情境、圖表數據或多重限制裡，要求先自行轉譯條件再排除誘答選項。",
+          "example": "依 109–115 年會考實測數據：反觀基本題如 111 年英語閱讀第 4 題（通過率 78%），只要熟記核心定義即可直接得分；但難題如 112 年英語閱讀第 22 題（通過率僅 47%，評量目標：指出句中正確的文法（單題）），其中最具殺傷力的誘答為選項 (D)（占 20% 考生誤選），務必搭配本課解題架構逐項驗證。"
+        }
+      ],
+      "preCheck": {
+        "q": "Choose the best answer: \"Kevin practices ____ the guitar every evening because he wants ____ in the school talent show next month.\"",
+        "options": [
+          "to play; playing",
+          "playing; to join",
+          "play; joining",
+          "playing; join"
+        ],
+        "answer": 1,
+        "steps": [
+          "步驟 1：第一格前動詞為 practice（練習），屬於必接動名詞 V-ing 的動詞家族，故填 playing。",
+          "步驟 2：第二格前動詞為 want（想要），表達未來意願必接不定詞 to V，故填 to join。",
+          "步驟 3：核對其餘選項皆違反動詞搭配規則，唯有 (B) 兩格皆完全正確。"
+        ],
+        "optionNotes": [
+          "錯誤：把 practice（接 V-ing）與 want（接 to V）的搭配規則完全顛倒。",
+          "正確：practice + V-ing 與 want + to V 皆符合標準搭配。",
+          "錯誤：practice 後不可直接接原形 play，且 want 後不可接 V-ing。",
+          "錯誤：want 之後漏掉不定詞標記 to。"
+        ],
+        "takeaway": "背誦 V-ing 高頻六大將：enjoy、finish、practice、keep、mind、avoid，遇到它們後面一律直接加 V-ing！"
+      }
+    },
+    "teachingDeepDive": {
+      "keyFrameworks": [
+        {
+          "name": "比較級「看對象數 → 找修飾副詞 → 驗不規則」三步快篩",
+          "whenToUse": "面對形容詞／副詞原級、比較級、最高級單題與克漏字時使用",
+          "procedure": "第一步數比較對象：看到 than、between the two、which...A or B → 鎖定比較級；看到 in the class / of all / of the three → 鎖定 the＋最高級；看到 as...as → 鎖定原級！第二步檢查修飾語：空格前有 much / even / a lot / far → 必接比較級（very 只能配原級）；第三步確認比較雙方是否「同類對等」（如 The weather in Taipei is hotter than that in London，須用 that/those 代指前名詞）。",
+          "pitfallGuard": "看到「of the two（兩者之中較……的那一個）」是超高頻段考陷阱！雖然是比較級，因為特指其中一個，前面要加 the（the taller of the two）！"
+        },
+        {
+          "name": "第二動詞形態「先看前面誰帶頭」判斷流程",
+          "whenToUse": "句中需要填寫 V / to V / V-ing 三選一時使用",
+          "procedure": "先回頭看空格緊前面那個字：① 若是介系詞（of, for, about, by, without, be good at, give up）→ 100% 選 V-ing；② 若是感官／使役動詞或助動詞 → 原形（或 V-ing）；③ 若是一般及物動詞 → 核對是 to V 家族（want/decide/plan/need）還是 V-ing 家族（enjoy/finish/practice/mind/keep）；④ 若空格位於句首當主詞（____ early is good for your health）→ 選動名詞 V-ing（或 It is...to V）且後面配單數動詞！",
+          "pitfallGuard": "千萬留意「look forward to（期待）」裡的 to 是**介系詞**而非不定詞，所以後面必須接 V-ing（I look forward to seeing you）！"
+        },
+        {
+          "name": "「spend / take / cost」花費時間金錢句型對照法",
+          "whenToUse": "段考與會考極愛將動名詞／不定詞結合「花費」動詞命題",
+          "procedure": "鎖定三把鑰匙：① 人＋spend＋時間/金錢＋(in) V-ing / on N（例：He spent two hours fixing the bike.）；② It＋takes＋人＋時間＋to V（例：It took me 20 minutes to walk there.）；③ 物＋costs＋人＋金錢（例：The umbrella cost her $300.）。看句首主詞是「人、It 還是物」，三秒內鎖定正確動詞與後接 V-ing 或 to V！",
+          "pitfallGuard": "記口訣：「人 spend 接 ing，虛主詞 It take 接 to V，物品 cost 專算錢（不配人當主詞）」。"
+        },
+        {
+          "name": "會考實戰「審題抽條件 → 排除誘答」四步檢核 SOP",
+          "whenToUse": "面對「比較級、不定詞與動名詞」跨頁長情境題組、多組實驗／統計圖表，或四個選項極為相似的段考與會考高難度選擇題時使用。",
+          "procedure": "第一步花 10 秒先看最後一行的「提問目標」與單位；第二步回頭圈出題幹與圖表中的不變量、比較基準與限制範圍；第三步對應本課「比較級「看對象數 → 找修飾副詞 → 驗不規則」三步快篩」、「第二動詞形態「先看前面誰帶頭」判斷流程」、「「spend / take / cost」花費時間金錢句型對照法」架構建立推論鏈；第四步不直接停在看似合理的選項，而是用反例逐一刪去三個錯誤誘答，確認唯一無矛盾選項。",
+          "pitfallGuard": "在 112 年英語閱讀第 22 題（通過率 47%）中，有高達 20% 考生誤選 (D)，正是未先做條件核對所致。答完後務必確認沒有犯「答非所問、漏看否定詞或偷換比較對象」三種會考頭號失分錯。"
+        }
+      ],
+      "examSpectrum": {
+        "prepFocus": "先讀懂「比較級、不定詞與動名詞」的核心語彙「單音節規則變化」、「多音節與 -ly 副詞」、「不規則變化」與各自的成立條件。① 回顧前置單元，釐清符號與單位；② 逐條讀「易混觀念辨析」，用自己的話說出兩者分界；③ 不看解析完成課前診斷題與第 1 題。",
+        "midtermFocus": "對應國二上 · 第一次段考（期中考）、國二上 · 第二次段考（期中考）（校考跨版對應：康軒：Unit 1 Which Is Better? ~ Unit 2 The Weather Is Getting Colder；翰林：Unit 1 Comp）。同一次段考範圍的常見失分：Very 修飾比較級之嚴重文法地雷——日常口語常脫口而出 'very taller' 或 'very better'，在段考英語中直接扣分。練習順序：先熟練「比較級「看對象數 → 找修飾副詞 → 驗不規則」三步快篩、第二動詞形態「先看前面誰帶頭」判斷流程、「spend / take / cost」花費時間金錢句型對照法」，再手寫第 2 題的完整推理；接著用逐選項診斷替自己的錯因分類；考前一天只重看錯過的觀念與防錯檢核。",
+        "capFocus": "依 109–115 年會考題目與單元對應整理，本單元「比較級、不定詞與動名詞」七年累計出題 15 題（111–115 年官方統計平均通過率約 59%），年度分布為 109年2題、110年3題、111年3題、112年2題、113年1題、114年2題、115年2題，代表真題包括：115 年英語閱讀第 12 題（官方通過率 50%，評量目標：指出句中正確的文法（單題））；115 年英語閱讀第 13 題（官方通過率 56%，評量目標：指出適合句中的單字或片語（單題））；114 年英語閱讀第 4 題（官方通過率 61%，評量目標：指出句中正確的文法（單題））。歷年高鑑別壓軸代表題如 112 年第 22 題（通過率 47%，最多考生誤選 (D) 占 20%）、112 年第 18 題（通過率 49%，最多考生誤選 (D) 占 29%），皆考驗長題幹條件擷取與多步驟檢驗。先完成下方會考層級例題，再用「練本單元歷屆會考題」逐題實測。"
+      }
+    },
+    "workedExamples": [
+      {
+        "tier": "預備打底例題",
+        "title": "比較級修飾副詞與「不可雙重比較」陷阱（預備打底）",
+        "stem": "Choose the best answer: \"After the rain stopped, the air in the mountains felt much ____ than before, and the hiking trail became ____ for everyone.\"",
+        "options": [
+          "more fresher; safe",
+          "fresher; safer",
+          "freshest; safest",
+          "very fresh; more safe"
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【捕捉比較級雙線索】：第一格前面有比較級專屬修飾副詞 much，後面緊接 than before，明確要求比較級。",
+          "步驟 2【排除雙重比較】：fresh 為單音節形容詞，比較級為 fresher，絕不可重複加 more 寫成 more fresher（排除 A）。",
+          "步驟 3【核對第二格平行語意】：safe 亦為單音節（字尾有 e 直接加 r），比較級為 safer（排除 more safe 與原級／最高級）。",
+          "步驟 4【帶入通讀】：much fresher than before ... became safer，語意流暢且文法完全正確，選 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：more fresher 犯了雙重比較級大忌。",
+          "正確：單音節詞 fresh → fresher、safe → safer，且 much 可完美修飾比較級 fresher。",
+          "錯誤：兩者前後對照（雨停後 vs. 之前）應用比較級，不可用最高級。",
+          "錯誤：very 只能修飾原級不可配 than；且 safe 比較級應為 safer 而非 more safe。"
+        ],
+        "commonMistake": "記住兩條鐵律：① 永遠沒有 more taller / more better / more fresher；② very 只能配原級（very fresh），想強調「……得多」配比較級必須改用 much / a lot / even / far！"
+      },
+      {
+        "tier": "段考精熟應用例題",
+        "title": "remember / stop 後接 to V 與 V-ing 語意辨析（段考精熟）",
+        "stem": "Read the dialogue:\nMom: \"Did you remember ____ the kitchen window before we left? The weather report says a typhoon is coming!\"\nJason: \"Yes, Mom! I clearly remember ____ it tightly right after I washed the dishes.\"",
+        "options": [
+          "closing; to close",
+          "to close; closing",
+          "to close; to close",
+          "closing; closing"
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【剖析媽媽問句語意】：媽媽問「我們出門前你有記得『要去』關廚房窗戶嗎？」強調出發前「記得履行該做的任務」，應用 remember to close。",
+          "步驟 2【剖析 Jason 回答線索】：Jason 說「I clearly remember ... right after I washed the dishes（我清楚記得剛洗完碗時『曾經把窗戶關緊』的那個記憶畫面）」，強調「記得做過某件往事」，必用 remember closing！",
+          "步驟 3【檢驗兩者邏輯反差】：第一格問「是否記得去執行」，第二格答「腦海清楚記得已做過的動作」，正是 to V 與 V-ing 最經典的對比。",
+          "步驟 4【鎖定正解】：to close 配 closing，唯一正解為 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：將「記得去做（to V）」與「記得做過（V-ing）」的語意順序完全顛倒。",
+          "正確：出發前叮嚀記得去關用 to close；回憶起曾經關緊的動作畫面用 closing。",
+          "錯誤：第二格 clearly remember ... right after 強調對已完成動作的記憶，應改用 V-ing。",
+          "錯誤：第一格問的是臨行前是否記得去執行動作，應使用 to close。"
+        ],
+        "commonMistake": "區辨 remember / forget 後接 to V 或 V-ing 的超直覺聯想：「to 像箭頭指向還沒發生的未來任務，-ing 像錄影帶回放已經發生過的過去畫面」！"
+      },
+      {
+        "tier": "會考素養壓軸例題",
+        "title": "動名詞主詞、花費動詞與跨商品比較素養題（會考素養）",
+        "stem": "Read the online review comparing two backpacks:\n\"Bag A weighs 850 grams and costs NT$1,200; Bag B weighs 620 grams and costs NT$1,500. Although Bag B is ____ than Bag A, ____ a lighter bag every day saves my shoulders a lot of pain. In fact, it only took me five minutes ____ my decision after trying both on!\"\nWhich set best completes the review?",
+        "options": [
+          "more expensive; carrying; to make",
+          "expensiver; carry; making",
+          "more expensive; carry; to make",
+          "cheaper; carrying; making"
+        ],
+        "answer": 0,
+        "thinkingSteps": [
+          "步驟 1【核對數據判斷比較級】：Bag B（$1,500）比 Bag A（$1,200）貴，且句首有轉折詞 Although，expensive 為三音節長形容詞，比較級為 more expensive（排除 expensiver 與 cheaper）。",
+          "步驟 2【辨識動名詞作主詞】：第二格位於主詞位置（____ a lighter bag every day 是單數主詞，後接單數動詞 saves），動作當主詞不可用原形 carry，須改為動名詞 carrying。",
+          "步驟 3【套用花費時間句型】：第三句為「It took + 人 + 時間 + to V」，虛主詞 it 搭配 took，後方真主詞必須使用不定詞 to make。",
+          "步驟 4【全文通檢】：more expensive / carrying / to make 三格數據與文法全數吻合，故選 (A)。"
+        ],
+        "optionDiagnostics": [
+          "正確：三音節比較級 more expensive、動名詞當主詞 carrying、It took...to V 句型 to make 完全無誤。",
+          "錯誤：expensive 不可加 -er；原形動詞不可當主詞；It took 後應接 to V 而非 V-ing。",
+          "錯誤：第二格原形動詞 carry 不可直接當主詞使用。",
+          "錯誤：Bag B 價格較高而非 cheaper，且 It took 後不可接 making。"
+        ],
+        "commonMistake": "會考題組常把「價格／重量數字比較」和「動名詞主詞＋It takes...to V」打包在同一段商品評論裡；先比對真實數字方向（貴還是便宜），再檢查主詞與花費句型就能一次拿分！"
+      }
+    ],
+    "appliedLab": {
+      "scenarioTitle": "「雙商品聰明評測員」英文比較與推薦專欄",
+      "context": "你正在替班級挑選畢業旅行用的行動電源或後背包，手邊有甲、乙、丙三款規格表（重量、價格、容量、保固）。請用本單元的比較級、最高級與不定詞／動名詞句型寫出一篇精準實用的雙語評測報告。",
+      "guidedTasks": [
+        {
+          "task": "寫出 3 句精準規格比較句",
+          "guide": "任選身邊兩樣物品（例如你的鉛筆盒與水壺，或兩款球鞋），寫 1 句單音節比較級（-er than）、1 句多音節比較級（more...than 加修飾語 much/a lot）與 1 句三者最高級（the...est / the most... of the three）。"
+        },
+        {
+          "task": "造出 3 組「spend / take / cost」同義改寫句",
+          "guide": "把「我昨天花了 40 分鐘走路到圖書館，並花了 250 元買一本書」分別用 I spent... V-ing、It took me... to V 與 The book cost me... 三種骨架各寫一次，徹底打通花費句型。"
+        },
+        {
+          "task": "演練 stop / remember / forget 雙義微對話",
+          "guide": "用 stop smoking vs. stop to smoke 或 forget locking vs. forget to lock 各寫一組兩句迷你情境對話，確保不用翻譯也能一秒感應語意差異。"
+        },
+        {
+          "task": "跨章遷移與高階實戰延伸檢核（對應 Ad-IV-1、3-IV-6）",
+          "guide": "嘗試將本情境連結至「語言對比《字詞、語境與修辭》、國際視野《歐洲、美洲與大洋洲》」，檢驗原本的結論是否仍成立或需要修正參數。接著打開本單元的歷屆會考題庫（共 15 題），任挑 2 題通過率低於 60% 的題目，把題幹情境改寫成「已知條件 → 對應本課原理 → 排除誘答理由」三欄筆記。"
+        }
+      ],
+      "selfEvalRubric": [
+        "能正確運用單音節、多音節及不規則比較級與最高級，杜絕雙重比較與 very 誤配。",
+        "能精準區辨常見接 to V 與接 V-ing 動詞，並掌握介系詞後必接 V-ing 原則。",
+        "能正確分辨 spend / take / cost 三種花費句型與 stop/remember/forget 雙重語意。"
+      ]
+    }
+  },
+  "english-5": {
+    "prepBridge": {
+      "prerequisite": "「完成式、被動與關係子句」是九年級上學期英語文的關鍵奠基起點，直接承接國小生活與操作經驗，更是國中三年後續進階章節的共同語言。依教育部官方課綱對應，本單元落點為：Ad-IV-1（學習內容，十二年國教英語文課程綱要第 19 頁）；3-IV-6（學習表現，十二年國教英語文課程綱要第 13 頁）。在跨領域連結方面，本單元與「語言對比《字詞、語境與修辭》（英漢雙語語法對比：主詞受詞順序與修飾語前置後置結構）；國際視野《歐洲、美洲與大洋洲》（英語為國際溝通共通語，連結全球文化地景與跨國交流）」深度呼應，課前預備應先把符號意義、比較基準與適用前提一次對齊。對照各版教科書章節順序，建議課前先用 5 分鐘核對本課「現在完成式、被動語態、關係子句」基礎要素，再實測下方課前診斷題確認起點。",
+      "coreIntuition": "九年級最關鍵的三大文法引擎其實各有清楚的視覺畫面：①「現在完成式 have/has＋p.p.」是一條從過去連到現在的橋樑（強調經驗、持續至今或剛完成對現在的影響）；②「被動語態 be＋p.p.」是把聚光燈從『誰做的』移到『被影響的對象』身上；③「關係子句 who/which/that」則是貼在名詞後面的「超長說明標籤」，讓兩個短句合成一句精練高級句！沿著核心歷程「完成式、被動與關係子句：推理與檢核流程（兩句共同名詞是 the bridge，可合併 The bridge which/that connects the two towns was repaired last year.。 → was repaired 是過去被動，重點在橋接受修理；last year 是已結束時間。 → Workers have repaired the bridge. 使用現在完成式，強調修理已完成並與現在相關，句中 workers 是行動者。）」逐步推進，能清楚辨識每一階段的因果轉換點：不能把 last year 直接接在表示此完成用法的 have repaired 後；若要指出明確過去年份，改用 repaired。關係代名詞在 connects 前作主詞，不可任意省掉。特別注意本單元最常見的直覺盲點集中在「現在完成式通常不和明確結束的過去時間 yesterday 搭配」。",
+      "conceptContrasts": [
+        {
+          "concept": "現在完成式（have/has＋p.p.）vs. 過去簡單式（V-ed）時間界線",
+          "difference": "過去簡單式鎖定「過去某個已徹底結束的時間點」（yesterday, last year, two hours ago, in 2018），和現在切斷連結；現在完成式強調「到目前為止的累積經驗、持續至今的狀態或已完成的現況影響」，常配 already, yet, ever, never, since＋過去起點, for＋一段時間，絕不可直接搭配 yesterday 或 two days ago！",
+          "example": "錯誤：I have seen that movie yesterday.（yesterday 切斷現在連結，必須改為過去式 I saw that movie yesterday.）；正確：I have seen that movie three times so far."
+        },
+        {
+          "concept": "主動語態（主詞做動作）vs. 被動語態（主詞承受動作：be＋p.p.）",
+          "difference": "判斷主動還是被動只看「主詞和動詞的邏輯關係」：橋不會自己蓋自己、信不會自己寄自己、教室不會自己打掃自己，因此物當主詞承受動作時必用「be＋p.p.」，並且透過 be 動詞來呈現時態（is built / was built / will be built / has been built）。另外，happen、take place、belong to 等不及物動詞永遠沒有被動語態！",
+          "example": "主動：Workers built this bridge in 1995. → 被動：This bridge was built in 1995. 常見錯誤：The accident was happened last night.（happen 無被動，應寫 The accident happened last night.）。"
+        },
+        {
+          "concept": "關係代名詞「who / which / that」先行詞與主格動詞一致",
+          "difference": "關係子句緊跟在被修飾的「先行詞（名詞）」後面：先行詞是人用 who / that，是物或動物用 which / that；當先行詞同時包含「人＋物」或前面有最高級、序數、the only / the very 時，只能用 that！且關代當子句主詞時，後面動詞的單複數必須完全呼應「先行詞」的單複數。",
+          "example": "The girl who wears red glasses is my sister.（先行詞 The girl 為單數 → wears）；The cookies which were baked by Mom taste wonderful.（先行詞 The cookies 為複數 → were baked 與 taste）。"
+        },
+        {
+          "concept": "「完成式、被動與關係子句」基本直球題 vs. 會考高鑑別素養題",
+          "difference": "基本直球題僅測驗單一規則辨識或一次代入，條件直接攤開在題幹中；會考高鑑別題則把同一核心概念藏進生活情境、圖表數據或多重限制裡，要求先自行轉譯條件再排除誘答選項。",
+          "example": "依 109–115 年會考實測數據：反觀基本題如 115 年英語聽力第 9 題（通過率 78%），只要熟記核心定義即可直接得分；但難題如 114 年英語閱讀第 19 題（通過率僅 38%，評量目標：指出句中正確的文法（單題）），其中最具殺傷力的誘答為選項 (D)（占 37% 考生誤選），務必搭配本課解題架構逐項驗證。"
+        }
+      ],
+      "preCheck": {
+        "q": "Choose the best answer: \"Mrs. Lin ____ English at this junior high school since 2018, and all her students respect her very much.\"",
+        "options": [
+          "taught",
+          "has taught",
+          "is teaching",
+          "teaches since"
+        ],
+        "answer": 1,
+        "steps": [
+          "步驟 1：時間片語 since 2018（自從 2018 年起至今）是現在完成式最經典的標記，表示動作從過去起點持續到現在。",
+          "步驟 2：現在完成式結構為 have/has＋p.p.，主詞 Mrs. Lin 為第三人稱單數用 has，teach 的過去分詞為 taught，合併得 has taught。",
+          "步驟 3：(A) 過去簡單式無法搭配 since 表持續至今；(C) 不表從 2018 累積至今；(D) 文法結構錯誤，故選 (B)。"
+        ],
+        "optionNotes": [
+          "錯誤：過去簡單式僅表過去結束事件，不可與 since 2018 連用表示持續至今。",
+          "正確：since＋過去時間起點搭配現在完成式 has taught，精準表達任教至今。",
+          "錯誤：現在進行式僅表此刻正在進行，無法承載自 2018 年起的持續時間。",
+          "錯誤：現在簡單式不可直接搭配 since，且重複 since 語法錯誤。"
+        ],
+        "takeaway": "看到「since＋過去時間點／過去式子句」或「for＋一段時間至今」，第一個反應立刻召喚現在完成式 have/has＋p.p.！"
+      }
+    },
+    "teachingDeepDive": {
+      "keyFrameworks": [
+        {
+          "name": "完成式「have been to / have gone to / have been in」三選一秒殺法",
+          "whenToUse": "段考與會考極愛測驗三種「去過／去了／待在」的語境差異",
+          "procedure": "第一步看「人現在在哪裡」：① 人已經回來了，在聊旅遊經驗（常搭 twice / ever / never）→ 選 have/has **been to**；② 人現在不在現場，去了還沒回來（絕不可配第一、二人稱 I/you！）→ 選 has/have **gone to**；③ 人目前仍持續待在該地一段時間（常搭 for / since）→ 選 have/has **been in**。",
+          "pitfallGuard": "看到對話問 \"Where is Kevin? I can’t find him.\"，人不在現場立刻鎖定 He has **gone to** the library! 若選 has been to 就變成他已經去過回來了，邏輯矛盾！"
+        },
+        {
+          "name": "被動語態「時態 × 單複數 × 過去分詞」三關鎖定法",
+          "whenToUse": "面對主被動混考題（如 builds / built / was built / has been built）時使用",
+          "procedure": "第一關問主詞：「它能自己做出這個動作嗎？」不能 → 鎖定被動（必含 be＋p.p.）；第二關抓句中時間點決定 be 動詞時態（every day→is/are；in 2005 / yesterday→was/were；tomorrow→will be；since/already→has/have been；can/must→can/must be）；第三關核對主詞單複數與不規則 p.p. 拼字（write→written, steal→stolen, choose→chosen）。",
+          "pitfallGuard": "特別留意「感官／使役動詞改被動要還原 to」！主動 He made me clean the room. 改被動必須把原本省略的 to 補回來：I was made **to** clean the room."
+        },
+        {
+          "name": "關係子句「括號拆句法」破解長難句",
+          "whenToUse": "閱讀會考長難句或作答關代單選題時使用",
+          "procedure": "遇到名詞後面出現 who / which / that，立刻用左括號把整個關係子句包起來，直到第二個主要動詞前畫右括號！① 括號外剩下的就是完整主句骨架（檢查主句動詞單複數）；② 括號內檢查先行詞是人還是物、關代在子句裡當主詞還是受詞，若是主詞則子句動詞單複數須與先行詞一致。",
+          "pitfallGuard": "切忌重複主詞或受詞！例如 The boy who he lives next door is tall. 多了冗餘的 he，必須刪去；The book which I bought it yesterday 亦須刪去多餘的 it！"
+        },
+        {
+          "name": "會考實戰「審題抽條件 → 排除誘答」四步檢核 SOP",
+          "whenToUse": "面對「完成式、被動與關係子句」跨頁長情境題組、多組實驗／統計圖表，或四個選項極為相似的段考與會考高難度選擇題時使用。",
+          "procedure": "第一步花 10 秒先看最後一行的「提問目標」與單位；第二步回頭圈出題幹與圖表中的不變量、比較基準與限制範圍；第三步對應本課「完成式「have been to / have gone to / have been in」三選一秒殺法」、「被動語態「時態 × 單複數 × 過去分詞」三關鎖定法」、「關係子句「括號拆句法」破解長難句」架構建立推論鏈；第四步不直接停在看似合理的選項，而是用反例逐一刪去三個錯誤誘答，確認唯一無矛盾選項。",
+          "pitfallGuard": "在 114 年英語閱讀第 19 題（通過率 38%）中，有高達 37% 考生誤選 (D)，正是未先做條件核對所致。答完後務必確認沒有犯「答非所問、漏看否定詞或偷換比較對象」三種會考頭號失分錯。"
+        }
+      ],
+      "examSpectrum": {
+        "prepFocus": "先讀懂「完成式、被動與關係子句」的核心語彙「現在完成式」、「被動語態」、「關係子句」與各自的成立條件。① 回顧前置單元，釐清符號與單位；② 逐條讀「易混觀念辨析」，用自己的話說出兩者分界；③ 不看解析完成課前診斷題與第 1 題。",
+        "midtermFocus": "對應國二下 · 第一次段考（期中考）、國二下 · 第二次段考（期中考）（校考跨版對應：康軒：Unit 1 Have You Ever Been to Kenting? ~ Unit 2 I Have Lived Here for Ten Year）。同一次段考範圍的常見失分：現在完成式混用 Yesterday 過去副詞大崩盤——考題出現 'I have seen him yesterday.'，常有人看順眼未察覺錯誤。練習順序：先熟練「完成式「have been to / have gone to / have been in」三選一秒殺法、被動語態「時態 × 單複數 × 過去分詞」三關鎖定法、關係子句「括號拆句法」破解長難句」，再手寫第 2 題的完整推理；接著用逐選項診斷替自己的錯因分類；考前一天只重看錯過的觀念與防錯檢核。",
+        "capFocus": "依 109–115 年會考題目與單元對應整理，本單元「完成式、被動與關係子句」七年累計出題 19 題（111–115 年官方統計平均通過率約 61%），年度分布為 110年2題、111年3題、112年3題、113年5題、114年3題、115年3題，代表真題包括：115 年英語聽力第 9 題（官方通過率 78%，評量目標：指出單句的溝通功能）；115 年英語閱讀第 16 題（官方通過率 58%，評量目標：指出句中正確的文法（單題））；115 年英語閱讀第 17 題（官方通過率 54%，評量目標：指出句中正確的文法（單題））。歷年高鑑別壓軸代表題如 114 年第 19 題（通過率 38%，最多考生誤選 (D) 占 37%）、113 年第 19 題（通過率 44%，最多考生誤選 (B) 占 32%），皆考驗長題幹條件擷取與多步驟檢驗。先完成下方會考層級例題，再用「練本單元歷屆會考題」逐題實測。"
+      }
+    },
+    "workedExamples": [
+      {
+        "tier": "預備打底例題",
+        "title": "have been to vs. have gone to 情境精準辨析（預備打底）",
+        "stem": "Read the dialogue:\nSam: \"Hi, is Jenny at home? I want to return her math workbook.\"\nJenny’s mom: \"Sorry, Sam. She ____ the supermarket to buy some milk. She will be back in ten minutes.\"",
+        "options": [
+          "has been to",
+          "has gone to",
+          "has been in",
+          "went to since"
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【確認人物此刻位置】：媽媽先說 Sorry，並補充 She will be back in ten minutes（十分鐘後才會回來），代表 Jenny 此刻不在家、人已經出門去了超市。",
+          "步驟 2【比對三組完成式片語】：has been to＝曾經去過（人已回來）；has gone to＝去了某地（人還在路上或當地，尚未回來）；has been in＝待在某地一段時間。",
+          "步驟 3【核對上下文邏輯】：因 Jenny 目前還沒回來，唯一合乎語境的是 has gone to。",
+          "步驟 4【排除語病】：(D) went to since 語法錯亂，故唯一正解為 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：has been to 表示「曾經去過且人已回來」，與「十分鐘後才回來」矛盾。",
+          "正確：has gone to 精準表示人已前往超市、目前不在家中。",
+          "錯誤：has been in 須搭配一段持續時間（如 for twenty minutes）表示待在某地多久。",
+          "錯誤：過去式 went 不可與 since 混用。"
+        ],
+        "commonMistake": "記住超好用判斷口訣：「人不在，選 gone to；聊經驗人已在，選 been to；待多久配 for/since，選 been in」！"
+      },
+      {
+        "tier": "段考精熟應用例題",
+        "title": "被動語態跨時態辨識與不及物動詞無被動陷阱（段考精熟）",
+        "stem": "Choose the best answer: \"The old train station in our town ____ in 1924, and a serious fire ____ there last winter. Thankfully, it ____ into a beautiful railway museum next year.\"",
+        "options": [
+          "built; was happened; will turn",
+          "was built; happened; will be turned",
+          "has built; happened; will be turned",
+          "was built; was happened; will turn"
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【判定第一格主被動與時態】：車站不會自己建造自己，且時間是明確的過去年份 in 1924，故須用過去簡單被動 was built。",
+          "步驟 2【避開第二格無被動陷阱】：動詞 happen（發生）是不及物動詞，英文裡**絕對沒有** was happened 的用法！時間為 last winter，直接用主動過去式 happened。",
+          "步驟 3【判定第三格未來被動】：時間為 next year，老車站是「將被改建成」鐵道博物館（turn A into B 的被動），故須用未來被動 will be turned。",
+          "步驟 4【綜合核對三格】：was built / happened / will be turned 全部精準無誤，故選 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：第一、三格遺漏被動結構，且第二格誤寫出不存在的 was happened。",
+          "正確：過去被動 was built、無被動主動過去式 happened、未來被動 will be turned 三格皆滿分。",
+          "錯誤：第一格主動完成式無法搭 in 1924 且語態錯誤。",
+          "錯誤：happen 不可寫成被動 was happened，且第三格漏被動。"
+        ],
+        "commonMistake": "背熟「絕對沒有被動語態」的四大會考常客：happen（發生）、take place（舉行）、appear/disappear（出現／消失）、belong to（屬於），選項一出現 is/was happened 直接劃掉！"
+      },
+      {
+        "tier": "會考素養壓軸例題",
+        "title": "關係子句長難句解構與先行詞動詞一致（會考素養）",
+        "stem": "Read the news excerpt about a teen inventor:\n\"The smart trash can ____ uses solar energy and separates plastic bottles automatically ____ designed by three ninth graders from Taichung. Everyone ____ visited their booth at the science fair was amazed by the simple yet powerful design.\"\nWhich trio best completes the excerpt?",
+        "options": [
+          "who; was; which",
+          "which; was; who",
+          "which; were; who",
+          "that; were; which"
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【用括號切出第一句關係子句】：先行詞為 The smart trash can（單數物品），其後關係子句「(____ uses solar energy and separates plastic bottles automatically)」修飾這個垃圾桶，物品先行詞應用 which 或 that（排除 who）。",
+          "步驟 2【檢查第一句主句真正主詞】：把括號內關係子句遮住，主句剩下「The smart trash can ____ designed by three ninth graders...」，真正主詞是單數 trash can（不是緊鄰空格的複數 bottles！），且為過去被動，故第二格必選單數 was！",
+          "步驟 3【判定第三格先行詞】：先行詞 Everyone 指人，必須用關係代名詞 who（或 that，不可用 which）。",
+          "步驟 4【三格交叉複核】：which / was / who 完全通過主詞一致與人／物先行詞檢驗，故選 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：先行詞垃圾桶是物不可用 who；第三格 Everyone 是人不可用 which。",
+          "正確：物用 which、主句單數主詞 trash can 配 was designed、人 Everyone 配 who。",
+          "錯誤：第二格被子句裡面的複數名詞 plastic bottles 干擾，誤選複數 were。",
+          "錯誤：第二格單複數錯誤，且第三格 Everyone 指人不可用 which。"
+        ],
+        "commonMistake": "會考英語單題通過率最低的陷阱之一，就是在「單數先行詞」後放一段含複數名詞的關係子句，引誘考生把主句動詞誤寫成複數！善用「括號遮住關係子句」就能 100% 看穿真主詞！"
+      }
+    ],
+    "appliedLab": {
+      "scenarioTitle": "「家鄉地標英語導覽卡」三大高階句型實戰創作",
+      "context": "外國交換生來訪你的家鄉，請你挑選一個在地著名建築或美食老店（如安平古堡、赤崁樓、臺中歌劇院或校園老榕樹），用本單元的現在完成式、被動語態與關係子句寫出一張高水準英文導覽卡。",
+      "guidedTasks": [
+        {
+          "task": "寫出 2 句「歷史沿革被動語態句」",
+          "guide": "交代這座地標何時興建、由誰設計或每年被多少遊客造訪（使用 was built in... / is visited by... / has been kept for...），並刻意避開 was happened 等語病。"
+        },
+        {
+          "task": "寫出 2 句「個人連結現在完成式句」",
+          "guide": "用 I have visited... / It has stood here since... / Many travelers have been to... 描述這處地標從過去延續到現在的魅力，確實區分 since（起點）與 for（一段時間）。"
+        },
+        {
+          "task": "合併 2 組短句成「關係子句高級句」",
+          "guide": "將兩句短句（如 \"There is a small bakery near the station. It sells fresh pineapple cakes.\"）用 which/who 合併成精煉關係子句，再用括號法檢查主句與子句動詞單複數是否皆完全一致。"
+        },
+        {
+          "task": "跨章遷移與高階實戰延伸檢核（對應 Ad-IV-1、3-IV-6）",
+          "guide": "嘗試將本情境連結至「語言對比《字詞、語境與修辭》、國際視野《歐洲、美洲與大洋洲》」，檢驗原本的結論是否仍成立或需要修正參數。接著打開本單元的歷屆會考題庫（共 19 題），任挑 2 題通過率低於 60% 的題目，把題幹情境改寫成「已知條件 → 對應本課原理 → 排除誘答理由」三欄筆記。"
+        }
+      ],
+      "selfEvalRubric": [
+        "能清楚區隔現在完成式與過去簡單式時間線，並精準辨識 been to / gone to / been in。",
+        "能依時態與主詞判斷主被動語態，並記牢 happen / take place / belong to 絕無被動。",
+        "能運用括號法拆解關係子句，確保先行詞與主句、子句動詞皆達單複數一致。"
+      ]
+    }
+  },
+  "english-6": {
+    "prepBridge": {
+      "prerequisite": "「閱讀策略與情境溝通」是九年級下學期英語文的關鍵奠基起點，直接承接國小生活與操作經驗，更是國中三年後續進階章節的共同語言。依教育部官方課綱對應，本單元落點為：B-IV-2（學習內容，十二年國教英語文課程綱要第 20 頁）；D-IV-1（學習內容，十二年國教英語文課程綱要第 22 頁）；3-IV-8（學習表現，十二年國教英語文課程綱要第 13 頁）。在跨領域連結方面，本單元與「語言對比《字詞、語境與修辭》（英漢雙語語法對比：主詞受詞順序與修飾語前置後置結構）；國際視野《歐洲、美洲與大洋洲》（英語為國際溝通共通語，連結全球文化地景與跨國交流）」深度呼應，課前預備應先把符號意義、比較基準與適用前提一次對齊。對照各版教科書章節順序，建議課前先用 5 分鐘核對本課「主旨、指涉、猜字」基礎要素，再實測下方課前診斷題確認起點。",
+      "coreIntuition": "會考英語閱讀高達 227 題（占英語閱讀考科最大宗！）的核心秘密不是「每個單字都查字典」，而是像偵探一樣運用「三層閱讀策略」：先看標題與版型抓「溝通目的」（Skimming），再掃描數字、時間、否定與例外條件抓「精準證據」（Scanning），最後透過上下文轉折詞（but / however / instead）與代名詞指代（it / they / this）把隱藏推論與主旨一次解開！沿著核心歷程「閱讀策略與情境溝通：推理與檢核流程（先定位時間：六點已超過五點，館內櫃檯關閉。 → 戶外箱允許 books，但轉折 but 明確排除以同樣方式歸還 DVDs，DVD 必須交櫃檯。 → 因此不能在六點透過戶外箱依規定還 DVD，應於櫃檯開放時歸還。）」逐步推進，能清楚辨識每一階段的因果轉換點：可用英文回答 No. DVDs must be returned at the desk, which is closed at six on Friday.。不要把「有還書箱」推成所有媒體都能投入，也不要自行推定逾期費或下一次開館日期。特別注意本單元最常見的直覺盲點集中在「close at 5 不等於 5 點仍可還書，需同時讀到 before 4:30 的限制」。",
+      "conceptContrasts": [
+        {
+          "concept": "Skimming（略讀抓主旨與目的）vs. Scanning（掃讀鎖細節與條件）",
+          "difference": "Skimming 是在 15 秒內快速瀏覽標題、副標、首段、末段與圖表標頭，回答「這篇文章／公告為什麼而寫？對象是誰？」；Scanning 則是帶著題目關鍵字（日期、金額、專有名詞、年齡限制）直接跳進內文定位精準句子，核對所有但書條件（except, before, only, at least）。",
+          "example": "看博物館公告時，先 Skim 知道是特展售票資訊，再針對題目問「週三下午五點半能不能買票入場」，直接 Scan「Opening Hours」與小字備註「Last entry: 30 minutes before closing」。"
+        },
+        {
+          "concept": "文本「直接明言細節」vs. 依據線索的「合理推論（Inference）」",
+          "difference": "直接細節題的答案在文中有同義改寫句；推論題（What can we learn / infer from the reading?）則不會把答案原字寫出，但文章裡必定藏有「A＋B → 推出 C」的硬證據。最怕的錯誤是「拿自己的生活常識腦補，卻在原文找不到任何證據支持」！",
+          "example": "原文說 \"The train left at 8:05, and Leo reached the platform at 8:12.\" 雖沒寫出 miss，但結合時間差可 100% 合理推論 \"Leo missed the train.\"；但不能腦補 \"Leo got up late because he played video games.\"（無根據！）。"
+        },
+        {
+          "concept": "同義改寫（Paraphrase）vs. 偷換範圍／反轉邏輯誘答",
+          "difference": "會考閱讀正確選項極少照抄原文原字，而是用同義詞換句話說（如 free of charge → don’t have to pay；once a week → every Sunday）；反而照抄原文大量原字的選項常暗藏致命改動（如把 some 改成 all、把 before 改成 after、把 A 幫助 B 改成 B 幫助 A）！",
+          "example": "原文：\"Students with a library card can borrow up to five books for two weeks.\" 正解常改寫成 \"You cannot borrow more than five books at a time.\"；誘答則常寫 \"Anyone can borrow five books for a month.\"（偷改身分與期限）。"
+        },
+        {
+          "concept": "「閱讀策略與情境溝通」基本直球題 vs. 會考高鑑別素養題",
+          "difference": "基本直球題僅測驗單一規則辨識或一次代入，條件直接攤開在題幹中；會考高鑑別題則把同一核心概念藏進生活情境、圖表數據或多重限制裡，要求先自行轉譯條件再排除誘答選項。",
+          "example": "依 109–115 年會考實測數據：反觀基本題如 111 年英語聽力第 4 題（通過率 88%），只要熟記核心定義即可直接得分；但難題如 115 年英語閱讀第 15 題（通過率僅 38%，評量目標：指出適合句中的單字或片語（單題）），其中最具殺傷力的誘答為選項 (B)（占 33% 考生誤選），務必搭配本課解題架構逐項驗證。"
+        }
+      ],
+      "preCheck": {
+        "q": "Read the library notice:\n\"Opening Hours: Tue.–Sun. 9:00 a.m.–5:00 p.m. (Closed on Mondays & national holidays).\n*Please return or borrow all books at least 30 minutes before closing time.\"\nIf Amy arrives at the library at 4:40 p.m. on Saturday, what can she do?",
+        "options": [
+          "She can borrow three books right away because the library is still open until 5:00 p.m.",
+          "She can stay and read inside until 5:00 p.m., but she cannot borrow books at that time.",
+          "She cannot enter the library because it is closed on Saturdays.",
+          "She can return books at 4:55 p.m. as long as she doesn’t borrow new ones."
+        ],
+        "answer": 1,
+        "steps": [
+          "步驟 1：先確認開放日與時段：週六（Saturday）在 Tue.–Sun. 範圍內，開放至 5:00 p.m.，故 4:40 p.m. 館內仍開放（排除 C）。",
+          "步驟 2：鎖定星號但書：「at least 30 minutes before closing time」＝ 5:00 p.m. 往前推 30 分鐘＝ **4:30 p.m.** 為借還書最後截止時間！",
+          "步驟 3：Amy 抵達時間為 4:40 p.m.，已超過 4:30 p.m. 的借還書截止線，因此不可借書也不可還書（排除 A、D），但距離 5:00 p.m. 關門仍有 20 分鐘可留在館內閱讀，故選 (B)。"
+        ],
+        "optionNotes": [
+          "錯誤：忽略星號但書，借還書截止時間是 4:30 p.m. 而非 5:00 p.m.。",
+          "正確：4:40 p.m. 仍未關門可閱讀，但已錯過 4:30 p.m. 借還書截止時間。",
+          "錯誤：休館日是週一（Mondays）與國定假日，週六正常開放。",
+          "錯誤：但書涵蓋 return or borrow（借與還皆須在 4:30 p.m. 前完成）。"
+        ],
+        "takeaway": "實用公告題第一鐵律：看到「closing time」同時必找有沒有「last entry / before closing」的提前截止限制！"
+      }
+    },
+    "teachingDeepDive": {
+      "keyFrameworks": [
+        {
+          "name": "會考長文與圖表題「先題後文 → 定位畫證據」四步流程",
+          "whenToUse": "面對公告、時刻表、對話截圖、跨頁長篇閱讀題組時使用",
+          "procedure": "第一步先讀題幹（暫不細讀四個選項以免被誘答帶偏），圈出題目問的「人、時、地、條件、主旨或代名詞指代」；第二步用 Skimming 判斷文本結構與段落功能；第三步用 Scanning 定位證據句並劃線，特別圈出小字註腳（*Note / *Except / *Before）；第四步將四個選項逐一與證據句做「同義對照」，找出三個有明確矛盾或無根據的錯誤項。",
+          "pitfallGuard": "看到表格或海報最底部的星號小字（*Note: ...）眼睛要瞬間發亮——會考超過七成實用圖表題的勝負關鍵都藏在最後一行但書裡！"
+        },
+        {
+          "name": "代名詞指代（it / they / this / one）與生字猜義法",
+          "whenToUse": "題目問 \"What does ’it’ / ’that’ refer to?\" 或 \"What does the word ’____’ most likely mean?\" 時使用",
+          "procedure": "遇到代名詞，先往「前一句或同一句前半」找單複數完全吻合的名詞或整件事情，再把候選名詞代回原句讀一遍確認邏輯通順；遇到劃線生字，絕不慌張，立刻看前後 2 句的四大線索：① 定義同位語（逗號／破折號解釋）；② 舉例（such as / like）；③ 反義轉折（but / however / instead of）；④ 因果呼應（so / because）。",
+          "pitfallGuard": "代名詞考題切忌只抓距離最近的名詞！一定要把整個詞組放進原句動詞裡，檢驗「這個主詞能不能做出後面的動作」。"
+        },
+        {
+          "name": "主旨與作者態度「首尾＋轉折詞」鎖定法",
+          "whenToUse": "面對 \"What is the main idea of the reading?\" 或 \"What does the writer think about...?\" 時使用",
+          "procedure": "第一步讀首段拋出的核心議題與末段總結；第二步特別留意段落中出現的 **However / But / Yet / In fact**——英文議論文與科普報導的真正作者觀點，十之八九出現在「先提一般人以為 → However 翻轉出真相」之後！第三步淘汰「只講到某一段細節（以偏概全）」與「範圍無限擴大（過度推論）」的選項。",
+          "pitfallGuard": "記住英文文章黃金律：「But / However 之前多為鋪陳背景，之後才是真正主角與考點」！"
+        },
+        {
+          "name": "會考實戰「審題抽條件 → 排除誘答」四步檢核 SOP",
+          "whenToUse": "面對「閱讀策略與情境溝通」跨頁長情境題組、多組實驗／統計圖表，或四個選項極為相似的段考與會考高難度選擇題時使用。",
+          "procedure": "第一步花 10 秒先看最後一行的「提問目標」與單位；第二步回頭圈出題幹與圖表中的不變量、比較基準與限制範圍；第三步對應本課「會考長文與圖表題「先題後文 → 定位畫證據」四步流程」、「代名詞指代（it / they / this / one）與生字猜義法」、「主旨與作者態度「首尾＋轉折詞」鎖定法」架構建立推論鏈；第四步不直接停在看似合理的選項，而是用反例逐一刪去三個錯誤誘答，確認唯一無矛盾選項。",
+          "pitfallGuard": "在 115 年英語閱讀第 15 題（通過率 38%）中，有高達 33% 考生誤選 (B)，正是未先做條件核對所致。答完後務必確認沒有犯「答非所問、漏看否定詞或偷換比較對象」三種會考頭號失分錯。"
+        }
+      ],
+      "examSpectrum": {
+        "prepFocus": "先讀懂「閱讀策略與情境溝通」的核心語彙「主旨」、「指涉」、「猜字」與各自的成立條件。① 回顧前置單元，釐清符號與單位；② 逐條讀「易混觀念辨析」，用自己的話說出兩者分界；③ 不看解析完成課前診斷題與第 1 題。",
+        "midtermFocus": "對應國三下 · 第一次段考（期中考）、國三下 · 第二次段考（畢業考暨會考全科模擬）（校考跨版對應：康軒：Unit 1 Tag Questions / Emotions；翰林：Unit 1 Tag Questions and Emotion Adjective）。同一次段考範圍的常見失分：Let's 與 Let us 附加問句不分失分地雷——看見 Let us go home 毫不猶豫填 shall we，直接掉入考官陷阱。練習順序：先熟練「會考長文與圖表題「先題後文 → 定位畫證據」四步流程、代名詞指代（it / they / this / one）與生字猜義法、主旨與作者態度「首尾＋轉折詞」鎖定法」，再手寫第 2 題的完整推理；接著用逐選項診斷替自己的錯因分類；考前一天只重看錯過的觀念與防錯檢核。",
+        "capFocus": "依 109–115 年會考題目與單元對應整理，本單元「閱讀策略與情境溝通」七年累計出題 227 題（111–115 年官方統計平均通過率約 66%），年度分布為 109年11題、110年34題、111年37題、112年38題、113年39題、114年32題、115年36題，代表真題包括：115 年英語閱讀第 2 題（官方通過率 74%，評量目標：指出適合句中的單字或片語（單題））；115 年英語閱讀第 3 題（官方通過率 76%，評量目標：指出適合句中的單字或片語（單題））；115 年英語聽力第 4 題（官方通過率 80%，評量目標：指出單句的溝通功能）。歷年高鑑別壓軸代表題如 115 年第 15 題（通過率 38%，最多考生誤選 (B) 占 33%）、115 年第 21 題（通過率 41%，最多考生誤選 (C) 占 45%），皆考驗長題幹條件擷取與多步驟檢驗。先完成下方會考層級例題，再用「練本單元歷屆會考題」逐題實測。"
+      }
+    },
+    "workedExamples": [
+      {
+        "tier": "預備打底例題",
+        "title": "上下文反義轉折推敲生字字義（預備打底）",
+        "stem": "Read the short passage:\n\"Most tourists think the old harbor is always noisy and crowded. However, if you wake up early and walk along the pier at 6:00 a.m., the place becomes completely **tranquil**—you can only hear gentle waves and a few seagulls far away.\"\nWhat does the word \"tranquil\" most likely mean?",
+        "options": [
+          "Very expensive",
+          "Peaceful and quiet",
+          "Dark and dangerous",
+          "Busy and exciting"
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【捕捉反義轉折詞】：前句說「noisy and crowded（吵雜擁擠）」，緊接著用 **However** 做出 180 度反轉。",
+          "步驟 2【讀取破折號後方例證】：破折號後補充「只能聽見輕柔海浪與遠處幾隻海鷗聲」，進一步印證清晨港口的寧靜祥和。",
+          "步驟 3【匹配同義詞彙】：與 noisy/crowded 相反且符合輕柔海浪意象者，即為 Peaceful and quiet（寧靜平和的）。",
+          "步驟 4【代入驗證】：將 peaceful and quiet 代回原句語意渾然天成，故選 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：文中完全未提及價格或消費高低。",
+          "正確：透過 However 對比 noisy and crowded 與破折號後柔和海浪聲，推得「寧靜平和」。",
+          "錯誤：清晨六點聽海浪海鷗並無陰暗危險線索。",
+          "錯誤：與 However 的反義對照方向完全相反。"
+        ],
+        "commonMistake": "會考遇到不認識的粗體單字千萬別慌！出題者一定在該字前後 15 個字內藏了線索（破折號解釋、However 反義、or 同義），順著語氣就能無痛破譯。"
+      },
+      {
+        "tier": "段考精熟應用例題",
+        "title": "優惠方案與條件計算情境判讀（段考精熟）",
+        "stem": "Read the cinema poster:\n\"STAR CINEMA SUMMER PASS\n• Regular Ticket: NT$280 | Student Ticket (with valid ID): NT$220\n• Children under 6: Free (must sit with an adult)\n• Tuesday Special: 20% off Regular Tickets ONLY (cannot be combined with Student Tickets)\n• Popcorn Combo: NT$100 (or NT$80 if you bring your own cup)\"\nOn Tuesday evening, Mr. Wu, his 14-year-old daughter (who brought her student ID), and his 5-year-old son go to Star Cinema. They buy one Popcorn Combo using their own cup. How much do they pay in total?",
+        "options": [
+          "NT$480",
+          "NT$524",
+          "NT$580",
+          "NT$504"
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【逐位核對票種與資格】：① Mr. Wu（成人一般票 NT$280）符合 Tuesday Special 條件「一般票打 8 折（20% off）」，故 280 × 0.8＝NT$224。",
+          "步驟 2【防範優惠併用陷阱】：② 14 歲女兒持有效學生證買學生票 NT$220，注意但書「ONLY Regular Tickets / cannot be combined with Student Tickets」，所以學生票**不再打 8 折**，維持 NT$220！",
+          "步驟 3【核對幼童與餐點條件】：③ 5 歲兒子未滿 6 歲免費（NT$0）；④ 自備環保杯買一組爆米花餐為 NT$80。",
+          "步驟 4【精算總額】：224＋220＋0＋80＝NT$524！覆核各數：224＋220＝444，444＋80＝524，唯一正解為 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：漏算了週二折價後的 24 元或誤把學生票又打折再湊錯。",
+          "正確：成人週二 8 折 224＋學生原價 220＋5 歲免費 0＋環保杯餐 80＝NT$524。",
+          "錯誤：忘記替成人一般票套用週二 20% off 折扣（280＋220＋80＝580）。",
+          "錯誤：誤將學生票也打了 8 折再算錯餐點（或 224＋200＋80）。"
+        ],
+        "commonMistake": "英語海報金額計算題的雙重陷阱：① 英文 **20% off** 是「減掉 20%＝打 **8 折**」（不是打 2 折！）；② 務必盯緊 **ONLY** 與 **cannot be combined**，別把折扣誤套到學生票上！"
+      },
+      {
+        "tier": "會考素養壓軸例題",
+        "title": "跨段落主旨、代名詞指代與作者立場推論（會考素養）",
+        "stem": "Read the article:\n\"For years, many cities planted only one or two popular kinds of street trees because they grew quickly and looked neat in rows. However, when a new plant disease arrived in Oakville last summer, it wiped out nearly 70% of the town’s trees within months, leaving streets unbearably hot. Now city planners are learning from nature: instead of planting a single species, they mix at least ten local tree kinds along every road. That way, even if one disease attacks a certain kind of tree, the other trees will stay healthy and keep providing shade for walkers.\"\nWhat is the main lesson Oakville learned from last summer’s event?",
+        "options": [
+          "Fast-growing trees should never be planted anywhere inside a city.",
+          "Planting a mix of different local tree species helps protect city streets from losing all their shade at once.",
+          "New plant diseases only happen in towns that have very hot summers.",
+          "Street trees should be cut down before summer to stop diseases from spreading."
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【抓首段背景與 However 轉折】：過去城市只種 1–2 種樹（求快求整齊）→ However，一種新植物病害一舉摧毀 Oakville 近七成路樹，街道酷熱難耐。",
+          "步驟 2【鎖定解決方案與核心教訓】：現在規劃師改採「每條路混種至少十種在地樹種（mix at least ten local tree kinds）」，就算某種病害來襲，其餘樹種仍能健康遮蔭。",
+          "步驟 3【淘汰極端與扭曲誘答】：(A) 出現極端詞 never，原文只反對「單一樹種」而非全面禁種快長樹；(C) 因果顛倒（是樹死後街道變熱，非酷熱引起病害）；(D) 主張砍樹完全背道而馳。",
+          "步驟 4【對照同義改寫正解】：(B) 精準改寫「混種多元在地樹種以避免一次全毀失蔭」之核心教訓，故選 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：極端字眼 never 過度推論，原文反對的是單一化種植而非所有快長樹。",
+          "正確：精準概括 Oakville 改採多元在地混種以分散病害風險的核心啟示。",
+          "錯誤：因果顛倒，街道變熱是路樹死亡後的結果，非病害只發生於熱鎮。",
+          "錯誤：與文章欲保留健康遮蔭的宗旨完全相反。"
+        ],
+        "commonMistake": "會考英語閱讀主旨題必記防雷規則：選項中出現 **only / never / always / must never** 等絕對極端詞時，超過九成都是「過度推論誘答」，一定要回原文嚴格查證！"
+      }
+    ],
+    "appliedLab": {
+      "scenarioTitle": "「會考閱讀偵探社」真實海報與科普短文解碼訓練",
+      "context": "在會考英語閱讀考卷中，幾乎一半題目都屬於「生活圖表＋跨段科普／故事閱讀」。請用身邊真實的英文資訊（例如臺鐵／高鐵雙語時刻表、飲料英文成分標示或展覽海報）實作一次專業級的 Skimming & Scanning 拆解。",
+      "guidedTasks": [
+        {
+          "task": "執行「三色筆閱讀解剖」",
+          "guide": "挑一篇 150 字英文短文或雙語公告，用紅筆圈出所有「轉折詞（However/But/Although）」與「條件限制詞（only/before/except/under）」，用藍筆畫出每個代名詞（it/they/this）指回的箭頭，用綠筆寫出 15 字主旨摘要。"
+        },
+        {
+          "task": "練熟「英文折扣與時間但書」速算",
+          "guide": "練習把 15% off、25% off、Buy one get one 50% off、free for kids under 12、last order 20 minutes before closing 全部轉譯成精準算式，避免英文數字與條件混淆。"
+        },
+        {
+          "task": "挑戰「自己設計 1 題會考式同義改寫題」",
+          "guide": "拿一份博物館或咖啡廳英文公告，仿照會考模式出一題 4 選 1 選擇題：把正確答案改寫成同義句，再刻意設計 3 個典型誘答（漏看但書、偷改身分、反轉因果），出題一次就徹底看穿命題老師套路！"
+        },
+        {
+          "task": "跨章遷移與高階實戰延伸檢核（對應 B-IV-2、D-IV-1、3-IV-8）",
+          "guide": "嘗試將本情境連結至「語言對比《字詞、語境與修辭》、國際視野《歐洲、美洲與大洋洲》」，檢驗原本的結論是否仍成立或需要修正參數。接著打開本單元的歷屆會考題庫（共 227 題），任挑 2 題通過率低於 60% 的題目，把題幹情境改寫成「已知條件 → 對應本課原理 → 排除誘答理由」三欄筆記。"
+        }
+      ],
+      "selfEvalRubric": [
+        "能流暢運用 Skimming 抓主旨與 Scanning 鎖定時間、費用與星號但書細節。",
+        "能正確換算英文折扣（X% off）與條件限制，並以代名詞及轉折詞推論生字與隱含意涵。",
+        "能區辨同義改寫正解與含有極端詞／無根據腦補／因果倒置的誘答選項。"
+      ]
+    }
+  },
+  "english-7": {
+    "prepBridge": {
+      "prerequisite": "「名詞單複數、指示代名詞與祈使句」是七年級上學期英語文的關鍵奠基起點，直接承接國小生活與操作經驗，更是國中三年後續進階章節的共同語言。依教育部官方課綱對應，本單元落點為：Ad-IV-1（學習內容，十二年國教英語文課程綱要第 19 頁）；3-IV-6（學習表現，十二年國教英語文課程綱要第 13 頁）。在跨領域連結方面，本單元與「語言對比《字詞、語境與修辭》（英漢雙語語法對比：主詞受詞順序與修飾語前置後置結構）；國際視野《歐洲、美洲與大洋洲》（英語為國際溝通共通語，連結全球文化地景與跨國交流）」深度呼應，課前預備應先把符號意義、比較基準與適用前提一次對齊。對照各版教科書章節順序，建議課前先用 5 分鐘核對本課「S + V（完全不及物）、S + V + C（不完全不及物）、S + V + O（完全及物）」基礎要素，再實測下方課前診斷題確認起點。",
+      "coreIntuition": "這單元把七年級上學期最常出錯的三個基本功一次串起來：①「名詞單複數」決定了後面動詞要不要配複數（注意不規則複數與不可數名詞）；②「指示代名詞 this / that / these / those」像手指頭同時指出「遠近」與「單複數」，回答問句時要記得改回 it / they；③「祈使句」省略了主詞 you，直接用「原形動詞」發號施令或禮貌請求，否定一律用 Don’t＋原形（絕不是 No＋動詞）！沿著核心歷程「名詞單複數、指示代名詞與祈使句：推理與檢核流程（three 要接複數 boxes；milk 在此以液體看待，由 boxes 表示三盒，不寫 three milks。 → 複數事物的指示句用 These are three boxes of milk.；these 和 are、boxes 保持一致。 → 否定祈使句改為 Don’t put them here.，them 指前面的三盒牛奶，動詞 put 保留原形。）」逐步推進，能清楚辨識每一階段的因果轉換點：完整更正為 These are three boxes of milk. Don’t put them here.。對照 This is a box of milk.：一盒時 this、is、a box 都為單數。box 的複數是 boxes；不能只改 are 而忘記指示詞或名詞。特別注意本單元最常見的直覺盲點集中在「Do not use plural verbs with this/that. In negative imperatives, use \"Do」。",
+      "conceptContrasts": [
+        {
+          "concept": "規則／不規則複數名詞 vs. 不可數名詞（永遠單數）",
+          "difference": "可數名詞複數多加 -s/-es（box→boxes, baby→babies, leaf→leaves），少數不規則變化須特別記憶（man→men, woman→women, child→children, foot→feet, tooth→teeth, mouse→mice；單複同形 sheep, deer, fish）；而水、牛奶、錢、麵包、新聞、資訊、作業（water, milk, money, bread, news, homework）屬不可數名詞，絕不可加 a/an 或 -s，動詞一律配單數 is！",
+          "example": "正確：The children are brushing their teeth. / Much homework is waiting for me. / There is some fresh bread on the plate.（不可寫 breads 或 childs）。"
+        },
+        {
+          "concept": "指示代名詞（this/that vs. these/those）與簡答轉換",
+          "difference": "this（這一個，近單）、that（那一個，遠單）配單數名詞與 is；these（這些，近複）、those（那些，遠複）配複數名詞與 are。最容易考倒學生的細節是「問句用 this/that/these/those，答句通常換成 it / they」！",
+          "example": "問：Are those your keys on the table? 答：Yes, they are.（自然回答用 they 取代 those）；問：Is this your umbrella? 答：No, it isn’t."
+        },
+        {
+          "concept": "肯定／否定祈使句（Base Verb / Don’t＋Base Verb）vs. 呼語位置",
+          "difference": "祈使句主詞為隱藏的「你／你們」，因此開頭必須是**原形動詞**（Be quiet! / Open the door!），即使加上禮貌語 Please 或人名呼語（Tom, please sit down. / Please don’t run, Tom.），動詞依然保持原形！特別注意形容詞不能直接當動詞，所以「安靜／小心／準時」必須請出原形 **Be**（Be careful! / Don’t be late!）。",
+          "example": "正確：Don’t be noisy in the library, kids. / Let’s clean the classroom now. 錯誤示範：No run here! / Don’t late! / Tom, sits down!（呼語逗號後的句子仍是祈使句，不可加 -s！）。"
+        },
+        {
+          "concept": "「名詞單複數、指示代名詞與祈使句」基本直球題 vs. 會考高鑑別素養題",
+          "difference": "基本直球題僅測驗單一規則辨識或一次代入，條件直接攤開在題幹中；會考高鑑別題則把同一核心概念藏進生活情境、圖表數據或多重限制裡，要求先自行轉譯條件再排除誘答選項。",
+          "example": "依 109–115 年會考實測數據：反觀基本題如 111 年英語聽力第 1 題（通過率 94%），只要熟記核心定義即可直接得分；但難題如 113 年英語閱讀第 20 題（通過率僅 34%，評量目標：指出句中正確的文法（單題）），其中最具殺傷力的誘答為選項 (A)（占 43% 考生誤選），務必搭配本課解題架構逐項驗證。"
+        }
+      ],
+      "preCheck": {
+        "q": "Choose the best answer: \"____, Lisa! Please ____ your shoes on the shelf before you walk into the living room.\"",
+        "options": [
+          "Welcome; puts",
+          "Welcome; put",
+          "Welcomes; putting",
+          "Be welcome; to put"
+        ],
+        "answer": 1,
+        "steps": [
+          "步驟 1：逗號前後是直接對 Lisa 說話的祈使與招呼句，Please 後面必須緊接原形動詞 put（不可因人名 Lisa 而加 -s）。",
+          "步驟 2：句首招呼語為 Welcome, Lisa!，第二格為禮貌祈使句 Please put...。",
+          "步驟 3：其餘選項皆違背祈使句用原形動詞原則，故選 (B)。"
+        ],
+        "optionNotes": [
+          "錯誤：誤把呼語 Lisa 當作陳述句主詞而加 -s 成 puts。",
+          "正確：Welcome 招呼加上禮貌祈使句 Please＋原形動詞 put，完全符合規範。",
+          "錯誤：祈使句不可使用三單形式或單獨 V-ing。",
+          "錯誤：Please 後不可加 to V，應直接接原形動詞。"
+        ],
+        "takeaway": "看到「人名, Please ____」或「Please ____, 人名」，逗號隔開的是呼語不是主詞，動詞一律用原形！"
+      }
+    },
+    "teachingDeepDive": {
+      "keyFrameworks": [
+        {
+          "name": "名詞單複數「可數性＋尾音變化＋單複同形」三步檢驗",
+          "whenToUse": "寫作、填空或單選需判定名詞形式與後接動詞單複數時使用",
+          "procedure": "第一步先判可數／不可數：液體、粉粒、材質、抽象總稱（juice, rice, paper, money, homework, news）→ 絕不加 s、動詞配單數；第二步查不規則清單（children, women, teeth, feet, mice, people, police 皆為複數配 are）；第三步查規則尾音（s/x/ch/sh 加 es；子音＋y 去 y 改 ies；f/fe 改 ves 如 knives/wolves）。",
+          "pitfallGuard": "雙大魔王單字：**news**（新聞，雖有 s 卻是不可數單數→The news is good.）與 **people / police**（無 s 卻是複數→Many people are here.）！"
+        },
+        {
+          "name": "呼語（逗號人名）祈使句「防加 -s」防雷SOP",
+          "whenToUse": "這是段考與會考單題極愛考的超高鑑別陷阱（如 113 會考英語第 20 題類型）",
+          "procedure": "看到句首或句尾出現「人名＋逗號」（如 \"Kevin, ____ your hands before dinner.\"），立刻把「Kevin,」先當成喊他注意的呼語遮住！剩下的句子沒有主詞，是直接對 Kevin 下達的祈使句，所以空格必填**原形動詞 wash**（或否定 Don’t forget），千萬別看到 Kevin 就反射性填入三單 washes！",
+          "pitfallGuard": "雙向對照：有逗號 \"Kevin, **wash** your hands.\"（祈使句，叫 Kevin 去洗手）vs. 沒逗號 \"Kevin **washes** his hands every day.\"（陳述句，說明 Kevin 的習慣），一顆逗號決定全題勝負！"
+        },
+        {
+          "name": "祈使句否定與「Let’s / Let’s not」禮貌請求轉換",
+          "whenToUse": "應對校園標語、博物館規則公告與對話回應題時使用",
+          "procedure": "記住三套否定結構：① 一般指令否定：Don’t＋原形（Don’t touch the painting. / Never give up.）；② 形容詞狀態否定：Don’t **be**＋形容詞（Don’t be shy!）；③ 邀請大家「別做某事」：Let’s **not**＋原形（Let’s not go out in the rain.，不可寫 Don’t let’s 或 Let’s don’t 在標準國中考法中）；④ 標語名詞片語才可用 No＋V-ing/N（No smoking. / No parking.）。",
+          "pitfallGuard": "看清楚空格後面詞性：後面是原形動詞（run / eat）用 **Don’t**；後面是 V-ing 標語（smoking / photos）才用 **No**！"
+        },
+        {
+          "name": "會考實戰「審題抽條件 → 排除誘答」四步檢核 SOP",
+          "whenToUse": "面對「名詞單複數、指示代名詞與祈使句」跨頁長情境題組、多組實驗／統計圖表，或四個選項極為相似的段考與會考高難度選擇題時使用。",
+          "procedure": "第一步花 10 秒先看最後一行的「提問目標」與單位；第二步回頭圈出題幹與圖表中的不變量、比較基準與限制範圍；第三步對應本課「名詞單複數「可數性＋尾音變化＋單複同形」三步檢驗」、「呼語（逗號人名）祈使句「防加 -s」防雷SOP」、「祈使句否定與「Let’s / Let’s not」禮貌請求轉換」架構建立推論鏈；第四步不直接停在看似合理的選項，而是用反例逐一刪去三個錯誤誘答，確認唯一無矛盾選項。",
+          "pitfallGuard": "在 113 年英語閱讀第 20 題（通過率 34%）中，有高達 43% 考生誤選 (A)，正是未先做條件核對所致。答完後務必確認沒有犯「答非所問、漏看否定詞或偷換比較對象」三種會考頭號失分錯。"
+        }
+      ],
+      "examSpectrum": {
+        "prepFocus": "先讀懂「名詞單複數、指示代名詞與祈使句」的核心語彙「S + V（完全不及物）」、「S + V + C（不完全不及物）」、「S + V + O（完全及物）」與各自的成立條件。① 回顧前置單元，釐清符號與單位；② 逐條讀「易混觀念辨析」，用自己的話說出兩者分界；③ 不看解析完成課前診斷題與第 1 題。",
+        "midtermFocus": "對應國一上 · 第一次段考（期中考）、國一上 · 第二次段考（期中考）（校考跨版對應：康軒：Unit 1 Nice to Meet You ~ Unit 2 Welcome to My Family；翰林：Unit 1 Greetings & N）。同一次段考範圍的常見失分：肯定簡答不可縮寫禁忌——Yes, I am. / Yes, he is. / Yes, they are. 絕對不能縮寫成 Yes, I'm. 或 Yes, he's。練習順序：先熟練「名詞單複數「可數性＋尾音變化＋單複同形」三步檢驗、呼語（逗號人名）祈使句「防加 -s」防雷SOP、祈使句否定與「Let’s / Let’s not」禮貌請求轉換」，再手寫第 2 題的完整推理；接著用逐選項診斷替自己的錯因分類；考前一天只重看錯過的觀念與防錯檢核。",
+        "capFocus": "依 109–115 年會考題目與單元對應整理，本單元「名詞單複數、指示代名詞與祈使句」七年累計出題 8 題（111–115 年官方統計平均通過率約 64%），年度分布為 109年1題、110年1題、111年1題、113年2題、114年1題、115年2題，代表真題包括：115 年英語聽力第 3 題（官方通過率 83%，評量目標：辨認句意）；115 年英語閱讀第 18 題（官方通過率 44%，評量目標：指出適合句中的單字或片語（單題））；114 年英語閱讀第 11 題（官方通過率 61%，評量目標：指出句中正確的文法（單題））。歷年高鑑別壓軸代表題如 113 年第 20 題（通過率 34%，最多考生誤選 (A) 占 43%）、115 年第 18 題（通過率 44%，最多考生誤選 (D) 占 29%），皆考驗長題幹條件擷取與多步驟檢驗。先完成下方會考層級例題，再用「練本單元歷屆會考題」逐題實測。"
+      }
+    },
+    "workedExamples": [
+      {
+        "tier": "預備打底例題",
+        "title": "不規則複數名詞與指示代名詞單複數對應（預備打底）",
+        "stem": "Look at the farm photo and choose the correct sentence: \"____ over there are Uncle Ben’s ____, and that white one near the fence is his favorite.\"",
+        "options": [
+          "That; sheeps",
+          "Those; sheep",
+          "These; sheeps",
+          "Those; mouse"
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【鎖定遠近與單複數】：關鍵詞「over there（在那邊）」表示距離較遠，動詞為複數 are，因此遠距離複數指示代名詞必選 Those（排除 That 與近距離 These）。",
+          "步驟 2【驗證不規則複數拼字】：sheep（綿羊）為單複數同形名詞，無論一隻還是十隻皆寫作 sheep，絕不加 -s（排除 sheeps）。",
+          "步驟 3【核對後半句呼應】：後半「that white one」同樣指遠處其中一隻白色綿羊，與前面 Those over there 遠近視角完全一致。",
+          "步驟 4【淘汰單數錯誤】：mouse 複數為 mice，不可接在 are 後當多隻解釋，故唯一正解為 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：That 為單數不可搭 are，且 sheep 絕不可加 -s 寫成 sheeps。",
+          "正確：遠距複數用 Those，搭配單複同形複數名詞 sheep，完全無誤。",
+          "錯誤：over there 表示遠處不宜用 These，且 sheeps 拼字錯誤。",
+          "錯誤：are 對應複數，mouse 為單數（複數應為 mice）。"
+        ],
+        "commonMistake": "三大單複數同形動物名詞必背：**sheep（羊）、deer（鹿）、fish（魚，表同種多隻時）**，考卷上只要看到 sheeps 或 deers 立刻劃掉！"
+      },
+      {
+        "tier": "段考精熟應用例題",
+        "title": "呼語逗號祈使句 vs. 陳述句三單高鑑別對照（段考精熟）",
+        "stem": "Compare the two sentences carefully and choose the best pair:\nSentence 1: \"Mark, ____ late for the science lab again, or Mr. Wu will be angry.\"\nSentence 2: \"Mark ____ late for school almost never because his dad drives him every day.\"",
+        "options": [
+          "don’t be; is",
+          "isn’t; is",
+          "don’t; doesn’t be",
+          "not be; is"
+        ],
+        "answer": 0,
+        "thinkingSteps": [
+          "步驟 1【解析第一句逗號結構】：Sentence 1 在 Mark 後方有**逗號**，且後半有祈使句專屬連接詞「, or ...（否則將會……）」，確認是對 Mark 直接叮嚀的否定祈使句；late 是形容詞，否定祈使句須補上原形 be → **don’t be**！",
+          "步驟 2【解析第二句無逗號陳述句】：Sentence 2 在 Mark 後沒有逗號，Mark 就是句子真正的主詞；late 為形容詞須搭配現在簡單式單數 be 動詞 **is**（後接頻率副詞 almost never）。",
+          "步驟 3【排除三大典型錯項】：(B) 第一句用 isn’t 缺主詞不構成祈使句；(C) don’t late 漏了 be 且 doesn’t be 不存在；(D) 否定祈使句不可省去助動詞 do 寫成 not be。",
+          "步驟 4【雙句對照覆核】：don’t be 與 is 精準區分兩句語法結構，故選 (A)。"
+        ],
+        "optionDiagnostics": [
+          "正確：句 1 有逗號為否定祈使句配形容詞用 don’t be；句 2 無逗號為陳述句配單數 is。",
+          "錯誤：句 1 沒主詞不可寫 isn’t，須用祈使句 don’t be。",
+          "錯誤：句 1 漏掉原形 be，句 2 亦無 doesn’t be 寫法。",
+          "錯誤：英文否定祈使句必須用 Don’t＋原形，不可只寫 Not be。"
+        ],
+        "commonMistake": "「祈使句＋, or / , and＋will...」是會考與段考超高頻黃金結構！看到後面有「, or you will...」或人名後有逗號，先鎖定原形祈使句，若後面緊接形容詞（late/shy/afraid/careful）千萬別漏寫 **be**！"
+      },
+      {
+        "tier": "會考素養壓軸例題",
+        "title": "美術館規則海報「Don’t＋V vs. No＋V-ing」與不可數名詞綜合判讀（會考素養）",
+        "stem": "Read the museum guide for visitors:\n\"Welcome to Tainan Art Museum! To protect the artworks, please follow these simple rules:\n1. ____ flash photography inside the galleries.\n2. ____ run or speak loudly in the hallways.\n3. Keep your bags in the lockers; food and ____ are not allowed in the exhibition rooms.\n4. If you need any ____ about the guided tours, please ask the volunteers at the front desk.\"\nWhich set correctly completes all four rules?",
+        "options": [
+          "Don’t; No; waters; informations",
+          "No; Don’t; drinks; information",
+          "Not; Don’t; drink; informations",
+          "No; Not; waters; information"
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【分辨標語 1 與 2 的詞性】：規則 1 後方是名詞片語「flash photography（閃光攝影）」，無動作動詞，故須用 **No**（禁止……）；規則 2 後方是原形動作動詞「run or speak」，須用祈使否定 **Don’t**！",
+          "步驟 2【檢驗規則 3 可數／不可數】：drinks（各類飲料，常用複數表飲品總稱）自然搭配 food and drinks；反之 water 當一般飲用水不可加 -s 寫成 waters（排除 A、D）。",
+          "步驟 3【鎖定規則 4 經典不可數名詞】：**information（資訊）**在英文中 100% 不可數，永遠沒有 informations 的複數寫法！",
+          "步驟 4【四格總檢】：No / Don’t / drinks / information 全部完美符合真實英語標語與文法規則，選 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：第一、二格 No 與 Don’t 位置顛倒，且 waters、informations 皆不可數誤加 s。",
+          "正確：No＋名詞片語、Don’t＋原形動詞、food and drinks、不可數名詞 information 全部精準。",
+          "錯誤：Not 不可單獨開頭表禁止，且 informations 為嚴重錯誤拼寫。",
+          "錯誤：Not run 違背祈使句規則，且 waters 誤加複數 s。"
+        ],
+        "commonMistake": "記住四個臺灣學生最愛不小心加 s 的不可數名詞：**information、news、homework、advice**——它們四個在國中會考裡永遠不能加 a/an，也永遠不能加 -s！"
+      },
+      {
+        "tier": "跨章整合進階例題",
+        "title": "生活對話中指示代名詞指代與多項物品核對（跨章整合進階）",
+        "stem": "Read the dialogue at a lost-and-found desk:\nClerk: \"Good afternoon! How can I help you?\"\nMina: \"I left my glasses and two notebooks in the computer room. Are ____ on that shelf behind you mine?\"\nClerk: \"Let me check. Well, ____ pair of glasses here is blue, and these two notebooks have green covers. Are they yours?\"\nMina: \"Yes! That blue pair is mine, and those green notebooks are mine, too. Thank you so much!\"\nWhich pair fits the blanks best?",
+        "options": [
+          "that; these",
+          "those; this",
+          "these; those",
+          "this; that"
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【判定第一格單複數與遠近】：Mina 尋找的物品是 glasses（複數）和 two notebooks（複數），且位置在「on that shelf behind you（櫃檯後面的架子上，離 Mina 較遠）」，動詞為 Are，故第一格須填遠距離複數 **those**！",
+          "步驟 2【判定第二格「a/this pair of」單數陷阱】：店員把眼鏡拿在手上說「____ pair of glasses here is blue」，關鍵線索有兩個：① 距離在店員手中（here，近距離）；② 核心名詞是單數 **pair** 且動詞為單數 **is**！故必選近距離單數 **this**！",
+          "步驟 3【確認兩人視角互換】：東西在店員手上所以店員用 this / these（近）；對站在櫃檯外的 Mina 來說仍有距離所以她回答 That blue pair / those green notebooks（遠），視角完全合乎真實空間！",
+          "步驟 4【綜合確認】：唯有 (B) those / this 同時滿足遠近空間視角與單複數一致，故選 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：that 為單數不可配 Are；these 為複數不可配單數 pair 與 is。",
+          "正確：遠處複數物品用 those；手上近處單數 pair 配動詞 is 用 this。",
+          "錯誤：將遠近距離全部顛倒，且單複數不合。",
+          "錯誤：this 為單數不可配 Are，且遠近視角相反。"
+        ],
+        "commonMistake": "glasses / pants / shoes / scissors 單獨出現時永遠是複數（These glasses are...），但一旦前面加上 **a pair of / this pair of**，主詞變成單數「一副／一雙」，動詞立刻切換為單數 is！"
+      }
+    ],
+    "appliedLab": {
+      "scenarioTitle": "「國際友善校園標語與失物招領站」雙語設計任務",
+      "context": "學校圖書館、科學實驗室與失物招領處正準備更新全英語雙語告示牌，需要一批零文法瑕疵的祈使句規範與物品分類標籤，讓來訪的外籍教師與交換生一看就懂。",
+      "guidedTasks": [
+        {
+          "task": "撰寫 6 條「零錯誤雙語校規標語」",
+          "guide": "為實驗室與圖書館各寫 3 條規則：至少包含 1 條肯定原形祈使句（含 Be＋形容詞，如 Be careful with hot glass!）、1 條否定祈使句（Don’t...）與 1 條簡潔標語（No＋名詞/V-ing），確認絕無 No run / Don’t late 錯誤。"
+        },
+        {
+          "task": "製作「可數不規則 vs. 不可數」教室海報對照表",
+          "guide": "分成左欄「不規則複數（children, teeth, feet, women, mice, sheep, people）」與右欄「絕對不可數（information, news, homework, advice, bread, money）」，每欄挑 3 個詞各造一句正確示範句。"
+        },
+        {
+          "task": "模擬 4 句「遠近視角互換」失物招領對話",
+          "guide": "與同學分飾失主與櫃檯員，實際指著桌上（近）與教室後方（遠）的單數及複數物品（含 a pair of glasses），正確切換 this/that/these/those 與答句 it/they。"
+        },
+        {
+          "task": "跨章遷移與高階實戰延伸檢核（對應 Ad-IV-1、3-IV-6）",
+          "guide": "嘗試將本情境連結至「語言對比《字詞、語境與修辭》、國際視野《歐洲、美洲與大洋洲》」，檢驗原本的結論是否仍成立或需要修正參數。接著打開本單元的歷屆會考題庫（共 8 題），任挑 2 題通過率低於 60% 的題目，把題幹情境改寫成「已知條件 → 對應本課原理 → 排除誘答理由」三欄筆記。"
+        }
+      ],
+      "selfEvalRubric": [
+        "能正確拼寫並區辨規則複數、不規則複數、單複同形及絕對不可數名詞。",
+        "能依空間遠近與主詞核心（如 this pair of...）精準運用指示代名詞與 it/they 簡答。",
+        "能識破逗號呼語祈使句陷阱，並正確區分 Don’t＋原形、Don’t be＋形容詞與 No＋名詞/V-ing。"
+      ]
+    }
+  },
+  "english-8": {
+    "prepBridge": {
+      "prerequisite": "「頻率副詞、情態助動詞 can 與存在句」是七年級下學期英語文的關鍵奠基起點，直接承接國小生活與操作經驗，更是國中三年後續進階章節的共同語言。依教育部官方課綱對應，本單元落點為：Ad-IV-1（學習內容，十二年國教英語文課程綱要第 19 頁）；3-IV-6（學習表現，十二年國教英語文課程綱要第 13 頁）。在跨領域連結方面，本單元與「語言對比《字詞、語境與修辭》（英漢雙語語法對比：主詞受詞順序與修飾語前置後置結構）；國際視野《歐洲、美洲與大洋洲》（英語為國際溝通共通語，連結全球文化地景與跨國交流）」深度呼應，課前預備應先把符號意義、比較基準與適用前提一次對齊。對照各版教科書章節順序，建議課前先用 5 分鐘核對本課「頻率副詞強度與位置、情態助動詞 can 用法、There is / There are 存在句」基礎要素，再實測下方課前診斷題確認起點。",
+      "coreIntuition": "這一單元讓你學會三種超實用的日常表達引擎：①「頻率副詞（always → usually → often → sometimes → seldom → never）」像音量條標記做某件事的頻率，位置鐵律是「be 動助動之後，一般動詞之前（be 後動前）」；②「情態助動詞 can」表示能力、請求或許可，後面永遠接原形動詞且絕不隨人稱加 s；③「存在句 There is / There are」用來宣告「某處有某物」，動詞單複數看緊跟在後面的第一個名詞，千萬別跟「人有（have/has）」混為一談！沿著核心歷程「頻率副詞、情態助動詞 can 與存在句：推理與檢核流程（第一句為 Lily is usually early.，be 動詞 is 在 usually 前；若換一般動詞，可說 Lily usually arrives early.。 → 第二句為 She can play chess.，can 已是情態助動詞，後面 play 不加 s，也不加 to。 → 第三句為 There are two clubs at school.，存在句中 two clubs 為複數，因此使用 are。）」逐步推進，能清楚辨識每一階段的因果轉換點：比較 Lily has two chess sets.：此句在說 Lily 擁有棋具，不能用 There has 代替。若寫 She never plays chess，never 表示從不；與 can play 的能力描述不矛盾，會下棋不代表常下棋。特別注意本單元最常見的直覺盲點集中在「Do not put frequency adverbs before be-verbs (say \"He is always kind\", n」。",
+      "conceptContrasts": [
+        {
+          "concept": "頻率副詞標準位置（「be 後、動前」）vs. 簡答特別移位規則",
+          "difference": "在一般完整句子中，always / usually / often / sometimes / seldom / never 放在 **be 動詞與助動詞之後、一般動詞之前**（He is always early. / He always gets up early.）。然而在「簡答句」裡，頻率副詞必須跳到 **be 動詞或助動詞之前**（Yes, he always is. / No, he never does.），絕不可寫 Yes, he is always.！",
+          "example": "完整句：She is never late for class. / She doesn’t often eat fast food. 簡答句：Is she ever late? No, she never is.（簡答時頻率副詞移到 is 前面！）。"
+        },
+        {
+          "concept": "存在句「There is / There are（某處有）」vs. 所有句「have / has（某人擁有）」",
+          "difference": "表達「教室裡有三十位學生」或「桌上有兩杯水」這種「某空間存在某人／物」，英文必須用 **There is / There are**，絕不可逐字中翻英寫成 There have thirty students！只有表達「主詞擁有某物（My classroom has thirty desks.）」時才能用 have / has。",
+          "example": "正確：There are two bookstores near our school. / Our neighborhood has two bookstores. 絕對錯誤：There have two bookstores near our school.（會考與段考頭號禁忌病句！）。"
+        },
+        {
+          "concept": "There is / are「就近一致原則」與「未來存在句 There will be」",
+          "difference": "當 There is / are 後面並列兩個以上名詞（A and B）時，be 動詞單複數看**緊跟在 be 後面的第一個名詞**（就近原則）！另外，表達「明天將有一場音樂會」必須用 **There will be** 或 **There is going to be**，絕不可寫 There will have！",
+          "example": "正確：There **is** a pen and two erasers in my pencil case.（第一個名詞 a pen 為單數 → is）vs. There **are** two erasers and a pen in my pencil case.（第一個名詞 two erasers 為複數 → are）；未來：There will be a typhoon tomorrow."
+        },
+        {
+          "concept": "「頻率副詞、情態助動詞 can 與存在句」基本直球題 vs. 會考高鑑別素養題",
+          "difference": "基本直球題僅測驗單一規則辨識或一次代入，條件直接攤開在題幹中；會考高鑑別題則把同一核心概念藏進生活情境、圖表數據或多重限制裡，要求先自行轉譯條件再排除誘答選項。",
+          "example": "依 109–115 年會考實測數據：反觀基本題如 111 年英語聽力第 4 題（通過率 88%），只要熟記核心定義即可直接得分；但難題如 115 年英語聽力第 10 題（通過率僅 76%，評量目標：指出單句的溝通功能），其中最具殺傷力的誘答為選項 (C)（占 13% 考生誤選），務必搭配本課解題架構逐項驗證。"
+        }
+      ],
+      "preCheck": {
+        "q": "Choose the grammatically correct sentence: \"Do you often go jogging in the morning?\" \"Yes, ____.\"",
+        "options": [
+          "I do often",
+          "I often do",
+          "often I do",
+          "I am often"
+        ],
+        "answer": 1,
+        "steps": [
+          "步驟 1：問句以助動詞 Do 開頭詢問一般動詞習慣（go jogging），簡答須使用助動詞 do（排除 I am often）。",
+          "步驟 2：在「簡答句」中，頻率副詞必須移到 be 動詞或助動詞的「前面」，以防助動詞落單在句尾前被切斷重音。",
+          "步驟 3：因此正確簡答語序為 Yes, I often do.，故選 (B)。"
+        ],
+        "optionNotes": [
+          "錯誤：在簡答句中，頻率副詞不可放在助動詞 do 的後面。",
+          "正確：簡答時頻率副詞置於助動詞 do 之前，且呼應 Do 問句。",
+          "錯誤：often 不可置於簡答主詞 I 之前。",
+          "錯誤：問句用 Do 問一般動詞，簡答不可換成 be 動詞 am。"
+        ],
+        "takeaway": "完整句「be 後動前」，簡答句「副詞搶在 be／助動詞前面」（Yes, he always is. / Yes, I often do.）！"
+      }
+    },
+    "teachingDeepDive": {
+      "keyFrameworks": [
+        {
+          "name": "頻率副詞「句型位置＋問句 How often」雙軌檢核法",
+          "whenToUse": "面對頻率副詞排序選擇、否定頻率詞（seldom/never）與 How often 問答題時使用",
+          "procedure": "第一步先找句子裡有沒有 be 動詞（am/is/are/was/were）或助動詞（can/do/does/will）→ 有就放它後面；只有一般動詞 → 放一般動詞前面；第二步檢查是否為「簡答句（Yes, I always do.）」→ 若是簡答立刻改放助動／be 動詞前面；第三步若題幹問 **How often**（多久一次），答句可選頻率副詞或「次數＋時間段」（once a week / twice a month / every three days）。",
+          "pitfallGuard": "留意 **sometimes** 位置最彈性，除了標準「be 後動前」外，也可放在句首或句尾（Sometimes I walk to school.），但 always 與 never 不可隨意亂放句尾！"
+        },
+        {
+          "name": "情態助動詞 can「溝通功能判別術」（會考聽力高頻！）",
+          "whenToUse": "面對英語聽力「指出單句溝通功能」或閱讀對話選擇合適回應時使用",
+          "procedure": "聽到或讀到 Can... 問句先判別三種功能：① 問能力（Can you speak Japanese? → 答 Yes, I can / No, I can’t.）；② 請求幫忙（Can you pass me the salt? → 答 Sure! / Of course! / Sorry, I’m busy right now.）；③ 請求許可（Can I borrow your eraser? → 答 Go ahead! / Sure, here you are.）。絕不能把「請求幫忙」誤當成純能力是非題！",
+          "pitfallGuard": "文法防錯：can 後必接原形動詞，且 can 絕不可與其他助動詞（do/does/will）或 to 連用（不可寫 Do you can swim? 或 He cans swim. 或 He can to swim.）。"
+        },
+        {
+          "name": "存在句「消滅 There have」三秒防呆檢查",
+          "whenToUse": "每次看到選項裡同時出現 There is/are 與 There have/has 時使用",
+          "procedure": "第一步直接把所有「There have / There has / There will have / There are going to have」全部打大叉刪光——這四種寫法在現代標準英語裡 100% 是錯的！第二步確認主詞位置（be 後第一個名詞）是單數／不可數（用 is）還是複數（用 are），並留意否定與問句裡 some 改 any（Are there any apples...? / There isn’t any milk left.）。",
+          "pitfallGuard": "特別留意「How many＋複數名詞＋are there...?」與「How much＋不可數名詞＋is there...?」的搭配，不可在 How many 後寫單數名詞！"
+        },
+        {
+          "name": "會考實戰「審題抽條件 → 排除誘答」四步檢核 SOP",
+          "whenToUse": "面對「頻率副詞、情態助動詞 can 與存在句」跨頁長情境題組、多組實驗／統計圖表，或四個選項極為相似的段考與會考高難度選擇題時使用。",
+          "procedure": "第一步花 10 秒先看最後一行的「提問目標」與單位；第二步回頭圈出題幹與圖表中的不變量、比較基準與限制範圍；第三步對應本課「頻率副詞「句型位置＋問句 How often」雙軌檢核法」、「情態助動詞 can「溝通功能判別術」（會考聽力高頻！）」、「存在句「消滅 There have」三秒防呆檢查」架構建立推論鏈；第四步不直接停在看似合理的選項，而是用反例逐一刪去三個錯誤誘答，確認唯一無矛盾選項。",
+          "pitfallGuard": "在 115 年英語聽力第 10 題（通過率 76%）中，有高達 13% 考生誤選 (C)，正是未先做條件核對所致。答完後務必確認沒有犯「答非所問、漏看否定詞或偷換比較對象」三種會考頭號失分錯。"
+        }
+      ],
+      "examSpectrum": {
+        "prepFocus": "先讀懂「頻率副詞、情態助動詞 can 與存在句」的核心語彙「頻率副詞強度與位置」、「情態助動詞 can 用法」、「There is / There are 存在句」與各自的成立條件。① 回顧前置單元，釐清符號與單位；② 逐條讀「易混觀念辨析」，用自己的話說出兩者分界；③ 不看解析完成課前診斷題與第 1 題。",
+        "midtermFocus": "對應國一上 · 第三次段考（期末考）、國一下 · 第一次段考（期中考）（校考跨版對應：康軒：Unit 5 How often do you exercise? / Unit 6 What time is it?；翰林：Unit 5 Adverbs）。同一次段考範圍的常見失分：具體日期前面時間介系詞誤用 in 慘痛地雷——看見 October 10th，看見前面有 October 就填 in October 10th。練習順序：先熟練「頻率副詞「句型位置＋問句 How often」雙軌檢核法、情態助動詞 can「溝通功能判別術」（會考聽力高頻！）、存在句「消滅 There have」三秒防呆檢查」，再手寫第 2 題的完整推理；接著用逐選項診斷替自己的錯因分類；考前一天只重看錯過的觀念與防錯檢核。",
+        "capFocus": "依 109–115 年會考題目與單元對應整理，本單元「頻率副詞、情態助動詞 can 與存在句」七年累計出題 8 題（111–115 年官方統計平均通過率約 80%），年度分布為 111年2題、112年1題、113年1題、114年2題、115年2題，代表真題包括：115 年英語聽力第 6 題（官方通過率 78%，評量目標：指出單句的溝通功能）；115 年英語聽力第 10 題（官方通過率 76%，評量目標：指出單句的溝通功能）；114 年英語聽力第 4 題（官方通過率 84%，評量目標：指出單句的溝通功能）。歷年高鑑別壓軸代表題如 115 年第 10 題（通過率 76%，最多考生誤選 (C) 占 13%）、113 年第 8 題（通過率 77%，最多考生誤選 (C) 占 13%），皆考驗長題幹條件擷取與多步驟檢驗。先完成下方會考層級例題，再用「練本單元歷屆會考題」逐題實測。"
+      }
+    },
+    "workedExamples": [
+      {
+        "tier": "預備打底例題",
+        "title": "頻率副詞位置與情態助動詞 can 搭配（預備打底）",
+        "stem": "Choose the best answer: \"My grandpa is eighty years old, but he ____ still ____ a bicycle for ten kilometers and he ____ tired after riding.\"",
+        "options": [
+          "can; rides; is seldom",
+          "can; ride; is seldom",
+          "cans; ride; seldom is",
+          "can; to ride; seldom is"
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【檢驗情態助動詞 can 規則】：情態助動詞 can 不隨第三人稱單數加 -s（排除 cans），且後面必須緊接原形動詞 ride（排除 rides 與 to ride）。",
+          "步驟 2【鎖定頻率副詞位置】：後半句「he ____ tired」為完整陳述句且含形容詞 tired，須先用 be 動詞 is，頻率副詞 seldom（很少）必須放在 be 動詞**之後** → is seldom tired！",
+          "步驟 3【檢驗語意】：seldom 本身具否定意味（幾乎不／很少），搭配 but 呼應「雖八十歲卻很少覺得累」，語意完美連貫。",
+          "步驟 4【綜合核實】：唯有 (B) can / ride / is seldom 三格全對，選 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：情態助動詞 can 後不可加三單 -s（應為原形 ride）。",
+          "正確：can＋原形 ride，且完整句頻率副詞置於 be 動詞之後得 is seldom。",
+          "錯誤：can 絕不加 -s，且完整句中 seldom 應在 is 之後。",
+          "錯誤：can 後不可加 to，且完整句頻率副詞位置錯誤。"
+        ],
+        "commonMistake": "記住兩大常見小錯：① can / may / must / should / will 永遠不加 -s 且後接原形；② 頻率副詞只有在「簡答句」才移到 be 之前，完整句一定乖乖待在 be 之後！"
+      },
+      {
+        "tier": "段考精熟應用例題",
+        "title": "存在句「就近一致原則」與消滅 There have 陷阱（段考精熟）",
+        "stem": "Choose the best answer: \"Look at the kitchen counter! ____ a bottle of orange juice and three boxes of cookies on it, and ____ a welcome party for the new transfer student this Friday afternoon.\"",
+        "options": [
+          "There are; there will have",
+          "There is; there will be",
+          "There have; there is going to have",
+          "There is; there has"
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【秒刪所有 There have 病句】：英文存在句絕無 There have / There has / There will have 的寫法，直接淘汰 (A)(C)(D)！",
+          "步驟 2【驗證第一格就近一致原則】：空格後緊鄰的第一個名詞片語是單數「a bottle of orange juice（一瓶柳橙汁）」，依就近原則搭配單數 **There is**（即便後面還有 three boxes of cookies）。",
+          "步驟 3【驗證第二格未來存在句】：時間為 this Friday afternoon（即將到來的週五下午），「將有一場歡迎派對」正確未來存在句為 **there will be**（或 there is going to be）。",
+          "步驟 4【雙格覆核】：There is 與 there will be 皆合乎標準語法，唯一正解為 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：第一格違反就近原則，第二格寫出嚴重病句 there will have。",
+          "正確：就近對齊單數 a bottle 用 There is，未來存在句用 there will be。",
+          "錯誤：兩格皆誤用不存在的 There have / is going to have 結構。",
+          "錯誤：第二格誤用 there has。"
+        ],
+        "commonMistake": "只要在考卷上看到「There＋have/has」，不管它包裝成現在式還是未來式（There will have），通通都是中式直譯大陷阱，一秒劃掉！"
+      },
+      {
+        "tier": "會考素養壓軸例題",
+        "title": "情態助動詞 can 對話溝通功能判讀（會考聽力素養）",
+        "stem": "Imagine a CAP English listening \"Best Response\" question. You hear a customer at a bakery say:\n\"Excuse me, can you tell me if there are any nuts in this chocolate cake? My little brother can’t eat nuts at all.\"\nWhich is the most appropriate response from the baker?",
+        "options": [
+          "Yes, I can speak English very well.",
+          "No, there aren’t any nuts in it—it’s completely safe for him!",
+          "I seldom go to the bakery on weekends.",
+          "Sure, there have three chocolate cakes on the table."
+        ],
+        "answer": 1,
+        "thinkingSteps": [
+          "步驟 1【辨識溝通意圖】：顧客用 Can you tell me...? 禮貌詢問「這款巧克力蛋糕裡有沒有堅果？」，並補充弟弟對堅果完全不能吃（過敏／飲食限制）。",
+          "步驟 2【排除答非所問與文法陷阱】：(A) 誤把禮貌詢問當成問語言能力；(C) 扯到去麵包店頻率完全離題；(D) 雖試圖回應數量卻未回答有沒有堅果且含語病 there have。",
+          "步驟 3【核對精準回應】：(B) 直接以存在句否定「No, there aren’t any nuts in it」回答核心問題，並貼心確認對弟弟完全安全，最符合真實職場溝通功能。",
+          "步驟 4【確認答案】：唯有 (B) 語意、禮貌與文法全面滿分，選 (B)。"
+        ],
+        "optionDiagnostics": [
+          "錯誤：答非所問，顧客問的是蛋糕成分而非店員語言能力。",
+          "正確：直接以正確存在句否定回答無堅果成分並安撫顧客疑慮。",
+          "錯誤：未回應蛋糕成分問題，與對話情境脫節。",
+          "錯誤：未回答有沒有堅果，且誤用 there have 病句。"
+        ],
+        "commonMistake": "會考英語聽力第二大題「基本問答（指出單句溝通功能）」常在問句裡用 Can you...? 包裝真實需求（問路、問成分、借東西），答題要抓「真正想問的核心資訊」，絕不是聽到 Can you 就盲選 Yes, I can！"
+      },
+      {
+        "tier": "跨章整合進階例題",
+        "title": "每週運動與社團頻率圖表閱讀整合（跨章整合進階）",
+        "stem": "Read the survey chart of Class 802’s after-school exercise habits (30 students total):\n• Always (5–7 days/week): 6 students\n• Often (3–4 days/week): 10 students\n• Sometimes (1–2 days/week): 9 students\n• Never (0 days/week): 5 students\nTeacher’s note: \"Students can use the gym for free after 4:00 p.m., and there are always two PE teachers there to help if anyone needs advice.\"\nAccording to the chart and note, which statement is TRUE?",
+        "options": [
+          "More than half of the students in Class 802 exercise at least three days a week.",
+          "There are no teachers in the gym after 4:00 p.m., so students cannot use it.",
+          "Five students in Class 802 always exercise every day after school.",
+          "Only nine students exercise once or twice a week, while six students never exercise."
+        ],
+        "answer": 0,
+        "thinkingSteps": [
+          "步驟 1【精算各區間人數比例】：全班共 30 人，一半為 15 人。每週運動「至少三天（at least three days）」包含 Always（5–7天：6人）＋Often（3–4天：10人）＝ **16 人**，16＞15，確為「超過半數（More than half）」！",
+          "步驟 2【逐一核對其餘選項數據與文字】：(B) 與老師備註「there are always two PE teachers there」直接相反；(C) 5 人是 Never（0天），不是 Always（6人）；(D) Never 是 5 人而非 6 人（將 Always 與 Never 人數互換了）。",
+          "步驟 3【檢查關鍵量詞】：at least three days＝「3 天以上（含 3 天）」，涵蓋 Often 與 Always 兩欄。",
+          "步驟 4【覆核無誤】：唯有 (A) 數據精算與文意皆完全正確，故選 (A)。"
+        ],
+        "optionDiagnostics": [
+          "正確：Always（6人）＋Often（10人）＝16人，超過全班 30 人的一半（15人）。",
+          "錯誤：與備註中「永遠有兩位體育老師在場且可免費使用」完全相反。",
+          "錯誤：將 Never（5人）誤讀為 Always（6人）。",
+          "錯誤：Never 人數為 5 人，非 6 人。"
+        ],
+        "commonMistake": "圖表閱讀結合頻率副詞時，要特別精算「at least（至少＝≥）」與「more than half（過半＝＞總數÷2）」，把相鄰區間人數相加後再和總數的一半比較，絕不憑肉眼估計！"
+      }
+    ],
+    "appliedLab": {
+      "scenarioTitle": "「班級健康生活小調查」頻率副詞 × 存在句雙語簡報",
+      "context": "健體課與英文課跨科合作，要請各組調查班上同學「喝白開水、早睡、運動、吃蔬果」的每週習慣頻率，並介紹社區裡有哪些免費運動設施可供使用，做成 1 分鐘英文口說簡報。",
+      "guidedTasks": [
+        {
+          "task": "完成 4 句「頻率副詞位置魔鬼挑戰」",
+          "guide": "寫出 4 句描述自己生活習慣的句子：① 含 be 動詞（I am usually...）、② 含一般動詞（I seldom...）、③ 含 can（I can always...）、④ 一組簡答問答（Do you ever...? Yes, I sometimes do.），標出副詞前後箭頭確認位置全對。"
+        },
+        {
+          "task": "描寫社區運動空間「零 There have 導覽」",
+          "guide": "用 There is...、There are...（含一組 A and B 就近一致句）與 There will be... 各造 1 句介紹住家附近的公園或體育館，檢查全篇絕無 There have。"
+        },
+        {
+          "task": "模擬 3 則「Can you...?」聽力禮貌情境應對",
+          "guide": "分別設計「問能力（Can you swim?）」、「請幫忙（Can you hold the door?）」、「求許可（Can I use this mat?）」三組兩句自然對話，體會英文溝通功能差異。"
+        },
+        {
+          "task": "跨章遷移與高階實戰延伸檢核（對應 Ad-IV-1、3-IV-6）",
+          "guide": "嘗試將本情境連結至「語言對比《字詞、語境與修辭》、國際視野《歐洲、美洲與大洋洲》」，檢驗原本的結論是否仍成立或需要修正參數。接著打開本單元的歷屆會考題庫（共 8 題），任挑 2 題通過率低於 60% 的題目，把題幹情境改寫成「已知條件 → 對應本課原理 → 排除誘答理由」三欄筆記。"
+        }
+      ],
+      "selfEvalRubric": [
+        "能在完整句（be 後動前）與簡答句（置於 be／助動詞前）精準擺放頻率副詞。",
+        "能正確使用情態助動詞 can＋原形並判別其在真實對話中的溝通功能。",
+        "能熟練運用 There is/are/will be 與就近一致原則，徹底根除 There have 語病。"
+      ]
+    }
+  }
+}

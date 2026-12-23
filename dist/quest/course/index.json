@@ -1,6 +1,6 @@
 {
   "version": "2026-11-05.v3",
-  "generatedAt": "2026-12-21T14:29:42.275Z",
+  "generatedAt": "2026-12-21T15:22:34.995Z",
   "totalUnits": 188,
   "totalItems": 5409,
   "publisherCoverage": [
@@ -446,7 +446,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-7:boss",
@@ -2103,7 +2103,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-2:boss",
@@ -2315,7 +2315,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-13:boss",
@@ -3495,7 +3495,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-3:boss",
@@ -3601,7 +3601,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-9:boss",
@@ -3654,7 +3654,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "chinese-13:boss",
@@ -3707,7 +3707,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-14:boss",
@@ -4396,7 +4396,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "history-10:boss",
@@ -5364,7 +5364,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-4:boss",
@@ -5417,7 +5417,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "chinese-10:boss",
@@ -5470,7 +5470,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-10:boss",
@@ -6106,7 +6106,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "chemistry-9:boss",
@@ -6265,7 +6265,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "history-6:boss",
@@ -6477,7 +6477,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "civics-8:boss",
@@ -6862,7 +6862,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-5:boss",
@@ -6968,7 +6968,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "chinese-11:boss",
@@ -7074,7 +7074,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "math-25:boss",
@@ -7180,7 +7180,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-15:boss",
@@ -8413,7 +8413,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "chinese-12:boss",
@@ -9208,7 +9208,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "chemistry-12:boss",
@@ -10579,7 +10579,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "chinese-10:boss",
@@ -10630,7 +10630,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "chinese-11:boss",
@@ -10681,7 +10681,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "chinese-12:boss",
@@ -10732,7 +10732,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "chinese-13:boss",
@@ -10998,7 +10998,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-2:boss",
@@ -11049,7 +11049,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-3:boss",
@@ -11100,7 +11100,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-4:boss",
@@ -11151,7 +11151,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-5:boss",
@@ -11253,7 +11253,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-7:boss",
@@ -11355,7 +11355,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-9:boss",
@@ -11406,7 +11406,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-10:boss",
@@ -11559,7 +11559,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-13:boss",
@@ -11610,7 +11610,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-14:boss",
@@ -11661,7 +11661,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "english-15:boss",
@@ -12998,7 +12998,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "math-25:boss",
@@ -15156,7 +15156,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "chemistry-9:boss",
@@ -15309,7 +15309,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "chemistry-12:boss",
@@ -16242,7 +16242,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "history-6:boss",
@@ -17109,7 +17109,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "history-10:boss",
@@ -17466,7 +17466,7 @@
               "kind": "mastery",
               "title": "避坑精熟",
               "icon": "🛡️",
-              "size": 5
+              "size": 6
             },
             {
               "id": "civics-8:boss",

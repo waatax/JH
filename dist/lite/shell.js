@@ -3,7 +3,7 @@ const NAV = [
   ['home', '../#/home', '學習首頁'],
   ['syllabus', '../syllabus/', '課綱單元'],
   ['papers', '../papers/', '歷屆考古題'],
-  ['practice', '../practice/', '隨機練習'],
+  ['practice', '../practice/', '依單元練會考'],
   ['review', '../practice/?mode=wrong', '錯題本']
 ];
 

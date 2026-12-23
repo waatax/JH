@@ -46,9 +46,9 @@
     },
     {
       "unitId": "english-7",
-      "baselineActivities": 14,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 14.29
+      "increasePercent": 12.5
     },
     {
       "unitId": "biology-1",
@@ -214,9 +214,9 @@
     },
     {
       "unitId": "math-7",
-      "baselineActivities": 16,
+      "baselineActivities": 15,
       "addedActivities": 2,
-      "increasePercent": 12.5
+      "increasePercent": 13.33
     },
     {
       "unitId": "math-8",
@@ -232,9 +232,9 @@
     },
     {
       "unitId": "english-2",
-      "baselineActivities": 14,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 14.29
+      "increasePercent": 12.5
     },
     {
       "unitId": "chinese-8",
@@ -256,9 +256,9 @@
     },
     {
       "unitId": "english-13",
-      "baselineActivities": 14,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 14.29
+      "increasePercent": 12.5
     },
     {
       "unitId": "biology-4",
@@ -388,9 +388,9 @@
     },
     {
       "unitId": "english-3",
-      "baselineActivities": 14,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 14.29
+      "increasePercent": 12.5
     },
     {
       "unitId": "chinese-9",
@@ -400,21 +400,21 @@
     },
     {
       "unitId": "english-9",
-      "baselineActivities": 14,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 14.29
+      "increasePercent": 12.5
     },
     {
       "unitId": "chinese-13",
-      "baselineActivities": 14,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 14.29
+      "increasePercent": 12.5
     },
     {
       "unitId": "english-14",
-      "baselineActivities": 14,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 14.29
+      "increasePercent": 12.5
     },
     {
       "unitId": "physics-1",
@@ -466,9 +466,9 @@
     },
     {
       "unitId": "chemistry-13",
-      "baselineActivities": 15,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 13.33
+      "increasePercent": 12.5
     },
     {
       "unitId": "history-5",
@@ -490,15 +490,15 @@
     },
     {
       "unitId": "history-10",
-      "baselineActivities": 14,
-      "addedActivities": 2,
-      "increasePercent": 14.29
-    },
-    {
-      "unitId": "geography-9",
       "baselineActivities": 16,
       "addedActivities": 2,
       "increasePercent": 12.5
+    },
+    {
+      "unitId": "geography-9",
+      "baselineActivities": 15,
+      "addedActivities": 2,
+      "increasePercent": 13.33
     },
     {
       "unitId": "civics-11",
@@ -598,27 +598,27 @@
     },
     {
       "unitId": "english-4",
-      "baselineActivities": 14,
-      "addedActivities": 2,
-      "increasePercent": 14.29
-    },
-    {
-      "unitId": "chinese-10",
-      "baselineActivities": 14,
-      "addedActivities": 2,
-      "increasePercent": 14.29
-    },
-    {
-      "unitId": "english-10",
-      "baselineActivities": 14,
-      "addedActivities": 2,
-      "increasePercent": 14.29
-    },
-    {
-      "unitId": "math-22",
       "baselineActivities": 16,
       "addedActivities": 2,
       "increasePercent": 12.5
+    },
+    {
+      "unitId": "chinese-10",
+      "baselineActivities": 16,
+      "addedActivities": 2,
+      "increasePercent": 12.5
+    },
+    {
+      "unitId": "english-10",
+      "baselineActivities": 16,
+      "addedActivities": 2,
+      "increasePercent": 12.5
+    },
+    {
+      "unitId": "math-22",
+      "baselineActivities": 15,
+      "addedActivities": 2,
+      "increasePercent": 13.33
     },
     {
       "unitId": "math-23",
@@ -682,9 +682,9 @@
     },
     {
       "unitId": "chemistry-9",
-      "baselineActivities": 14,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 14.29
+      "increasePercent": 12.5
     },
     {
       "unitId": "chemistry-10",
@@ -700,9 +700,9 @@
     },
     {
       "unitId": "history-6",
-      "baselineActivities": 14,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 14.29
+      "increasePercent": 12.5
     },
     {
       "unitId": "geography-5",
@@ -724,9 +724,9 @@
     },
     {
       "unitId": "civics-8",
-      "baselineActivities": 14,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 14.29
+      "increasePercent": 12.5
     },
     {
       "unitId": "history-14",
@@ -766,9 +766,9 @@
     },
     {
       "unitId": "english-5",
-      "baselineActivities": 14,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 14.29
+      "increasePercent": 12.5
     },
     {
       "unitId": "math-20",
@@ -778,21 +778,21 @@
     },
     {
       "unitId": "chinese-11",
-      "baselineActivities": 14,
-      "addedActivities": 2,
-      "increasePercent": 14.29
-    },
-    {
-      "unitId": "english-11",
       "baselineActivities": 16,
       "addedActivities": 2,
       "increasePercent": 12.5
     },
     {
-      "unitId": "math-25",
-      "baselineActivities": 14,
+      "unitId": "english-11",
+      "baselineActivities": 15,
       "addedActivities": 2,
-      "increasePercent": 14.29
+      "increasePercent": 13.33
+    },
+    {
+      "unitId": "math-25",
+      "baselineActivities": 15,
+      "addedActivities": 2,
+      "increasePercent": 13.33
     },
     {
       "unitId": "chinese-15",
@@ -802,9 +802,9 @@
     },
     {
       "unitId": "english-15",
-      "baselineActivities": 14,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 14.29
+      "increasePercent": 12.5
     },
     {
       "unitId": "physics-5",
@@ -826,9 +826,9 @@
     },
     {
       "unitId": "earth-2",
-      "baselineActivities": 15,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 13.33
+      "increasePercent": 12.5
     },
     {
       "unitId": "earth-3",
@@ -868,9 +868,9 @@
     },
     {
       "unitId": "history-7",
-      "baselineActivities": 15,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 13.33
+      "increasePercent": 12.5
     },
     {
       "unitId": "geography-6",
@@ -904,9 +904,9 @@
     },
     {
       "unitId": "geography-13",
-      "baselineActivities": 15,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 13.33
+      "increasePercent": 12.5
     },
     {
       "unitId": "civics-12",
@@ -940,9 +940,9 @@
     },
     {
       "unitId": "chinese-12",
-      "baselineActivities": 14,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 14.29
+      "increasePercent": 12.5
     },
     {
       "unitId": "english-12",
@@ -958,9 +958,9 @@
     },
     {
       "unitId": "math-27",
-      "baselineActivities": 16,
+      "baselineActivities": 15,
       "addedActivities": 2,
-      "increasePercent": 12.5
+      "increasePercent": 13.33
     },
     {
       "unitId": "chinese-16",
@@ -1006,9 +1006,9 @@
     },
     {
       "unitId": "physics-11",
-      "baselineActivities": 15,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 13.33
+      "increasePercent": 12.5
     },
     {
       "unitId": "physics-12",
@@ -1030,9 +1030,9 @@
     },
     {
       "unitId": "chemistry-12",
-      "baselineActivities": 14,
+      "baselineActivities": 16,
       "addedActivities": 2,
-      "increasePercent": 14.29
+      "increasePercent": 12.5
     },
     {
       "unitId": "earth-10",

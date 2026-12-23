@@ -14,7 +14,6 @@
     },
     "trap": "先用關係子句縮小人物範圍，再判斷 all。",
     "unitIds": [
-      "english-6",
       "english-16"
     ],
     "gap": "",
@@ -54,7 +53,7 @@
     },
     "trap": "依上下句因果選字，不能只看能否搭配 dogs。",
     "unitIds": [
-      "english-1"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -93,7 +92,7 @@
     },
     "trap": "觀察 knowledge of 的固定搭配。",
     "unitIds": [
-      "english-8"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -132,7 +131,7 @@
     },
     "trap": "本題判斷睡眠品質，不是就寢時間。",
     "unitIds": [
-      "english-8"
+      "english-3"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -171,7 +170,7 @@
     },
     "trap": "even 表示連蛇這種寵物也飼養，須維持喜愛動物的語意。",
     "unitIds": [
-      "english-1"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -210,7 +209,7 @@
     },
     "trap": "介系詞需表達名詞間的實際關係。",
     "unitIds": [
-      "english-8"
+      "english-13"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -249,7 +248,7 @@
     },
     "trap": "選字應同時符合主詞 legs 與後句休息。",
     "unitIds": [
-      "english-1"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -327,7 +326,7 @@
     },
     "trap": "another hand 是換一隻，不等於同時用兩隻。",
     "unitIds": [
-      "english-8"
+      "english-9"
     ],
     "gap": "",
     "skill": "文法句型",
@@ -366,7 +365,7 @@
     },
     "trap": "feel about 常搭配 how 詢問看法。",
     "unitIds": [
-      "english-8"
+      "english-12"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -405,7 +404,7 @@
     },
     "trap": "關係代名詞作主詞時不能直接省略。",
     "unitIds": [
-      "english-8"
+      "english-15"
     ],
     "gap": "",
     "skill": "文法句型",
@@ -444,7 +443,7 @@
     },
     "trap": "主詞是 he，不是 they。",
     "unitIds": [
-      "english-1"
+      "english-4"
     ],
     "gap": "",
     "skill": "文法句型",
@@ -483,7 +482,7 @@
     },
     "trap": "題目用成績好轉支持否定的 not at the bottom。",
     "unitIds": [
-      "english-1"
+      "english-4"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -522,7 +521,7 @@
     },
     "trap": "主詞是 chances，形容詞須能描述機率。",
     "unitIds": [
-      "english-1"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -561,7 +560,7 @@
     },
     "trap": "依比喻中的動作線索選字。",
     "unitIds": [
-      "english-1"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -600,7 +599,7 @@
     },
     "trap": "同時判斷過去時間及進行中的狀態。",
     "unitIds": [
-      "english-1"
+      "english-5"
     ],
     "gap": "",
     "skill": "文法句型",
@@ -639,7 +638,7 @@
     },
     "trap": "before becoming 不會強制後方使用進行式。",
     "unitIds": [
-      "english-1"
+      "english-5"
     ],
     "gap": "",
     "skill": "文法句型",
@@ -678,7 +677,7 @@
     },
     "trap": "like 在這裡是介系詞「像」，不是動詞「喜歡」。",
     "unitIds": [
-      "english-8"
+      "english-7"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -717,7 +716,7 @@
     },
     "trap": "最重要比賽是此刻不能離開的理由。",
     "unitIds": [
-      "english-1"
+      "english-2"
     ],
     "gap": "",
     "skill": "文法句型",
@@ -756,7 +755,7 @@
     },
     "trap": "準備材料列的水果不是唯一可用種類；Note 才是此題排除依據。",
     "unitIds": [
-      "english-8"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -795,7 +794,7 @@
     },
     "trap": "分清楚 take out 的是茶包，leave in 的是水果。",
     "unitIds": [
-      "english-11"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -834,7 +833,6 @@
     },
     "trap": "人物推論要涵蓋兩段情節，不能只靠單一字詞。",
     "unitIds": [
-      "english-6",
       "english-16"
     ],
     "gap": "",
@@ -874,7 +872,6 @@
     },
     "trap": "片語需由具體結果推義，不按 bomb 字面解讀。",
     "unitIds": [
-      "english-6",
       "english-16"
     ],
     "gap": "",
@@ -914,7 +911,7 @@
     },
     "trap": "有網站不等於有網路訂票功能。",
     "unitIds": [
-      "english-12"
+      "english-16"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -953,7 +950,7 @@
     },
     "trap": "注意 any areas 的範圍與每條規則指定的建築。",
     "unitIds": [
-      "english-1"
+      "english-16"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -992,7 +989,6 @@
     },
     "trap": "左右以人物面向為準，須先定位出口與圖書館。",
     "unitIds": [
-      "english-6",
       "english-16"
     ],
     "gap": "",
@@ -1032,7 +1028,7 @@
     },
     "trap": "cello player 是大提琴演奏者，不能改成歌手。",
     "unitIds": [
-      "english-1"
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -1071,8 +1067,7 @@
     },
     "trap": "本題問 NOT，須選指涉不同的一項。",
     "unitIds": [
-      "english-6",
-      "english-16"
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -1111,7 +1106,7 @@
     },
     "trap": "say goodbye 必須連同全文判讀，不能單憑告別就認定搬家。",
     "unitIds": [
-      "english-1"
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -1150,7 +1145,7 @@
     },
     "trap": "區分初次相遇與後續合作。",
     "unitIds": [
-      "english-8"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -1189,8 +1184,7 @@
     },
     "trap": "用文章對讀者的作用判斷特色。",
     "unitIds": [
-      "english-6",
-      "english-16"
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -1229,7 +1223,7 @@
     },
     "trap": "標題比喻需連結完整生命歷程。",
     "unitIds": [
-      "english-8"
+      "english-16"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -1268,7 +1262,6 @@
     },
     "trap": "不要將圖示流程的先後順序顛倒。",
     "unitIds": [
-      "english-6",
       "english-16"
     ],
     "gap": "",
@@ -1308,7 +1301,6 @@
     },
     "trap": "選文章明說的原因，不以常識補上環保推測。",
     "unitIds": [
-      "english-6",
       "english-16"
     ],
     "gap": "",
@@ -1348,8 +1340,7 @@
     },
     "trap": "詞義要由鄰近例子界定，不把文章憂慮誤當字義。",
     "unitIds": [
-      "english-6",
-      "english-16"
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -1388,7 +1379,7 @@
     },
     "trap": "分清作者本人、受訪者與其他文獻。",
     "unitIds": [
-      "english-11"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -1427,8 +1418,7 @@
     },
     "trap": "字詞有出現，不代表它就是用來描述題目指定對象。",
     "unitIds": [
-      "english-6",
-      "english-16"
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -1467,7 +1457,7 @@
     },
     "trap": "提出還可改善，不代表作者認定語言必然消失。",
     "unitIds": [
-      "english-8"
+      "english-6"
     ],
     "gap": "",
     "skill": "概念辨析",
@@ -1506,8 +1496,7 @@
     },
     "trap": "共同提及某群人，不等於共同討論同一政策問題。",
     "unitIds": [
-      "english-6",
-      "english-16"
+      "english-6"
     ],
     "gap": "",
     "skill": "文意理解",
@@ -1546,7 +1535,6 @@
     },
     "trap": "克漏字要承接全文核心目的。",
     "unitIds": [
-      "english-6",
       "english-16"
     ],
     "gap": "",
@@ -1586,7 +1574,6 @@
     },
     "trap": "不能只看每天照顧就假定必定發芽。",
     "unitIds": [
-      "english-6",
       "english-16"
     ],
     "gap": "",
@@ -1626,7 +1613,6 @@
     },
     "trap": "分清分享消息與實際帶盆到城堡是不同階段。",
     "unitIds": [
-      "english-6",
       "english-16"
     ],
     "gap": "",
@@ -1666,7 +1652,6 @@
     },
     "trap": "王位繼承人的標準須從國王設計的試驗推知。",
     "unitIds": [
-      "english-6",
       "english-16"
     ],
     "gap": "",

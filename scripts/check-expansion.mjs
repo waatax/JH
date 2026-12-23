@@ -51,6 +51,7 @@ const beforeById = Object.fromEntries(baseline.units.map(u => [u.id, u]));
 const preOptBeforeById = preOptBaseline ? Object.fromEntries(preOptBaseline.units.map(u => [u.id, u])) : {};
 const pre2026BeforeById = pre2026Baseline ? Object.fromEntries(pre2026Baseline.units.map(u => [u.id, u])) : {};
 const originalTeaching = new Set(), newTeaching = new Set();
+const priorByUnit = {};
 
 const rows = units.map(u => {
   const c = workedCases[u.id], before = beforeById[u.id];
@@ -168,6 +169,7 @@ const rows = units.map(u => {
   existing.forEach(t => originalTeaching.add(t));
   [...additions, ...uniqueLatest].forEach(t => newTeaching.add(t));
 
+  priorByUnit[u.id] = [...new Set([...existing, ...additions, ...uniqueLatest])];
   const current = baselineCount + count(uniqueLatest.join('')), added = current - before.chars;
 
   // 1. Historical baseline (c54dc06)
@@ -263,6 +265,27 @@ const cycle1201Added = after - pre1201Total;
 const cycle1201GrowthPercent = pre1201Total ? Number((cycle1201Added / pre1201Total * 100).toFixed(2)) : 0;
 const cycle1201MinUnitGrowth = Math.min(...rows.map(u => u.cycle1201GrowthPercent));
 
+// 6. 2026-12-23 cycle（預備 × 段考 × 會考分級教學）：以「去模板」字元數衡量，全站 ≥ 20%
+// 以句為單位；同一句出現在 4 課以上視為模板，新舊兩邊都不計。新內容若與該課既有句子相同也不計。
+const segments = texts => new Set(texts.flatMap(s => String(s).replace(/\s/g, '').split(/(?<=[。！？；])/)).filter(Boolean));
+const stringsOf = (o, out = []) => {
+  if (typeof o === 'string') out.push(o);
+  else if (o && typeof o === 'object') Object.values(o).forEach(v => stringsOf(v, out));
+  return out;
+};
+const packs = Object.assign({}, ...[...new Set(units.map(u => u.subject))].map(s => JSON.parse(fs.readFileSync(`dist/prep-mastery/${s}.json`, 'utf8'))));
+const priorSegs = units.map(u => segments(priorByUnit[u.id])), prepSegs = units.map(u => segments(stringsOf(packs[u.id])));
+const tally = list => { const m = new Map(); for (const set of list) for (const g of set) m.set(g, (m.get(g) || 0) + 1); return m; };
+const priorFreq = tally(priorSegs), prepFreq = tally(prepSegs);
+const sumChars = (set, keep) => [...set].reduce((n, g) => n + (keep(g) ? [...g].length : 0), 0);
+const cycle1223 = units.map((u, i) => ({
+  before: sumChars(priorSegs[i], g => priorFreq.get(g) < 4),
+  added: sumChars(prepSegs[i], g => prepFreq.get(g) < 4 && !priorSegs[i].has(g)),
+}));
+rows.forEach((r, i) => { r.cycle1223Before = cycle1223[i].before; r.cycle1223Added = cycle1223[i].added; r.cycle1223GrowthPercent = Number((cycle1223[i].added / cycle1223[i].before * 100).toFixed(2)); });
+const cycle1223Before = cycle1223.reduce((n, x) => n + x.before, 0), cycle1223Added = cycle1223.reduce((n, x) => n + x.added, 0);
+const cycle1223GrowthPercent = Number((cycle1223Added / cycle1223Before * 100).toFixed(2));
+
 const report = {
   baselineCommit: baseline.commit,
   method: baseline.method,
@@ -290,6 +313,11 @@ const report = {
   cycle1201GrowthPercent,
   cycle1201MinimumUnitGrowthPercent: cycle1201MinUnitGrowth,
   cycle1201UnitsAtTarget25: rows.filter(u => u.remainingTo25Percent === 0).length,
+  cycle1223CountingMethod: '以句為單位，去除空白；同一句出現於 4 課以上視為模板，新舊兩邊皆不計；與該課既有句子相同者不計。',
+  cycle1223BeforeCharacters: cycle1223Before,
+  cycle1223AddedCharacters: cycle1223Added,
+  cycle1223GrowthPercent,
+  cycle1223MinimumUnitGrowthPercent: Math.min(...rows.map(u => u.cycle1223GrowthPercent)),
   examDrillQuestions: rows.reduce((n, u) => n + u.drillQuestions, 0),
   writtenQuestions: rows.reduce((n, u) => n + u.writtenQuestions, 0),
   growthPercent: Number((added / baseline.total * 100).toFixed(2)),
@@ -310,5 +338,9 @@ if (belowTarget.length) {
 }
 if (belowTarget25.length) {
   console.error(`${belowTarget25.length} units are below 25% growth (1201 cycle). See remainingTo25Percent in docs/expansion-report.json.`);
+  if (!process.argv.includes('--report-only')) process.exitCode = 1;
+}
+if (cycle1223GrowthPercent < 20) {
+  console.error(`2026-12-23 cycle growth is ${cycle1223GrowthPercent}%, below 20%.`);
   if (!process.argv.includes('--report-only')) process.exitCode = 1;
 }

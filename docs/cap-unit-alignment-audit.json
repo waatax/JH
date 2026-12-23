@@ -1,0 +1,147 @@
+{
+  "generatedAt": "2026-12-21T15:19:35.923Z",
+  "totalQuestions": 1674,
+  "distinctMappedUnits": 153,
+  "capCoreUnitsTotal": 154,
+  "capCoreUnitsCovered": 153,
+  "zeroUnits": [
+    "chinese-16 (會考寫作審題、立意與層次開展)"
+  ],
+  "byMethod": {
+    "official-code": 588,
+    "official-code+semantic": 389,
+    "semantic": 427,
+    "grammar-structure": 34,
+    "audited-override": 67,
+    "semantic+grammar": 8,
+    "semantic-weak": 1,
+    "listening-part2": 47,
+    "listening-part3": 60,
+    "official-code+grammar": 38,
+    "listening-part1": 15
+  },
+  "byConfidence": {
+    "high": 1626,
+    "medium": 48
+  },
+  "byDiscipline": {
+    "chinese": 306,
+    "english": 423,
+    "math": 191,
+    "geography": 130,
+    "history": 131,
+    "civics": 135,
+    "biology": 94,
+    "chemistry": 90,
+    "earth": 74,
+    "physics": 100
+  },
+  "top20Units": [
+    {
+      "id": "english-6",
+      "title": "閱讀策略與情境溝通",
+      "count": 227
+    },
+    {
+      "id": "english-16",
+      "title": "跨文本圖表閱讀與素養克漏字",
+      "count": 132
+    },
+    {
+      "id": "chinese-3",
+      "title": "文言文的省略與虛字",
+      "count": 78
+    },
+    {
+      "id": "chinese-4",
+      "title": "說明文、圖表與資訊整合",
+      "count": 61
+    },
+    {
+      "id": "chinese-5",
+      "title": "議論、論據與批判閱讀",
+      "count": 35
+    },
+    {
+      "id": "chinese-1",
+      "title": "字詞、語境與修辭",
+      "count": 34
+    },
+    {
+      "id": "chinese-2",
+      "title": "敘事閱讀與人物推論",
+      "count": 25
+    },
+    {
+      "id": "civics-8",
+      "title": "現代法治體系：民法、刑法與行政法",
+      "count": 25
+    },
+    {
+      "id": "geography-4",
+      "title": "東亞與區域差異",
+      "count": 24
+    },
+    {
+      "id": "english-13",
+      "title": "介系詞與時空方位精準表達",
+      "count": 24
+    },
+    {
+      "id": "history-6",
+      "title": "近代東亞與帝國主義",
+      "count": 23
+    },
+    {
+      "id": "geography-6",
+      "title": "歐洲、美洲與大洋洲",
+      "count": 22
+    },
+    {
+      "id": "history-7",
+      "title": "古代文明到近代歐洲",
+      "count": 22
+    },
+    {
+      "id": "geography-5",
+      "title": "亞洲、非洲與文化地景",
+      "count": 21
+    },
+    {
+      "id": "biology-6",
+      "title": "分類、生態系與能量流動",
+      "count": 21
+    },
+    {
+      "id": "geography-3",
+      "title": "臺灣人口、產業與都市",
+      "count": 20
+    },
+    {
+      "id": "civics-4",
+      "title": "人權、法治與正當程序",
+      "count": 20
+    },
+    {
+      "id": "earth-3",
+      "title": "天氣、鋒面與臺灣季風",
+      "count": 20
+    },
+    {
+      "id": "english-2",
+      "title": "現在進行式與時間表達",
+      "count": 20
+    },
+    {
+      "id": "civics-1",
+      "title": "自我、群體與多元文化",
+      "count": 19
+    }
+  ],
+  "crossDisciplineCheck": {
+    "passed": true,
+    "violations": []
+  },
+  "lowConfidenceCount": 0,
+  "lowConfidenceSample": []
+}
