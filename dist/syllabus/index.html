@@ -71,6 +71,7 @@ mark{background:var(--lime);color:#193e35;border-radius:3px}
 </main>
 <p class="foot">單元內容依教育部《十二年國民基本教育課程綱要》國民中學階段整理，並對照康軒、翰林、南一版本進度；歷屆會考題單元對照已依官方 108 代碼與重新對照完成建檔。</p>
 <script type="module">
+import '../short-card.js';
 import { DATA } from '../lite/data.js';
 import { mountShell, $, $$, esc, fmtSize, store, CAP_SUBJECT_OF } from '../lite/shell.js';
 mountShell('syllabus');
@@ -121,6 +122,7 @@ function unitRow(u) {
         ${u.ch ? `<a class="btn sm ghost" href="../notes/chapters/${u.id}.html">📖 重點筆記</a>` : ''}
         ${u.h ? `<a class="btn sm ghost" href="../downloads/handouts/${u.id}.pdf" download="${esc(S[u.s].name)}-${esc(u.title)}-講義.pdf">⬇ 講義 PDF</a>` : ''}
       </div>
+      <jh-short unit="${u.id}"></jh-short>
       ${(u.ex || u.pf) ? `<details class="preview-box"><summary>💡 課前預備／段考速覽（典範例題思路 × 易錯提醒）</summary>${u.ex ? `<p><b>典範例題：</b>${esc(u.ex)}</p>` : ''}${u.pf ? `<p><b>易錯避坑：</b>${esc(u.pf)}</p>` : ''}</details>` : ''}
     </div></article>`;
 }

@@ -1,5 +1,6 @@
 // dist/prep-mastery-2026.js
 // 2026-12-21 課綱貫通 × 「預備・段考・會考」充分教學、三階例題解析與真實生活應用互動艙
+import './short-card.js';
 import { subjectById } from './curriculum.js';
 
 // 每科一個 JSON，進入課程時才下載；同一科只下載一次。
@@ -248,6 +249,7 @@ export function renderPrepMasteryContent(u, m) {
     <!-- Panel 3: 3-Tier Worked Examples -->
     <div class="pm26-panel" data-pm-panel="examples" id="pm26-panel-examples" role="tabpanel" aria-labelledby="pm26-tab-examples" hidden>
       <p class="muted" style="margin-top:0;">${exs.length} 道原創例題由淺到深。先自己作答，再看解題步驟與每個選項的診斷。</p>
+      <jh-short unit="${u.id}"></jh-short>
       <div class="pm26-examples-stack">
         ${exs.map((ex, i) => renderInteractiveProblem({
           uid: u.id,

@@ -1,5 +1,5 @@
 // Service Worker for Zhixing Junior Academy (知行學院)
-const CACHE_NAME = 'zhixing-cache-v47';
+const CACHE_NAME = 'zhixing-cache-v48';
 
 const STATIC_ASSETS = [
   './',
@@ -14,6 +14,8 @@ const STATIC_ASSETS = [
   './mastery-2026-data.js',
   './prep-mastery-2026.css',
   './prep-mastery-2026.js',
+  './short-card.js',
+  './short-answers.js',
   './three-engine.css',
   './three-engine-data.js',
   './three-engine-os.js',

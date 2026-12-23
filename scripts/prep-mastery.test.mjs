@@ -82,3 +82,22 @@ test('頁面、離線快取與增量報告已納入', () => {
   assert.ok(app.includes('renderPrepMasterySection(u)') && app.includes('wirePrepMasterySection('));
   assert.ok(JSON.parse(fs.readFileSync('docs/expansion-report.json', 'utf8')).cycle1223GrowthPercent >= 20);
 });
+
+test('短答挑戰涵蓋每課，題幹獨立且分級教學題數增加至少兩成', async () => {
+  const { cases } = await import('../dist/short-answers.js');
+  assert.deepEqual(Object.keys(cases).sort(), units.map(u => u.id).sort());
+  const existing = Object.values(pack).flatMap(m => [m.prepBridge.preCheck.q, ...m.workedExamples.map(e => e.stem)]);
+  const questions = new Set(existing.map(q => q.replace(/\s/g, '')));
+  for (const u of units) {
+    const parts = cases[u.id];
+    assert.equal(parts.length, 3, u.id);
+    const [q,h,a] = parts;
+    assert.ok(q.length >= 10 && h.length >= 8 && a.length >= 25, u.id);
+    const stem = q.replace(/\s/g, '');
+    assert.ok(!questions.has(stem), u.id);
+    questions.add(stem);
+    assert.ok(renderPrepMasteryContent(u, pack[u.id]).includes('<jh-short unit="' + u.id + '">'));
+  }
+  assert.ok(Object.keys(cases).length >= existing.length * 0.2);
+  console.log('分級教學', existing.length, '新增', units.length);
+});
