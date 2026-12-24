@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
-  <title>資料、網路與資訊安全（A4 完整重點講義）｜知行學院重點筆記</title>
+  <meta name="description" content="知行學院國中 108 課綱學霸重點講義（教科書級大字排版 × 雙視覺圖解 × 完整課綱與考題攻略），提供網頁版、A4 主版與 A3 等比放大版 PDF。">
+  <title>資料、網路與資訊安全（A4 學霸重點講義）｜知行學院重點筆記</title>
   <link rel="stylesheet" href="../notes.css">
   <script src="../notes.js" defer></script>
 </head>
@@ -21,17 +21,18 @@
 <main id="main" class="shell note-shell">
   <div class="note-toolbar screen-only">
     <div class="actions">
-      <a class="button" download href="../pdf/computing-3.pdf">⬇ 下載完整 A4 PDF</a>
-      <a class="button outline" href="../a3/computing-3.html">🗺️ 切換 A3 橫式全景版</a>
-      <a class="button outline" download href="../pdf-a3/computing-3.pdf">⬇ 下載 A3 全景 PDF</a>
+      <a class="button" download href="../pdf/computing-3.pdf">⬇ 下載 A4 重點講義 PDF</a>
+      <a class="button outline" href="../a3/computing-3.html">🔍 切換 A3 放大版（141%）</a>
+      <a class="button outline" download href="../pdf-a3/computing-3.pdf">⬇ 下載 A3 放大版 PDF</a>
       <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
       <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
     </div>
     <a href="../index.html?subject=computing#catalog" class="quiet">← 回資訊科技目錄</a>
   </div>
-  <article class="note" data-note-id="computing-3">
+  <article class="note" data-note-id="computing-3" data-domain="科技">
+  <!-- Editorial Header -->
   <header class="note-head">
-    <div class="note-head-icon"><svg class="subject-vector-icon" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="資訊科技學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="資訊科技學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
     <rect x="2" y="2" width="60" height="60" rx="16" fill="#ecfeff" stroke="#0f766e" stroke-opacity="0.28" stroke-width="1.6"/>
 
         <rect x="13" y="15" width="38" height="26" rx="4" fill="#fff" stroke="#0f766e" stroke-width="2.2"/>
@@ -44,40 +45,32 @@
   </svg></div>
     <div class="note-head-text">
       <div class="note-head-meta">
-        <span class="metadata">資訊科技 · 國三下學期</span>
+        <span class="metadata">科技領域 · 資訊科技 · 國三下學期</span>
         <span class="pill">核心章節講義</span>
         <span class="pill">108 課綱 資S-IV-3 · 資H-IV-1 · 資H-IV-3 · 運t-IV-4</span>
+
       </div>
       <h1>資料、網路與資訊安全</h1>
-      <p class="core">資料表示方式影響儲存和運算；網路傳送資訊需透過協定。數位安全從獨立密碼、更新、來源查證及最少必要資料開始。</p>
+      <p class="core"><strong class="core-tag">核心直覺｜</strong>資料表示方式影響儲存和運算；網路傳送資訊需透過協定。數位安全從獨立密碼、更新、來源查證及最少必要資料開始。</p>
     </div>
   </header>
 
-  <!-- 01 & 02: Cornell Cue Rail + Complete Unabridged Comparison Table -->
-  <div class="cornell-grid">
-    <aside class="cue-rail" aria-label="康乃爾提取線索與三版教材焦點">
-      <h2><span class="sec-num">01</span>康乃爾提取線索</h2>
-      <div class="cue-block"><strong>考場題眼與判題線索</strong><p>題幹出現「https 鎖頭迷思／偽造短網址釣魚簡訊」、「雙因素認證 2FA／密碼強度」、「公共免費 Wi-Fi 風險」、「創用 CC 四大要素（BY/NC/ND/SA）」或「合理使用 vs 侵害著作權」。</p></div>
-      <div class="cue-block"><strong>破題核心策略</strong><p><span class="recall-target">資安題三大破迷思鐵律：① 網址有 <code class="supp-code">https://</code> 小鎖頭只代表「傳輸過程有加密」，詐騙集團也能申請免費憑證，絕不保證網站本身是正牌官方網站（必核對完整網域名稱 Domain Name！）！② 創用 CC 四要素秒記：<code class="supp-code">BY（姓名標示，必備）</code>、<code class="supp-code">NC（非商業性）</code>、<code class="supp-code">ND（禁止改作，不可剪輯混音）</code>、<code class="supp-code">SA（相同方式分享）</code>！③ 雙因素認證（2FA）結合「你知道的密碼 ＋ 你持有的手機驗證碼／生物特徵」。</span></p></div>
-      <div class="cue-block"><strong>記憶口訣錨點</strong><p><span class="recall-target">① 抓基準：個人隱私與數位足跡看仔細（個人敏感資料（身分證字號、生物辨識、地理位置、帳號密） ② 分左右：身分驗證對照權限範圍，關鍵就在「智慧財產權與創用 CC」 ③ 避陷阱：小心「https 代表傳輸加密，不保證網站經營者值得信」別中計 ④ 穩驗算：最後代回「熟悉校徽或顯示名稱不保證真實；判斷要看可驗證的來」拿滿分！</span></p></div>
-      <div class="cue-block"><strong>康軒 · 翰林 · 南一三版焦點</strong><ul class="cue-pub-list"><li><b>康軒（從實例理解）：</b>個人隱私與數位足跡：個人敏感資料（身分證字號、生物辨識、地理位置、帳號密碼）切勿隨意在公開網路平台洩漏。</li><li><b>翰林（比較判準）：</b>未經授權不得下載、拷貝、重製、販售或散布他人享有著作權之音樂、影視、軟體或文章｜實例與界線：創用 CC (Creative Commons) 四大授權標示：姓名標示 (BY)、非商業性 (NC)、禁止改作 (ND)、相同方式分享 (SA)</li><li><b>南一（動手推理）：</b>解題三步思維鏈：先不點不明連結，查看寄件來源與內容是否有異常催促。 ➔ 從既有官方入口登入，或透過已知聯絡方式向學校確認。</li></ul></div>
-    </aside>
-
-    <section class="notes-main">
-      <h2><span class="sec-num">02</span>章節重點（完整結構對照表）</h2>
-      <div class="note-table-wrap">
-        <table class="note-table">
-          <thead><tr><th style="width:20%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:35%;">課本實例與應用</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">個人隱私與數位足跡</th><td><span class="recall-target">個人敏感資料（身分證字號、生物辨識、地理位置、帳號密碼）切勿隨意在公開網路平台洩漏</span></td><td><span class="recall-target">網路瀏覽行為會留下 Cookie 與搜尋數位足跡；公共 Wi-Fi 網路應避免登入網銀或進行未加密金融交易</span></td></tr><tr><th scope="row">智慧財產權與創用 CC</th><td><span class="recall-target">未經授權不得下載、拷貝、重製、販售或散布他人享有著作權之音樂、影視、軟體或文章</span></td><td><span class="recall-target">創用 CC (Creative Commons) 四大授權標示：姓名標示 (BY)、非商業性 (NC)、禁止改作 (ND)、相同方式分享 (SA)</span></td></tr><tr><th scope="row">資安防護與社交工程攻擊</th><td><span class="recall-target">設定強度高且獨立不共用之長密碼，啟用雙重驗證 (2FA)；防範網路釣魚郵件與惡意偽造連結</span></td><td><span class="recall-target">社交工程常利用人性恐懼或好奇心誘騙點擊假中獎通知或假檢警簡訊，絕不依指示轉帳或提供驗證碼</span></td></tr><tr><th scope="row">數位公民素養與反網路霸凌</th><td><span class="recall-target">在虛擬網路社群發言同樣承擔法律責任，禁止公然侮辱、誹謗、散布性私密影像或發動人肉搜索</span></td><td><span class="recall-target">遇網路霸凌事件截圖存證、向平台檢舉檢舉並向家長老師或 iWIN 網路防護機構尋求專業諮詢協助</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
+  <!-- Learning Outpost: Symmetric 2-Column Cue & Mnemonic Strip -->
+  <div class="prep-strip" aria-label="康乃爾提取線索與記憶口訣">
+    <div class="prep-box">
+      <div class="prep-box-label">▸ 康乃爾提取線索・考場題眼</div>
+      <p>題幹出現「https 鎖頭迷思／偽造短網址釣魚簡訊」、「雙因素認證 2FA／密碼強度」、「公共免費 Wi-Fi 風險」、「創用 CC 四大要素（BY/NC/ND/SA）」或「合理使用 vs 侵害著作權」。</p>
+    </div>
+    <div class="prep-box mnemonic-box">
+      <div class="prep-box-label">★ 學霸記憶口訣錨點</div>
+      <p><span class="recall-target">① 抓基準：個人隱私與數位足跡看仔細（個人敏感資料（身分證字號、生物辨識、地理位置、帳號密） ② 分左右：身分驗證對照權限範圍，關鍵就在「智慧財產權與創用 CC」 ③ 避陷阱：小心「https 代表傳輸加密，不保證網站經營者值得信」別中計 ④ 穩驗算：最後代回「熟悉校徽或顯示名稱不保證真實；判斷要看可驗證的來」拿滿分！</span></p>
+    </div>
   </div>
 
-  <!-- 03: Native Vector SVG Concept Diagram -->
-  <section class="note-diagram-card"><h2><span class="sec-num">03</span>視覺結構圖解</h2>
+  <!-- FIGURE 1: Concept Structure Visual Diagram -->
+  <section class="note-diagram-card">
+    <h2><span class="sec-num">01</span>視覺結構圖解（圖 1：建立核心直覺）</h2>
+
     <div class="diagram-box">
       <div class="diagram-header">
         <span class="diagram-icon">📐</span>
@@ -88,49 +81,90 @@
       </div>
       <div class="diagram-svg-wrap">
         <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="網路架構與資訊安全" xmlns="http://www.w3.org/2000/svg">
-    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+    <rect width="540" height="210" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/>
 
       <!-- Left: Client-Server DNS -->
       <g transform="translate(40, 30)">
-        <rect width="215" height="135" rx="8" fill="#e8f3fa" stroke="#3b789e" stroke-width="1.6"/>
-        <text x="107" y="24" font-size="12" font-weight="800" fill="#3b789e" text-anchor="middle">【網際網路溝通架構】</text>
-        <rect x="20" y="45" width="60" height="28" rx="4" fill="#2d5c48"/>
-        <text x="50" y="62" font-size="8.5" fill="#ffffff" text-anchor="middle">客戶端(瀏覽器)</text>
-        <line x1="85" y1="59" x2="135" y2="59" stroke="#3b789e" stroke-width="1.5"/>
-        <polygon points="135,59 127,55 127,63" fill="#3b789e"/>
-        <text x="110" y="52" font-size="7.5" fill="#687b74">HTTP Request</text>
-        <rect x="140" y="45" width="60" height="28" rx="4" fill="#3b789e"/>
-        <text x="170" y="62" font-size="8.5" fill="#ffffff" text-anchor="middle">伺服端(Server)</text>
-        <line x1="135" y1="67" x2="85" y2="67" stroke="#45825b" stroke-width="1.5"/>
-        <polygon points="85,67 93,63 93,71" fill="#45825b"/>
-        <text x="110" y="78" font-size="7.5" fill="#45825b">HTML Response</text>
-        <text x="15" y="105" font-size="9" fill="#1e3831">DNS：將網址轉譯為 IP 位址 (如 140.112.1.1)</text>
-        <text x="15" y="122" font-size="9" fill="#1e3831">HTTPS：SSL/TLS 加密傳輸，防封包竊聽</text>
+        <rect width="215" height="135" rx="8" fill="var(--svg-tint-blue, #e8f3fa)" stroke="var(--svg-blue, #3b789e)" stroke-width="1.6"/>
+        <text x="107" y="24" font-size="12" font-weight="800" fill="var(--svg-blue, #3b789e)" text-anchor="middle">【網際網路溝通架構】</text>
+        <rect x="20" y="45" width="60" height="28" rx="4" fill="var(--svg-teal, #2d5c48)"/>
+        <text x="50" y="62" font-size="8.5" fill="var(--svg-card, #ffffff)" text-anchor="middle">客戶端(瀏覽器)</text>
+        <line x1="85" y1="59" x2="135" y2="59" stroke="var(--svg-blue, #3b789e)" stroke-width="1.5"/>
+        <polygon points="135,59 127,55 127,63" fill="var(--svg-blue, #3b789e)"/>
+        <text x="110" y="52" font-size="7.5" fill="var(--svg-muted, #687b74)">HTTP Request</text>
+        <rect x="140" y="45" width="60" height="28" rx="4" fill="var(--svg-blue, #3b789e)"/>
+        <text x="170" y="62" font-size="8.5" fill="var(--svg-card, #ffffff)" text-anchor="middle">伺服端(Server)</text>
+        <line x1="135" y1="67" x2="85" y2="67" stroke="var(--svg-green, #45825b)" stroke-width="1.5"/>
+        <polygon points="85,67 93,63 93,71" fill="var(--svg-green, #45825b)"/>
+        <text x="110" y="78" font-size="7.5" fill="var(--svg-green, #45825b)">HTML Response</text>
+        <text x="15" y="105" font-size="9" fill="var(--svg-ink, #1e3831)">DNS：將網址轉譯為 IP 位址 (如 140.112.1.1)</text>
+        <text x="15" y="122" font-size="9" fill="var(--svg-ink, #1e3831)">HTTPS：SSL/TLS 加密傳輸，防封包竊聽</text>
       </g>
       <!-- Right: CIA Triad -->
       <g transform="translate(285, 30)">
-        <rect width="215" height="135" rx="8" fill="#faece8" stroke="#b84735" stroke-width="1.6"/>
-        <text x="107" y="24" font-size="12" font-weight="800" fill="#b84735" text-anchor="middle">【資訊安全 CIA 鐵三角】</text>
-        <polygon points="107,45 45,120 170,120" fill="none" stroke="#b84735" stroke-width="1.5"/>
-        <text x="107" y="42" font-size="9" font-weight="800" fill="#b84735" text-anchor="middle">機密性 (Confidentiality)</text>
-        <text x="45" y="132" font-size="8.5" font-weight="700" fill="#3b789e" text-anchor="middle">完整性 (Integrity)</text>
-        <text x="170" y="132" font-size="8.5" font-weight="700" fill="#2d5c48" text-anchor="middle">可用性 (Availability)</text>
-        <text x="107" y="75" font-size="8" fill="#687b74" text-anchor="middle">僅授權者可看</text>
-        <text x="107" y="88" font-size="8" fill="#687b74" text-anchor="middle">資料未遭未授權竄改</text>
-        <text x="107" y="101" font-size="8" fill="#687b74" text-anchor="middle">需要時系統能正常服務</text>
+        <rect width="215" height="135" rx="8" fill="var(--svg-tint-red, #faece8)" stroke="var(--svg-red, #b84735)" stroke-width="1.6"/>
+        <text x="107" y="24" font-size="12" font-weight="800" fill="var(--svg-red, #b84735)" text-anchor="middle">【資訊安全 CIA 鐵三角】</text>
+        <polygon points="107,45 45,120 170,120" fill="none" stroke="var(--svg-red, #b84735)" stroke-width="1.5"/>
+        <text x="107" y="42" font-size="9" font-weight="800" fill="var(--svg-red, #b84735)" text-anchor="middle">機密性 (Confidentiality)</text>
+        <text x="45" y="132" font-size="8.5" font-weight="700" fill="var(--svg-blue, #3b789e)" text-anchor="middle">完整性 (Integrity)</text>
+        <text x="170" y="132" font-size="8.5" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">可用性 (Availability)</text>
+        <text x="107" y="75" font-size="8" fill="var(--svg-muted, #687b74)" text-anchor="middle">僅授權者可看</text>
+        <text x="107" y="88" font-size="8" fill="var(--svg-muted, #687b74)" text-anchor="middle">資料未遭未授權竄改</text>
+        <text x="107" y="101" font-size="8" fill="var(--svg-muted, #687b74)" text-anchor="middle">需要時系統能正常服務</text>
       </g>
-      <text x="270" y="190" font-size="10.5" font-weight="700" fill="#2d5c48" text-anchor="middle">個人資安守則：啟用雙重驗證 (2FA)、不點擊釣魚簡訊未知連結、定期備份重要資料</text>
+      <text x="270" y="190" font-size="10.5" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">個人資安守則：啟用雙重驗證 (2FA)、不點擊釣魚簡訊未知連結、定期備份重要資料</text>
 
   </svg>
       </div>
       <p class="diagram-caption">電腦底層以 0 與 1 儲存文字與圖像；網路傳輸依賴 IP 與 DNS 尋址；資安防護嚴守機密、完整與可用性。</p>
     </div>
+
   </section>
 
-  <!-- 04: Complete Deep Supplement Notes & Boundary Table (for core units) -->
+  <!-- Core Knowledge Comparison Table + Concept Contrasts -->
+  <section class="note-section">
+    <h2><span class="sec-num">02</span>章節核心重點完整比較表<span class="sec-subtitle">108 課綱關鍵定義 × 課本實例</span></h2>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:21%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:34%;">課本實例與應用</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">個人隱私與數位足跡</th><td><span class="recall-target">個人敏感資料（身分證字號、生物辨識、地理位置、帳號密碼）切勿隨意在公開網路平台洩漏</span></td><td><span class="recall-target">網路瀏覽行為會留下 Cookie 與搜尋數位足跡；公共 Wi-Fi 網路應避免登入網銀或進行未加密金融交易</span></td></tr><tr><th scope="row">智慧財產權與創用 CC</th><td><span class="recall-target">未經授權不得下載、拷貝、重製、販售或散布他人享有著作權之音樂、影視、軟體或文章</span></td><td><span class="recall-target">創用 CC (Creative Commons) 四大授權標示：姓名標示 (BY)、非商業性 (NC)、禁止改作 (ND)、相同方式分享 (SA)</span></td></tr><tr><th scope="row">資安防護與社交工程攻擊</th><td><span class="recall-target">設定強度高且獨立不共用之長密碼，啟用雙重驗證 (2FA)；防範網路釣魚郵件與惡意偽造連結</span></td><td><span class="recall-target">社交工程常利用人性恐懼或好奇心誘騙點擊假中獎通知或假檢警簡訊，絕不依指示轉帳或提供驗證碼</span></td></tr><tr><th scope="row">數位公民素養與反網路霸凌</th><td><span class="recall-target">在虛擬網路社群發言同樣承擔法律責任，禁止公然侮辱、誹謗、散布性私密影像或發動人肉搜索</span></td><td><span class="recall-target">遇網路霸凌事件截圖存證、向平台檢舉檢舉並向家長老師或 iWIN 網路防護機構尋求專業諮詢協助</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="contrast-block">
+      <div class="contrast-title">▲ 易混觀念紅綠燈辨析（考場最常搞混的成對概念）</div>
+      <div class="note-table-wrap">
+        <table class="note-table contrast-table">
+          <thead><tr><th style="width:23%;">易混成對概念</th><th style="width:45%;">關鍵分界與辨析</th><th style="width:32%;">經典對照實例</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">https 加密 vs. 網站可信</th><td><span class="recall-target">https 表示你與該網站之間的傳輸經過加密，途中較難被偷看；它不保證網站主人誠實。詐騙網站同樣可以使用 https，因此還要核對網域與來源。</span></td><td><span class="recall-target">網址是 https://school-login.example-prize.com，傳輸加密，但真正的網域是 example-prize.com，不是學校網站。</span></td></tr><tr><th scope="row">位元 vs. 位元組</th><td><span class="recall-target">1 個位元組等於 8 個位元。網路速度常用每秒位元數，檔案大小常用位元組，換算時要除以或乘以 8。英文字母大小寫也常用來區分：小寫 b 為位元，大寫 B 為位元組。</span></td><td><span class="recall-target">理想狀態下，80 Mbps 的網路每秒傳 10 MB，下載 100 MB 的檔案約需 10 秒，實際通常更久。</span></td></tr><tr><th scope="row">匿名 vs. 去除姓名</th><td><span class="recall-target">去掉姓名後，仍可能由班級、生日、照片背景等資訊組合認出一個人。真正降低識別風險，要減少蒐集項目、放寬精確度，並考慮資料會不會和其他來源拼在一起。</span></td><td><span class="recall-target">問卷只寫「九年三班、左撇子、桌球校隊」，雖沒有姓名，同班同學可能馬上知道是誰。</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Publisher Comparison Horizontal Matrix -->
+  <section class="note-section pub-section">
+    <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材焦點對照</h2>
+    <div class="note-table-wrap">
+      <table class="note-table pub-table">
+        <thead><tr><th style="width:28%;">版本與編排焦點</th><th style="width:72%;">課本切入重點與學習提醒</th></tr></thead>
+        <tbody>
+          <tr><td><span class="pub-badge knsh">康軒</span><span class="pub-tag">從實例理解</span></td><td>個人隱私與數位足跡：個人敏感資料（身分證字號、生物辨識、地理位置、帳號密碼）切勿隨意在公開網路平台洩漏。</td></tr><tr><td><span class="pub-badge hl">翰林</span><span class="pub-tag">比較判準</span></td><td>著重符號規範、雙向條件判準與正反實例對照。</td></tr><tr><td><span class="pub-badge nani">南一</span><span class="pub-tag">動手推理</span></td><td>解題三步思維鏈：先不點不明連結，查看寄件來源與內容是否有異常催促。 ➔ 從既有官方入口登入，或透過已知聯絡方式向學校確認。</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Deep Supplement & Boundary Verification Table (Core Units) -->
   <section class="full-section">
-    <h2><span class="sec-num">04</span>深度補充講義：二進位數位資料表示、網路通訊協定、資安社交工程防護與創用 CC 四要素</h2>
-    <p>電腦底層以電位高低「二進位（0 與 1，最小單位為位元 <code class="supp-code">bit</code>，<code class="supp-code">8 bits ＝ 1 Byte</code> 位元組）」儲存處理一切文字、點陣圖像素（RGB）與取樣音訊；網際網路依賴 <code class="supp-code">TCP/IP</code> 通訊協定、每台連網設備分配 <code class="supp-code">IP 位址</code>，並透過 <code class="supp-code">DNS（網域名稱系統）</code> 將好記的英文網址（如 <code class="supp-code">www.edu.tw</code>）翻譯成數字 IP 位址！</p><p>資安與智財權雙重必考防線：① <strong>社交工程（網路釣魚 Phishing）</strong>專攻人性弱點，記住網址有 <strong><code class="supp-code">https://</code> 鎖頭只代表傳輸加密，不代表網站不是詐騙集團架設的假網站</strong>！必須核對真實網域結尾（政府 <code class="supp-code">.gov.tw</code>、學校 <code class="supp-code">.edu.tw</code>）、開啟<strong>雙因素驗證（2FA）</strong>並落實<strong>異地離線備份</strong>防勒索病毒；② <strong>創用 CC（Creative Commons）四要素</strong>：<code class="supp-code">BY</code>（姓名標示）、<code class="supp-code">NC</code>（非商業性）、<code class="supp-code">ND</code>（禁止改作）、<code class="supp-code">SA</code>（相同方式分享）！</p>
+    <h2><span class="sec-num">04</span>深度補充與邊界檢核：二進位數位資料表示、網路通訊協定、資安社交工程防護與創用 CC 四要素</h2>
+    <ul class="deep-points">
+      <li>電腦底層以電位高低「二進位（0 與 1，最小單位為位元 <code class="supp-code">bit</code>，<code class="supp-code">8 bits ＝ 1 Byte</code> 位元組）」儲存處理一切文字、點陣圖像素（RGB）與取樣音訊；網際網路依賴 <code class="supp-code">TCP/IP</code> 通訊協定、每台連網設備分配 <code class="supp-code">IP 位址</code>，並透過 <code class="supp-code">DNS（網域名稱系統）</code> 將好記的英文網址（如 <code class="supp-code">www.edu.tw</code>）翻譯成數字 IP 位址！</li><li>資安與智財權雙重必考防線：① <strong>社交工程（網路釣魚 Phishing）</strong>專攻人性弱點，記住網址有 <strong><code class="supp-code">https://</code> 鎖頭只代表傳輸加密，不代表網站不是詐騙集團架設的假網站</strong>！必須核對真實網域結尾（政府 <code class="supp-code">.gov.tw</code>、學校 <code class="supp-code">.edu.tw</code>）、開啟<strong>雙因素驗證（2FA）</strong>並落實<strong>異地離線備份</strong>防勒索病毒；② <strong>創用 CC（Creative Commons）四要素</strong>：<code class="supp-code">BY</code>（姓名標示）、<code class="supp-code">NC</code>（非商業性）、<code class="supp-code">ND</code>（禁止改作）、<code class="supp-code">SA</code>（相同方式分享）！</li>
+    </ul>
     <div class="note-table-wrap">
       <table class="note-table">
         <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
@@ -141,51 +175,133 @@
     </div>
   </section>
 
-  <!-- 05: School Midterm/Final & CAP Exam Archetypes -->
-  <section class="full-section archetype-section">
-    <h2><span class="sec-num">05</span>段考 × 會考 必考題型全覽</h2>
-    <p class="quiet sec-lead" style="margin-bottom:.35rem;">命題定位：近七年資訊科技九年級評量與會考公民／英文跨科閱讀高頻主題 · 數位公民必考</p>
-    <div class="archetype-grid">
+  <!-- FIGURE 2: Exam-Solving Decision & Strategy Flowchart SVG -->
+  <section class="note-diagram-card">
+    <h2><span class="sec-num">05</span>考場破題心智路線圖（圖 2：題型分流與解題決策）</h2>
+    <div class="diagram-box">
+    <div class="diagram-header">
+      <div class="diagram-title-group">
+        <strong>資料、網路與資訊安全 · 考場解題四步心智路線圖</strong>
+        <span class="subtle">考場反射路徑：抓題眼 ➔ 分流題型 ➔ 套用破題策略 ➔ 避坑驗算</span>
+      </div>
+    </div>
+    <div class="diagram-svg-wrap">
+      <svg class="exam-flow-svg" viewBox="0 0 640 311.2" width="100%" style="height:auto" role="img" aria-label="資料、網路與資訊安全 考場解題四步心智路線圖" xmlns="http://www.w3.org/2000/svg">
+        <rect x="1" y="1" width="638" height="309.2" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
+
+    <g transform="translate(14, 14)">
+      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#2b4980" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#eaf0fa"/>
+      <rect y="22" width="290" height="10" fill="#eaf0fa"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#2b4980"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">01</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#2b4980">審題抓題眼（題幹關鍵訊號）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">題幹出現「https 鎖頭迷思／偽造短網</tspan><tspan x="11" dy="18">址釣魚簡訊」、「雙因素認證 2FA／密</tspan><tspan x="11" dy="18">碼強度」、「公共免費 Wi-Fi 風險」。</tspan>
+      </text>
+    </g><path d="M 308 92 L 327 92" stroke="#2b4980" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,92 325,87 325,97" fill="#2b4980"/>
+    <g transform="translate(336, 14)">
+      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#1d588a" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#e8f2fa"/>
+      <rect y="22" width="290" height="10" fill="#e8f2fa"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1d588a"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">02</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#16466f">鎖定必考題型（段考 × 會考）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">1. 社交工程網路釣魚（Phishing）網址</tspan><tspan x="11" dy="18">識讀。</tspan><tspan x="11" dy="18">2. 創用 CC（Creative Commons）四大</tspan><tspan x="11" dy="18">核心要素圖示組合與…</tspan><tspan x="11" dy="18">3. 勒索軟體防禦（異地離線備份）、公</tspan><tspan x="11" dy="18">共 Wi-Fi 風險與數位足跡個資保…</tspan>
+      </text>
+    </g><path d="M 481 171.2 L 481 181.2 L 159 181.2 L 159 185.2" fill="none" stroke="#1d588a" stroke-width="2" stroke-linejoin="round"/><polygon points="159,191.2 154,183.2 164,183.2" fill="#1d588a"/>
+    <g transform="translate(14, 193.2)">
+      <rect width="290" height="104" rx="10" fill="#ffffff" stroke="#1c6b48" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#e8f6ef"/>
+      <rect y="22" width="290" height="10" fill="#e8f6ef"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1c6b48"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">03</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#155237">核心破題路徑（出手 SOP）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">資安題三大破迷思鐵律：① 網址有</tspan><tspan x="11" dy="18">https:// 小鎖頭只代表「傳輸過程有加</tspan><tspan x="11" dy="18">密」，詐騙集團也能申請免費憑證。</tspan>
+      </text>
+    </g><path d="M 308 245.2 L 327 245.2" stroke="#c97b1e" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,245.2 325,240.2 325,250.2" fill="#c97b1e"/>
+    <g transform="translate(336, 193.2)">
+      <rect width="290" height="104" rx="10" fill="#ffffff" stroke="#c97b1e" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#fdf3e2"/>
+      <rect y="22" width="290" height="10" fill="#fdf3e2"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#9a5208"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">04</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#7d4105">紅燈避坑防線（必檢驗算）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">https 代表傳輸加密，不保證網站經營</tspan><tspan x="11" dy="18">者值得信任。</tspan>
+      </text>
+    </g>
+      </svg>
+    </div>
+  </div>
+  </section>
+
+  <!-- School Midterm & CAP Exam Archetypes (Full-Width Stacked Cards) -->
+  <section class="full-section" id="cap-prep">
+    <h2><span class="sec-num">06</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
+    <div class="exam-radar-bar">
+      <p><strong>【命題定位】</strong>近七年資訊科技九年級評量與會考公民／英文跨科閱讀高頻主題 · 數位公民必考（九年級下學期定期評量）</p>
+
+      <p><strong>【核心破題心法】</strong><span class="recall-target">資安題三大破迷思鐵律：① 網址有 <code class="supp-code">https://</code> 小鎖頭只代表「傳輸過程有加密」，詐騙集團也能申請免費憑證，絕不保證網站本身是正牌官方網站（必核對完整網域名稱 Domain Name！）！② 創用 CC 四要素秒記：<code class="supp-code">BY（姓名標示，必備）</code>、<code class="supp-code">NC（非商業性）</code>、<code class="supp-code">ND（禁止改作，不可剪輯混音）</code>、<code class="supp-code">SA（相同方式分享）</code>！③ 雙因素認證（2FA）結合「你知道的密碼 ＋ 你持有的手機驗證碼／生物特徵」。</span></p>
+    </div>
+    <div class="archetype-stack">
       <div class="archetype-card">
-        <div class="arch-meta"><span class="pill">段考題型 I</span><span class="quiet">九下資訊科技期中評量必考資安題</span></div>
-        <strong class="arch-title">社交工程網路釣魚（Phishing）網址識讀、HTTPS 迷思與雙因素驗證（2FA）</strong>
-        <p><strong>必備知識：</strong>回推必備知識：社交工程利用人性恐慌或貪小便宜誘騙當事人主動交出帳密個資；看網址要看斜線 <code class="supp-code">/</code> 前面真正的「主網域名稱結尾」（如我國政府機關專用 <code class="supp-code">.gov.tw</code>、教育機構專用 <code class="supp-code">.edu.tw</code>，詐騙常偽造為 <code class="supp-code">.vip</code>、<code class="supp-code">.top</code>、<code class="supp-code">.xyz</code>）；啟用雙因素驗證（2FA/OTP）可在密碼外洩時提供第二道防線。</p>
-        <p class="arch-sop">⚡ 破題 SOP：第 1 步忽略 <code class="supp-code">https://</code> 鎖頭假象，直接檢查第三個斜線前的網域結尾是否為官方網域 ➔ 第 2 步絕不透過簡訊陌生連結輸入帳密與信用卡 OTP 驗證碼 ➔ 第 3 步改由官方 App 或自行輸入已知官網查詢。</p>
+        <div class="arch-header">
+          <span class="pill">段考題型 I</span>
+          <strong class="arch-title">社交工程網路釣魚（Phishing）網址識讀、HTTPS 迷思與雙因素驗證（2FA）</strong>
+          <span class="arch-timing">九下資訊科技期中評量必考資安題</span>
+        </div>
+        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：社交工程利用人性恐慌或貪小便宜誘騙當事人主動交出帳密個資；看網址要看斜線 <code class="supp-code">/</code> 前面真正的「主網域名稱結尾」（如我國政府機關專用 <code class="supp-code">.gov.tw</code>、教育機構專用 <code class="supp-code">.edu.tw</code>，詐騙常偽造為 <code class="supp-code">.vip</code>、<code class="supp-code">.top</code>、<code class="supp-code">.xyz</code>）；啟用雙因素驗證（2FA/OTP）可在密碼外洩時提供第二道防線。</p>
+        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步忽略 <code class="supp-code">https://</code> 鎖頭假象，直接檢查第三個斜線前的網域結尾是否為官方網域 ➔ 第 2 步絕不透過簡訊陌生連結輸入帳密與信用卡 OTP 驗證碼 ➔ 第 3 步改由官方 App 或自行輸入已知官網查詢。</span></p>
       </div><div class="archetype-card">
-        <div class="arch-meta"><span class="pill">段考題型 II</span><span class="quiet">九下資訊科技核心法規圖表題</span></div>
-        <strong class="arch-title">創用 CC（Creative Commons）四大核心要素圖示組合與使用情境配對</strong>
-        <p><strong>必備知識：</strong>回推必備知識：① <code class="supp-code">BY（姓名標示）</code>：必須標註原作者；② <code class="supp-code">NC（Non-Commercial 非商業性）</code>：不可用於營利販售或商業廣告；③ <code class="supp-code">ND（No Derivatives 禁止改作）</code>：必須原封不動完整使用，不可裁切、改圖、翻譯或混音改編；④ <code class="supp-code">SA（ShareAlike 相同方式分享）</code>：改作後的新作品必須採用與原作完全相同的 CC 授權條款釋出！</p>
-        <p class="arch-sop">⚡ 破題 SOP：第 1 步圈出使用者目的：「有沒有賺錢營利？（有則踢掉含 NC 者）」、「有沒有修改剪輯？（有則踢掉含 ND 者）」 ➔ 第 2 步檢查改作後是否願意用同條款公開（SA） ➔ 第 3 步無論選哪一種創用 CC 都必須執行 <code class="supp-code">BY（標示原作者姓名與來源）</code>！</p>
+        <div class="arch-header">
+          <span class="pill">段考題型 II</span>
+          <strong class="arch-title">創用 CC（Creative Commons）四大核心要素圖示組合與使用情境配對</strong>
+          <span class="arch-timing">九下資訊科技核心法規圖表題</span>
+        </div>
+        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：① <code class="supp-code">BY（姓名標示）</code>：必須標註原作者；② <code class="supp-code">NC（Non-Commercial 非商業性）</code>：不可用於營利販售或商業廣告；③ <code class="supp-code">ND（No Derivatives 禁止改作）</code>：必須原封不動完整使用，不可裁切、改圖、翻譯或混音改編；④ <code class="supp-code">SA（ShareAlike 相同方式分享）</code>：改作後的新作品必須採用與原作完全相同的 CC 授權條款釋出！</p>
+        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步圈出使用者目的：「有沒有賺錢營利？（有則踢掉含 NC 者）」、「有沒有修改剪輯？（有則踢掉含 ND 者）」 ➔ 第 2 步檢查改作後是否願意用同條款公開（SA） ➔ 第 3 步無論選哪一種創用 CC 都必須執行 <code class="supp-code">BY（標示原作者姓名與來源）</code>！</span></p>
       </div><div class="archetype-card">
-        <div class="arch-meta"><span class="pill">段考題型 III</span><span class="quiet">九下資訊科技與公民跨科素養題</span></div>
-        <strong class="arch-title">勒索軟體防禦（異地離線備份）、公共 Wi-Fi 風險與數位足跡個資保護</strong>
-        <p><strong>必備知識：</strong>回推必備知識：防範勒索軟體與硬碟損毀最有效的策略是「定期將重要資料備份於『平常不一直插在電腦上的離線外接硬碟』與異地雲端（3-2-1 備份原則）」，並保持作業系統安全更新、不開啟來路不明 <code class="supp-code">.exe</code> 郵件附檔；未加密公共 Wi-Fi 易遭中間人竊聽封包，不宜進行網銀交易或輸入機敏帳密。</p>
-        <p class="arch-sop">⚡ 破題 SOP：第 1 步區分事前預防（系統更新、離線異地備份、最小權限）與事後應變（立即拔除網路線隔離感染機，切勿輕信支付贖金） ➔ 第 2 步避免所有網站共用同一組生日弱密碼。</p>
+        <div class="arch-header">
+          <span class="pill">段考題型 III</span>
+          <strong class="arch-title">勒索軟體防禦（異地離線備份）、公共 Wi-Fi 風險與數位足跡個資保護</strong>
+          <span class="arch-timing">九下資訊科技與公民跨科素養題</span>
+        </div>
+        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：防範勒索軟體與硬碟損毀最有效的策略是「定期將重要資料備份於『平常不一直插在電腦上的離線外接硬碟』與異地雲端（3-2-1 備份原則）」，並保持作業系統安全更新、不開啟來路不明 <code class="supp-code">.exe</code> 郵件附檔；未加密公共 Wi-Fi 易遭中間人竊聽封包，不宜進行網銀交易或輸入機敏帳密。</p>
+        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步區分事前預防（系統更新、離線異地備份、最小權限）與事後應變（立即拔除網路線隔離感染機，切勿輕信支付贖金） ➔ 第 2 步避免所有網站共用同一組生日弱密碼。</span></p>
       </div>
     </div>
   </section>
 
-  <!-- 06: Worked Reasoning + Pitfall Defense + Authentic 5-Step Exam Practice -->
+  <!-- Worked Reasoning + Pitfall Defense Radar (Balanced 2-Column Strip) -->
   <div class="dual-strip">
     <section class="work-card">
-      <h2><span class="sec-num">06</span>示範與推理</h2>
+      <h2><span class="sec-num">07</span>示範與推理</h2>
       <p class="ex-prompt">收到「學校帳號即將停用，點連結輸入密碼」的訊息，如何處理？</p>
       <ol class="steps"><li><span class="recall-target">先不點不明連結，查看寄件來源與內容是否有異常催促。</span></li><li><span class="recall-target">從既有官方入口登入，或透過已知聯絡方式向學校確認。</span></li><li><span class="recall-target">若已輸入資料，立即向管理者求助並依正式流程保護帳號，而非繼續回覆驗證碼。</span></li></ol>
     </section>
     <section class="pitfall-card">
-      <h2><span class="sec-num">07</span>易錯避坑雷達</h2>
+      <h2><span class="sec-num">08</span>易錯避坑雷達</h2>
       <p>https 代表傳輸加密，不保證網站經營者值得信任。</p>
-      <p class="supp-tip"><strong>防呆驗算檢查：</strong>熟悉校徽或顯示名稱不保證真實；判斷要看可驗證的來源與授權。</p>
+      <p class="supp-tip"><strong>【防呆驗算檢核】</strong>熟悉校徽或顯示名稱不保證真實；判斷要看可驗證的來源與授權。</p>
+      <div class="clinic-box">
+        <strong class="clinic-hd">【考場抓錯診所】收到簡訊：「包裹地址不完整，請點連結補資料，逾時退件。」</strong>
+        <p><strong>常見錯步：</strong>網址開頭是 https，所以判斷是安全的。</p>
+        <p><strong>診斷與正解：</strong>不點連結，改由平常使用的購物 App 或自己輸入的官方網址查訂單；仍有疑問就打 165 反詐騙專線詢問。補地址通常不需要信用卡號，這也是一個警訊。</p>
+      </div>
     </section>
   </div>
 
+  <!-- Authentic 5-Step Exam Practice (Core Units) OR CAP Pattern Variation (Supplements) -->
   <section class="full-section">
-    <h2><span class="sec-num">08</span>實戰典範例題與五步階梯詳解</h2>
+    <h2><span class="sec-num">09</span>實戰典範例題與五步階梯詳解</h2>
     <div class="exam-worked-box">
       <p class="exam-worked-stem">【資訊科技素養評量精選】網路釣魚簡訊網址識讀、HTTPS 真義與雙重驗證防護：小恩手機收到一封宣稱來自監理服務網的催繳簡訊：「您有一筆汽機車燃料費逾期未繳，今日午夜前未繳將處 3000 元罰鍰，請立即點擊 <code class="supp-code">https://mvdis-gov-pay.top/bill</code> 登入身分證號與信用卡驗證碼繳納」。小恩點開後發現瀏覽器網址列旁邊有一個「鎖頭圖示（HTTPS）」。針對此情境，下列資安判斷與應變作法何者正確？</p>
       <ul class="exam-worked-opts"><li><strong>(A)</strong> 既然瀏覽器網址列有「HTTPS 鎖頭圖示」，代表政府已經認證這個網站百分之百是正牌監理站官網，可以放心刷卡</li><li><strong>(B)</strong> 網址中間出現了 <code class="supp-code">gov</code> 三個英文字母，就證明它是中華民國政府機關專屬網域</li><li><strong>(C)</strong> HTTPS 僅代表網頁傳輸過程經過加密，不保證網站經營者身分真實可信；該網址真實頂級網域為 <code class="supp-code">.top</code> 而非我國政府專屬 <code class="supp-code">.gov.tw</code>，屬典型社交工程釣魚網站，應關閉網頁並自行上正牌官網查證</li><li><strong>(D)</strong> 只要小恩把信用卡安全碼與手機收到的 OTP 一次性動態密碼填進去，銀行的雙重驗證就會自動幫他攔截詐騙扣款</li></ul>
       <details class="answer-panel">
-        <summary>展開正確答案（C）與五步詳解</summary>
+        <summary>✓ 正確答案（C）· 展開五步階梯詳解</summary>
         <div class="answer-body">
           <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】簡訊製造「今日午夜逾期罰 3000 元」的時間恐慌，附上網址 <code class="supp-code">https://mvdis-gov-pay.top/bill</code>，且網頁帶有 HTTPS 鎖頭圖示，要求輸入身分證與信用卡驗證碼。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱網路通訊與資安防護（資S-IV-3、資H-IV-1）：
 1. HTTPS 定義：HTTP ＋ TLS/SSL 加密協定，僅保護「瀏覽器到該伺服器之間傳輸不被第三人偷看」，詐騙伺服器本身照樣能免費申請 HTTPS 鎖頭！
@@ -201,24 +317,29 @@
     </div>
   </section>
 
-  <!-- Active Recall Self-Test & 1/3/7/14-Day Spaced Repetition -->
+  <!-- Active Recall Self-Test + Myth Buster + Handwriting Lines + 1/3/7/14 Spaced Repetition -->
   <section class="recall-section">
-    <h2><span class="sec-num">09</span>闔上筆記，試著回想</h2>
+    <h2><span class="sec-num">10</span>闔上筆記，試著回想（主動提取自測）</h2>
     <ol class="questions">
       <li>收到陌生登入連結，較合宜的是？<ul class="options"><li>A．直接輸入密碼</li><li>B．從已知官方入口確認</li><li>C．把驗證碼傳給對方</li><li>D．分享給全班試試</li></ul></li><li>看到網站使用 https，可確定什麼？<ul class="options"><li>A．商品一定真實</li><li>B．傳輸使用加密機制</li><li>C．不會有詐騙</li><li>D．所有內容都正確</li></ul></li>
       <li><strong>費曼遷移任務：</strong>為一份問卷刪掉不需要的個資欄位，說明資料用途及保存方式。</li>
     </ol>
+    <div class="quick-myth-box">
+      <strong>⚡ 一句破迷思快問快答：</strong>公布班級通勤調查，只刪姓名就足夠匿名嗎？<br>
+      <span class="quiet">思考提示：找出能從少數欄位組合辨識的人。</span>
+    </div>
     <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
     <details class="answer-panel">
       <summary>參考解答與自評</summary>
       <div class="answer-body">
         <p><strong>第 1 題：</strong>B（從已知官方入口確認）。獨立開啟官方入口可降低釣魚連結風險。</p><p><strong>第 2 題：</strong>B（傳輸使用加密機制）。加密保護傳輸，不等於內容或經營者可信。</p>
+        <p><strong>一句破迷思解答：</strong>若只有一人從某村搭特定班車，村名與班次仍能指向本人。可改公布分組通勤時間和人數，合併過小群組。</p>
         <p><strong>進階自測參考：</strong>① 將二進位數字 <code class="supp-code">10110₂</code> 換算為十進位是多少？② 小明想下載一張創用 CC 圖片「加上搞笑對話框改圖後，做成免費公益反毒海報（不收費不營利）」，且願意以同樣授權分享出去，他在 <code class="supp-code">CC BY-NC-ND</code> 與 <code class="supp-code">CC BY-NC-SA</code> 兩張圖中應選哪一張才合法？ ➔ ① 由右至左權重為 1, 2, 4, 8, 16：<code class="supp-code">10110₂ ＝ 16 ＋ 0 ＋ 4 ＋ 2 ＋ 0 ＝ 22</code>；② 因為小明對圖片進行了「加上對話框改圖（屬於改作！）」，不能使用含 <code class="supp-code">ND（禁止改作）</code> 的第一張，應選用允許非商業改作並以相同方式分享的 <strong><code class="supp-code">CC BY-NC-SA</code></strong>！</p>
         <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
       </div>
     </details>
     <div class="sr-bar">
-      <span><strong>科學間隔複習追蹤</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <span><strong>科學間隔複習追蹤（1 / 3 / 7 / 14 天）</strong> <small class="quiet screen-only" id="sr-status"></small></span>
       <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
         <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
         <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
@@ -229,10 +350,11 @@
     </div>
   </section>
 
+  <!-- Official 108 Curriculum Citations & Links -->
   <footer>
     <p><strong>課綱依據</strong>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf" target="_blank" rel="noopener">十二年國教科技課程綱要</a>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf#page=14" target="_blank" rel="noopener">資S-IV-3（PDF 14 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf#page=15" target="_blank" rel="noopener">資H-IV-1（PDF 15 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf#page=15" target="_blank" rel="noopener">資H-IV-3（PDF 15 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf#page=11" target="_blank" rel="noopener">運t-IV-4（PDF 11 頁）</a></p>
 
-    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/course-compare/ai-cs" target="_blank" rel="noopener">均一｜AI 與電腦科學</a> · 知行學院完整版 A4 講義</p>
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/course-compare/ai-cs" target="_blank" rel="noopener">均一｜AI 與電腦科學</a> · 知行學院學霸講義 A4 主版（A3 版等比放大 141%）</p>
     <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/computing-3">資料、網路與資訊安全</a> ｜ <strong>相關課綱補強</strong>　<a href="./computing-data.html">數位資料、陣列與資料清理</a>、<a href="./computing-modular-ai-ethics.html">模組化函式設計、生成式 AI 素養與資安數位倫理</a></p>
   </footer>
 </article>

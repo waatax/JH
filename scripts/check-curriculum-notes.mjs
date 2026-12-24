@@ -1,5 +1,5 @@
 // scripts/check-curriculum-notes.mjs
-// Comprehensive quality gate for Complete Zero-Truncation A4 & A3 Landscape Curriculum Notes (Web + PDF).
+// Comprehensive quality gate for Large-Typography Dual-Diagram A4 & √2-Enlarged A3 Portrait Curriculum Notes (Web + PDF).
 
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -26,7 +26,7 @@ let totalA4Pages = 0;
 let totalA3Pages = 0;
 let maxPdfBytes = 0;
 
-function checkPdf(relPath, { minPages = 1, orientation = 'portrait' } = {}) {
+function checkPdf(relPath, { minPages = 1, paper = 'a4-portrait' } = {}) {
   const bytes = stat(relPath).size;
   assert.ok(bytes > 5_000, `${relPath} unexpectedly tiny (${bytes} bytes)`);
   assert.ok(bytes < 50 * 1024 * 1024, `${relPath} exceeds 50 MB safety threshold (${bytes} bytes)`);
@@ -41,26 +41,40 @@ function checkPdf(relPath, { minPages = 1, orientation = 'portrait' } = {}) {
   assert.ok(mb, `${relPath} missing MediaBox`);
   const w = Number(mb[3]) - Number(mb[1]);
   const h = Number(mb[4]) - Number(mb[2]);
-  if (orientation === 'portrait') {
+  if (paper === 'a4-portrait') {
     assert.ok(h > w && Math.abs(w - 595) < 10 && Math.abs(h - 842) < 10, `${relPath} expected A4 portrait (~595x842), got ${w.toFixed(1)}x${h.toFixed(1)}`);
   } else {
-    assert.ok(w > h && Math.abs(w - 1191) < 10 && Math.abs(h - 842) < 10, `${relPath} expected A3 landscape (~1191x842), got ${w.toFixed(1)}x${h.toFixed(1)}`);
+    assert.ok(h > w && Math.abs(w - 842) < 10 && Math.abs(h - 1191) < 10, `${relPath} expected A3 portrait (~842x1191, direct √2 enlargement of A4), got ${w.toFixed(1)}x${h.toFixed(1)}`);
   }
   return pages;
 }
 
-// 2. Verify all 232 chapters across A4 Web, A3 Panoramic Web, A4 PDF, and A3 Landscape PDF
+const requiredHeadings = [
+  '康乃爾提取線索',
+  '視覺結構圖解',
+  '章節核心重點完整比較表',
+  '考場破題心智路線圖',
+  '段考 × 會考',
+  '示範與推理',
+  '易錯避坑雷達',
+  '闔上筆記，試著回想',
+  '參考解答與自評',
+  '課綱依據',
+];
+
+// 2. Verify all 232 chapters across A4 Web, A3 Enlarged Web, A4 Portrait PDF, and A3 Portrait PDF (1:1 page parity, >=2 pages, >=2 SVG diagrams)
 for (const note of notes) {
   assert.ok(catalog.includes(`href="./chapters/${note.id}.html"`), `${note.id} A4 reading link in catalog`);
-  assert.ok(catalog.includes(`href="./a3/${note.id}.html"`), `${note.id} A3 panoramic link in catalog`);
+  assert.ok(catalog.includes(`href="./a3/${note.id}.html"`), `${note.id} A3 enlarged link in catalog`);
   assert.ok(catalog.includes(`href="./pdf/${note.id}.pdf"`), `${note.id} A4 PDF link in catalog`);
   assert.ok(catalog.includes(`href="./pdf-a3/${note.id}.pdf"`), `${note.id} A3 PDF link in catalog`);
 
   const a4Html = read(`chapters/${note.id}.html`, 'utf8');
-  for (const heading of ['康乃爾提取線索', '章節重點', '視覺結構圖解', '段考 × 會考', '示範與推理', '易錯避坑雷達', '闔上筆記，試著回想', '參考解答與自評', '課綱依據']) {
+  for (const heading of requiredHeadings) {
     assert.ok(a4Html.includes(heading), `${note.id} A4 web missing section: ${heading}`);
   }
-  assert.ok(a4Html.includes('<svg'), `${note.id} A4 web missing embedded SVG diagram`);
+  const a4SvgCount = (a4Html.match(/<svg\b/g) || []).length;
+  assert.ok(a4SvgCount >= 3, `${note.id} A4 web expected subject icon + >=2 study SVG diagrams (>=3 total <svg>), got ${a4SvgCount}`);
   assert.ok(a4Html.includes(`href="../pdf/${note.id}.pdf"`), `${note.id} A4 download link`);
   assert.ok(a4Html.includes(`href="../a3/${note.id}.html"`), `${note.id} A3 switch link`);
   assert.ok(a4Html.includes(`href="../pdf-a3/${note.id}.pdf"`), `${note.id} A3 download link`);
@@ -68,38 +82,53 @@ for (const note of notes) {
   assert.ok(!a4Html.includes('**'), `${note.id} A4 web contains raw Markdown **`);
 
   const a3Html = read(`a3/${note.id}.html`, 'utf8');
-  for (const heading of ['視覺結構圖解', '章節核心重點完整比較表', '段考 × 會考', '易錯避坑雷達', '闔上筆記，試著回想', '參考解答與自評', '課綱依據']) {
+  for (const heading of requiredHeadings) {
     assert.ok(a3Html.includes(heading), `${note.id} A3 web missing section: ${heading}`);
   }
-  assert.ok(a3Html.includes('<svg'), `${note.id} A3 web missing embedded SVG diagram`);
+  const a3SvgCount = (a3Html.match(/<svg\b/g) || []).length;
+  assert.ok(a3SvgCount >= 3, `${note.id} A3 web expected subject icon + >=2 study SVG diagrams (>=3 total <svg>), got ${a3SvgCount}`);
   assert.ok(a3Html.includes(`href="../pdf-a3/${note.id}.pdf"`), `${note.id} A3 PDF download link`);
   assert.ok(a3Html.includes(`href="../chapters/${note.id}.html"`), `${note.id} A4 switch link`);
   assert.ok(!a3Html.includes('<details class="answer-panel" open>'), `${note.id} A3 answer panel should start collapsed on web`);
   assert.ok(!a3Html.includes('**'), `${note.id} A3 web contains raw Markdown **`);
 
-  totalA4Pages += checkPdf(`pdf/${note.id}.pdf`, { minPages: 1, orientation: 'portrait' });
-  totalA3Pages += checkPdf(`pdf-a3/${note.id}.pdf`, { minPages: 1, orientation: 'landscape' });
+  const a4p = checkPdf(`pdf/${note.id}.pdf`, { minPages: 2, paper: 'a4-portrait' });
+  const a3p = checkPdf(`pdf-a3/${note.id}.pdf`, { minPages: 2, paper: 'a3-portrait' });
+  assert.equal(a3p, a4p, `${note.id} A3 page count (${a3p}) must equal A4 page count (${a4p}) for exact √2 enlargement`);
+  totalA4Pages += a4p;
+  totalA3Pages += a3p;
 }
 
-// 3. Verify all 6 semester packs (A4 + A3)
+// 3. Verify all 6 semester packs (A4 + A3 with exact page parity)
 for (const grade of [7, 8, 9]) for (const term of [1, 2]) {
   const id = `semester-${grade}-${term}`;
   const count = notes.filter(note => note.grade === grade && note.term === term).length;
   assert.ok(catalog.includes(`href="./pdf/${id}.pdf"`), `${id} A4 pack download link`);
   assert.ok(catalog.includes(`href="./pdf-a3/${id}.pdf"`), `${id} A3 pack download link`);
-  checkPdf(`pdf/${id}.pdf`, { minPages: count, orientation: 'portrait' });
-  checkPdf(`pdf-a3/${id}.pdf`, { minPages: count, orientation: 'landscape' });
+  const a4p = checkPdf(`pdf/${id}.pdf`, { minPages: count * 2, paper: 'a4-portrait' });
+  const a3p = checkPdf(`pdf-a3/${id}.pdf`, { minPages: count * 2, paper: 'a3-portrait' });
+  assert.equal(a3p, a4p, `${id} A3 page count (${a3p}) must equal A4 page count (${a4p})`);
 }
 
-// 4. Verify all 21 subject full-3-year review packs (A4 + A3)
+// 4. Verify all 21 subject full-3-year review packs (A4 + A3 with exact page parity)
 for (const subject of subjects) {
   const id = `subject-${subject.id}`;
   const count = notes.filter(note => note.subject === subject.id).length;
   assert.ok(catalog.includes(`href="./pdf/${id}.pdf"`), `${id} A4 subject pack download link`);
   assert.ok(catalog.includes(`href="./pdf-a3/${id}.pdf"`), `${id} A3 subject pack download link`);
-  checkPdf(`pdf/${id}.pdf`, { minPages: count, orientation: 'portrait' });
-  checkPdf(`pdf-a3/${id}.pdf`, { minPages: count, orientation: 'landscape' });
+  const a4p = checkPdf(`pdf/${id}.pdf`, { minPages: count * 2, paper: 'a4-portrait' });
+  const a3p = checkPdf(`pdf-a3/${id}.pdf`, { minPages: count * 2, paper: 'a3-portrait' });
+  assert.equal(a3p, a4p, `${id} A3 page count (${a3p}) must equal A4 page count (${a4p})`);
 }
+
+// 4.5. Verify CAP Question Patterns Guide (cap.html + A4 & A3 PDF with exact page parity)
+const capHtml = read('cap.html', 'utf8');
+assert.ok(capHtml.includes('歷屆會考題型與變式演練'), 'cap.html title');
+assert.ok(capHtml.includes('href="./pdf/cap-guide.pdf"'), 'cap.html A4 PDF link');
+assert.ok(capHtml.includes('href="./pdf-a3/cap-guide.pdf"'), 'cap.html A3 PDF link');
+const capA4p = checkPdf('pdf/cap-guide.pdf', { minPages: 20, paper: 'a4-portrait' });
+const capA3p = checkPdf('pdf-a3/cap-guide.pdf', { minPages: 20, paper: 'a3-portrait' });
+assert.equal(capA3p, capA4p, `cap-guide A3 page count (${capA3p}) must equal A4 page count (${capA4p})`);
 
 // 5. Verify study-library.js main SPA integration for all 188 units
 for (const unit of units) {
@@ -138,4 +167,4 @@ const expected = Object.entries(ranges).flatMap(([grade, strands]) => Object.ent
 assert.equal(expected.length, 73);
 assert.deepEqual([...mapped].sort(), expected.sort(), 'mathematics official learning-content index');
 
-console.log(`✔ Curriculum notes verified: ${notes.length} chapters (${units.length} core + ${addedNotes.length} supplements), ${notes.length * 2} HTML pages, 259 A4 PDFs (${totalA4Pages} chapter pages) + 259 A3 Landscape PDFs (${totalA3Pages} chapter pages), max PDF ${(maxPdfBytes / 1024 / 1024).toFixed(2)} MB, 73/73 math codes covered.`);
+console.log(`✔ Curriculum notes verified: ${notes.length} chapters (${units.length} core + ${addedNotes.length} supplements), ${notes.length * 2 + 2} HTML pages, 260 A4 Portrait PDFs (${totalA4Pages} chapter pages) + 260 A3 Portrait 141% Enlarged PDFs (${totalA3Pages} chapter pages, 100% 1:1 page parity), max PDF ${(maxPdfBytes / 1024 / 1024).toFixed(2)} MB, 73/73 math codes covered.`);

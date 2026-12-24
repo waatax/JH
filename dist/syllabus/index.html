@@ -120,7 +120,7 @@ function unitRow(u) {
         <a class="btn sm" href="../#/lesson/${u.id}">▶ 線上教學・${u.m} 分</a>
         ${u.cap > 0 ? `<a class="btn sm lime" href="../practice/?unit=${u.id}">🎯 練本單元會考題（${u.cap}）</a>` : u.id === 'chinese-16' ? `<a class="btn sm lime" href="../#/writing">✍️ 進入會考寫作演練</a>` : `<a class="btn sm ghost" href="../#/lesson/${u.id}#step-exam-drills">📝 段考／應用練習</a>`}
         ${u.ch ? `<a class="btn sm ghost" href="../notes/chapters/${u.id}.html">📖 重點筆記</a>` : ''}
-        ${u.h ? `<a class="btn sm ghost" href="../downloads/handouts/${u.id}.pdf" download="${esc(S[u.s].name)}-${esc(u.title)}-講義.pdf">⬇ 講義 PDF</a>` : ''}
+        ${u.nt ? `<a class="btn sm ghost" href="../notes/pdf/${u.id}.pdf" download="${esc(S[u.s].name)}-${esc(u.title)}-A4重點筆記.pdf">⬇ A4 筆記 PDF</a><a class="btn sm ghost" href="../notes/pdf-a3/${u.id}.pdf" download="${esc(S[u.s].name)}-${esc(u.title)}-A3放大筆記.pdf">🔍 A3 放大 PDF</a>` : u.h ? `<a class="btn sm ghost" href="../downloads/handouts/${u.id}.pdf" download="${esc(S[u.s].name)}-${esc(u.title)}-講義.pdf">⬇ 講義 PDF</a>` : ''}
       </div>
       <jh-short unit="${u.id}"></jh-short>
       ${(u.ex || u.pf) ? `<details class="preview-box"><summary>💡 課前預備／段考速覽（典範例題思路 × 易錯提醒）</summary>${u.ex ? `<p><b>典範例題：</b>${esc(u.ex)}</p>` : ''}${u.pf ? `<p><b>易錯避坑：</b>${esc(u.pf)}</p>` : ''}</details>` : ''}
@@ -143,7 +143,7 @@ function renderContent() {
     const capTotal = all.reduce((n, u) => n + (u.cap || 0), 0);
     title = `${esc(s.name)}`;
     head = `<div class="prog"><span class="muted">${s.domain}領域・${all.length} 單元${capTotal ? `・近七年會考對照 ${capTotal} 題次` : ''}</span><div class="bar"><i style="width:${d / all.length * 100}%"></i></div><b>${d}/${all.length}</b></div>
-      <div class="acts" style="margin-top:10px">${s.sum ? `<a class="btn sm ghost" href="../notes/pdf/subject-${s.id}.pdf" target="_blank" rel="noopener">📘 ${esc(s.name)}三年總整理 PDF</a>` : ''}
+      <div class="acts" style="margin-top:10px">${s.sum ? `<a class="btn sm ghost" href="../notes/pdf/subject-${s.id}.pdf" target="_blank" rel="noopener">📘 ${esc(s.name)}三年總整理 A4 PDF</a><a class="btn sm ghost" href="../notes/pdf-a3/subject-${s.id}.pdf" target="_blank" rel="noopener">🔍 A3 放大版 PDF</a>` : ''}
       ${CAP_SUBJECT_OF[subj] ? `<a class="btn sm lime" href="../practice/?subject=${CAP_SUBJECT_OF[subj]}">🎯 練${CAP_NAME[CAP_SUBJECT_OF[subj]]}歷屆會考題</a><a class="btn sm ghost" href="../papers/">📄 ${CAP_NAME[CAP_SUBJECT_OF[subj]]}考古題 PDF</a>` : '<span class="muted small">本科不在會考範圍，著重平時學習、素養探究與實作應用。</span>'}
       <a class="btn sm ghost" href="../#/periodic-exams">📝 段考預備講義</a></div>`;
   }

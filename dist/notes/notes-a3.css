@@ -1,289 +1,55 @@
 /* dist/notes/notes-a3.css
-   知行學院｜A3 橫式全景複習海報講義版（420mm × 297mm）
-   三欄 Bento 全景視野：左欄 SVG 圖解與核心結構表｜中欄段考會考題型與避坑補充｜右欄實戰五步詳解與自測打卡 */
+   知行學院｜A3 等比放大版講義（297mm × 420mm，由 A4 主版直接 141.4% 放大）
+   保留與 A4 100% 一致的分頁結構、視覺比例與雙圖解排版，字級與書寫行距全面放大 1.414 倍 */
 
 @import url('./notes.css');
 
+/* 螢幕閱讀模式：更寬版面＋大字級等比放大體驗 */
+html {
+  font-size: 19px;
+}
+
 .a3-shell {
-  width: min(100% - 2rem, 96rem);
+  width: min(100% - 2rem, 72rem);
   margin-inline: auto;
-  padding-block: 1.25rem 3rem;
+  padding-block: 1.35rem 3.2rem;
 }
 
-.a3-sheet {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: .8rem;
-  padding: 1.35rem 1.5rem;
-  box-shadow: var(--shadow);
-}
-
-.a3-banner {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) minmax(15rem, 26%);
-  align-items: center;
-  gap: 1rem;
-  padding-bottom: .9rem;
-  border-bottom: 2.5px solid var(--accent);
-}
-
-.a3-banner-title h1 {
-  font-size: clamp(1.55rem, 1.3rem + 1vw, 2.15rem);
-  margin: .18rem 0 .4rem;
-}
-
-.a3-mnemonic-box {
-  background: var(--cue-bg);
-  border: 1px solid var(--line);
-  border-left: 3.5px solid var(--accent);
-  border-radius: .5rem;
-  padding: .62rem .78rem;
-  font-size: .84rem;
-  line-height: 1.5;
-}
-.a3-mnemonic-box strong {
-  display: block;
-  color: var(--accent);
-  font-size: .78rem;
-  margin-bottom: .15rem;
-}
-
-.a3-bento {
-  display: grid;
-  grid-template-columns: minmax(0, 31.5%) minmax(0, 33.5%) minmax(0, 35%);
-  gap: 1rem;
-  margin-top: 1rem;
-  align-items: start;
-}
-
-.a3-col {
-  display: flex;
-  flex-direction: column;
-  gap: .85rem;
-  min-width: 0;
-}
-
-.a3-card {
-  background: var(--surface-alt);
-  border: 1px solid var(--line);
-  border-radius: .6rem;
-  padding: .82rem .92rem;
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-
-.a3-card.accent-card {
-  background: var(--cue-bg);
-  border-color: color-mix(in srgb, var(--accent) 32%, var(--line));
-}
-
-.a3-card.warn-card {
-  background: var(--warn-bg);
-  border-color: var(--warn-border);
-}
-
-.a3-card h2 {
-  font-size: .96rem;
-  color: var(--accent);
-  margin: 0 0 .48rem;
-  padding-bottom: .28rem;
-  border-bottom: 1px solid var(--line);
-}
-.a3-card.warn-card h2 {
-  color: var(--warn-ink);
-  border-bottom-color: var(--warn-border);
-}
-
-.a3-diagram-wrap {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: .45rem;
-  padding: .45rem;
-}
-.a3-diagram-wrap .diagram-header {
-  display: flex;
-  align-items: baseline;
-  gap: .4rem;
-  margin-bottom: .3rem;
-  font-size: .82rem;
-}
-.a3-diagram-wrap .diagram-icon { display: none; }
-.a3-diagram-wrap .diagram-title-group { display: flex; flex-direction: column; gap: .1rem; }
-.a3-diagram-wrap .diagram-title-group strong { font-size: .84rem; color: var(--ink); }
-.a3-diagram-wrap .diagram-title-group .subtle { font-size: .75rem; color: var(--muted); }
-.a3-diagram-wrap svg { width: 100%; height: auto; max-height: 215px; display: block; margin: 0 auto; }
-.a3-diagram-wrap .diagram-caption { margin-top: .32rem; font-size: .76rem; color: var(--muted); line-height: 1.45; }
-
-.a3-table {
-  width: 100%;
-  table-layout: fixed;
-  border-collapse: collapse;
-  font-size: .8rem;
-  line-height: 1.48;
-  background: var(--surface);
-}
-.a3-table th, .a3-table td {
-  border: 1px solid var(--line);
-  padding: .34rem .45rem;
-  vertical-align: top;
-  text-align: left;
-  overflow-wrap: anywhere;
-}
-.a3-table thead th {
-  background: var(--accent-soft);
-  color: var(--accent);
-  font-weight: 750;
-  font-size: .78rem;
-}
-
-.a3-arch-list {
-  display: flex;
-  flex-direction: column;
-  gap: .5rem;
-}
-.a3-arch-item {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-left: 3px solid var(--accent);
-  border-radius: .4rem;
-  padding: .48rem .6rem;
-  font-size: .8rem;
-  line-height: 1.48;
-}
-.a3-arch-head {
+.a3-scale-notice {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: .35rem;
-  margin-bottom: .18rem;
-}
-.a3-arch-head strong { font-size: .84rem; color: var(--ink); }
-.a3-arch-sop { color: var(--accent); font-weight: 600; margin-top: .2rem; font-size: .78rem; }
-
-.a3-practice-stem {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: .42rem;
-  padding: .52rem .65rem;
-  font-size: .82rem;
-  line-height: 1.52;
-  margin-bottom: .45rem;
-}
-.a3-practice-opts {
-  list-style: none;
-  padding: 0;
-  margin: .35rem 0 0;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: .25rem .6rem;
-  font-size: .79rem;
-}
-.a3-steps-5 {
-  margin: .35rem 0 0;
-  padding-left: 1.25rem;
-  display: flex;
-  flex-direction: column;
-  gap: .34rem;
-  font-size: .79rem;
-  line-height: 1.48;
-}
-.a3-steps-5 li { overflow-wrap: anywhere; }
-
-.a3-sketch-lines { display: block; margin-top: .45rem; }
-.a3-sketch-lines span { display: block; height: 1.45rem; border-bottom: 1px dashed var(--line-strong); }
-
-.a3-footer {
-  margin-top: .9rem;
-  padding-top: .6rem;
-  border-top: 1px solid var(--line);
-  display: flex;
-  flex-wrap: wrap;
   justify-content: space-between;
-  align-items: center;
-  gap: .5rem 1.2rem;
-  font-size: .8rem;
-  color: var(--muted);
+  gap: .45rem .85rem;
+  margin-bottom: .9rem;
+  padding: .58rem .92rem;
+  border-radius: .55rem;
+  background: var(--accent-soft);
+  border: 1px solid color-mix(in srgb, var(--accent) 32%, var(--line));
+  font-size: .88rem;
+  color: var(--ink);
+}
+.a3-scale-notice strong {
+  color: var(--accent);
 }
 
-@media screen and (max-width: 68rem) {
-  .a3-banner { grid-template-columns: auto minmax(0, 1fr); }
-  .a3-mnemonic-box { grid-column: 1 / -1; }
-  .a3-bento { grid-template-columns: 1fr; }
-  .a3-practice-opts { grid-template-columns: 1fr; }
+/* 瀏覽器直接列印 A3 直式：以 √2 倍（10.5pt × 1.4142 ≈ 14.85pt）等比放大全部 rem 尺寸 */
+@page {
+  size: A3 portrait;
+  margin: 15.55mm 16.97mm 19.09mm;
 }
 
-/* ==========================================================================
-   A3 LANDSCAPE (420mm × 297mm) PRECISION PRINT & PDF EDITION
-   ========================================================================== */
-@page { size: A3 landscape; margin: 8.5mm 10mm 10.5mm; }
 @media print {
   :root, html[data-theme="sage"], html[data-theme="paper"], html[data-theme="dark"] {
-    --paper: #ffffff;
-    --surface: #ffffff;
-    --surface-alt: #f7faf8;
-    --ink: #152526;
-    --muted: #3c4f50;
-    --subtle: #576a6b;
-    --line: #b9cac5;
-    --line-strong: #8ea59f;
-    --accent: #0f564b;
-    --accent-soft: #edf5f2;
-    --warn-bg: #fcf6ea;
-    --warn-border: #cfa463;
-    --warn-ink: #723f06;
-    --cue-bg: #f3f8f6;
-    font-family: 'Microsoft JhengHei', 'PingFang TC', 'Noto Sans CJK TC', sans-serif;
-    font-size: 7.75pt;
+    font-size: 14.85pt;
   }
-  html, body, main { width: 100%; max-width: 100%; margin: 0; padding: 0; }
-  body { background: #fff; color: var(--ink); line-height: 1.35; }
-  .screen-only { display: none !important; }
-  .a3-shell { width: 100%; max-width: none; padding: 0; margin: 0; }
-  .a3-sheet { border: 0; border-radius: 0; box-shadow: none; padding: 0; background: #fff; }
-  .a3-sheet + .a3-sheet { break-before: page; }
-
-  .a3-banner { grid-template-columns: auto minmax(0, 1fr) 25%; gap: 8pt; padding-bottom: 5.5pt; border-bottom-width: 1.8pt; break-inside: avoid; }
-  .a3-banner .note-head-icon svg { width: 30pt; height: 30pt; }
-  .a3-banner-title h1 { font-size: 15.5pt; line-height: 1.18; margin: 1.5pt 0 3pt; }
-  .core { font-size: 7.8pt; padding: 3.5pt 6.5pt; line-height: 1.34; }
-  .a3-mnemonic-box { padding: 4.5pt 6.5pt; font-size: 7.3pt; line-height: 1.35; }
-  .a3-mnemonic-box strong { font-size: 7.1pt; }
-
-  .a3-bento { grid-template-columns: minmax(0, 31.5%) minmax(0, 33.5%) minmax(0, 35%); gap: 7pt; margin-top: 6pt; }
-  .a3-col { gap: 5.5pt; }
-  .a3-card { padding: 5.5pt 6.5pt; border-radius: 4pt; break-inside: avoid; }
-  .a3-card h2 { font-size: 8.3pt; margin-bottom: 3.5pt; padding-bottom: 2pt; }
-
-  .a3-diagram-wrap { padding: 3.5pt; }
-  .a3-diagram-wrap svg { max-height: 140pt; }
-  .a3-diagram-wrap .diagram-title-group strong { font-size: 7.6pt; }
-  .a3-diagram-wrap .diagram-title-group .subtle,
-  .a3-diagram-wrap .diagram-caption { font-size: 6.9pt; line-height: 1.3; }
-
-  .a3-table { font-size: 7.1pt; line-height: 1.33; }
-  .a3-table th, .a3-table td { padding: 2.5pt 3.5pt; }
-  .a3-table thead th { font-size: 7pt; }
-  .a3-table tr { break-inside: avoid; }
-
-  .a3-arch-list { gap: 3.5pt; }
-  .a3-arch-item { padding: 3.5pt 5pt; font-size: 7.15pt; line-height: 1.33; break-inside: avoid; }
-  .a3-arch-head strong { font-size: 7.5pt; }
-  .a3-arch-sop { font-size: 7pt; margin-top: 1.5pt; }
-
-  .a3-practice-stem { padding: 4pt 5.5pt; font-size: 7.3pt; line-height: 1.34; margin-bottom: 3.5pt; }
-  .a3-practice-opts { font-size: 7pt; gap: 1.5pt 6pt; margin-top: 2.5pt; }
-  .a3-steps-5 { gap: 2.5pt; font-size: 7.05pt; line-height: 1.33; padding-left: 11pt; }
-  .a3-steps-5 li { break-inside: avoid; }
-
-  .questions { font-size: 7.25pt; line-height: 1.33; padding-left: 11pt; }
-  .options { font-size: 7pt; }
-  .writing-lines span { height: 10pt; }
-  .answer-panel { padding: 3pt 5pt; margin-top: 3pt; }
-  .answer-panel .answer-body { font-size: 7pt; line-height: 1.32; }
-  .sr-bar { padding: 3pt 5.5pt; font-size: 7pt; margin-top: 4pt; }
-  .sr-print-boxes { gap: 8pt; }
-
-  .a3-footer { margin-top: 5pt; padding-top: 3.5pt; padding-inline: 2pt; font-size: 6.9pt; line-height: 1.3; break-inside: avoid; }
-  .a3-sketch-lines { display: block; margin-top: 4pt; }
-  .a3-sketch-lines span { display: block; height: 15pt; border-bottom: 0.65pt dashed #93a6a1; }
+  .a3-shell {
+    width: auto;
+    max-width: none;
+    padding: 0;
+    margin: 0;
+  }
+  .a3-scale-notice {
+    display: none !important;
+  }
 }

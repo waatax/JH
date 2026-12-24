@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
-  <title>動能、重力位能與力學能守恆定律（A3 橫式全景總整理）｜知行學院重點筆記</title>
+  <meta name="description" content="知行學院國中 108 課綱學霸重點講義（教科書級大字排版 × 雙視覺圖解 × 完整課綱與考題攻略），提供網頁版、A4 主版與 A3 等比放大版 PDF。">
+  <title>動能、重力位能與力學能守恆定律（A3 等比放大版講義）｜知行學院重點筆記</title>
   <link rel="stylesheet" href="../notes-a3.css">
   <script src="../notes.js" defer></script>
 </head>
@@ -21,17 +21,21 @@
 <main id="main" class="a3-shell">
   <div class="note-toolbar screen-only">
     <div class="actions">
-      <a class="button" download href="../pdf-a3/physics-15.pdf">⬇ 下載 A3 橫式全景 PDF</a>
-      <a class="button outline" href="../chapters/physics-15.html">📄 切換 A4 閱讀版</a>
+      <a class="button" download href="../pdf-a3/physics-15.pdf">⬇ 下載 A3 放大版 PDF</a>
+      <a class="button outline" href="../chapters/physics-15.html">📄 切換 A4 標準版</a>
       <a class="button outline" download href="../pdf/physics-15.pdf">⬇ 下載 A4 PDF</a>
       <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
-      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A3 橫式</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A3 放大版</button>
     </div>
     <a href="../index.html?subject=physics#catalog" class="quiet">← 回理化・物理目錄</a>
   </div>
-  <article class="a3-sheet" data-note-id="physics-15">
-  <header class="a3-banner">
-    <div class="note-head-icon"><svg class="subject-vector-icon" width="48" height="48" viewBox="0 0 64 64" role="img" aria-label="理化・物理學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+  <div class="a3-scale-notice screen-only">
+    <span><strong>🔍 A3 等比放大版（297 × 420 mm）</strong>｜直接將 A4 完整講義無損放大 141.4%，分頁結構與圖表比例 100% 一致，字體更大、留白更寬敞，適合教室投影、大紙手寫筆記與護眼閱讀。</span>
+  </div>
+  <article class="note" data-note-id="physics-15" data-domain="自然科學">
+  <!-- Editorial Header -->
+  <header class="note-head">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="理化・物理學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
     <rect x="2" y="2" width="60" height="60" rx="16" fill="#eff6ff" stroke="#1d4ed8" stroke-opacity="0.28" stroke-width="1.6"/>
 
         <ellipse cx="32" cy="32" rx="20" ry="8" transform="rotate(-30 32 32)" fill="none" stroke="#1d4ed8" stroke-width="2"/>
@@ -41,28 +45,34 @@
         <circle cx="46" cy="24" r="3" fill="#1d4ed8"/>
 
   </svg></div>
-    <div class="a3-banner-title">
+    <div class="note-head-text">
       <div class="note-head-meta">
-        <span class="metadata">理化・物理 · 國三上學期 · A3 橫式全景複習講義</span>
+        <span class="metadata">自然科學領域 · 理化・物理 · 國三上學期</span>
         <span class="pill">核心章節講義</span>
         <span class="pill">108 課綱 Ba-IV-7 · tr-IV-1</span>
+        <span class="pill cap-hot">🔥 會考近七年 5 題</span>
       </div>
       <h1>動能、重力位能與力學能守恆定律</h1>
-      <p class="core">物體因運動具有的能量稱為動能（Ek＝½mv²，與質量成正比、與速率平方成正比）。物體因位置高度具有的能量為重力位能（Ep＝mgh，與質量及高度成正比）。在只有重力作功、沒有摩擦阻力的封閉系統中，動能與位能的總和維持定值（力學能守恆：Ek＋Ep＝常數）。</p>
+      <p class="core"><strong class="core-tag">核心直覺｜</strong>物體因運動具有的能量稱為動能（Ek＝½mv²，與質量成正比、與速率平方成正比）。物體因位置高度具有的能量為重力位能（Ep＝mgh，與質量及高度成正比）。在只有重力作功、沒有摩擦阻力的封閉系統中，動能與位能的總和維持定值（力學能守恆：Ek＋Ep＝常數）。</p>
     </div>
-    <aside class="a3-mnemonic-box">
-      <strong>記憶錨點與破題題眼</strong>
-      <p style="margin-bottom:.25rem;">① 抓基準：動能公式與特性看仔細（Ek = (1/2)mv²；動能與質量 m 成正比，） ② 分左右：能量守恆對照力學能守恆，關鍵就在「重力位能差」 ③ 避陷阱：小心「速率加倍時，動能會變為「四倍」（因 Ek 與 v」別中計 ④ 穩驗算：最後代回「若有明顯空氣阻力，落地動能小於 50 J，不能仍」拿滿分！</p>
-      <p style="color:var(--muted);">題幹出現「雲霄飛車／單擺於不同高度各點速率與動位能轉換」、「汽車時速加倍時動能與緊急煞車滑行距離倍數」、「自由落體／鉛直上拋過程時間中點 vs 高度中點動位能比」或「物體沿粗糙斜面／降落傘『等速度下降』時動能、位能、力學能與總能量增減」。</p>
-    </aside>
   </header>
 
-  <div class="a3-bento">
-    <!-- COLUMN 1: Visual Diagram + Full Key-Points Table + 3-Publisher Focus -->
-    <div class="a3-col">
-      <section class="a3-card">
-        <h2><span class="sec-num">01</span>視覺結構圖解（SVG）</h2>
-        <div class="a3-diagram-wrap">
+  <!-- Learning Outpost: Symmetric 2-Column Cue & Mnemonic Strip -->
+  <div class="prep-strip" aria-label="康乃爾提取線索與記憶口訣">
+    <div class="prep-box">
+      <div class="prep-box-label">▸ 康乃爾提取線索・考場題眼</div>
+      <p>題幹出現「雲霄飛車／單擺於不同高度各點速率與動位能轉換」、「汽車時速加倍時動能與緊急煞車滑行距離倍數」、「自由落體／鉛直上拋過程時間中點 vs 高度中點動位能比」或「物體沿粗糙斜面／降落傘『等速度下降』時動能、位能、力學能與總能量增減」。</p>
+    </div>
+    <div class="prep-box mnemonic-box">
+      <div class="prep-box-label">★ 學霸記憶口訣錨點</div>
+      <p><span class="recall-target">① 抓基準：動能公式與特性看仔細（Ek = (1/2)mv²；動能與質量 m 成正比，） ② 分左右：能量守恆對照力學能守恆，關鍵就在「重力位能差」 ③ 避陷阱：小心「速率加倍時，動能會變為「四倍」（因 Ek 與 v」別中計 ④ 穩驗算：最後代回「若有明顯空氣阻力，落地動能小於 50 J，不能仍」拿滿分！</span></p>
+    </div>
+  </div>
+
+  <!-- FIGURE 1: Concept Structure Visual Diagram -->
+  <section class="note-diagram-card">
+    <h2><span class="sec-num">01</span>視覺結構圖解（圖 1：建立核心直覺）</h2>
+
     <div class="diagram-box">
       <div class="diagram-header">
         <span class="diagram-icon">📐</span>
@@ -73,147 +83,267 @@
       </div>
       <div class="diagram-svg-wrap">
         <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="力學能守恆" xmlns="http://www.w3.org/2000/svg">
-    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+    <rect width="540" height="210" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/>
 
       <!-- Pivot -->
-      <circle cx="270" cy="30" r="5" fill="#1e3831"/>
-      <line x1="240" y1="30" x2="300" y2="30" stroke="#1e3831" stroke-width="3"/>
+      <circle cx="270" cy="30" r="5" fill="var(--svg-ink, #1e3831)"/>
+      <line x1="240" y1="30" x2="300" y2="30" stroke="var(--svg-ink, #1e3831)" stroke-width="3"/>
       <!-- Strings -->
-      <line x1="270" y1="30" x2="160" y2="115" stroke="#687b74" stroke-width="1.5" stroke-dasharray="3,3"/>
-      <line x1="270" y1="30" x2="270" y2="150" stroke="#2d5c48" stroke-width="2"/>
-      <line x1="270" y1="30" x2="380" y2="115" stroke="#687b74" stroke-width="1.5" stroke-dasharray="3,3"/>
+      <line x1="270" y1="30" x2="160" y2="115" stroke="var(--svg-muted, #687b74)" stroke-width="1.5" stroke-dasharray="3,3"/>
+      <line x1="270" y1="30" x2="270" y2="150" stroke="var(--svg-teal, #2d5c48)" stroke-width="2"/>
+      <line x1="270" y1="30" x2="380" y2="115" stroke="var(--svg-muted, #687b74)" stroke-width="1.5" stroke-dasharray="3,3"/>
       <!-- Bobs -->
-      <circle cx="160" cy="115" r="14" fill="#fdf4e3" stroke="#c4821a" stroke-width="2"/>
-      <text x="160" y="120" font-size="12" font-weight="700" fill="#c4821a" text-anchor="middle">A</text>
-      <circle cx="270" cy="150" r="14" fill="#e6f3eb" stroke="#45825b" stroke-width="2"/>
-      <text x="270" y="155" font-size="12" font-weight="700" fill="#2d5c48" text-anchor="middle">B</text>
-      <circle cx="380" cy="115" r="14" fill="#fdf4e3" stroke="#c4821a" stroke-width="2"/>
-      <text x="380" y="120" font-size="12" font-weight="700" fill="#c4821a" text-anchor="middle">C</text>
+      <circle cx="160" cy="115" r="14" fill="var(--svg-tint-amber, #fdf4e3)" stroke="var(--svg-amber, #c4821a)" stroke-width="2"/>
+      <text x="160" y="120" font-size="12" font-weight="700" fill="var(--svg-amber, #c4821a)" text-anchor="middle">A</text>
+      <circle cx="270" cy="150" r="14" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-green, #45825b)" stroke-width="2"/>
+      <text x="270" y="155" font-size="12" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">B</text>
+      <circle cx="380" cy="115" r="14" fill="var(--svg-tint-amber, #fdf4e3)" stroke="var(--svg-amber, #c4821a)" stroke-width="2"/>
+      <text x="380" y="120" font-size="12" font-weight="700" fill="var(--svg-amber, #c4821a)" text-anchor="middle">C</text>
       <!-- Trajectory -->
-      <path d="M 160 115 Q 270 165 380 115" fill="none" stroke="#d6dfd9" stroke-width="1.5" stroke-dasharray="4,4"/>
+      <path d="M 160 115 Q 270 165 380 115" fill="none" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.5" stroke-dasharray="4,4"/>
       <!-- Notes -->
-      <text x="140" y="155" font-size="11" font-weight="700" fill="#c4821a">最高點：Ep 最大，Ek＝0</text>
-      <text x="270" y="185" font-size="12" font-weight="700" fill="#2d5c48" text-anchor="middle">最低點：Ek 最大，Ep 最小</text>
-      <text x="400" y="155" font-size="11" font-weight="700" fill="#c4821a">最高點：Ep 最大，Ek＝0</text>
+      <text x="140" y="155" font-size="11" font-weight="700" fill="var(--svg-amber, #c4821a)">最高點：Ep 最大，Ek＝0</text>
+      <text x="270" y="185" font-size="12" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">最低點：Ek 最大，Ep 最小</text>
+      <text x="400" y="155" font-size="11" font-weight="700" fill="var(--svg-amber, #c4821a)">最高點：Ep 最大，Ek＝0</text>
 
   </svg>
       </div>
       <p class="diagram-caption">擺錘在兩側最高點 A、C 瞬時靜止，位能最大、動能為 0；通過最低點 B 速率最大，動能最大、位能最小。</p>
     </div>
+
+  </section>
+
+  <!-- Core Knowledge Comparison Table + Concept Contrasts -->
+  <section class="note-section">
+    <h2><span class="sec-num">02</span>章節核心重點完整比較表<span class="sec-subtitle">108 課綱關鍵定義 × 課本實例</span></h2>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:21%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:34%;">課本實例與應用</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">動能公式與特性</th><td><span class="recall-target">Ek = (1/2)mv²；動能與質量 m 成正比，與運動速率 v 的平方成正比</span></td><td><span class="recall-target">汽車車速由 30 km/h 增至 60 km/h（速度變 2 倍），煞車時所需煞車距離將暴增為 4 倍</span></td></tr><tr><th scope="row">重力位能差</th><td><span class="recall-target">Ep = mgh；位能具有相對性，必須先選定零位能參考基準面，位能變化量 ΔEp 則為絕對</span></td><td><span class="recall-target">自 10 公尺高掉落至 2 公尺處，重力做功 W = mgΔh = mg(8)，重力位能減少並完全轉化為動能</span></td></tr><tr><th scope="row">力學能守恆條件</th><td><span class="recall-target">物體運動過程中僅受「保守力（重力、彈力）」做功時，力學能 E = Ek + Ep 恆保持常數</span></td><td><span class="recall-target">自由落體、單擺擺動、光滑斜面下滑；最高點位能最大動能為零，最低點動能最大位能最小</span></td></tr><tr><th scope="row">摩擦耗散與總能守恆</th><td><span class="recall-target">若有空氣阻力或接觸面摩擦力做負功，部分力學能轉化為熱能（內能），總能量依然守恆</span></td><td><span class="recall-target">人溜滑梯滑至底端，減少的重力位能大於增加的動能，差值等於摩擦生熱所散逸之能量</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="contrast-block">
+      <div class="contrast-title">▲ 易混觀念紅綠燈辨析（考場最常搞混的成對概念）</div>
+      <div class="note-table-wrap">
+        <table class="note-table contrast-table">
+          <thead><tr><th style="width:23%;">易混成對概念</th><th style="width:45%;">關鍵分界與辨析</th><th style="width:32%;">經典對照實例</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">動能 E_k ＝ ½mv²（質量正比・速率「平方」正比）vs. 重力位能 E_p ＝ mgh（質量與「相對高度 h」正比）</th><td><span class="recall-target">計算動能最關鍵的倍數陷阱是速率平方 v²：兩輛同質量汽車，車速從 50 km/h 飆到 100 km/h（速率 2 倍），動能直接暴增為 4 倍，因此同煞車力下煞車滑行距離也會暴增為 4 倍（這也是高速公路嚴格限速的物理真相！）！而重力位能 E_p ＝ mgh 必須先選定「零位面（基準高度 h＝0）」（通常選地面或最低點），兩點之間的位能變化量 ΔE_p ＝ mgΔh 則與零位面選在哪裡完全無關！</span></td><td><span class="recall-target">SI 單位檢核：質量必須用 kg、速度用 m/s、高度用 m、g ≈ 9.8 m/s²（題目常約為 10 m/s²），算出來的動能與位能單位即為焦耳（J）！</span></td></tr><tr><th scope="row">力學能守恆條件「僅重力／彈力做功（無摩擦・無空氣阻力）」vs. 有阻力時能量去向</th><td><span class="recall-target">在光滑雲霄飛車軌道、光滑單擺擺盪、忽略空氣阻力的自由落體與斜拋運動中，外力只有重力（繩張力與軌道正向力永遠垂直運動方向，做功為 0！），因此 E_k1 ＋ E_p1 ＝ E_k2 ＋ E_p2 恆成立！特別推出驚人結論：從同高度 h 靜止滑下不同形狀的光滑曲面（直斜面、陡坡、圓弧），到達底部瞬間的速率 v ＝ √(2gh) 完全相同，且與物體質量 m 無關！ 一旦有摩擦力或空氣阻力，阻力做負功把部分力學能轉成熱能與聲能，使總力學能減少（但加上熱能後「總能量」依然守恆！）！</span></td><td><span class="recall-target">高頻實戰比較：兩顆不同質量的鋼球（1 kg 與 5 kg）從同高度光滑軌道靜止滑下 → 到達底部瞬間「速率 v 完全相同」，但 5 kg 鋼球的「動能 E_k 是 1 kg 鋼球的 5 倍」！</span></td></tr><tr><th scope="row">單擺與彈簧振盪的「最高／端點 vs. 最低／平衡點」能量轉換雙極值</th><td><span class="recall-target">【理想單擺擺盪】：在左右最高點時瞬間速度＝0（E_k＝0、E_p 最大）；擺到正中央最低點時高度最低、速度最快（E_p 最小、E_k 最大）！若擺線擺到最低點正下方被一根釘子擋住，擺錘依然能憑力學能守恆擺回原本釋放的相同水平高度（不會變高也不會變矮！）！ 【水平光滑彈簧振盪】：拉到最大伸長量或壓到最大壓縮量端點（v＝0 → 彈性位能最大、動能 0）；通過原長平衡點瞬間（形變量＝0 → 彈性位能 0、動能與速率最大！）！</span></td><td><span class="recall-target">重要觀念確認：自由落體「落下過程中（尚未觸地）」重力做正功，位能轉動能、總力學能守恆；但「等速度緩慢降落的降落傘」速率不變（E_k 不變）但高度下降（E_p 減小），因此降落傘的總力學能持續減少（轉成克服空氣阻力的熱能）！</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Publisher Comparison Horizontal Matrix -->
+  <section class="note-section pub-section">
+    <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材焦點對照</h2>
+    <div class="note-table-wrap">
+      <table class="note-table pub-table">
+        <thead><tr><th style="width:28%;">版本與編排焦點</th><th style="width:72%;">課本切入重點與學習提醒</th></tr></thead>
+        <tbody>
+          <tr><td><span class="pub-badge knsh">康軒</span><span class="pub-tag">從實例理解</span></td><td>動能公式與特性：Ek = (1/2)mv²；動能與質量 m 成正比，與運動速率 v 的平方成正比。</td></tr><tr><td><span class="pub-badge hl">翰林</span><span class="pub-tag">比較判準</span></td><td>著重符號規範、雙向條件判準與正反實例對照。</td></tr><tr><td><span class="pub-badge nani">南一</span><span class="pub-tag">動手推理</span></td><td>解題三步思維鏈：以地面為位能零點，初始位能 mgh＝1×10×5＝50 J。 ➔ 落地前此能量轉成動能：1/2×1×v²＝50。</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Deep Supplement & Boundary Verification Table (Core Units) -->
+  <section class="full-section">
+    <h2><span class="sec-num">04</span>深度補充與邊界檢核：動能速率平方倍律、力學能守恆條件檢驗與摩擦熱耗散能量追蹤</h2>
+    <ul class="deep-points">
+      <li>動能公式 Ek＝(1/2)mv² 中最致命的考場陷阱是「速率平方 v²」！當汽車質量不變而車速由 50 km/h 超速至 100 km/h（速率變 2 倍），動能會暴增為 2²＝4 倍；若緊急踩死煞車假設路面最大動摩擦力 f 固定，由功能定理 f×s＝ΔEk 知「煞車滑行距離將暴增為 4 倍」！</li><li>力學能（Ek＋Ep）守恆並非無條件成立！唯有在「只有重力（或理想彈力）做功，且完全忽略空氣阻力、摩擦力與外加推拉力做功」時，系統減少的重力位能才 100% 轉為增加的動能（mgΔh＝(1/2)mv² ⇒ v＝√(2gΔh)，末速率只與鉛直高度差 Δh 有關而與斜面傾角或質量無關）。</li><li>當存在摩擦阻力時，「力學能不守恆（總力學能遞減）」，但「宇宙總能量依然守恆（減少的力學能＝摩擦產生的熱能 W熱＝f×s）」！典型考題如降落傘張開後傘兵「等速度下降」：高度降低使重力位能減少、等速使動能不變，故總力學能持續減少並全數轉為空氣摩擦熱能。</li>
+    </ul>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">自由落體中點能量</th><td><span class="recall-target">質量 2 kg 小球自高 10 m 處靜止自由落下（g＝9.8 m/s²，無阻力）</span></td><td><span class="recall-target">落至高 5 m 中點時位能減半，故此刻 Ek＝Ep＝2×9.8×5＝98 J，總力學能恆為 196 J</span></td></tr><tr><th scope="row">光滑不同傾角軌道</th><td><span class="recall-target">甲（陡）、乙（緩）兩光滑無摩擦斜面頂端同高 h，兩球自頂端靜止滑至底端</span></td><td><span class="recall-target">下滑時間甲較短，但底端末速率 v＝√(2gh) 兩球完全相等！若兩球質量不同末速率仍相等</span></td></tr><tr><th scope="row">等速上坡與下坡</th><td><span class="recall-target">纜車沿斜坡「等速率上升」vs「等速率下降」</span></td><td><span class="recall-target">等速故動能皆不變！上升時位能與力學能增加（馬達做正功）；下降時位能與力學能減少</span></td></tr><tr><th scope="row">粗糙斜面熱耗散</th><td><span class="recall-target">2 kg 滑塊自高 3 m、長 5 m 粗糙斜面頂靜止滑至底端時速率為 6 m/s（g＝10 m/s²）</span></td><td><span class="recall-target">初位能 60 J、末動能 (1/2)(2)(36)＝36 J ⇒ 摩擦生熱 24 J，平均摩擦力 f＝24÷5＝4.8 N</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- FIGURE 2: Exam-Solving Decision & Strategy Flowchart SVG -->
+  <section class="note-diagram-card">
+    <h2><span class="sec-num">05</span>考場破題心智路線圖（圖 2：題型分流與解題決策）</h2>
+    <div class="diagram-box">
+    <div class="diagram-header">
+      <div class="diagram-title-group">
+        <strong>動能、重力位能與力學能守恆定律 · 考場解題四步心智路線圖</strong>
+        <span class="subtle">考場反射路徑：抓題眼 ➔ 分流題型 ➔ 套用破題策略 ➔ 避坑驗算</span>
+      </div>
+    </div>
+    <div class="diagram-svg-wrap">
+      <svg class="exam-flow-svg" viewBox="0 0 640 307.8" width="100%" style="height:auto" role="img" aria-label="動能、重力位能與力學能守恆定律 考場解題四步心智路線圖" xmlns="http://www.w3.org/2000/svg">
+        <rect x="1" y="1" width="638" height="305.8" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
+
+    <g transform="translate(14, 14)">
+      <rect width="290" height="137" rx="10" fill="#ffffff" stroke="#1a6345" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#e7f5ee"/>
+      <rect y="22" width="290" height="10" fill="#e7f5ee"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1a6345"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">01</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#1a6345">審題抓題眼（題幹關鍵訊號）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">題幹出現「雲霄飛車／單擺於不同高度各</tspan><tspan x="11" dy="18">點速率與動位能轉換」、「汽車時速加倍</tspan><tspan x="11" dy="18">時動能與緊急煞車滑行距離倍數」。</tspan>
+      </text>
+    </g><path d="M 308 83 L 327 83" stroke="#1a6345" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,83 325,78 325,88" fill="#1a6345"/>
+    <g transform="translate(336, 14)">
+      <rect width="290" height="137" rx="10" fill="#ffffff" stroke="#1d588a" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#e8f2fa"/>
+      <rect y="22" width="290" height="10" fill="#e8f2fa"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1d588a"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">02</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#16466f">鎖定必考題型（段考 × 會考）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">1. 光滑雲霄飛車軌道／單擺擺動之各點</tspan><tspan x="11" dy="18">動能、重力位能與瞬時速率計算</tspan><tspan x="11" dy="18">2. 行車速率單位換算（km/h 轉 m/s）。</tspan><tspan x="11" dy="18">3. 粗糙斜面／電扶梯／降落傘「等速度</tspan><tspan x="11" dy="18">下降」之四維能量增減辨析</tspan>
+      </text>
+    </g><path d="M 481 153 L 481 163 L 159 163 L 159 167" fill="none" stroke="#1d588a" stroke-width="2" stroke-linejoin="round"/><polygon points="159,173 154,165 164,165" fill="#1d588a"/>
+    <g transform="translate(14, 175)">
+      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#1c6b48" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#e8f6ef"/>
+      <rect y="22" width="290" height="10" fill="#e8f6ef"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1c6b48"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">03</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#155237">核心破題路徑（出手 SOP）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">算動能 Ek＝½mv² 第一鐵律是將速率化</tspan><tspan x="11" dy="18">為標準 SI 單位「m/s」（km/h 必先除</tspan><tspan x="11" dy="18">以 3.6！）。</tspan>
+      </text>
+    </g><path d="M 308 234 L 327 234" stroke="#c97b1e" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,234 325,229 325,239" fill="#c97b1e"/>
+    <g transform="translate(336, 175)">
+      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#c97b1e" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#fdf3e2"/>
+      <rect y="22" width="290" height="10" fill="#fdf3e2"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#9a5208"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">04</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#7d4105">紅燈避坑防線（必檢驗算）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">速率加倍時，動能會變為「四倍」（因</tspan><tspan x="11" dy="18">Ek 與 v 的平方成正比），不是兩倍；</tspan><tspan x="11" dy="18">力學能守恆的前提是「沒有摩擦力或空氣</tspan><tspan x="11" dy="18">阻力作功」。</tspan>
+      </text>
+    </g>
+      </svg>
+    </div>
   </div>
-      </section>
+  </section>
 
-      <section class="a3-card">
-        <h2><span class="sec-num">02</span>章節核心重點完整比較表</h2>
-        <table class="a3-table">
-          <thead><tr><th style="width:22%;">辨識</th><th style="width:46%;">核心規則與定義</th><th style="width:32%;">實例核對</th></tr></thead>
-          <tbody>
-            <tr><td><strong>動能公式與特性</strong></td><td><span class="recall-target">Ek = (1/2)mv²；動能與質量 m 成正比，與運動速率 v 的平方成正比</span></td><td><span class="recall-target">汽車車速由 30 km/h 增至 60 km/h（速度變 2 倍），煞車時所需煞車距離將暴增為 4 倍</span></td></tr><tr><td><strong>重力位能差</strong></td><td><span class="recall-target">Ep = mgh；位能具有相對性，必須先選定零位能參考基準面，位能變化量 ΔEp 則為絕對</span></td><td><span class="recall-target">自 10 公尺高掉落至 2 公尺處，重力做功 W = mgΔh = mg(8)，重力位能減少並完全轉化為動能</span></td></tr><tr><td><strong>力學能守恆條件</strong></td><td><span class="recall-target">物體運動過程中僅受「保守力（重力、彈力）」做功時，力學能 E = Ek + Ep 恆保持常數</span></td><td><span class="recall-target">自由落體、單擺擺動、光滑斜面下滑；最高點位能最大動能為零，最低點動能最大位能最小</span></td></tr><tr><td><strong>摩擦耗散與總能守恆</strong></td><td><span class="recall-target">若有空氣阻力或接觸面摩擦力做負功，部分力學能轉化為熱能（內能），總能量依然守恆</span></td><td><span class="recall-target">人溜滑梯滑至底端，減少的重力位能大於增加的動能，差值等於摩擦生熱所散逸之能量</span></td></tr>
-          </tbody>
-        </table>
-      </section>
-
-      <section class="a3-card accent-card">
-        <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材對照</h2>
-        <ul class="cue-pub-list" style="gap:.28rem;">
-          <li><b>康軒（從實例理解）：</b>動能公式與特性：Ek = (1/2)mv²；動能與質量 m 成正比，與運動速率 v 的平方成正比。</li><li><b>翰林（比較判準）：</b>Ep = mgh；位能具有相對性，必須先選定零位能參考基準面，位能變化量 ΔEp 則為絕對｜實例與界線：自 10 公尺高掉落至 2 公尺處，重力做功 W = mgΔh = mg(8)，重力位能減少並完全轉化為動能</li><li><b>南一（動手推理）：</b>解題三步思維鏈：以地面為位能零點，初始位能 mgh＝1×10×5＝50 J。 ➔ 落地前此能量轉成動能：1/2×1×v²＝50。</li>
-        </ul>
-      </section>
+  <!-- School Midterm & CAP Exam Archetypes (Full-Width Stacked Cards) -->
+  <section class="full-section" id="cap-prep">
+    <h2><span class="sec-num">06</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
+    <div class="exam-radar-bar">
+      <p><strong>【命題定位】</strong>近七年會考（109～115）考查 7 次 · 九上第三次段考壓軸核心、會考自然科計算與觀念必考題（國三上 · 第三次段考）</p>
+      <p><strong>【會考實況】</strong>依 109–115 年會考題目與單元對應整理，本單元「動能、重力位能與力學能守恆定律」七年累計出題 5 題（111–115 年官方統計平均通過率約 72%），年度分布為 109年1題、110年1題、111年1題、112年1題、115年1題，代表真題包括：115 年自然第 46 題（官方通過率 64%。</p>
+      <p><strong>【核心破題心法】</strong><span class="recall-target">算動能 Ek＝½mv² 第一鐵律是將速率化為標準 SI 單位「m/s」（km/h 必先除以 3.6！），且注意速率變 k 倍時動能與定阻力煞車距離皆變「k² 倍」；判斷「力學能（Ek＋Ep）是否守恆」永遠先圈題幹有無「光滑、忽略阻力」或「粗糙、空氣阻力、等速度下滑」——只要有摩擦生熱或外力拉住等速下降，力學能必定減少，但總能量依然守恆！</span></p>
     </div>
-
-    <!-- COLUMN 2: School/CAP Exam Archetypes + Deep Supplement Table + Pitfall Defense -->
-    <div class="a3-col">
-      <section class="a3-card">
-        <h2><span class="sec-num">04</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
-        <p style="font-size:.79rem;margin-bottom:.38rem;"><strong>破題核心策略：</strong>算動能 Ek＝½mv² 第一鐵律是將速率化為標準 SI 單位「m/s」（km/h 必先除以 3.6！），且注意速率變 k 倍時動能與定阻力煞車距離皆變「k² 倍」；判斷「力學能（Ek＋Ep）是否守恆」永遠先圈題幹有無「光滑、忽略阻力」或「粗糙、空氣阻力、等速度下滑」——只要有摩擦生熱或外力拉住等速下降，力學能必定減少，但總能量依然守恆！</p>
-        <div class="a3-arch-list">
-          <div class="a3-arch-item">
-            <div class="a3-arch-head"><span class="pill">段考題型 I</span><strong>光滑雲霄飛車軌道／單擺擺動之各點動能、重力位能與瞬時速率計算</strong><span class="quiet">（九上第三次段考必考計算與圖表題）</span></div>
-            <div>回推必備知識：在光滑無摩擦且忽略空氣阻力的軌道（或單擺細繩張力恆垂直於運動方向不作功）中，物體僅受重力作功，全程遵守力學能守恆：Ek₁ ＋ Ep₁ ＝ Ek₂ ＋ Ep₂，即 ½mv₁² ＋ mgh₁ ＝ ½mv₂² ＋ mgh₂。若由靜止（v₁＝0）自高度 h₁ 滑下至高度 h₂，減少的重力位能全數轉為動能：½mv₂² ＝ mg(h₁ − h₂) ⇒ v₂ ＝ √[2g(h₁ − h₂)]（與物體質量無關！且最高只能爬回原釋放高度 h₁）。</div>
-            <div class="a3-arch-sop">⚡ SOP：第 1 步先選最低點為重力位能零位面（h＝0），算出起點總力學能 E_總 ＝ Ek₀ ＋ Ep₀ ➔ 第 2 步在目標點算出該處位能 Ep 並相減得動能 Ek ＝ E_總 − Ep（若算出來 Ek＜0 代表根本爬不到該點！） ➔ 第 3 步代入 Ek ＝ ½mv² 開根號求瞬時速率 v。</div>
-          </div><div class="a3-arch-item">
-            <div class="a3-arch-head"><span class="pill">段考題型 II</span><strong>行車速率單位換算（km/h 轉 m/s）、動能平方關係與緊急煞車滑行距離</strong><span class="quiet">（九上第三次段考高頻生活應用與倍數計算題）</span></div>
-            <div>回推必備知識：1 焦耳（J）＝ 1 kg·m²/s²，代入 Ek ＝ ½mv² 時，質量 m 單位必為「公斤（kg）」、速率 v 單位必為「公尺／秒（m/s）」（換算口訣：時速除以 3.6，如 36 km/h ＝ 10 m/s、72 km/h ＝ 20 m/s、90 km/h ＝ 25 m/s、108 km/h ＝ 30 m/s）！緊急煞車至靜止時，地面摩擦阻力作負功完全抵銷原動能（f × S ＝ ½mv²），當摩擦阻力 f 固定時，煞車滑行距離 S 與初速率的「平方 v²」成正比！</div>
-            <div class="a3-arch-sop">⚡ SOP：第 1 步檢查單位：公克換公斤、km/h 除以 3.6 換 m/s ➔ 第 2 步代入 Ek ＝ ½mv²（切勿漏乘 1/2！） ➔ 第 3 步比倍數時鎖定「速率變 n 倍 ⇒ 動能變 n² 倍 ⇒ 定阻力煞車距離變 n² 倍」。</div>
-          </div><div class="a3-arch-item">
-            <div class="a3-arch-head"><span class="pill">段考題型 III</span><strong>粗糙斜面／電扶梯／降落傘「等速度下降」之四維能量增減辨析</strong><span class="quiet">（九上第三次段考與會考經典觀念殺手題）</span></div>
-            <div>回推必備知識：千萬別看到「下降／下滑」就反射性回答動能增加、力學能守恆！必須拆開逐項根據定義檢驗：① 動能 Ek＝½mv² 只看質量與速率（既然題目明講「等速度」，速率 v 不變 ⇒ 動能必不變！）；② 重力位能 Ep＝mgh 看高度（下降 h 變小 ⇒ 重力位能減少！）；③ 力學能＝Ek＋Ep（不變＋減少 ⇒ 力學能必定減少！因摩擦力／空氣阻力作負功生熱）；④ 宇宙總能量（減少的力學能 100% 轉為摩擦熱能，總能量恆守恆不變！）。</div>
-            <div class="a3-arch-sop">⚡ SOP：第 1 步先圈速度狀態（「自由光滑加速滑下」vs「粗糙等速度滑下」）定動能 Ek 增減 ➔ 第 2 步看高度升降定重力位能 Ep 增減 ➔ 第 3 步將前兩項直接相加判讀力學能（Ek＋Ep），最後總能量永遠填守恆不變。</div>
-          </div>
+    <div class="archetype-stack">
+      <div class="archetype-card">
+        <div class="arch-header">
+          <span class="pill">段考題型 I</span>
+          <strong class="arch-title">光滑雲霄飛車軌道／單擺擺動之各點動能、重力位能與瞬時速率計算</strong>
+          <span class="arch-timing">九上第三次段考必考計算與圖表題</span>
         </div>
-      </section>
-
-      <section class="a3-card">
-        <h2><span class="sec-num">05</span>深度補充判準表：動能速率平方倍律、力學能守恆條件檢驗與摩擦熱耗散能量追蹤</h2>
-        <p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">動能公式 Ek＝(1/2)mv² 中最致命的考場陷阱是「速率平方 v²」！當汽車質量不變而車速由 50 km/h 超速至 100 km/h（速率變 2 倍），動能會暴增為 2²＝4 倍；若緊急踩死煞車假設路面最大動摩擦力 f 固定，由功能定理 f×s＝ΔEk 知「煞車滑行距離將暴增為 4 倍」！</p><p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">力學能（Ek＋Ep）守恆並非無條件成立！唯有在「只有重力（或理想彈力）做功，且完全忽略空氣阻力、摩擦力與外加推拉力做功」時，系統減少的重力位能才 100% 轉為增加的動能（mgΔh＝(1/2)mv² ⇒ v＝√(2gΔh)，末速率只與鉛直高度差 Δh 有關而與斜面傾角或質量無關）。</p><p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">當存在摩擦阻力時，「力學能不守恆（總力學能遞減）」，但「宇宙總能量依然守恆（減少的力學能＝摩擦產生的熱能 W熱＝f×s）」！典型考題如降落傘張開後傘兵「等速度下降」：高度降低使重力位能減少、等速使動能不變，故總力學能持續減少並全數轉為空氣摩擦熱能。</p>
-        <table class="a3-table">
-          <thead><tr><th style="width:24%;">辨識</th><th style="width:42%;">做法與公式</th><th style="width:34%;">檢核防線</th></tr></thead>
-          <tbody>
-            <tr><td><strong>自由落體中點能量</strong></td><td><span class="recall-target">質量 2 kg 小球自高 10 m 處靜止自由落下（g＝9.8 m/s²，無阻力）</span></td><td><span class="recall-target">落至高 5 m 中點時位能減半，故此刻 Ek＝Ep＝2×9.8×5＝98 J，總力學能恆為 196 J</span></td></tr><tr><td><strong>光滑不同傾角軌道</strong></td><td><span class="recall-target">甲（陡）、乙（緩）兩光滑無摩擦斜面頂端同高 h，兩球自頂端靜止滑至底端</span></td><td><span class="recall-target">下滑時間甲較短，但底端末速率 v＝√(2gh) 兩球完全相等！若兩球質量不同末速率仍相等</span></td></tr><tr><td><strong>等速上坡與下坡</strong></td><td><span class="recall-target">纜車沿斜坡「等速率上升」vs「等速率下降」</span></td><td><span class="recall-target">等速故動能皆不變！上升時位能與力學能增加（馬達做正功）；下降時位能與力學能減少</span></td></tr><tr><td><strong>粗糙斜面熱耗散</strong></td><td><span class="recall-target">2 kg 滑塊自高 3 m、長 5 m 粗糙斜面頂靜止滑至底端時速率為 6 m/s（g＝10 m/s²）</span></td><td><span class="recall-target">初位能 60 J、末動能 (1/2)(2)(36)＝36 J ⇒ 摩擦生熱 24 J，平均摩擦力 f＝24÷5＝4.8 N</span></td></tr>
-          </tbody>
-        </table>
-      </section>
-
-      <section class="a3-card warn-card">
-        <h2><span class="sec-num">06</span>易錯避坑雷達與防呆驗算</h2>
-        <p style="font-size:.8rem;line-height:1.46;">速率加倍時，動能會變為「四倍」（因 Ek 與 v 的平方成正比），不是兩倍；力學能守恆的前提是「沒有摩擦力或空氣阻力作功」，有阻力時部分力學能會轉換為熱能。</p>
-        <p style="font-size:.78rem;margin-top:.32rem;padding-top:.28rem;border-top:1px dashed var(--warn-border);color:var(--muted);"><strong>防呆驗算：</strong>若有明顯空氣阻力，落地動能小於 50 J，不能仍套完全轉換。</p>
-      </section>
+        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：在光滑無摩擦且忽略空氣阻力的軌道（或單擺細繩張力恆垂直於運動方向不作功）中，物體僅受重力作功，全程遵守力學能守恆：Ek₁ ＋ Ep₁ ＝ Ek₂ ＋ Ep₂，即 ½mv₁² ＋ mgh₁ ＝ ½mv₂² ＋ mgh₂。若由靜止（v₁＝0）自高度 h₁ 滑下至高度 h₂，減少的重力位能全數轉為動能：½mv₂² ＝ mg(h₁ − h₂) ⇒ v₂ ＝ √[2g(h₁ − h₂)]（與物體質量無關！且最高只能爬回原釋放高度 h₁）。</p>
+        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步先選最低點為重力位能零位面（h＝0），算出起點總力學能 E_總 ＝ Ek₀ ＋ Ep₀ ➔ 第 2 步在目標點算出該處位能 Ep 並相減得動能 Ek ＝ E_總 − Ep（若算出來 Ek＜0 代表根本爬不到該點！） ➔ 第 3 步代入 Ek ＝ ½mv² 開根號求瞬時速率 v。</span></p>
+      </div><div class="archetype-card">
+        <div class="arch-header">
+          <span class="pill">段考題型 II</span>
+          <strong class="arch-title">行車速率單位換算（km/h 轉 m/s）、動能平方關係與緊急煞車滑行距離</strong>
+          <span class="arch-timing">九上第三次段考高頻生活應用與倍數計算題</span>
+        </div>
+        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：1 焦耳（J）＝ 1 kg·m²/s²，代入 Ek ＝ ½mv² 時，質量 m 單位必為「公斤（kg）」、速率 v 單位必為「公尺／秒（m/s）」（換算口訣：時速除以 3.6，如 36 km/h ＝ 10 m/s、72 km/h ＝ 20 m/s、90 km/h ＝ 25 m/s、108 km/h ＝ 30 m/s）！緊急煞車至靜止時，地面摩擦阻力作負功完全抵銷原動能（f × S ＝ ½mv²），當摩擦阻力 f 固定時，煞車滑行距離 S 與初速率的「平方 v²」成正比！</p>
+        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步檢查單位：公克換公斤、km/h 除以 3.6 換 m/s ➔ 第 2 步代入 Ek ＝ ½mv²（切勿漏乘 1/2！） ➔ 第 3 步比倍數時鎖定「速率變 n 倍 ⇒ 動能變 n² 倍 ⇒ 定阻力煞車距離變 n² 倍」。</span></p>
+      </div><div class="archetype-card">
+        <div class="arch-header">
+          <span class="pill">段考題型 III</span>
+          <strong class="arch-title">粗糙斜面／電扶梯／降落傘「等速度下降」之四維能量增減辨析</strong>
+          <span class="arch-timing">九上第三次段考與會考經典觀念殺手題</span>
+        </div>
+        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：千萬別看到「下降／下滑」就反射性回答動能增加、力學能守恆！必須拆開逐項根據定義檢驗：① 動能 Ek＝½mv² 只看質量與速率（既然題目明講「等速度」，速率 v 不變 ⇒ 動能必不變！）；② 重力位能 Ep＝mgh 看高度（下降 h 變小 ⇒ 重力位能減少！）；③ 力學能＝Ek＋Ep（不變＋減少 ⇒ 力學能必定減少！因摩擦力／空氣阻力作負功生熱）；④ 宇宙總能量（減少的力學能 100% 轉為摩擦熱能，總能量恆守恆不變！）。</p>
+        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步先圈速度狀態（「自由光滑加速滑下」vs「粗糙等速度滑下」）定動能 Ek 增減 ➔ 第 2 步看高度升降定重力位能 Ep 增減 ➔ 第 3 步將前兩項直接相加判讀力學能（Ek＋Ep），最後總能量永遠填守恆不變。</span></p>
+      </div>
     </div>
+  </section>
 
-    <!-- COLUMN 3: Worked Example + Full 5-Step Exam Solution + Active Recall & Spaced Repetition -->
-    <div class="a3-col">
-      <section class="a3-card">
-        <h2><span class="sec-num">07</span>實戰典範例題與完整五步詳解</h2>
+  <!-- Worked Reasoning + Pitfall Defense Radar (Balanced 2-Column Strip) -->
+  <div class="dual-strip">
+    <section class="work-card">
+      <h2><span class="sec-num">07</span>示範與推理</h2>
+      <p class="ex-prompt">1 kg 物體從 5 m 高處由靜止落下，忽略空氣阻力，g＝10 m/s²，落地前速度多少？</p>
+      <ol class="steps"><li><span class="recall-target">以地面為位能零點，初始位能 mgh＝1×10×5＝50 J。</span></li><li><span class="recall-target">落地前此能量轉成動能：1/2×1×v²＝50。</span></li><li><span class="recall-target">v²＝100，速度大小為 10 m/s，方向向下。</span></li></ol>
+    </section>
+    <section class="pitfall-card">
+      <h2><span class="sec-num">08</span>易錯避坑雷達</h2>
+      <p>速率加倍時，動能會變為「四倍」（因 Ek 與 v 的平方成正比），不是兩倍；力學能守恆的前提是「沒有摩擦力或空氣阻力作功」，有阻力時部分力學能會轉換為熱能。</p>
+      <p class="supp-tip"><strong>【防呆驗算檢核】</strong>若有明顯空氣阻力，落地動能小於 50 J，不能仍套完全轉換。</p>
 
-          <div class="a3-practice-stem">
-            <strong>【會考經典力學能守恆改編】光滑雲霄飛車軌道於谷底動能與爬坡瞬時速率計算：</strong>遊樂園中一列總質量為 200 kg 的雲霄飛車車廂，在忽略所有軌道摩擦力與空氣阻力的理想條件下（設重力加速度 g ＝ 10 m/s²），從距離地面垂直高度 25 m 的最高點 A 處「由靜止釋放」沿軌道滑下，先經過高度為 0 m 的地面谷底 B 點，再沿軌道爬升通過高度為 20 m 的小山丘頂 C 點。若以地面（B 點所在水平面）為重力位能零位面，試問車廂通過谷底 B 點時的動能為多少焦耳（J）？且車廂通過 C 點時的瞬時速率為多少 m/s？
-            <ul class="a3-practice-opts"><li><strong>(A)</strong> 通過 B 點動能為 5000 J，通過 C 點瞬時速率為 10 m/s</li><li><strong>(B)</strong> 通過 B 點動能為 50000 J，通過 C 點瞬時速率為 100 m/s</li><li><strong>(C)</strong> 通過 B 點動能為 50000 J，通過 C 點瞬時速率為 10 m/s</li><li><strong>(D)</strong> 通過 B 點動能為 50000 J，通過 C 點瞬時速率為 20 m/s</li></ul>
-          </div>
-          <p style="font-size:.78rem;color:var(--accent);font-weight:750;margin-bottom:.22rem;">正確答案：(C) · 五步階梯解析</p>
-          <ol class="a3-steps-5"><li><span class="recall-target">【第 1 步：審題定位 · 題眼與已知】提取題幹關鍵條件：「忽略所有摩擦力與空氣阻力」（代表全程遵守力學能守恆定律！），車廂質量 m ＝ 200 kg，g ＝ 10 m/s²；起點 A 高度 h_A ＝ 25 m 且「由靜止釋放（v_A ＝ 0）」；谷底 B 高度 h_B ＝ 0 m（位能零位面）；C 點高度 h_C ＝ 20 m。求 E_kB 與 v_C。</span></li><li><span class="recall-target">【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱動能、重力位能與力學能守恆定律（Ba-IV-7）：
+    </section>
+  </div>
+
+  <!-- Authentic 5-Step Exam Practice (Core Units) OR CAP Pattern Variation (Supplements) -->
+  <section class="full-section">
+    <h2><span class="sec-num">09</span>實戰典範例題與五步階梯詳解</h2>
+    <div class="exam-worked-box">
+      <p class="exam-worked-stem">【會考經典力學能守恆改編】光滑雲霄飛車軌道於谷底動能與爬坡瞬時速率計算：遊樂園中一列總質量為 200 kg 的雲霄飛車車廂，在忽略所有軌道摩擦力與空氣阻力的理想條件下（設重力加速度 g ＝ 10 m/s²），從距離地面垂直高度 25 m 的最高點 A 處「由靜止釋放」沿軌道滑下，先經過高度為 0 m 的地面谷底 B 點，再沿軌道爬升通過高度為 20 m 的小山丘頂 C 點。若以地面（B 點所在水平面）為重力位能零位面，試問車廂通過谷底 B 點時的動能為多少焦耳（J）？且車廂通過 C 點時的瞬時速率為多少 m/s？</p>
+      <ul class="exam-worked-opts"><li><strong>(A)</strong> 通過 B 點動能為 5000 J，通過 C 點瞬時速率為 10 m/s</li><li><strong>(B)</strong> 通過 B 點動能為 50000 J，通過 C 點瞬時速率為 100 m/s</li><li><strong>(C)</strong> 通過 B 點動能為 50000 J，通過 C 點瞬時速率為 10 m/s</li><li><strong>(D)</strong> 通過 B 點動能為 50000 J，通過 C 點瞬時速率為 20 m/s</li></ul>
+      <details class="answer-panel">
+        <summary>✓ 正確答案（C）· 展開五步階梯詳解</summary>
+        <div class="answer-body">
+          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】提取題幹關鍵條件：「忽略所有摩擦力與空氣阻力」（代表全程遵守力學能守恆定律！），車廂質量 m ＝ 200 kg，g ＝ 10 m/s²；起點 A 高度 h_A ＝ 25 m 且「由靜止釋放（v_A ＝ 0）」；谷底 B 高度 h_B ＝ 0 m（位能零位面）；C 點高度 h_C ＝ 20 m。求 E_kB 與 v_C。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱動能、重力位能與力學能守恆定律（Ba-IV-7）：
 1. 動能公式：Ek ＝ ½ × m × v²（單位：J）；重力位能公式：Ep ＝ m × g × h（單位：J，切勿混淆公斤重 kgw 與牛頓 N，代 mgh 必乘以 g！）。
-2. 光滑軌道力學能守恆：E_總 ＝ Ek_A ＋ Ep_A ＝ Ek_B ＋ Ep_B ＝ Ek_C ＋ Ep_C。</span></li><li><span class="recall-target">【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+2. 光滑軌道力學能守恆：E_總 ＝ Ek_A ＋ Ep_A ＝ Ek_B ＋ Ep_B ＝ Ek_C ＋ Ep_C。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
 1. 計算起點 A 的總力學能 E_總：因車廂由靜止釋放，Ek_A ＝ 0 J；重力位能 Ep_A ＝ m × g × h_A ＝ 200 kg × 10 m/s² × 25 m ＝ 50000 J。故全程總力學能 E_總 ＝ 0 ＋ 50000 ＝ 50000 J。
 2. 求谷底 B 點動能 Ek_B：在 B 點高度 h_B ＝ 0 m，故 Ep_B ＝ 0 J；由力學能守恆得 Ek_B ＝ E_總 − Ep_B ＝ 50000 − 0 ＝ 50000 J（位能全數轉換為動能）。
-3. 求 C 點瞬時速率 v_C：在高度 h_C ＝ 20 m 處，重力位能 Ep_C ＝ 200 × 10 × 20 ＝ 40000 J；剩餘動能 Ek_C ＝ E_總 − Ep_C ＝ 50000 − 40000 ＝ 10000 J。代入動能公式 ½ × m × v_C² ＝ 10000 ⇒ ½ × 200 × v_C² ＝ 10000 ⇒ 100 × v_C² ＝ 10000 ⇒ v_C² ＝ 100，開平方根得 v_C ＝ 10 m/s，正確答案為 (C)。</span></li><li><span class="recall-target">【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+3. 求 C 點瞬時速率 v_C：在高度 h_C ＝ 20 m 處，重力位能 Ep_C ＝ 200 × 10 × 20 ＝ 40000 J；剩餘動能 Ek_C ＝ E_總 − Ep_C ＝ 50000 − 40000 ＝ 10000 J。代入動能公式 ½ × m × v_C² ＝ 10000 ⇒ ½ × 200 × v_C² ＝ 10000 ⇒ 100 × v_C² ＝ 10000 ⇒ v_C² ＝ 100，開平方根得 v_C ＝ 10 m/s，正確答案為 (C)。</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
 • 選項 (A) 錯誤：算重力位能時漏乘重力加速度 g ＝ 10 m/s²，誤代 m × h ＝ 200 × 25 ＝ 5000（這是公斤重·公尺 kgw·m 而非焦耳 J！）。
 • 選項 (B) 錯誤：算到 v_C² ＝ 100 後太興奮忘了開根號，直接把速率平方 100 當成速率 v_C 作答。
-• 選項 (D) 錯誤：常見代公式張冠李戴！背了速解公式 v ＝ √(2gΔh)，卻誤把 C 點距地高度 h_C ＝ 20 m 當成下降高度差 Δh（正確下降高度差應為 25 − 20 ＝ 5 m！），誤算出 √(2 × 10 × 20) ＝ √400 ＝ 20 m/s。</span></li><li><span class="recall-target">【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版皆強調一個超實用檢查性質：由靜止光滑滑下時，某點速率 v ＝ √[2g(h_起 − h_末)] 與車廂質量 m 完全無關（就算車上多坐 5 個乘客使總質量變 500 kg，通過 C 點速率依然是 10 m/s，只是谷底動能會按比例變大為 125000 J）！</span></li></ol>
-
-      </section>
-
-      <section class="a3-card">
-        <h2><span class="sec-num">08</span>闔上筆記，試著回想（主動提取自測）</h2>
-        <ol class="questions">
-          <li>一部質量 1000 kg 的汽車行駛速率由 20 km/h 加速至 40 km/h，此時該汽車所具有的動能變為原來的幾倍？<ul class="options"><li>A．2 倍</li><li>B．3 倍</li><li>C．4 倍</li><li>D．8 倍</li></ul></li><li>在忽略空氣阻力與摩擦力的情況下，一個由高處自由落下的石頭在掉落過程中的能量變化為？<ul class="options"><li>A．動能減少，重力位能增加，總力學能增加</li><li>B．動能增加，重力位能減少，總力學能守恆不變</li><li>C．動能與重力位能同時增加</li><li>D．所有能量全部消失轉為虛無</li></ul></li>
-          <li><strong>遷移任務：</strong>製作一個簡單單擺，擺動時觀察單擺在最高點與最低點時的速率與高度，用位能與動能的互換解釋為何單擺會來回擺動。</li>
-        </ol>
-        <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
-        <details class="answer-panel">
-          <summary>參考解答與自評</summary>
-          <div class="answer-body">
-            <p><strong>第 1 題：</strong>C（4 倍）。依動能公式 Ek＝½mv²，質量不變時動能與速率的平方成正比。速率變為 2 倍，動能變為 2²＝4 倍。</p><p><strong>第 2 題：</strong>B（動能增加，重力位能減少，總力學能守恆不變）。下落過程中高度降低重力位能減少，速率增加動能增加，重力作功使位能等量轉換為動能，總力學能守恆。</p>
-          </div>
-        </details>
-        <div class="sr-bar">
-          <span><strong>1/3/7/14 天科學複習</strong> <small class="quiet screen-only" id="sr-status"></small></span>
-          <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
-            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1</label>
-            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3</label>
-            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7</label>
-            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14</label>
-          </div>
-          <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+• 選項 (D) 錯誤：常見代公式張冠李戴！背了速解公式 v ＝ √(2gΔh)，卻誤把 C 點距地高度 h_C ＝ 20 m 當成下降高度差 Δh（正確下降高度差應為 25 − 20 ＝ 5 m！），誤算出 √(2 × 10 × 20) ＝ √400 ＝ 20 m/s。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版皆強調一個超實用檢查性質：由靜止光滑滑下時，某點速率 v ＝ √[2g(h_起 − h_末)] 與車廂質量 m 完全無關（就算車上多坐 5 個乘客使總質量變 500 kg，通過 C 點速率依然是 10 m/s，只是谷底動能會按比例變大為 125000 J）！</li></ol>
         </div>
-      </section>
-
+      </details>
     </div>
-  </div>
+  </section>
 
-  <footer class="a3-footer">
-    <div><strong>課綱依據：</strong><a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf" target="_blank" rel="noopener">十二年國教自然科學課程綱要</a>（Ba-IV-7 p.27、tr-IV-1 p.25）</div>
-    <div><strong>延伸資源：</strong><a href="https://www.junyiacademy.org/topics/cooc" target="_blank" rel="noopener">均一｜酷課雲學科專區</a> · 知行學院 A3 橫式全景講義</div>
+  <!-- Active Recall Self-Test + Myth Buster + Handwriting Lines + 1/3/7/14 Spaced Repetition -->
+  <section class="recall-section">
+    <h2><span class="sec-num">10</span>闔上筆記，試著回想（主動提取自測）</h2>
+    <ol class="questions">
+      <li>一部質量 1000 kg 的汽車行駛速率由 20 km/h 加速至 40 km/h，此時該汽車所具有的動能變為原來的幾倍？<ul class="options"><li>A．2 倍</li><li>B．3 倍</li><li>C．4 倍</li><li>D．8 倍</li></ul></li><li>在忽略空氣阻力與摩擦力的情況下，一個由高處自由落下的石頭在掉落過程中的能量變化為？<ul class="options"><li>A．動能減少，重力位能增加，總力學能增加</li><li>B．動能增加，重力位能減少，總力學能守恆不變</li><li>C．動能與重力位能同時增加</li><li>D．所有能量全部消失轉為虛無</li></ul></li>
+      <li><strong>費曼遷移任務：</strong>製作一個簡單單擺，擺動時觀察單擺在最高點與最低點時的速率與高度，用位能與動能的互換解釋為何單擺會來回擺動。</li>
+    </ol>
+    <div class="quick-myth-box">
+      <strong>⚡ 一句破迷思快問快答：</strong>小球從靜止自由落下，落下距離變四倍，速度也變四倍嗎？<br>
+      <span class="quiet">思考提示：忽略空氣阻力，把位能損失換成動能。</span>
+    </div>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+    <details class="answer-panel">
+      <summary>參考解答與自評</summary>
+      <div class="answer-body">
+        <p><strong>第 1 題：</strong>C（4 倍）。依動能公式 Ek＝½mv²，質量不變時動能與速率的平方成正比。速率變為 2 倍，動能變為 2²＝4 倍。</p><p><strong>第 2 題：</strong>B（動能增加，重力位能減少，總力學能守恆不變）。下落過程中高度降低重力位能減少，速率增加動能增加，重力作功使位能等量轉換為動能，總力學能守恆。</p>
+        <p><strong>一句破迷思解答：</strong>由 mgh＝mv²/2，速度平方與落下距離成正比。距離變四倍，速率只變兩倍。</p>
+        <p><strong>進階自測參考：</strong>一座光滑無摩擦的雲霄飛車軌道，質量 500 kg 的列車在離地面高 20 m 的 A 峰頂時具有 10 m/s 的初速率，隨後滑下谷底再衝上離地面高 15 m 的 B 峰頂（取重力加速度 g＝10 m/s²，忽略空氣阻力）。求列車通過 B 峰頂時的動能與速率各為多少？ ➔ 先算列車在 A 峰頂的總力學能：動能 Ek,A＝(1/2)×500×10²＝25000 J，重力位能 Ep,A＝500×10×20＝100000 J，總力學能 E總＝25000＋100000＝125000 J。因軌道光滑無阻力，力學能守恆：在 B 峰頂時重力位能 Ep,B＝500×10×15＝75000 J，故通過 B 峰頂時的動能 Ek,B＝E總−Ep,B＝125000−75000＝50000 J；代入 (1/2)×500×v_B²＝50000，得 v_B²＝200，速率 v_B＝10√2 m/s（約 14.1 m/s）。</p>
+        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
+      </div>
+    </details>
+    <div class="sr-bar">
+      <span><strong>科學間隔複習追蹤（1 / 3 / 7 / 14 天）</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      </div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+    </div>
+  </section>
+
+  <!-- Official 108 Curriculum Citations & Links -->
+  <footer>
+    <p><strong>課綱依據</strong>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf" target="_blank" rel="noopener">十二年國教自然科學課程綱要</a>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=27" target="_blank" rel="noopener">Ba-IV-7（PDF 27 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=25" target="_blank" rel="noopener">tr-IV-1（PDF 25 頁）</a></p>
+
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/cooc" target="_blank" rel="noopener">均一｜酷課雲學科專區</a> · 知行學院學霸講義 A4 主版（A3 版等比放大 141%）</p>
+    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/physics-15">動能、重力位能與力學能守恆定律</a></p>
   </footer>
 </article>
   <nav class="chapter-seq-nav screen-only" aria-label="同科目 A3 上下章導覽">

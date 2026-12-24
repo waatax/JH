@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
-  <title>靜電現象與庫侖定律（A3 橫式全景總整理）｜知行學院重點筆記</title>
+  <meta name="description" content="知行學院國中 108 課綱學霸重點講義（教科書級大字排版 × 雙視覺圖解 × 完整課綱與考題攻略），提供網頁版、A4 主版與 A3 等比放大版 PDF。">
+  <title>靜電現象與庫侖定律（A3 等比放大版講義）｜知行學院重點筆記</title>
   <link rel="stylesheet" href="../notes-a3.css">
   <script src="../notes.js" defer></script>
 </head>
@@ -21,17 +21,21 @@
 <main id="main" class="a3-shell">
   <div class="note-toolbar screen-only">
     <div class="actions">
-      <a class="button" download href="../pdf-a3/physics-11.pdf">⬇ 下載 A3 橫式全景 PDF</a>
-      <a class="button outline" href="../chapters/physics-11.html">📄 切換 A4 閱讀版</a>
+      <a class="button" download href="../pdf-a3/physics-11.pdf">⬇ 下載 A3 放大版 PDF</a>
+      <a class="button outline" href="../chapters/physics-11.html">📄 切換 A4 標準版</a>
       <a class="button outline" download href="../pdf/physics-11.pdf">⬇ 下載 A4 PDF</a>
       <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
-      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A3 橫式</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A3 放大版</button>
     </div>
     <a href="../index.html?subject=physics#catalog" class="quiet">← 回理化・物理目錄</a>
   </div>
-  <article class="a3-sheet" data-note-id="physics-11">
-  <header class="a3-banner">
-    <div class="note-head-icon"><svg class="subject-vector-icon" width="48" height="48" viewBox="0 0 64 64" role="img" aria-label="理化・物理學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+  <div class="a3-scale-notice screen-only">
+    <span><strong>🔍 A3 等比放大版（297 × 420 mm）</strong>｜直接將 A4 完整講義無損放大 141.4%，分頁結構與圖表比例 100% 一致，字體更大、留白更寬敞，適合教室投影、大紙手寫筆記與護眼閱讀。</span>
+  </div>
+  <article class="note" data-note-id="physics-11" data-domain="自然科學">
+  <!-- Editorial Header -->
+  <header class="note-head">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="理化・物理學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
     <rect x="2" y="2" width="60" height="60" rx="16" fill="#eff6ff" stroke="#1d4ed8" stroke-opacity="0.28" stroke-width="1.6"/>
 
         <ellipse cx="32" cy="32" rx="20" ry="8" transform="rotate(-30 32 32)" fill="none" stroke="#1d4ed8" stroke-width="2"/>
@@ -41,28 +45,34 @@
         <circle cx="46" cy="24" r="3" fill="#1d4ed8"/>
 
   </svg></div>
-    <div class="a3-banner-title">
+    <div class="note-head-text">
       <div class="note-head-meta">
-        <span class="metadata">理化・物理 · 國三下學期 · A3 橫式全景複習講義</span>
+        <span class="metadata">自然科學領域 · 理化・物理 · 國三下學期</span>
         <span class="pill">核心章節講義</span>
         <span class="pill">108 課綱 Kc-IV-1 · Kc-IV-2 · tr-IV-1</span>
+        <span class="pill cap-hot">🔥 會考近七年 3 題</span>
       </div>
       <h1>靜電現象與庫侖定律</h1>
-      <p class="core">物質由帶正電質子與帶負電電子組成。摩擦使電子在不同物體間轉移，得電子者帶負電，失電子者帶正電。同性電荷相斥，異性電荷相吸。帶電體靠近不帶電導體會產生靜電感應。庫侖定律：兩電荷間的靜電力大小與電量乘積成正比，與距離平方成反比。</p>
+      <p class="core"><strong class="core-tag">核心直覺｜</strong>物質由帶正電質子與帶負電電子組成。摩擦使電子在不同物體間轉移，得電子者帶負電，失電子者帶正電。同性電荷相斥，異性電荷相吸。帶電體靠近不帶電導體會產生靜電感應。庫侖定律：兩電荷間的靜電力大小與電量乘積成正比，與距離平方成反比。</p>
     </div>
-    <aside class="a3-mnemonic-box">
-      <strong>記憶錨點與破題題眼</strong>
-      <p style="margin-bottom:.25rem;">① 抓基準：摩擦起電與電子轉移看仔細（絕緣體互相摩擦時發生「電子」轉移（質子不動）：得到電） ② 分左右：電荷作用對照定量延伸，關鍵就在「靜電感應與感應起電」 ③ 避陷阱：小心「摩擦起電並未創造新電荷，只是「負電荷（電子）」的」別中計 ④ 穩驗算：最後代回「定量庫侖平方反比可作延伸；先掌握電荷守恆、感應及」拿滿分！</p>
-      <p style="color:var(--muted);">題幹出現「絲絹摩擦玻璃棒／毛皮摩擦塑膠尺之電子轉移」、「多顆輕質保麗龍球靠近吸引或排斥推理電性」、「帶電棒靠近金屬導體進行靜電感應與接地感應起電步驟」或「段考延伸兩相同金屬球接觸均分電荷再改變距離求庫侖力比值」。</p>
-    </aside>
   </header>
 
-  <div class="a3-bento">
-    <!-- COLUMN 1: Visual Diagram + Full Key-Points Table + 3-Publisher Focus -->
-    <div class="a3-col">
-      <section class="a3-card">
-        <h2><span class="sec-num">01</span>視覺結構圖解（SVG）</h2>
-        <div class="a3-diagram-wrap">
+  <!-- Learning Outpost: Symmetric 2-Column Cue & Mnemonic Strip -->
+  <div class="prep-strip" aria-label="康乃爾提取線索與記憶口訣">
+    <div class="prep-box">
+      <div class="prep-box-label">▸ 康乃爾提取線索・考場題眼</div>
+      <p>題幹出現「絲絹摩擦玻璃棒／毛皮摩擦塑膠尺之電子轉移」、「多顆輕質保麗龍球靠近吸引或排斥推理電性」、「帶電棒靠近金屬導體進行靜電感應與接地感應起電步驟」或「段考延伸兩相同金屬球接觸均分電荷再改變距離求庫侖力比值」。</p>
+    </div>
+    <div class="prep-box mnemonic-box">
+      <div class="prep-box-label">★ 學霸記憶口訣錨點</div>
+      <p><span class="recall-target">① 抓基準：摩擦起電與電子轉移看仔細（絕緣體互相摩擦時發生「電子」轉移（質子不動）：得到電） ② 分左右：電荷作用對照定量延伸，關鍵就在「靜電感應與感應起電」 ③ 避陷阱：小心「摩擦起電並未創造新電荷，只是「負電荷（電子）」的」別中計 ④ 穩驗算：最後代回「定量庫侖平方反比可作延伸；先掌握電荷守恆、感應及」拿滿分！</span></p>
+    </div>
+  </div>
+
+  <!-- FIGURE 1: Concept Structure Visual Diagram -->
+  <section class="note-diagram-card">
+    <h2><span class="sec-num">01</span>視覺結構圖解（圖 1：建立核心直覺）</h2>
+
     <div class="diagram-box">
       <div class="diagram-header">
         <span class="diagram-icon">📐</span>
@@ -73,158 +83,278 @@
       </div>
       <div class="diagram-svg-wrap">
         <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="靜電感應與庫侖定律" xmlns="http://www.w3.org/2000/svg">
-    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+    <rect width="540" height="210" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/>
 
       <!-- Left: Electrostatic Induction -->
       <g transform="translate(30, 28)">
-        <rect width="235" height="135" rx="8" fill="#e8f3fa" stroke="#3b789e" stroke-width="1.5"/>
-        <text x="117" y="22" font-size="11.5" font-weight="800" fill="#3b789e" text-anchor="middle">【導體靜電感應 · 電荷分離】</text>
+        <rect width="235" height="135" rx="8" fill="var(--svg-tint-blue, #e8f3fa)" stroke="var(--svg-blue, #3b789e)" stroke-width="1.5"/>
+        <text x="117" y="22" font-size="11.5" font-weight="800" fill="var(--svg-blue, #3b789e)" text-anchor="middle">【導體靜電感應 · 電荷分離】</text>
         <!-- Charged rod (-) -->
-        <rect x="18" y="60" width="55" height="22" rx="6" fill="#faece8" stroke="#b84735" stroke-width="1.8"/>
-        <text x="45" y="75" font-size="11" font-weight="800" fill="#b84735" text-anchor="middle">− − −</text>
-        <text x="45" y="52" font-size="8.5" fill="#b84735" text-anchor="middle">帶負電棒靠近</text>
+        <rect x="18" y="60" width="55" height="22" rx="6" fill="var(--svg-tint-red, #faece8)" stroke="var(--svg-red, #b84735)" stroke-width="1.8"/>
+        <text x="45" y="75" font-size="11" font-weight="800" fill="var(--svg-red, #b84735)" text-anchor="middle">− − −</text>
+        <text x="45" y="52" font-size="8.5" fill="var(--svg-red, #b84735)" text-anchor="middle">帶負電棒靠近</text>
         <!-- Metal sphere -->
-        <ellipse cx="155" cy="71" rx="60" ry="30" fill="#ffffff" stroke="#1e3831" stroke-width="1.8"/>
-        <text x="118" y="75" font-size="12" font-weight="800" fill="#b84735" text-anchor="middle">＋＋</text>
-        <text x="190" y="75" font-size="12" font-weight="800" fill="#3b789e" text-anchor="middle">− −</text>
-        <text x="118" y="116" font-size="8.5" font-weight="700" fill="#b84735" text-anchor="middle">近端感應異性電</text>
-        <text x="190" y="116" font-size="8.5" font-weight="700" fill="#3b789e" text-anchor="middle">遠端感應同性電</text>
+        <ellipse cx="155" cy="71" rx="60" ry="30" fill="var(--svg-card, #ffffff)" stroke="var(--svg-ink, #1e3831)" stroke-width="1.8"/>
+        <text x="118" y="75" font-size="12" font-weight="800" fill="var(--svg-red, #b84735)" text-anchor="middle">＋＋</text>
+        <text x="190" y="75" font-size="12" font-weight="800" fill="var(--svg-blue, #3b789e)" text-anchor="middle">− −</text>
+        <text x="118" y="116" font-size="8.5" font-weight="700" fill="var(--svg-red, #b84735)" text-anchor="middle">近端感應異性電</text>
+        <text x="190" y="116" font-size="8.5" font-weight="700" fill="var(--svg-blue, #3b789e)" text-anchor="middle">遠端感應同性電</text>
       </g>
       <!-- Right: Coulomb's Law -->
       <g transform="translate(285, 28)">
-        <rect width="225" height="135" rx="8" fill="#fdf4e3" stroke="#c4821a" stroke-width="1.5"/>
-        <text x="112" y="22" font-size="11.5" font-weight="800" fill="#c4821a" text-anchor="middle">【庫侖定律 · 平方反比關係】</text>
-        <rect x="25" y="36" width="175" height="32" rx="6" fill="#ffffff" stroke="#c4821a"/>
-        <text x="112" y="57" font-size="13" font-weight="800" fill="#1e3831" text-anchor="middle">F ＝ k · (q₁ × q₂) / r²</text>
-        <text x="18" y="88" font-size="9" font-weight="700" fill="#1e3831">• 同性電相斥、異性電相吸（作用與反作用力）</text>
-        <text x="18" y="106" font-size="9" font-weight="700" fill="#b84735">• 帶電體亦可吸引「不帶電中性導體/紙屑」</text>
-        <text x="18" y="124" font-size="9" font-weight="700" fill="#2d5c48">• 移動的永遠是「電子 e⁻」，質子不動！</text>
+        <rect width="225" height="135" rx="8" fill="var(--svg-tint-amber, #fdf4e3)" stroke="var(--svg-amber, #c4821a)" stroke-width="1.5"/>
+        <text x="112" y="22" font-size="11.5" font-weight="800" fill="var(--svg-amber, #c4821a)" text-anchor="middle">【庫侖定律 · 平方反比關係】</text>
+        <rect x="25" y="36" width="175" height="32" rx="6" fill="var(--svg-card, #ffffff)" stroke="var(--svg-amber, #c4821a)"/>
+        <text x="112" y="57" font-size="13" font-weight="800" fill="var(--svg-ink, #1e3831)" text-anchor="middle">F ＝ k · (q₁ × q₂) / r²</text>
+        <text x="18" y="88" font-size="9" font-weight="700" fill="var(--svg-ink, #1e3831)">• 同性電相斥、異性電相吸（作用與反作用力）</text>
+        <text x="18" y="106" font-size="9" font-weight="700" fill="var(--svg-red, #b84735)">• 帶電體亦可吸引「不帶電中性導體/紙屑」</text>
+        <text x="18" y="124" font-size="9" font-weight="700" fill="var(--svg-teal, #2d5c48)">• 移動的永遠是「電子 e⁻」，質子不動！</text>
       </g>
-      <text x="270" y="190" font-size="10" font-weight="700" fill="#2d5c48" text-anchor="middle">防呆警語：兩物相互吸引時，可能為「異性電」或「一帶電一中性」；相互排斥則必為同性電</text>
+      <text x="270" y="190" font-size="10" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">防呆警語：兩物相互吸引時，可能為「異性電」或「一帶電一中性」；相互排斥則必為同性電</text>
 
   </svg>
       </div>
       <p class="diagram-caption">原子核內質子不可自由移動，起電現象皆為「負電荷（電子）」得失或轉移。距離減半時，庫侖靜電力增為 4 倍。</p>
     </div>
+
+  </section>
+
+  <!-- Core Knowledge Comparison Table + Concept Contrasts -->
+  <section class="note-section">
+    <h2><span class="sec-num">02</span>章節核心重點完整比較表<span class="sec-subtitle">108 課綱關鍵定義 × 課本實例</span></h2>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:21%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:34%;">課本實例與應用</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">摩擦起電與電子轉移</th><td><span class="recall-target">絕緣體互相摩擦時發生「電子」轉移（質子不動）：得到電子帶負電，失去電子帶正電</span></td><td><span class="recall-target">毛皮摩擦塑膠尺使尺帶負電；絲絹摩擦玻璃棒使玻璃棒帶正電；電量總和守恆</span></td></tr><tr><th scope="row">靜電感應與感應起電</th><td><span class="recall-target">帶電體靠近導體（不接觸）使導體近端感應異性電、遠端感應同性電；若配合接地再移開帶電體可永久帶異性電</span></td><td><span class="recall-target">接觸起電使導體帶同性電；感應起電（含接地）則使導體帶相反電性</span></td></tr><tr><th scope="row">庫侖靜電力定律</th><td><span class="recall-target">兩點電荷間靜電力 F = k·q₁q₂ / r²：與兩電量乘積成正比，與距離平方成反比</span></td><td><span class="recall-target">同性電相斥、異性電相吸；距離增為 2 倍，靜電力減為原本的 1/4</span></td></tr><tr><th scope="row">生活靜電與防護應用</th><td><span class="recall-target">冬季乾燥衣物靜電、油罐車鐵鏈接地導走靜電、高樓避雷針利用尖端放電引導雷電流入地</span></td><td><span class="recall-target">影印機碳粉吸附與靜電集塵器皆為利用靜電異性相吸原理的工程應用</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="contrast-block">
+      <div class="contrast-title">▲ 易混觀念紅綠燈辨析（考場最常搞混的成對概念）</div>
+      <div class="note-table-wrap">
+        <table class="note-table contrast-table">
+          <thead><tr><th style="width:23%;">易混成對概念</th><th style="width:45%;">關鍵分界與辨析</th><th style="width:32%;">經典對照實例</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">摩擦起電（絕緣體・電子轉移）vs. 感應起電（導體・先接地再撤帶電體・得異性電）vs. 接觸起電（直接相碰・得同性電）</th><td><span class="recall-target">① 摩擦起電：玻璃棒擦絲絹→絲絹搶走電子（絲絹帶負、玻璃棒帶正）；塑膠尺擦毛皮→塑膠尺搶走電子（尺帶負、毛皮帶正），兩者所得電量必等量異號！ ② 靜電感應：帶電體靠近不帶電導體時，近端感應出「異性電」、遠端出現「同性電」（總電量仍 0，移開帶電體立刻恢復原狀）；若在此時用手觸碰（接地）並先移開手指、最後才移走帶電體，就完成「感應起電」，導體永久帶上與帶電體相反的異性電！ ③ 接觸起電：帶電體直接碰觸導體分擔同種淨電荷，兩者帶同性電！</span></td><td><span class="recall-target">113 會考自然第 26 題（全國通過率僅 35%！）經典失誤：感應起電接地時，不管手指摸導體的近端還是遠端，自由電子永遠是從「遠端」流走或由大地補入中和遠端！而且一定要先放開手指，最後才移走帶電棒！若先移走帶電棒再放手，電子全跑回去又變回電中性！</span></td></tr><tr><th scope="row">帶電體吸引不帶電輕小物體（靜電感應）vs. 兩球「相吸」不等於必帶異性電！</th><td><span class="recall-target">兩物體靠近出現「互相排斥」→ 100% 保證兩者都帶電且為同性電！但若出現「互相吸引」→ 有兩種可能：① 兩者帶異性電；② 其中一者帶電、另一者根本不帶電（中性），因帶電體先誘發中性物體近端感應出異性電、遠端感應出同性電，因近端距離較近庫侖吸引力大於遠端排斥力，整體淨力表現為相吸！</span></td><td><span class="recall-target">會考邏輯推理必殺題：甲排斥乙、乙吸引丙 → 已知甲帶正電，則乙必帶正電，但丙可能是帶負電，也可能是不帶電（中性）！</span></td></tr><tr><th scope="row">庫侖定律「電量乘積正比・距離平方反比」（F ＝ k·Q₁Q₂ / r²）與接觸平分電量</th><td><span class="recall-target">兩點電荷間的靜電力互為「作用力與反作用力」，不管甲電量是乙的 10 倍還是 100 倍，甲給乙的靜電力大小永遠精準等於乙給甲的靜電力！當距離拉長為 2 倍時，靜電力縮為 1/4；距離縮短為 1/3 時，靜電力暴增為 9 倍！若兩相同金屬球原本帶 ＋6Q 與 −2Q，互相接觸後總電量 (＋6−2)＝＋4Q 會均分，分開後兩球各帶 ＋2Q 與 ＋2Q！</span></td><td><span class="recall-target">電量基本單位是「庫侖（C）」，1 個電子帶電量大小為 1.6 × 10⁻¹⁹ C（最小基本電量 e），任何物體帶電量必為 e 的整數倍（1 C 相當於約 6.25 × 10¹⁸ 個電子電量）！</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Publisher Comparison Horizontal Matrix -->
+  <section class="note-section pub-section">
+    <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材焦點對照</h2>
+    <div class="note-table-wrap">
+      <table class="note-table pub-table">
+        <thead><tr><th style="width:28%;">版本與編排焦點</th><th style="width:72%;">課本切入重點與學習提醒</th></tr></thead>
+        <tbody>
+          <tr><td><span class="pub-badge knsh">康軒</span><span class="pub-tag">從實例理解</span></td><td>摩擦起電與電子轉移：絕緣體互相摩擦時發生「電子」轉移（質子不動）：得到電子帶負電，失去電子帶正電。</td></tr><tr><td><span class="pub-badge hl">翰林</span><span class="pub-tag">比較判準</span></td><td>帶電體靠近導體（不接觸）使導體近端感應異性電、遠端感應同性電；若配合接地再移開帶電體可永久帶異性電｜實例與界線：接觸起電使導體帶同性電。</td></tr><tr><td><span class="pub-badge nani">南一</span><span class="pub-tag">動手推理</span></td><td>解題三步思維鏈：中性紙片的正負電總量原本相等，但帶電尺可使電荷分布偏移。 ➔ 靠近尺的一側出現較有利的異號分布，近端吸引大於遠端排斥，可使紙片被吸起。</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Deep Supplement & Boundary Verification Table (Core Units) -->
+  <section class="full-section">
+    <h2><span class="sec-num">04</span>深度補充與邊界檢核：靜電感應電荷分布、感應vs接觸起電步驟防呆與庫侖定律段考延伸</h2>
+    <ul class="deep-points">
+      <li>108 課綱核心強調：原子核內正電質子受強核力束縛不可移動，一切摩擦、接觸與感應起電皆僅由核外「帶負電電子」得失或位移造成！絕緣體靠摩擦起電（兩物帶等量異性電），金屬導體靠感應起電（帶異性電）或接觸起電（帶同性電）。</li><li>在判斷兩輕小球帶電性時務必嚴防「靜電感應吸引陷阱」：若甲、乙兩球互相排斥，兩球必帶同性電；但若甲、乙兩球互相吸引，除了「帶異性電」外，亦極可能是「其中一球帶電、另一球不帶電（中性導體或絕緣紙屑經靜電感應／極化被吸引）」！</li><li>【段考延伸補充】庫侖定律指出真空中兩點電荷間靜電力大小 F＝k×|q₁q₂|/r²（與電量乘積成正比、與距離平方成反比），且無論兩球電量是否相等，甲對乙的靜電力與乙對甲的靜電力互為作用力與反作用力，大小永遠 1：1 相等！</li>
+    </ul>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">摩擦起電電子流向</th><td><span class="recall-target">絲絹摩擦玻璃棒（玻璃棒＋、絲絹−）；毛皮摩擦塑膠棒（塑膠棒−、毛皮＋）</span></td><td><span class="recall-target">玻璃棒失去電子帶正電；塑膠棒獲得毛皮轉移的電子帶負電，總電量守恆</span></td></tr><tr><th scope="row">感應起電關鍵順序</th><td><span class="recall-target">負電棒靠近金屬球 ➔ 手指接地導走遠端電子 ➔ 先移開手指 ➔ 再移開負電棒</span></td><td><span class="recall-target">若先移開負電棒再移開手指，電子由地面流回金屬球，最終不帶電！</span></td></tr><tr><th scope="row">接觸起電電量平分</th><td><span class="recall-target">兩個完全相同金屬球分別帶 ＋6Q 與 −2Q，互相接觸後再分開</span></td><td><span class="recall-target">先電量代數相加中和（＋6Q−2Q＝＋4Q），再對稱平分各帶 ＋2Q</span></td></tr><tr><th scope="row">段考延伸：庫侖力</th><td><span class="recall-target">兩同尺寸金屬球帶 ＋4Q 與 −2Q 相距 r 吸力為 F，接觸後放回相距 2r</span></td><td><span class="recall-target">接觸後各帶 ＋Q，新斥力 F&#39;∝(1×1)/(2²)，故 F&#39;＝[1/(8×4)]F＝(1/32)F</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- FIGURE 2: Exam-Solving Decision & Strategy Flowchart SVG -->
+  <section class="note-diagram-card">
+    <h2><span class="sec-num">05</span>考場破題心智路線圖（圖 2：題型分流與解題決策）</h2>
+    <div class="diagram-box">
+    <div class="diagram-header">
+      <div class="diagram-title-group">
+        <strong>靜電現象與庫侖定律 · 考場解題四步心智路線圖</strong>
+        <span class="subtle">考場反射路徑：抓題眼 ➔ 分流題型 ➔ 套用破題策略 ➔ 避坑驗算</span>
+      </div>
+    </div>
+    <div class="diagram-svg-wrap">
+      <svg class="exam-flow-svg" viewBox="0 0 640 326" width="100%" style="height:auto" role="img" aria-label="靜電現象與庫侖定律 考場解題四步心智路線圖" xmlns="http://www.w3.org/2000/svg">
+        <rect x="1" y="1" width="638" height="324" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
+
+    <g transform="translate(14, 14)">
+      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#1a6345" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#e7f5ee"/>
+      <rect y="22" width="290" height="10" fill="#e7f5ee"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1a6345"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">01</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#1a6345">審題抓題眼（題幹關鍵訊號）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">題幹出現「絲絹摩擦玻璃棒／毛皮摩擦塑</tspan><tspan x="11" dy="18">膠尺之電子轉移」、「多顆輕質保麗龍球</tspan><tspan x="11" dy="18">靠近吸引或排斥推理電性」。</tspan>
+      </text>
+    </g><path d="M 308 92 L 327 92" stroke="#1a6345" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,92 325,87 325,97" fill="#1a6345"/>
+    <g transform="translate(336, 14)">
+      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#1d588a" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#e8f2fa"/>
+      <rect y="22" width="290" height="10" fill="#e8f2fa"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1d588a"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">02</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#16466f">鎖定必考題型（段考 × 會考）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">1. 摩擦起電電子得失配對與多顆保麗龍</tspan><tspan x="11" dy="18">球吸引／排斥邏輯鏈</tspan><tspan x="11" dy="18">2. 金屬導體靜電感應與手指接地「感應</tspan><tspan x="11" dy="18">起電」步驟順序及電子流向</tspan><tspan x="11" dy="18">3. 庫侖定律距離平方反比與兩相同金屬</tspan><tspan x="11" dy="18">球接觸均分電荷計算</tspan>
+      </text>
+    </g><path d="M 481 171.2 L 481 181.2 L 159 181.2 L 159 185.2" fill="none" stroke="#1d588a" stroke-width="2" stroke-linejoin="round"/><polygon points="159,191.2 154,183.2 164,183.2" fill="#1d588a"/>
+    <g transform="translate(14, 193.2)">
+      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#1c6b48" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#e8f6ef"/>
+      <rect y="22" width="290" height="10" fill="#e8f6ef"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1c6b48"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">03</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#155237">核心破題路徑（出手 SOP）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">微觀粒子一律牢記「只有帶負電的電子會</tspan><tspan x="11" dy="18">移動，原子核內帶正電的質子絕不移動！」</tspan><tspan x="11" dy="18">（帶正電＝失去電子，帶負電＝得到電子）</tspan><tspan x="11" dy="18">；判別輕小保麗龍球電性時。</tspan>
+      </text>
+    </g><path d="M 308 252.2 L 327 252.2" stroke="#c97b1e" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,252.2 325,247.2 325,257.2" fill="#c97b1e"/>
+    <g transform="translate(336, 193.2)">
+      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#c97b1e" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#fdf3e2"/>
+      <rect y="22" width="290" height="10" fill="#fdf3e2"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#9a5208"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">04</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#7d4105">紅燈避坑防線（必檢驗算）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">摩擦起電並未創造新電荷，只是「負電荷</tspan><tspan x="11" dy="18">（電子）」的轉移，原子核質子不會被摩</tspan><tspan x="11" dy="18">擦脫離；帶電體能吸引不帶電輕小物體是</tspan><tspan x="11" dy="18">由於「靜電感應」。</tspan>
+      </text>
+    </g>
+      </svg>
+    </div>
   </div>
-      </section>
+  </section>
 
-      <section class="a3-card">
-        <h2><span class="sec-num">02</span>章節核心重點完整比較表</h2>
-        <table class="a3-table">
-          <thead><tr><th style="width:22%;">辨識</th><th style="width:46%;">核心規則與定義</th><th style="width:32%;">實例核對</th></tr></thead>
-          <tbody>
-            <tr><td><strong>摩擦起電與電子轉移</strong></td><td><span class="recall-target">絕緣體互相摩擦時發生「電子」轉移（質子不動）：得到電子帶負電，失去電子帶正電</span></td><td><span class="recall-target">毛皮摩擦塑膠尺使尺帶負電；絲絹摩擦玻璃棒使玻璃棒帶正電；電量總和守恆</span></td></tr><tr><td><strong>靜電感應與感應起電</strong></td><td><span class="recall-target">帶電體靠近導體（不接觸）使導體近端感應異性電、遠端感應同性電；若配合接地再移開帶電體可永久帶異性電</span></td><td><span class="recall-target">接觸起電使導體帶同性電；感應起電（含接地）則使導體帶相反電性</span></td></tr><tr><td><strong>庫侖靜電力定律</strong></td><td><span class="recall-target">兩點電荷間靜電力 F = k·q₁q₂ / r²：與兩電量乘積成正比，與距離平方成反比</span></td><td><span class="recall-target">同性電相斥、異性電相吸；距離增為 2 倍，靜電力減為原本的 1/4</span></td></tr><tr><td><strong>生活靜電與防護應用</strong></td><td><span class="recall-target">冬季乾燥衣物靜電、油罐車鐵鏈接地導走靜電、高樓避雷針利用尖端放電引導雷電流入地</span></td><td><span class="recall-target">影印機碳粉吸附與靜電集塵器皆為利用靜電異性相吸原理的工程應用</span></td></tr>
-          </tbody>
-        </table>
-      </section>
-
-      <section class="a3-card accent-card">
-        <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材對照</h2>
-        <ul class="cue-pub-list" style="gap:.28rem;">
-          <li><b>康軒（從實例理解）：</b>摩擦起電與電子轉移：絕緣體互相摩擦時發生「電子」轉移（質子不動）：得到電子帶負電，失去電子帶正電。</li><li><b>翰林（比較判準）：</b>帶電體靠近導體（不接觸）使導體近端感應異性電、遠端感應同性電；若配合接地再移開帶電體可永久帶異性電｜實例與界線：接觸起電使導體帶同性電；感應起電（含接地）則使導體帶相反電性</li><li><b>南一（動手推理）：</b>解題三步思維鏈：中性紙片的正負電總量原本相等，但帶電尺可使電荷分布偏移。 ➔ 靠近尺的一側出現較有利的異號分布，近端吸引大於遠端排斥，可使紙片被吸起。</li>
-        </ul>
-      </section>
+  <!-- School Midterm & CAP Exam Archetypes (Full-Width Stacked Cards) -->
+  <section class="full-section" id="cap-prep">
+    <h2><span class="sec-num">06</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
+    <div class="exam-radar-bar">
+      <p><strong>【命題定位】</strong>近七年會考（109～115）考查 5 次 · 九下第一次段考必考重點、會考電學入門高頻題（國三下 · 第一次段考）</p>
+      <p><strong>【會考實況】</strong>依 109–115 年會考題目與單元對應整理，本單元「靜電現象與庫侖定律」七年累計出題 3 題（111–115 年官方統計平均通過率約 53%），年度分布為 110年1題、113年1題、114年1題，代表真題包括：114 年自然第 10 題（官方通過率 72%，評量目標：能了解庫倫定律的意義）。</p>
+      <p><strong>【核心破題心法】</strong><span class="recall-target">微觀粒子一律牢記「只有帶負電的電子會移動，原子核內帶正電的質子絕不移動！」（帶正電＝失去電子，帶負電＝得到電子）；判別輕小保麗龍球電性時，謹記「兩球相斥必帶同性電，但兩球相吸可能是異性電，也可能是其中一顆不帶電（靜電感應相吸）！」</span></p>
     </div>
-
-    <!-- COLUMN 2: School/CAP Exam Archetypes + Deep Supplement Table + Pitfall Defense -->
-    <div class="a3-col">
-      <section class="a3-card">
-        <h2><span class="sec-num">04</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
-        <p style="font-size:.79rem;margin-bottom:.38rem;"><strong>破題核心策略：</strong>微觀粒子一律牢記「只有帶負電的電子會移動，原子核內帶正電的質子絕不移動！」（帶正電＝失去電子，帶負電＝得到電子）；判別輕小保麗龍球電性時，謹記「兩球相斥必帶同性電，但兩球相吸可能是異性電，也可能是其中一顆不帶電（靜電感應相吸）！」</p>
-        <div class="a3-arch-list">
-          <div class="a3-arch-item">
-            <div class="a3-arch-head"><span class="pill">段考題型 I</span><strong>摩擦起電電子得失配對與多顆保麗龍球吸引／排斥邏輯鏈</strong><span class="quiet">（九下第一次段考必考基礎觀念與電性推理題）</span></div>
-            <div>回推必備知識：絲絹摩擦玻璃棒時，玻璃棒失去電子帶正電、絲絹得到等量電子帶負電（電荷守恆）；毛皮摩擦塑膠尺時，塑膠尺得電子帶負電、毛皮失電子帶正電。由於帶電體靠近電中性輕小物質會產生「近端異性電、遠端同性電」的靜電感應而相吸，故「相斥 ⇒ 兩者必帶同種電荷」、「相吸 ⇒ 兩者帶異種電荷，或一帶電一電中性」！</div>
-            <div class="a3-arch-sop">⚡ SOP：第 1 步先找出題幹中所有「互相排斥」的配對，鎖定它們必定都帶非零電荷且電性相同 ➔ 第 2 步由已知帶電棒（玻璃棒＋、塑膠棒−）順藤摸瓜推出確定電性 ➔ 第 3 步遇到僅有「被吸引」紀錄的球，務必保留「異性電或不帶電」兩種可能。</div>
-          </div><div class="a3-arch-item">
-            <div class="a3-arch-head"><span class="pill">段考題型 II</span><strong>金屬導體靜電感應與手指接地「感應起電」步驟順序及電子流向</strong><span class="quiet">（九下第一次段考高頻實驗步驟排序題）</span></div>
-            <div>回推必備知識：感應起電最終使金屬球帶與外加帶電體「相反（異性）」的電荷（接觸起電則帶「相同（同性）」電荷）！當帶負電棒靠近金屬球左側時，自由電子被排斥到右側，手指接地時多餘電子被斥入地球；若帶正電棒靠近左側，接地時地球自由電子被吸引流入金屬球中和遠端正電。關鍵收尾：必須「先移開手指（切斷接地），再移開帶電棒」，順序顛倒則恢復電中性前功盡棄！</div>
-            <div class="a3-arch-sop">⚡ SOP：第 1 步判斷外加帶電棒正負號，決定接地時電子是「被排斥入地（負棒）」或「被吸引上來（正棒）」 ➔ 第 2 步嚴格檢查最後兩步必為「先斷接地、後撤帶電棒」 ➔ 第 3 步確認最終金屬球電性與帶電棒相反。</div>
-          </div><div class="a3-arch-item">
-            <div class="a3-arch-head"><span class="pill">段考題型 III</span><strong>庫侖定律距離平方反比與兩相同金屬球接觸均分電荷計算</strong><span class="quiet">（九下第一次段考進階挑戰題（Kc-IV-2 段考延伸））</span></div>
-            <div>回推必備知識（段考延伸 Kc-IV-2）：庫侖定律指出兩點電荷間靜電力大小與「兩電量乘積 |q₁q₂| 成正比」，與「距離平方 r² 成反比」（F ∝ |q₁q₂| / r²）。當兩顆材質大小完全相同的金屬球接觸時，正負電荷會「先依正負號代數相加抵銷，剩餘淨電量再除以 2 均分」，絕不可忽略負號直接把絕對值相加！</div>
-            <div class="a3-arch-sop">⚡ SOP：第 1 步先算接觸後每球新電量 q&#39; ＝ (q₁ ＋ q₂) ÷ 2（務必帶入正負號！）並判定相吸變相斥 ➔ 第 2 步列出新舊電量乘積比 (|q&#39;·q&#39;|) / (|q₁·q₂|) ➔ 第 3 步除以距離平方比 (r&#39; / r)² 得出最終倍數。</div>
-          </div>
+    <div class="archetype-stack">
+      <div class="archetype-card">
+        <div class="arch-header">
+          <span class="pill">段考題型 I</span>
+          <strong class="arch-title">摩擦起電電子得失配對與多顆保麗龍球吸引／排斥邏輯鏈</strong>
+          <span class="arch-timing">九下第一次段考必考基礎觀念與電性推理題</span>
         </div>
-      </section>
-
-      <section class="a3-card">
-        <h2><span class="sec-num">05</span>深度補充判準表：靜電感應電荷分布、感應vs接觸起電步驟防呆與庫侖定律段考延伸</h2>
-        <p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">108 課綱核心強調：原子核內正電質子受強核力束縛不可移動，一切摩擦、接觸與感應起電皆僅由核外「帶負電電子」得失或位移造成！絕緣體靠摩擦起電（兩物帶等量異性電），金屬導體靠感應起電（帶異性電）或接觸起電（帶同性電）。</p><p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">在判斷兩輕小球帶電性時務必嚴防「靜電感應吸引陷阱」：若甲、乙兩球互相排斥，兩球必帶同性電；但若甲、乙兩球互相吸引，除了「帶異性電」外，亦極可能是「其中一球帶電、另一球不帶電（中性導體或絕緣紙屑經靜電感應／極化被吸引）」！</p><p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">【段考延伸補充】庫侖定律指出真空中兩點電荷間靜電力大小 F＝k×|q₁q₂|/r²（與電量乘積成正比、與距離平方成反比），且無論兩球電量是否相等，甲對乙的靜電力與乙對甲的靜電力互為作用力與反作用力，大小永遠 1：1 相等！</p>
-        <table class="a3-table">
-          <thead><tr><th style="width:24%;">辨識</th><th style="width:42%;">做法與公式</th><th style="width:34%;">檢核防線</th></tr></thead>
-          <tbody>
-            <tr><td><strong>摩擦起電電子流向</strong></td><td><span class="recall-target">絲絹摩擦玻璃棒（玻璃棒＋、絲絹−）；毛皮摩擦塑膠棒（塑膠棒−、毛皮＋）</span></td><td><span class="recall-target">玻璃棒失去電子帶正電；塑膠棒獲得毛皮轉移的電子帶負電，總電量守恆</span></td></tr><tr><td><strong>感應起電關鍵順序</strong></td><td><span class="recall-target">負電棒靠近金屬球 ➔ 手指接地導走遠端電子 ➔ 先移開手指 ➔ 再移開負電棒</span></td><td><span class="recall-target">若先移開負電棒再移開手指，電子由地面流回金屬球，最終不帶電！</span></td></tr><tr><td><strong>接觸起電電量平分</strong></td><td><span class="recall-target">兩個完全相同金屬球分別帶 ＋6Q 與 −2Q，互相接觸後再分開</span></td><td><span class="recall-target">先電量代數相加中和（＋6Q−2Q＝＋4Q），再對稱平分各帶 ＋2Q</span></td></tr><tr><td><strong>段考延伸：庫侖力</strong></td><td><span class="recall-target">兩同尺寸金屬球帶 ＋4Q 與 −2Q 相距 r 吸力為 F，接觸後放回相距 2r</span></td><td><span class="recall-target">接觸後各帶 ＋Q，新斥力 F&#39;∝(1×1)/(2²)，故 F&#39;＝[1/(8×4)]F＝(1/32)F</span></td></tr>
-          </tbody>
-        </table>
-      </section>
-
-      <section class="a3-card warn-card">
-        <h2><span class="sec-num">06</span>易錯避坑雷達與防呆驗算</h2>
-        <p style="font-size:.8rem;line-height:1.46;">摩擦起電並未創造新電荷，只是「負電荷（電子）」的轉移，原子核質子不會被摩擦脫離；帶電體能吸引不帶電輕小物體是由於「靜電感應」。</p>
-        <p style="font-size:.78rem;margin-top:.32rem;padding-top:.28rem;border-top:1px dashed var(--warn-border);color:var(--muted);"><strong>防呆驗算：</strong>定量庫侖平方反比可作延伸；先掌握電荷守恆、感應及吸引不能唯一判電性的核心觀念。</p>
-      </section>
+        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：絲絹摩擦玻璃棒時，玻璃棒失去電子帶正電、絲絹得到等量電子帶負電（電荷守恆）；毛皮摩擦塑膠尺時，塑膠尺得電子帶負電、毛皮失電子帶正電。由於帶電體靠近電中性輕小物質會產生「近端異性電、遠端同性電」的靜電感應而相吸，故「相斥 ⇒ 兩者必帶同種電荷」、「相吸 ⇒ 兩者帶異種電荷，或一帶電一電中性」！</p>
+        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步先找出題幹中所有「互相排斥」的配對，鎖定它們必定都帶非零電荷且電性相同 ➔ 第 2 步由已知帶電棒（玻璃棒＋、塑膠棒−）順藤摸瓜推出確定電性 ➔ 第 3 步遇到僅有「被吸引」紀錄的球，務必保留「異性電或不帶電」兩種可能。</span></p>
+      </div><div class="archetype-card">
+        <div class="arch-header">
+          <span class="pill">段考題型 II</span>
+          <strong class="arch-title">金屬導體靜電感應與手指接地「感應起電」步驟順序及電子流向</strong>
+          <span class="arch-timing">九下第一次段考高頻實驗步驟排序題</span>
+        </div>
+        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：感應起電最終使金屬球帶與外加帶電體「相反（異性）」的電荷（接觸起電則帶「相同（同性）」電荷）！當帶負電棒靠近金屬球左側時，自由電子被排斥到右側，手指接地時多餘電子被斥入地球；若帶正電棒靠近左側，接地時地球自由電子被吸引流入金屬球中和遠端正電。關鍵收尾：必須「先移開手指（切斷接地），再移開帶電棒」，順序顛倒則恢復電中性前功盡棄！</p>
+        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步判斷外加帶電棒正負號，決定接地時電子是「被排斥入地（負棒）」或「被吸引上來（正棒）」 ➔ 第 2 步嚴格檢查最後兩步必為「先斷接地、後撤帶電棒」 ➔ 第 3 步確認最終金屬球電性與帶電棒相反。</span></p>
+      </div><div class="archetype-card">
+        <div class="arch-header">
+          <span class="pill">段考題型 III</span>
+          <strong class="arch-title">庫侖定律距離平方反比與兩相同金屬球接觸均分電荷計算</strong>
+          <span class="arch-timing">九下第一次段考進階挑戰題（Kc-IV-2 段考延伸）</span>
+        </div>
+        <p class="arch-know"><strong>必備知識：</strong>回推必備知識（段考延伸 Kc-IV-2）：庫侖定律指出兩點電荷間靜電力大小與「兩電量乘積 |q₁q₂| 成正比」，與「距離平方 r² 成反比」（F ∝ |q₁q₂| / r²）。當兩顆材質大小完全相同的金屬球接觸時，正負電荷會「先依正負號代數相加抵銷，剩餘淨電量再除以 2 均分」，絕不可忽略負號直接把絕對值相加！</p>
+        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步先算接觸後每球新電量 q&#39; ＝ (q₁ ＋ q₂) ÷ 2（務必帶入正負號！）並判定相吸變相斥 ➔ 第 2 步列出新舊電量乘積比 (|q&#39;·q&#39;|) / (|q₁·q₂|) ➔ 第 3 步除以距離平方比 (r&#39; / r)² 得出最終倍數。</span></p>
+      </div>
     </div>
+  </section>
 
-    <!-- COLUMN 3: Worked Example + Full 5-Step Exam Solution + Active Recall & Spaced Repetition -->
-    <div class="a3-col">
-      <section class="a3-card">
-        <h2><span class="sec-num">07</span>實戰典範例題與完整五步詳解</h2>
+  <!-- Worked Reasoning + Pitfall Defense Radar (Balanced 2-Column Strip) -->
+  <div class="dual-strip">
+    <section class="work-card">
+      <h2><span class="sec-num">07</span>示範與推理</h2>
+      <p class="ex-prompt">帶負電塑膠尺吸起原本中性的小紙片，紙片是否一定先帶正電？</p>
+      <ol class="steps"><li><span class="recall-target">中性紙片的正負電總量原本相等，但帶電尺可使電荷分布偏移。</span></li><li><span class="recall-target">靠近尺的一側出現較有利的異號分布，近端吸引大於遠端排斥，可使紙片被吸起。</span></li><li><span class="recall-target">因此吸引現象不必要求紙片原先已有淨正電。</span></li></ol>
+    </section>
+    <section class="pitfall-card">
+      <h2><span class="sec-num">08</span>易錯避坑雷達</h2>
+      <p>摩擦起電並未創造新電荷，只是「負電荷（電子）」的轉移，原子核質子不會被摩擦脫離；帶電體能吸引不帶電輕小物體是由於「靜電感應」。</p>
+      <p class="supp-tip"><strong>【防呆驗算檢核】</strong>定量庫侖平方反比可作延伸；先掌握電荷守恆、感應及吸引不能唯一判電性的核心觀念。</p>
 
-          <div class="a3-practice-stem">
-            <strong>【會考經典觀念原型改編】摩擦起電與多顆輕質保麗龍球交互作用電性推理：</strong>實驗室天花板以絕緣細線分別懸掛甲、乙、丙、丁、戊五顆輕質保麗龍球。小華先拿一根「經絲絹摩擦過的玻璃棒」接觸原本不帶電的甲球後移開，接著將這五顆球兩兩靠近（未發生接觸）測試靜電交互作用，觀察紀錄如下：
+    </section>
+  </div>
+
+  <!-- Authentic 5-Step Exam Practice (Core Units) OR CAP Pattern Variation (Supplements) -->
+  <section class="full-section">
+    <h2><span class="sec-num">09</span>實戰典範例題與五步階梯詳解</h2>
+    <div class="exam-worked-box">
+      <p class="exam-worked-stem">【會考經典觀念原型改編】摩擦起電與多顆輕質保麗龍球交互作用電性推理：實驗室天花板以絕緣細線分別懸掛甲、乙、丙、丁、戊五顆輕質保麗龍球。小華先拿一根「經絲絹摩擦過的玻璃棒」接觸原本不帶電的甲球後移開，接著將這五顆球兩兩靠近（未發生接觸）測試靜電交互作用，觀察紀錄如下：
 ① 甲球與乙球互相排斥；
 ② 乙球與丙球互相吸引；
 ③ 丙球與丁球互相排斥；
 ④ 乙球與戊球互相吸引（戊球未與其他球測試）。
-根據上述實驗紀錄，關於乙、丙、丁、戊四顆保麗龍球的帶電狀態，下列推論何者完全正確？
-            <ul class="a3-practice-opts"><li><strong>(A)</strong> 乙帶正電、丙可能不帶電、丁帶負電、戊必帶負電</li><li><strong>(B)</strong> 乙帶負電、丙必帶正電、丁必帶正電，且戊可能帶正電或不帶電</li><li><strong>(C)</strong> 乙帶正電、丙必帶負電、丁必帶負電，且戊可能帶負電或電中性不帶電</li><li><strong>(D)</strong> 乙帶正電、丙必帶負電、丁必帶負電，且戊必帶負電</li></ul>
-          </div>
-          <p style="font-size:.78rem;color:var(--accent);font-weight:750;margin-bottom:.22rem;">正確答案：(C) · 五步階梯解析</p>
-          <ol class="a3-steps-5"><li><span class="recall-target">【第 1 步：審題定位 · 題眼與已知】審讀起點條件與四條交互作用鏈：起點為「絲絹摩擦過的玻璃棒接觸甲球」；關鍵推理線索在於同時出現「相斥（①甲斥乙、③丙斥丁）」與「相吸（②乙吸丙、④乙吸戊）」，必須利用「相斥必帶同性電」回推「相吸」是否能排除不帶電的可能！</span></li><li><span class="recall-target">【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱靜電現象與電荷作用規律（Kc-IV-1、Kc-IV-2）：
+根據上述實驗紀錄，關於乙、丙、丁、戊四顆保麗龍球的帶電狀態，下列推論何者完全正確？</p>
+      <ul class="exam-worked-opts"><li><strong>(A)</strong> 乙帶正電、丙可能不帶電、丁帶負電、戊必帶負電</li><li><strong>(B)</strong> 乙帶負電、丙必帶正電、丁必帶正電，且戊可能帶正電或不帶電</li><li><strong>(C)</strong> 乙帶正電、丙必帶負電、丁必帶負電，且戊可能帶負電或電中性不帶電</li><li><strong>(D)</strong> 乙帶正電、丙必帶負電、丁必帶負電，且戊必帶負電</li></ul>
+      <details class="answer-panel">
+        <summary>✓ 正確答案（C）· 展開五步階梯詳解</summary>
+        <div class="answer-body">
+          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】審讀起點條件與四條交互作用鏈：起點為「絲絹摩擦過的玻璃棒接觸甲球」；關鍵推理線索在於同時出現「相斥（①甲斥乙、③丙斥丁）」與「相吸（②乙吸丙、④乙吸戊）」，必須利用「相斥必帶同性電」回推「相吸」是否能排除不帶電的可能！</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱靜電現象與電荷作用規律（Kc-IV-1、Kc-IV-2）：
 1. 摩擦與接觸起電：絲絹摩擦玻璃棒時，玻璃棒失去負電子而帶「正電（＋）」；正電玻璃棒接觸甲球（接觸起電），使甲球亦帶「正電（＋）」。
-2. 吸引與排斥判準：不帶電（電中性）的輕小保麗龍球受帶電體靜電感應只會發生「吸引」，絕不可能與任何物體發生靜電「排斥」！因此兩球相斥代表「兩球必定都帶電且電性相同」；兩球相吸則代表「一正一負異性電」或「一帶電、另一不帶電」。</span></li><li><span class="recall-target">【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+2. 吸引與排斥判準：不帶電（電中性）的輕小保麗龍球受帶電體靜電感應只會發生「吸引」，絕不可能與任何物體發生靜電「排斥」！因此兩球相斥代表「兩球必定都帶電且電性相同」；兩球相吸則代表「一正一負異性電」或「一帶電、另一不帶電」。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
 1. 定甲與乙：甲球帶正電（＋）；由①「甲排斥乙」，同性電相斥，推知乙球必帶「正電（＋）」。
 2. 聯立②與③定丙與丁：單看②「乙（＋）吸引丙」，丙原本可能帶負電或不帶電；但緊接著看③「丙排斥丁」！既然丙能與丁發生排斥，證明丙與丁「絕對不可能不帶電」，兩者必定帶同種非零電荷！回頭代入②，帶正電的乙吸引確定帶電的丙，故丙必帶「負電（−）」，且與丙相斥的丁也必帶「負電（−）」。
-3. 定戊：由④「乙（＋）吸引戊」，因戊沒有任何排斥其他球的紀錄，故戊球可能帶「負電（−）」，也可能是「電中性不帶電」，完全符合選項 (C)。</span></li><li><span class="recall-target">【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+3. 定戊：由④「乙（＋）吸引戊」，因戊沒有任何排斥其他球的紀錄，故戊球可能帶「負電（−）」，也可能是「電中性不帶電」，完全符合選項 (C)。</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
 • 選項 (A) 錯誤：只看②就草率宣稱「丙可能不帶電」，忽略了③「丙排斥丁」已經鐵證如山排除丙不帶電的可能性（不帶電的丙絕無法排斥丁），且對戊的判斷漏掉不帶電。
 • 選項 (B) 錯誤：起點背反！誤把「絲絹摩擦玻璃棒」記成玻璃棒帶負電（實為毛皮摩擦塑膠棒才帶負電），導致整條正負號鏈全部顛倒。
-• 選項 (D) 錯誤：掉入會考頭號陷阱「看到乙（＋）吸引戊就斷言戊必帶負電」，忘記帶電體透過靜電感應同樣能吸引電中性的保麗龍球！</span></li><li><span class="recall-target">【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版皆傳授記憶諧音口訣：「絲玻正（撕破政／絲絹摩擦玻璃棒玻璃帶正電）、毛塑負（魔術師父／毛皮摩擦塑膠尺塑膠帶負電）」！遇到多球推理題，永遠先把所有「排斥」畫雙線綁定同號非零電荷，再處理「吸引」。</span></li></ol>
-
-      </section>
-
-      <section class="a3-card">
-        <h2><span class="sec-num">08</span>闔上筆記，試著回想（主動提取自測）</h2>
-        <ol class="questions">
-          <li>絲絹摩擦玻璃棒後，玻璃棒帶正電，關於摩擦過程中的微觀轉移敘述何者正確？<ul class="options"><li>A．質子從絲絹轉移到玻璃棒</li><li>B．電子從玻璃棒轉移到絲絹</li><li>C．玻璃棒創造出了額外的正電荷</li><li>D．絲絹失去了所有負電荷</li></ul></li><li>兩帶電體間之靜電力為 F。若兩電荷的電量皆維持不變，而將兩者間的距離拉大為原來的 3 倍，則彼此間的靜電力變為？<ul class="options"><li>A．3 F</li><li>B．9 F</li><li>C．1/3 F</li><li>D．1/9 F</li></ul></li>
-          <li><strong>遷移任務：</strong>用氣球在頭髮上摩擦數次後靠近細小水流，觀察水流是否發生偏折，並解釋靜電吸引的成因。</li>
-        </ol>
-        <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
-        <details class="answer-panel">
-          <summary>參考解答與自評</summary>
-          <div class="answer-body">
-            <p><strong>第 1 題：</strong>B（電子從玻璃棒轉移到絲絹）。固體摩擦起電是核外電子的移動。玻璃棒失去電子帶正電，絲絹得到電子帶等量負電。</p><p><strong>第 2 題：</strong>D（1/9 F）。依庫侖定律 F∝(q₁q₂)/r²，距離 r 變為 3 倍時，分母 r² 變為 9 倍，因此靜電力減為原來的 1/9。</p>
-          </div>
-        </details>
-        <div class="sr-bar">
-          <span><strong>1/3/7/14 天科學複習</strong> <small class="quiet screen-only" id="sr-status"></small></span>
-          <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
-            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1</label>
-            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3</label>
-            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7</label>
-            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14</label>
-          </div>
-          <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+• 選項 (D) 錯誤：掉入會考頭號陷阱「看到乙（＋）吸引戊就斷言戊必帶負電」，忘記帶電體透過靜電感應同樣能吸引電中性的保麗龍球！</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版皆傳授記憶諧音口訣：「絲玻正（撕破政／絲絹摩擦玻璃棒玻璃帶正電）、毛塑負（魔術師父／毛皮摩擦塑膠尺塑膠帶負電）」！遇到多球推理題，永遠先把所有「排斥」畫雙線綁定同號非零電荷，再處理「吸引」。</li></ol>
         </div>
-      </section>
-
+      </details>
     </div>
-  </div>
+  </section>
 
-  <footer class="a3-footer">
-    <div><strong>課綱依據：</strong><a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf" target="_blank" rel="noopener">十二年國教自然科學課程綱要</a>（Kc-IV-1 p.32、Kc-IV-2 p.32、tr-IV-1 p.25） ｜ 核心為靜電與電荷吸引排斥；庫侖定律的定量平方反比計算列為延伸。</div>
-    <div><strong>延伸資源：</strong><a href="https://www.junyiacademy.org/topics/cooc" target="_blank" rel="noopener">均一｜酷課雲學科專區</a> · 知行學院 A3 橫式全景講義</div>
+  <!-- Active Recall Self-Test + Myth Buster + Handwriting Lines + 1/3/7/14 Spaced Repetition -->
+  <section class="recall-section">
+    <h2><span class="sec-num">10</span>闔上筆記，試著回想（主動提取自測）</h2>
+    <ol class="questions">
+      <li>絲絹摩擦玻璃棒後，玻璃棒帶正電，關於摩擦過程中的微觀轉移敘述何者正確？<ul class="options"><li>A．質子從絲絹轉移到玻璃棒</li><li>B．電子從玻璃棒轉移到絲絹</li><li>C．玻璃棒創造出了額外的正電荷</li><li>D．絲絹失去了所有負電荷</li></ul></li><li>兩帶電體間之靜電力為 F。若兩電荷的電量皆維持不變，而將兩者間的距離拉大為原來的 3 倍，則彼此間的靜電力變為？<ul class="options"><li>A．3 F</li><li>B．9 F</li><li>C．1/3 F</li><li>D．1/9 F</li></ul></li>
+      <li><strong>費曼遷移任務：</strong>用氣球在頭髮上摩擦數次後靠近細小水流，觀察水流是否發生偏折，並解釋靜電吸引的成因。</li>
+    </ol>
+    <div class="quick-myth-box">
+      <strong>⚡ 一句破迷思快問快答：</strong>兩點電荷各加倍，距離也加倍，電力大小如何變？<br>
+      <span class="quiet">思考提示：分別算電量乘積與距離平方的倍率。</span>
+    </div>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+    <details class="answer-panel">
+      <summary>參考解答與自評</summary>
+      <div class="answer-body">
+        <p><strong>第 1 題：</strong>B（電子從玻璃棒轉移到絲絹）。固體摩擦起電是核外電子的移動。玻璃棒失去電子帶正電，絲絹得到電子帶等量負電。</p><p><strong>第 2 題：</strong>D（1/9 F）。依庫侖定律 F∝(q₁q₂)/r²，距離 r 變為 3 倍時，分母 r² 變為 9 倍，因此靜電力減為原來的 1/9。</p>
+        <p><strong>一句破迷思解答：</strong>電量乘積變四倍，距離平方也變四倍，兩者相除倍率為一。介質不變時電力大小相同。</p>
+        <p><strong>進階自測參考：</strong>有甲、乙、丙、丁四顆懸掛的輕質保麗龍球（表面包覆鋁箔），已知甲球帶正電。實驗觀察發現：甲排斥乙、乙吸引丙、丙排斥丁。試判斷乙、丙、丁三球的帶電性各為何？（提示：同時檢驗吸引與排斥條件） ➔ 1. 甲帶正電且「甲排斥乙」：同性電才相斥，故乙球必帶「正電」。2. 跳看「丙排斥丁」：兩球能互相排斥，證明丙與丁皆必定帶電（不可能是中性不帶電！）且帶同性電。3. 回看「乙（正電）吸引丙」：既然已由第 2 點確認丙必帶電，排除丙不帶電之可能性，故丙必帶與乙相反的「負電」，進而推得與丙相斥的丁球亦必帶「負電」。結論：乙帶正電，丙、丁皆帶負電。</p>
+        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
+      </div>
+    </details>
+    <div class="sr-bar">
+      <span><strong>科學間隔複習追蹤（1 / 3 / 7 / 14 天）</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      </div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+    </div>
+  </section>
+
+  <!-- Official 108 Curriculum Citations & Links -->
+  <footer>
+    <p><strong>課綱依據</strong>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf" target="_blank" rel="noopener">十二年國教自然科學課程綱要</a>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=32" target="_blank" rel="noopener">Kc-IV-1（PDF 32 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=32" target="_blank" rel="noopener">Kc-IV-2（PDF 32 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=25" target="_blank" rel="noopener">tr-IV-1（PDF 25 頁）</a></p>
+    <p><strong>國中課綱範圍</strong>　核心為靜電與電荷吸引排斥；庫侖定律的定量平方反比計算列為延伸。</p>
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/cooc" target="_blank" rel="noopener">均一｜酷課雲學科專區</a> · 知行學院學霸講義 A4 主版（A3 版等比放大 141%）</p>
+    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/physics-11">靜電現象與庫侖定律</a></p>
   </footer>
 </article>
   <nav class="chapter-seq-nav screen-only" aria-label="同科目 A3 上下章導覽">

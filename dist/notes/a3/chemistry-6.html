@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
-  <title>氧化還原、有機物與材料（A3 橫式全景總整理）｜知行學院重點筆記</title>
+  <meta name="description" content="知行學院國中 108 課綱學霸重點講義（教科書級大字排版 × 雙視覺圖解 × 完整課綱與考題攻略），提供網頁版、A4 主版與 A3 等比放大版 PDF。">
+  <title>氧化還原、有機物與材料（A3 等比放大版講義）｜知行學院重點筆記</title>
   <link rel="stylesheet" href="../notes-a3.css">
   <script src="../notes.js" defer></script>
 </head>
@@ -21,17 +21,21 @@
 <main id="main" class="a3-shell">
   <div class="note-toolbar screen-only">
     <div class="actions">
-      <a class="button" download href="../pdf-a3/chemistry-6.pdf">⬇ 下載 A3 橫式全景 PDF</a>
-      <a class="button outline" href="../chapters/chemistry-6.html">📄 切換 A4 閱讀版</a>
+      <a class="button" download href="../pdf-a3/chemistry-6.pdf">⬇ 下載 A3 放大版 PDF</a>
+      <a class="button outline" href="../chapters/chemistry-6.html">📄 切換 A4 標準版</a>
       <a class="button outline" download href="../pdf/chemistry-6.pdf">⬇ 下載 A4 PDF</a>
       <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
-      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A3 橫式</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A3 放大版</button>
     </div>
     <a href="../index.html?subject=chemistry#catalog" class="quiet">← 回理化・化學目錄</a>
   </div>
-  <article class="a3-sheet" data-note-id="chemistry-6">
-  <header class="a3-banner">
-    <div class="note-head-icon"><svg class="subject-vector-icon" width="48" height="48" viewBox="0 0 64 64" role="img" aria-label="理化・化學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+  <div class="a3-scale-notice screen-only">
+    <span><strong>🔍 A3 等比放大版（297 × 420 mm）</strong>｜直接將 A4 完整講義無損放大 141.4%，分頁結構與圖表比例 100% 一致，字體更大、留白更寬敞，適合教室投影、大紙手寫筆記與護眼閱讀。</span>
+  </div>
+  <article class="note" data-note-id="chemistry-6" data-domain="自然科學">
+  <!-- Editorial Header -->
+  <header class="note-head">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="理化・化學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
     <rect x="2" y="2" width="60" height="60" rx="16" fill="#f5f3ff" stroke="#6d28d9" stroke-opacity="0.28" stroke-width="1.6"/>
 
         <path d="M26 13 L38 13 M28 13 L28 24 L15 47 Q13 51 18 51 L46 51 Q51 51 49 47 L36 24 L36 13" fill="#fff" stroke="#6d28d9" stroke-width="2.2" stroke-linejoin="round"/>
@@ -41,28 +45,34 @@
         <circle cx="32" cy="28" r="1.8" fill="#6d28d9"/>
 
   </svg></div>
-    <div class="a3-banner-title">
+    <div class="note-head-text">
       <div class="note-head-meta">
-        <span class="metadata">理化・化學 · 國三下學期 · A3 橫式全景複習講義</span>
+        <span class="metadata">自然科學領域 · 理化・化學 · 國三下學期</span>
         <span class="pill">核心章節講義</span>
         <span class="pill">108 課綱 Jc-IV-1 · Jf-IV-2 · tr-IV-1</span>
+        <span class="pill cap-hot">🔥 會考近七年 8 題</span>
       </div>
       <h1>氧化還原、有機物與材料</h1>
-      <p class="core">國中可先用與氧結合、失去氧理解部分氧化還原。燃燒需要燃料、助燃物與適當溫度。有機材料的特性與用途相關，選材還需思考環境成本。</p>
+      <p class="core"><strong class="core-tag">核心直覺｜</strong>國中可先用與氧結合、失去氧理解部分氧化還原。燃燒需要燃料、助燃物與適當溫度。有機材料的特性與用途相關，選材還需思考環境成本。</p>
     </div>
-    <aside class="a3-mnemonic-box">
-      <strong>記憶錨點與破題題眼</strong>
-      <p style="margin-bottom:.25rem;">① 抓基準：烴類（碳氫化合物）看仔細（僅含碳與氫兩元素，難溶於水、燃燒生成 CO₂ 與 H） ② 分左右：氧化還原對照有機材料，關鍵就在「醇類特性」 ③ 避陷阱：小心「不是所有含碳化合物都分類為有機物；如二氧化碳通常」別中計 ④ 穩驗算：最後代回「鏽蝕是緩慢變化，不必出現火焰；塗層保護作用也須考」拿滿分！</p>
-      <p style="color:var(--muted);">題幹給出「金屬與金屬氧化物共熱反應『＋／－』結果表」、「點燃鎂帶伸入二氧化碳廣口瓶繼續燃燒產生黑白產物」、「高爐煉鐵灰石熔渣與生鐵熟鐵鋼比較」或「鋁箔包竹筷乾餾檢驗氣液固產物」。</p>
-    </aside>
   </header>
 
-  <div class="a3-bento">
-    <!-- COLUMN 1: Visual Diagram + Full Key-Points Table + 3-Publisher Focus -->
-    <div class="a3-col">
-      <section class="a3-card">
-        <h2><span class="sec-num">01</span>視覺結構圖解（SVG）</h2>
-        <div class="a3-diagram-wrap">
+  <!-- Learning Outpost: Symmetric 2-Column Cue & Mnemonic Strip -->
+  <div class="prep-strip" aria-label="康乃爾提取線索與記憶口訣">
+    <div class="prep-box">
+      <div class="prep-box-label">▸ 康乃爾提取線索・考場題眼</div>
+      <p>題幹給出「金屬與金屬氧化物共熱反應『＋／－』結果表」、「點燃鎂帶伸入二氧化碳廣口瓶繼續燃燒產生黑白產物」、「高爐煉鐵灰石熔渣與生鐵熟鐵鋼比較」或「鋁箔包竹筷乾餾檢驗氣液固產物」。</p>
+    </div>
+    <div class="prep-box mnemonic-box">
+      <div class="prep-box-label">★ 學霸記憶口訣錨點</div>
+      <p><span class="recall-target">① 抓基準：烴類（碳氫化合物）看仔細（僅含碳與氫兩元素，難溶於水、燃燒生成 CO₂ 與 H） ② 分左右：氧化還原對照有機材料，關鍵就在「醇類特性」 ③ 避陷阱：小心「不是所有含碳化合物都分類為有機物；如二氧化碳通常」別中計 ④ 穩驗算：最後代回「鏽蝕是緩慢變化，不必出現火焰；塗層保護作用也須考」拿滿分！</span></p>
+    </div>
+  </div>
+
+  <!-- FIGURE 1: Concept Structure Visual Diagram -->
+  <section class="note-diagram-card">
+    <h2><span class="sec-num">01</span>視覺結構圖解（圖 1：建立核心直覺）</h2>
+
     <div class="diagram-box">
       <div class="diagram-header">
         <span class="diagram-icon">📐</span>
@@ -73,165 +83,285 @@
       </div>
       <div class="diagram-svg-wrap">
         <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="氧化還原反應" xmlns="http://www.w3.org/2000/svg">
-    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+    <rect width="540" height="210" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/>
 
       <!-- Reactants -->
       <g transform="translate(60, 40)">
-        <rect x="0" y="0" width="160" height="90" rx="8" fill="#ffffff" stroke="#d6dfd9"/>
-        <text x="80" y="26" font-size="13" font-weight="800" fill="#1e3831" text-anchor="middle">反應物 (Reactants)</text>
-        <text x="40" y="60" font-size="15" font-weight="800" fill="#1e3831">2CuO</text>
-        <text x="95" y="60" font-size="15" font-weight="700" fill="#687b74">＋</text>
-        <text x="130" y="60" font-size="15" font-weight="800" fill="#2d5c48">C</text>
+        <rect x="0" y="0" width="160" height="90" rx="8" fill="var(--svg-card, #ffffff)" stroke="var(--svg-border, #d6dfd9)"/>
+        <text x="80" y="26" font-size="13" font-weight="800" fill="var(--svg-ink, #1e3831)" text-anchor="middle">反應物 (Reactants)</text>
+        <text x="40" y="60" font-size="15" font-weight="800" fill="var(--svg-ink, #1e3831)">2CuO</text>
+        <text x="95" y="60" font-size="15" font-weight="700" fill="var(--svg-muted, #687b74)">＋</text>
+        <text x="130" y="60" font-size="15" font-weight="800" fill="var(--svg-teal, #2d5c48)">C</text>
       </g>
       <!-- Arrow -->
       <g transform="translate(230, 85)">
-        <line x1="0" y1="0" x2="60" y2="0" stroke="#2d5c48" stroke-width="3"/>
-        <polygon points="60,0 52,-5 52,5" fill="#2d5c48"/>
-        <text x="30" y="-8" font-size="11" font-weight="700" fill="#2d5c48" text-anchor="middle">加熱 Δ</text>
+        <line x1="0" y1="0" x2="60" y2="0" stroke="var(--svg-teal, #2d5c48)" stroke-width="3"/>
+        <polygon points="60,0 52,-5 52,5" fill="var(--svg-teal, #2d5c48)"/>
+        <text x="30" y="-8" font-size="11" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">加熱 Δ</text>
       </g>
       <!-- Products -->
       <g transform="translate(305, 40)">
-        <rect x="0" y="0" width="160" height="90" rx="8" fill="#ffffff" stroke="#d6dfd9"/>
-        <text x="80" y="26" font-size="13" font-weight="800" fill="#1e3831" text-anchor="middle">生成物 (Products)</text>
-        <text x="45" y="60" font-size="15" font-weight="800" fill="#c4821a">2Cu</text>
-        <text x="95" y="60" font-size="15" font-weight="700" fill="#687b74">＋</text>
-        <text x="135" y="60" font-size="14" font-weight="800" fill="#3b789e">CO₂</text>
+        <rect x="0" y="0" width="160" height="90" rx="8" fill="var(--svg-card, #ffffff)" stroke="var(--svg-border, #d6dfd9)"/>
+        <text x="80" y="26" font-size="13" font-weight="800" fill="var(--svg-ink, #1e3831)" text-anchor="middle">生成物 (Products)</text>
+        <text x="45" y="60" font-size="15" font-weight="800" fill="var(--svg-amber, #c4821a)">2Cu</text>
+        <text x="95" y="60" font-size="15" font-weight="700" fill="var(--svg-muted, #687b74)">＋</text>
+        <text x="135" y="60" font-size="14" font-weight="800" fill="var(--svg-blue, #3b789e)">CO₂</text>
       </g>
       <!-- Oxidation Arc -->
-      <path d="M 190 75 Q 260 20 380 75" fill="none" stroke="#b84735" stroke-width="2"/>
-      <text x="285" y="32" font-size="12" font-weight="800" fill="#b84735" text-anchor="middle">C 得氧被「氧化」 (還原劑)</text>
+      <path d="M 190 75 Q 260 20 380 75" fill="none" stroke="var(--svg-red, #b84735)" stroke-width="2"/>
+      <text x="285" y="32" font-size="12" font-weight="800" fill="var(--svg-red, #b84735)" text-anchor="middle">C 得氧被「氧化」 (還原劑)</text>
       <!-- Reduction Arc -->
-      <path d="M 110 100 Q 220 160 340 100" fill="none" stroke="#3b789e" stroke-width="2"/>
-      <text x="225" y="155" font-size="12" font-weight="800" fill="#3b789e" text-anchor="middle">CuO 失氧被「還原」 (氧化劑)</text>
+      <path d="M 110 100 Q 220 160 340 100" fill="none" stroke="var(--svg-blue, #3b789e)" stroke-width="2"/>
+      <text x="225" y="155" font-size="12" font-weight="800" fill="var(--svg-blue, #3b789e)" text-anchor="middle">CuO 失氧被「還原」 (氧化劑)</text>
 
   </svg>
       </div>
       <p class="diagram-caption">CuO ＋ C ➔ Cu ＋ CO₂：碳搶奪氧（活性大，為還原劑被氧化）；氧化銅失去氧（為氧化劑被還原成銅單質）。</p>
     </div>
+
+  </section>
+
+  <!-- Core Knowledge Comparison Table + Concept Contrasts -->
+  <section class="note-section">
+    <h2><span class="sec-num">02</span>章節核心重點完整比較表<span class="sec-subtitle">108 課綱關鍵定義 × 課本實例</span></h2>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:21%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:34%;">課本實例與應用</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">烴類（碳氫化合物）</th><td><span class="recall-target">僅含碳與氫兩元素，難溶於水、燃燒生成 CO₂ 與 H₂O；烷類為飽和烴</span></td><td><span class="recall-target">甲烷 (CH₄) 為天然氣主成分；丙烷 (C₃H₈) 與丁烷 (C₄H₁₀) 為液化石油氣瓦斯主成分</span></td></tr><tr><th scope="row">醇類特性</th><td><span class="recall-target">含羥基 (-OH) 官能基，小分子醇類可與水完全互溶，非電解質水溶液呈中性</span></td><td><span class="recall-target">乙醇 (C₂H₅OH) 常用於消毒 (75%) 與飲料；甲醇 (CH₃OH) 具神經劇毒，誤飲會失明甚至致死</span></td></tr><tr><th scope="row">有機酸與羧基</th><td><span class="recall-target">含羧基 (-COOH) 官能基，溶於水能微弱解離出 H⁺，為弱電解質，可使石蕊試紙變紅</span></td><td><span class="recall-target">乙酸又稱醋酸 (CH₃COOH)，具刺鼻酸味；甲酸又稱蟻酸 (HCOOH)，存在於螞蟻蜂類叮咬毒液中</span></td></tr><tr><th scope="row">酯化反應與酯類</th><td><span class="recall-target">有機酸 + 醇類 ⇄（濃硫酸催化加熱）酯類 + 水；具水果花芳香氣味、密度小於水且難溶於水</span></td><td><span class="recall-target">乙酸 + 乙醇 ⇄ 乙酸乙酯 + 水；濃硫酸作為催化劑兼脫水劑，促進平衡向右進行</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="contrast-block">
+      <div class="contrast-title">▲ 易混觀念紅綠燈辨析（考場最常搞混的成對概念）</div>
+      <div class="note-table-wrap">
+        <table class="note-table contrast-table">
+          <thead><tr><th style="width:23%;">易混成對概念</th><th style="width:45%;">關鍵分界與辨析</th><th style="width:32%;">經典對照實例</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">氧化劑 vs 還原劑</th><td><span class="recall-target">這是國中生最常背反的一對名詞！記住黃金原則：「『劑』字看的是對別人做的事，『被』字看的是自己發生的事」。在反應中「得到氧（自己被氧化）」的物質，因為它搶走別人的氧使對方還原，所以它稱為「還原劑」（活性較大的單質如 C、CO、Mg、Zn 常擔任還原劑）；相反地，「失去氧（自己被還原）」的物質，因為它交出氧把別人氧化，所以稱為「氧化劑」（如 O₂、Fe₂O₃、CuO、CO₂ 在特定反應中）。氧化與還原永遠成對同時發生，絕不會單獨出現。</span></td><td><span class="recall-target">在 2Mg＋CO₂→2MgO＋C 中，Mg 搶走氧變成 MgO，故 Mg 自己被氧化，擔任「還原劑」；CO₂ 交出氧變成 C，故 CO₂ 自己被還原，擔任「氧化劑」。</span></td></tr><tr><th scope="row">金屬元素活性大小 vs 金屬氧化物的安定性</th><td><span class="recall-target">元素對氧的活性順序（K＞Na＞Ca＞Mg＞Al＞C＞Zn＞Fe＞Sn＞Pb＞H＞Cu＞Hg＞Ag＞Pt＞Au）與其對應「氧化物的安定性」方向完全一致，但與「氧化物被還原的難易程度（氧化力）」方向完全相反！活性越大的金屬（如 K、Na、Mg、Al），越容易搶氧氧化，一旦變成氧化物（如 MgO、Al₂O₃）就抓得極牢、非常安定，極難被還原回金屬；反之，活性小的金屬（如 Cu、Hg、Ag）單質很安定不易生鏽，但其氧化物（如 CuO、HgO）卻極不安定，稍微加熱或加碳就很容易還原回金屬。</span></td><td><span class="recall-target">黃金（Au）活性最小故千年不生鏽；氧化鋁（Al₂O₃）因鋁活性大於碳，抓氧極牢，無法像氧化鐵（Fe₂O₃）那樣用焦煤在高爐還原，必須靠耗電的電解法才能煉出鋁。</span></td></tr><tr><th scope="row">含碳有機化合物 vs 含碳無機化合物</th><td><span class="recall-target">早期以為有機物只能由生物體產生，現代化學則定義有機化合物為「含有碳元素的化合物」，但有幾類歷史與結構性質截然不同的含碳化合物被明確排除在外，歸類為「無機化合物」：包括一氧化碳（CO）、二氧化碳（CO₂）、碳酸（H₂CO₃）、碳酸鹽與碳酸氫鹽（如 CaCO₃、Na₂CO₃、NaHCO₃）以及氰化物（如 KCN、NaCN）。因此看到化學式裡有 C，務必先過濾是否落入這張例外清單！</span></td><td><span class="recall-target">甲烷（CH₄）、乙醇（C₂H₅OH）、乙酸（CH₃COOH）與澱粉皆屬有機化合物；但大理石（CaCO₃）、小蘇打（NaHCO₃）、乾冰（CO₂）與劇毒氰化鉀（KCN）雖皆含碳，全數歸類為無機化合物。</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Publisher Comparison Horizontal Matrix -->
+  <section class="note-section pub-section">
+    <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材焦點對照</h2>
+    <div class="note-table-wrap">
+      <table class="note-table pub-table">
+        <thead><tr><th style="width:28%;">版本與編排焦點</th><th style="width:72%;">課本切入重點與學習提醒</th></tr></thead>
+        <tbody>
+          <tr><td><span class="pub-badge knsh">康軒</span><span class="pub-tag">從實例理解</span></td><td>烴類（碳氫化合物）：僅含碳與氫兩元素，難溶於水、燃燒生成 CO₂ 與 H₂O；烷類為飽和烴。</td></tr><tr><td><span class="pub-badge hl">翰林</span><span class="pub-tag">比較判準</span></td><td>含羥基 (-OH) 官能基，小分子醇類可與水完全互溶，非電解質水溶液呈中性｜實例與界線：乙醇 (C₂H₅OH) 常用於消毒 (75%) 與飲料。</td></tr><tr><td><span class="pub-badge nani">南一</span><span class="pub-tag">動手推理</span></td><td>解題三步思維鏈：鐵生鏽與氧、水等環境條件有關，潮濕提供有利反應環境。 ➔ 比較時須保持鐵釘材質、表面處理、時間與溫度近似。</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Deep Supplement & Boundary Verification Table (Core Units) -->
+  <section class="full-section">
+    <h2><span class="sec-num">04</span>深度補充與邊界檢核：金屬對氧活性置換判讀、二氧化碳中鎂帶燃燒與高爐煉鐵氧化還原</h2>
+    <ul class="deep-points">
+      <li>金屬對氧活性大小順序口訣「鉀鈉鈣鎂鋁 ＞（碳）＞ 鋅鐵錫鉛 ＞（氫）＞ 銅汞銀鉑金」：活性大的元素 A 能將活性小的元素 B 從其氧化物 BO 中搶走氧（A＋BO → AO＋B）！此時 A 得氧被氧化（擔任「還原劑」），BO 失氧被還原（擔任「氧化劑」）；若活性 A＜B 則加熱亦不發生反應。</li><li>經典必考反例「鎂帶在二氧化碳瓶中繼續劇烈燃燒」：2Mg＋CO₂ → 2MgO（白色氧化鎂粉末）＋C（集氣瓶內壁附著黑色碳粒）！因為鎂對氧活性大於碳（Mg＞C），鎂能奪走 CO₂ 中的氧，證明二氧化碳雖然對一般木材不助燃，但遇到鎂、鈉等高活性金屬火災時絕不可使用二氧化碳滅火器！</li><li>工業高爐煉鐵四大原料（赤鐵礦 Fe₂O₃、煤焦 C、灰石 CaCO₃、熱空氣）分工明確：煤焦與一氧化碳 CO 作為「還原劑」奪取氧化鐵中的氧生成液態生鐵；灰石受熱分解產生生石灰 CaO，再與礦石泥沙 SiO₂ 結合生成熔渣（偏矽酸鈣 CaSiO₃）浮在生鐵液面上方，隔絕空氣防止高溫生鐵再度被氧化！</li>
+    </ul>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">氧化劑 vs 還原劑</th><td><span class="recall-target">氧化銅加碳粉共熱：2CuO（黑）＋ C → 2Cu（紅）＋ CO₂↑</span></td><td><span class="recall-target">C 被氧化是「還原劑」；CuO 被還原是「氧化劑」（切記：被氧化者叫還原劑，名稱恰相反！）</span></td></tr><tr><th scope="row">鋁門窗耐蝕真相</th><td><span class="recall-target">鋁活性大於鋅與鐵（Al＞Zn＞Fe），為何鋁門窗比鐵窗更不易鏽穿？</span></td><td><span class="recall-target">鋁在空氣中迅速生成一層極薄且「緻密不透氣」的氧化鋁 Al₂O₃ 保護膜；鐵鏽鬆散多孔無法保護內部</span></td></tr><tr><th scope="row">生鐵、熟鐵與鋼</th><td><span class="recall-target">高爐剛煉出之生鐵（含碳＞2%）vs 熟鐵（含碳＜0.02%）vs 鋼（含碳 0.02%～2%）</span></td><td><span class="recall-target">生鐵質硬而脆宜鑄造鐵鍋水管；熟鐵質軟富延展性宜鍛造電磁鐵芯；鋼兼具強韌彈性用途最廣</span></td></tr><tr><th scope="row">食品抗氧化與漂白</th><td><span class="recall-target">果汁添加維生素 C 抗氧化 vs 二氧化硫 SO₂ 漂白金針竹筷</span></td><td><span class="recall-target">抗氧化劑本身活性大、比食物更容易與氧結合（自己被氧化以保護食物不被氧化！）</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- FIGURE 2: Exam-Solving Decision & Strategy Flowchart SVG -->
+  <section class="note-diagram-card">
+    <h2><span class="sec-num">05</span>考場破題心智路線圖（圖 2：題型分流與解題決策）</h2>
+    <div class="diagram-box">
+    <div class="diagram-header">
+      <div class="diagram-title-group">
+        <strong>氧化還原、有機物與材料 · 考場解題四步心智路線圖</strong>
+        <span class="subtle">考場反射路徑：抓題眼 ➔ 分流題型 ➔ 套用破題策略 ➔ 避坑驗算</span>
+      </div>
+    </div>
+    <div class="diagram-svg-wrap">
+      <svg class="exam-flow-svg" viewBox="0 0 640 311.2" width="100%" style="height:auto" role="img" aria-label="氧化還原、有機物與材料 考場解題四步心智路線圖" xmlns="http://www.w3.org/2000/svg">
+        <rect x="1" y="1" width="638" height="309.2" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
+
+    <g transform="translate(14, 14)">
+      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#1a6345" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#e7f5ee"/>
+      <rect y="22" width="290" height="10" fill="#e7f5ee"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1a6345"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">01</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#1a6345">審題抓題眼（題幹關鍵訊號）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">題幹給出「金屬與金屬氧化物共熱反應『</tspan><tspan x="11" dy="18">＋／－』結果表」、「點燃鎂帶伸入二氧</tspan><tspan x="11" dy="18">化碳廣口瓶繼續燃燒產生黑白產物」。</tspan>
+      </text>
+    </g><path d="M 308 92 L 327 92" stroke="#1a6345" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,92 325,87 325,97" fill="#1a6345"/>
+    <g transform="translate(336, 14)">
+      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#1d588a" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#e8f2fa"/>
+      <rect y="22" width="290" height="10" fill="#e8f2fa"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1d588a"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">02</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#16466f">鎖定必考題型（段考 × 會考）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">1. 元素與氧化物共熱反應「＋／－」表</tspan><tspan x="11" dy="18">格反推對氧活性與強弱劑指認</tspan><tspan x="11" dy="18">2. 鎂在二氧化碳中燃燒、鋁鋅緻密氧化</tspan><tspan x="11" dy="18">膜與高爐煉鐵（生鐵／鋼／熟鐵）</tspan><tspan x="11" dy="18">3. 竹筷乾餾（隔絕空氣裂解）氣液固產</tspan><tspan x="11" dy="18">物檢驗與日常漂白／抗氧化劑</tspan>
+      </text>
+    </g><path d="M 481 171.2 L 481 181.2 L 159 181.2 L 159 185.2" fill="none" stroke="#1d588a" stroke-width="2" stroke-linejoin="round"/><polygon points="159,191.2 154,183.2 164,183.2" fill="#1d588a"/>
+    <g transform="translate(14, 193.2)">
+      <rect width="290" height="104" rx="10" fill="#ffffff" stroke="#1c6b48" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#e8f6ef"/>
+      <rect y="22" width="290" height="10" fill="#e8f6ef"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1c6b48"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">03</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#155237">核心破題路徑（出手 SOP）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">活性大元素能搶走活性小氧化物的氧（A</tspan><tspan x="11" dy="18">＋ BO → AO ＋ B 代表對氧活性 A ＞</tspan><tspan x="11" dy="18">B）。</tspan>
+      </text>
+    </g><path d="M 308 245.2 L 327 245.2" stroke="#c97b1e" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,245.2 325,240.2 325,250.2" fill="#c97b1e"/>
+    <g transform="translate(336, 193.2)">
+      <rect width="290" height="104" rx="10" fill="#ffffff" stroke="#c97b1e" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#fdf3e2"/>
+      <rect y="22" width="290" height="10" fill="#fdf3e2"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#9a5208"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">04</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#7d4105">紅燈避坑防線（必檢驗算）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">不是所有含碳化合物都分類為有機物；如</tspan><tspan x="11" dy="18">二氧化碳通常列為無機物。</tspan>
+      </text>
+    </g>
+      </svg>
+    </div>
   </div>
-      </section>
+  </section>
 
-      <section class="a3-card">
-        <h2><span class="sec-num">02</span>章節核心重點完整比較表</h2>
-        <table class="a3-table">
-          <thead><tr><th style="width:22%;">辨識</th><th style="width:46%;">核心規則與定義</th><th style="width:32%;">實例核對</th></tr></thead>
-          <tbody>
-            <tr><td><strong>烴類（碳氫化合物）</strong></td><td><span class="recall-target">僅含碳與氫兩元素，難溶於水、燃燒生成 CO₂ 與 H₂O；烷類為飽和烴</span></td><td><span class="recall-target">甲烷 (CH₄) 為天然氣主成分；丙烷 (C₃H₈) 與丁烷 (C₄H₁₀) 為液化石油氣瓦斯主成分</span></td></tr><tr><td><strong>醇類特性</strong></td><td><span class="recall-target">含羥基 (-OH) 官能基，小分子醇類可與水完全互溶，非電解質水溶液呈中性</span></td><td><span class="recall-target">乙醇 (C₂H₅OH) 常用於消毒 (75%) 與飲料；甲醇 (CH₃OH) 具神經劇毒，誤飲會失明甚至致死</span></td></tr><tr><td><strong>有機酸與羧基</strong></td><td><span class="recall-target">含羧基 (-COOH) 官能基，溶於水能微弱解離出 H⁺，為弱電解質，可使石蕊試紙變紅</span></td><td><span class="recall-target">乙酸又稱醋酸 (CH₃COOH)，具刺鼻酸味；甲酸又稱蟻酸 (HCOOH)，存在於螞蟻蜂類叮咬毒液中</span></td></tr><tr><td><strong>酯化反應與酯類</strong></td><td><span class="recall-target">有機酸 + 醇類 ⇄（濃硫酸催化加熱）酯類 + 水；具水果花芳香氣味、密度小於水且難溶於水</span></td><td><span class="recall-target">乙酸 + 乙醇 ⇄ 乙酸乙酯 + 水；濃硫酸作為催化劑兼脫水劑，促進平衡向右進行</span></td></tr>
-          </tbody>
-        </table>
-      </section>
-
-      <section class="a3-card accent-card">
-        <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材對照</h2>
-        <ul class="cue-pub-list" style="gap:.28rem;">
-          <li><b>康軒（從實例理解）：</b>烴類（碳氫化合物）：僅含碳與氫兩元素，難溶於水、燃燒生成 CO₂ 與 H₂O；烷類為飽和烴。</li><li><b>翰林（比較判準）：</b>含羥基 (-OH) 官能基，小分子醇類可與水完全互溶，非電解質水溶液呈中性｜實例與界線：乙醇 (C₂H₅OH) 常用於消毒 (75%) 與飲料；甲醇 (CH₃OH) 具神經劇毒，誤飲會失明甚至致死</li><li><b>南一（動手推理）：</b>解題三步思維鏈：鐵生鏽與氧、水等環境條件有關，潮濕提供有利反應環境。 ➔ 比較時須保持鐵釘材質、表面處理、時間與溫度近似。</li>
-        </ul>
-      </section>
+  <!-- School Midterm & CAP Exam Archetypes (Full-Width Stacked Cards) -->
+  <section class="full-section" id="cap-prep">
+    <h2><span class="sec-num">06</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
+    <div class="exam-radar-bar">
+      <p><strong>【命題定位】</strong>近七年會考考查 6 次 · 八下／九下跨冊核心考點、氧化還原與有機材料入門必考</p>
+      <p><strong>【會考實況】</strong>本單元在歷屆國中教育會考累積 8 題，代表考題包含 109 年第 31 題、110 年第 23、42 題，以及近年高素養命題 112 年第 7 題（結合電化學與氧化還原判斷，通過率 78%）與 112 年第 26 題（依據生活情境與氧化還原概念推測合理說明，全國通過率僅 53%！）</p>
+      <p><strong>【核心破題心法】</strong><span class="recall-target">活性大元素能搶走活性小氧化物的氧（A ＋ BO → AO ＋ B 代表對氧活性 A ＞ B）；切記名詞反向對應：「搶氧自身氧化者 ＝ 還原劑（活性大單質最強）；失氧自身還原者 ＝ 氧化劑（活性小元素的氧化物最強）！」竹筷乾餾為隔絕空氣加熱分解，屬化學變化。</span></p>
     </div>
-
-    <!-- COLUMN 2: School/CAP Exam Archetypes + Deep Supplement Table + Pitfall Defense -->
-    <div class="a3-col">
-      <section class="a3-card">
-        <h2><span class="sec-num">04</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
-        <p style="font-size:.79rem;margin-bottom:.38rem;"><strong>破題核心策略：</strong>活性大元素能搶走活性小氧化物的氧（A ＋ BO → AO ＋ B 代表對氧活性 A ＞ B）；切記名詞反向對應：「搶氧自身氧化者 ＝ 還原劑（活性大單質最強）；失氧自身還原者 ＝ 氧化劑（活性小元素的氧化物最強）！」竹筷乾餾為隔絕空氣加熱分解，屬化學變化。</p>
-        <div class="a3-arch-list">
-          <div class="a3-arch-item">
-            <div class="a3-arch-head"><span class="pill">段考題型 I</span><strong>元素與氧化物共熱反應「＋／－」表格反推對氧活性與強弱劑指認</strong><span class="quiet">（八下第二次段考（或九下複習考）必考表格推理題）</span></div>
-            <div>回推必備知識：氧化與還原必同時發生！對氧活性順序「鉀＞鈉＞鈣＞鎂＞鋁＞碳＞鋅＞鐵＞鉛＞氫＞銅＞汞＞銀＞鉑＞金」。若 X ＋ YO → XO ＋ Y 能反應（＋），代表對氧活性 X ＞ Y、氧化物安定性 XO ＞ YO；其中 X 得氧發生氧化擔任「還原劑」，YO 失氧發生還原擔任「氧化劑」（注意氧化劑是含氧的 YO 而非單質 Y！）。</div>
-            <div class="a3-arch-sop">⚡ SOP：第 1 步看哪一個單質「＋」號最多（能搶走最多人的氧），排在對氧活性最左端第一名 ➔ 第 2 步依兩兩「＋／－」排定完整活性鏈 ➔ 第 3 步鎖定「活性最大單質 ＝ 最強還原劑」、「活性最小元素的氧化物 ＝ 最易失氧的最強氧化劑（活性最大元素的氧化物則最安定）」。</div>
-          </div><div class="a3-arch-item">
-            <div class="a3-arch-head"><span class="pill">段考題型 II</span><strong>鎂在二氧化碳中燃燒、鋁鋅緻密氧化膜與高爐煉鐵（生鐵／鋼／熟鐵）</strong><span class="quiet">（八下第二次段考核心實驗與冶金工業題）</span></div>
-            <div>回推必備知識：鎂對氧活性大於碳（Mg ＞ C），點燃鎂帶可在 CO₂ 中劇烈燃燒生成白色 MgO 與黑色 C，故活性金屬火災絕不可用 CO₂ 滅火器！鋁（Al）、鋅（Zn）易氧化生成「緻密氧化物保護膜」隔絕空氣；鐵鏽疏鬆易剝落。高爐煉鐵用煤焦（C）與 CO 作還原劑，灰石（CaCO₃）生成熔渣浮於液態生鐵表面防再氧化；含碳量「生鐵 ＞ 鋼 ＞ 熟鐵」，延展性則「熟鐵 ＞ 鋼 ＞ 生鐵」。</div>
-            <div class="a3-arch-sop">⚡ SOP：第 1 步背熟活性主幹「Mg ＞ Al ＞ C ＞ Zn ＞ Fe ＞ Cu ＞ Au」 ➔ 第 2 步判斷金屬能否與氧化物反應及表面氧化膜緻密性 ➔ 第 3 步對照高爐原料分工（鐵礦供鐵、煤焦供熱與還原劑、灰石造熔渣）與含碳量脆韌性質。</div>
-          </div><div class="a3-arch-item">
-            <div class="a3-arch-head"><span class="pill">段考題型 III</span><strong>竹筷乾餾（隔絕空氣裂解）氣液固產物檢驗與日常漂白／抗氧化劑</strong><span class="quiet">（八下第三次段考（有機物入門）必考實驗題）</span></div>
-            <div>回推必備知識：有機物必含碳（C），但 CO、CO₂、碳酸鹽（CaCO₃、Na₂CO₃、NaHCO₃）與氰化物（KCN）例外屬無機物！竹筷乾餾以鋁箔緊包「隔絕空氣加熱分解（化學變化）」：① 氣態含可燃 CH₄、CO、H₂ 及不可燃 CO₂；② 液態含黑色焦油與酸性醋酸水溶液（使藍石蕊變紅）；③ 固態殘留黑色碳（木炭）。日常維生素 C、E 與胡蘿蔔素本身易氧化，在食品中擔任「抗氧化劑（即還原劑）」。</div>
-            <div class="a3-arch-sop">⚡ SOP：第 1 步確認鋁箔包覆目的是「隔絕氧氣防止直接燃燒成灰」，本質為熱裂解化學變化 ➔ 第 2 步區分初期不可燃白煙（微小水霧與焦油液滴）與後期可點燃無色氣體（CH₄、H₂、CO） ➔ 第 3 步核對石蕊變紅（醋酸）與黑色殘留物（碳 C）及食品抗氧化劑角色。</div>
-          </div>
+    <div class="archetype-stack">
+      <div class="archetype-card">
+        <div class="arch-header">
+          <span class="pill">段考題型 I</span>
+          <strong class="arch-title">元素與氧化物共熱反應「＋／－」表格反推對氧活性與強弱劑指認</strong>
+          <span class="arch-timing">八下第二次段考（或九下複習考）必考表格推理題</span>
         </div>
-      </section>
-
-      <section class="a3-card">
-        <h2><span class="sec-num">05</span>深度補充判準表：金屬對氧活性置換判讀、二氧化碳中鎂帶燃燒與高爐煉鐵氧化還原</h2>
-        <p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">金屬對氧活性大小順序口訣「鉀鈉鈣鎂鋁 ＞（碳）＞ 鋅鐵錫鉛 ＞（氫）＞ 銅汞銀鉑金」：活性大的元素 A 能將活性小的元素 B 從其氧化物 BO 中搶走氧（A＋BO → AO＋B）！此時 A 得氧被氧化（擔任「還原劑」），BO 失氧被還原（擔任「氧化劑」）；若活性 A＜B 則加熱亦不發生反應。</p><p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">經典必考反例「鎂帶在二氧化碳瓶中繼續劇烈燃燒」：2Mg＋CO₂ → 2MgO（白色氧化鎂粉末）＋C（集氣瓶內壁附著黑色碳粒）！因為鎂對氧活性大於碳（Mg＞C），鎂能奪走 CO₂ 中的氧，證明二氧化碳雖然對一般木材不助燃，但遇到鎂、鈉等高活性金屬火災時絕不可使用二氧化碳滅火器！</p><p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">工業高爐煉鐵四大原料（赤鐵礦 Fe₂O₃、煤焦 C、灰石 CaCO₃、熱空氣）分工明確：煤焦與一氧化碳 CO 作為「還原劑」奪取氧化鐵中的氧生成液態生鐵；灰石受熱分解產生生石灰 CaO，再與礦石泥沙 SiO₂ 結合生成熔渣（偏矽酸鈣 CaSiO₃）浮在生鐵液面上方，隔絕空氣防止高溫生鐵再度被氧化！</p>
-        <table class="a3-table">
-          <thead><tr><th style="width:24%;">辨識</th><th style="width:42%;">做法與公式</th><th style="width:34%;">檢核防線</th></tr></thead>
-          <tbody>
-            <tr><td><strong>氧化劑 vs 還原劑</strong></td><td><span class="recall-target">氧化銅加碳粉共熱：2CuO（黑）＋ C → 2Cu（紅）＋ CO₂↑</span></td><td><span class="recall-target">C 被氧化是「還原劑」；CuO 被還原是「氧化劑」（切記：被氧化者叫還原劑，名稱恰相反！）</span></td></tr><tr><td><strong>鋁門窗耐蝕真相</strong></td><td><span class="recall-target">鋁活性大於鋅與鐵（Al＞Zn＞Fe），為何鋁門窗比鐵窗更不易鏽穿？</span></td><td><span class="recall-target">鋁在空氣中迅速生成一層極薄且「緻密不透氣」的氧化鋁 Al₂O₃ 保護膜；鐵鏽鬆散多孔無法保護內部</span></td></tr><tr><td><strong>生鐵、熟鐵與鋼</strong></td><td><span class="recall-target">高爐剛煉出之生鐵（含碳＞2%）vs 熟鐵（含碳＜0.02%）vs 鋼（含碳 0.02%～2%）</span></td><td><span class="recall-target">生鐵質硬而脆宜鑄造鐵鍋水管；熟鐵質軟富延展性宜鍛造電磁鐵芯；鋼兼具強韌彈性用途最廣</span></td></tr><tr><td><strong>食品抗氧化與漂白</strong></td><td><span class="recall-target">果汁添加維生素 C 抗氧化 vs 二氧化硫 SO₂ 漂白金針竹筷</span></td><td><span class="recall-target">抗氧化劑本身活性大、比食物更容易與氧結合（自己被氧化以保護食物不被氧化！）</span></td></tr>
-          </tbody>
-        </table>
-      </section>
-
-      <section class="a3-card warn-card">
-        <h2><span class="sec-num">06</span>易錯避坑雷達與防呆驗算</h2>
-        <p style="font-size:.8rem;line-height:1.46;">不是所有含碳化合物都分類為有機物；如二氧化碳通常列為無機物。</p>
-        <p style="font-size:.78rem;margin-top:.32rem;padding-top:.28rem;border-top:1px dashed var(--warn-border);color:var(--muted);"><strong>防呆驗算：</strong>鏽蝕是緩慢變化，不必出現火焰；塗層保護作用也須考慮是否完整。</p>
-      </section>
+        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：氧化與還原必同時發生！對氧活性順序「鉀＞鈉＞鈣＞鎂＞鋁＞碳＞鋅＞鐵＞鉛＞氫＞銅＞汞＞銀＞鉑＞金」。若 X ＋ YO → XO ＋ Y 能反應（＋），代表對氧活性 X ＞ Y、氧化物安定性 XO ＞ YO；其中 X 得氧發生氧化擔任「還原劑」，YO 失氧發生還原擔任「氧化劑」（注意氧化劑是含氧的 YO 而非單質 Y！）。</p>
+        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步看哪一個單質「＋」號最多（能搶走最多人的氧），排在對氧活性最左端第一名 ➔ 第 2 步依兩兩「＋／－」排定完整活性鏈 ➔ 第 3 步鎖定「活性最大單質 ＝ 最強還原劑」、「活性最小元素的氧化物 ＝ 最易失氧的最強氧化劑（活性最大元素的氧化物則最安定）」。</span></p>
+      </div><div class="archetype-card">
+        <div class="arch-header">
+          <span class="pill">段考題型 II</span>
+          <strong class="arch-title">鎂在二氧化碳中燃燒、鋁鋅緻密氧化膜與高爐煉鐵（生鐵／鋼／熟鐵）</strong>
+          <span class="arch-timing">八下第二次段考核心實驗與冶金工業題</span>
+        </div>
+        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：鎂對氧活性大於碳（Mg ＞ C），點燃鎂帶可在 CO₂ 中劇烈燃燒生成白色 MgO 與黑色 C，故活性金屬火災絕不可用 CO₂ 滅火器！鋁（Al）、鋅（Zn）易氧化生成「緻密氧化物保護膜」隔絕空氣；鐵鏽疏鬆易剝落。高爐煉鐵用煤焦（C）與 CO 作還原劑，灰石（CaCO₃）生成熔渣浮於液態生鐵表面防再氧化；含碳量「生鐵 ＞ 鋼 ＞ 熟鐵」，延展性則「熟鐵 ＞ 鋼 ＞ 生鐵」。</p>
+        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步背熟活性主幹「Mg ＞ Al ＞ C ＞ Zn ＞ Fe ＞ Cu ＞ Au」 ➔ 第 2 步判斷金屬能否與氧化物反應及表面氧化膜緻密性 ➔ 第 3 步對照高爐原料分工（鐵礦供鐵、煤焦供熱與還原劑、灰石造熔渣）與含碳量脆韌性質。</span></p>
+      </div><div class="archetype-card">
+        <div class="arch-header">
+          <span class="pill">段考題型 III</span>
+          <strong class="arch-title">竹筷乾餾（隔絕空氣裂解）氣液固產物檢驗與日常漂白／抗氧化劑</strong>
+          <span class="arch-timing">八下第三次段考（有機物入門）必考實驗題</span>
+        </div>
+        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：有機物必含碳（C），但 CO、CO₂、碳酸鹽（CaCO₃、Na₂CO₃、NaHCO₃）與氰化物（KCN）例外屬無機物！竹筷乾餾以鋁箔緊包「隔絕空氣加熱分解（化學變化）」：① 氣態含可燃 CH₄、CO、H₂ 及不可燃 CO₂；② 液態含黑色焦油與酸性醋酸水溶液（使藍石蕊變紅）；③ 固態殘留黑色碳（木炭）。日常維生素 C、E 與胡蘿蔔素本身易氧化，在食品中擔任「抗氧化劑（即還原劑）」。</p>
+        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步確認鋁箔包覆目的是「隔絕氧氣防止直接燃燒成灰」，本質為熱裂解化學變化 ➔ 第 2 步區分初期不可燃白煙（微小水霧與焦油液滴）與後期可點燃無色氣體（CH₄、H₂、CO） ➔ 第 3 步核對石蕊變紅（醋酸）與黑色殘留物（碳 C）及食品抗氧化劑角色。</span></p>
+      </div>
     </div>
+  </section>
 
-    <!-- COLUMN 3: Worked Example + Full 5-Step Exam Solution + Active Recall & Spaced Repetition -->
-    <div class="a3-col">
-      <section class="a3-card">
-        <h2><span class="sec-num">07</span>實戰典範例題與完整五步詳解</h2>
+  <!-- Worked Reasoning + Pitfall Defense Radar (Balanced 2-Column Strip) -->
+  <div class="dual-strip">
+    <section class="work-card">
+      <h2><span class="sec-num">07</span>示範與推理</h2>
+      <p class="ex-prompt">鐵釘分別放在乾燥空氣與潮濕空氣中，為何鏽蝕情形可能不同？</p>
+      <ol class="steps"><li><span class="recall-target">鐵生鏽與氧、水等環境條件有關，潮濕提供有利反應環境。</span></li><li><span class="recall-target">比較時須保持鐵釘材質、表面處理、時間與溫度近似。</span></li><li><span class="recall-target">若潮濕組較明顯，可支持水分影響鏽蝕的推論，但不能由單次實驗求出所有條件的作用大小。</span></li></ol>
+    </section>
+    <section class="pitfall-card">
+      <h2><span class="sec-num">08</span>易錯避坑雷達</h2>
+      <p>不是所有含碳化合物都分類為有機物；如二氧化碳通常列為無機物。</p>
+      <p class="supp-tip"><strong>【防呆驗算檢核】</strong>鏽蝕是緩慢變化，不必出現火焰；塗層保護作用也須考慮是否完整。</p>
 
-          <div class="a3-practice-stem">
-            <strong>【113 會考自然氧化還原題型改編】金屬與氧化物共熱反應結果判讀活性順序與強弱劑：</strong>實驗室取 W、X、Y、Z 四種元素單質，分別與其氧化物 WO、XO、YO、ZO 兩兩混合並隔絕空氣強熱，測試單質能否奪取氧化物中的氧原子（發生置換反應記為「＋」，不發生反應記為「－」），實驗紀錄如下：
+    </section>
+  </div>
+
+  <!-- Authentic 5-Step Exam Practice (Core Units) OR CAP Pattern Variation (Supplements) -->
+  <section class="full-section">
+    <h2><span class="sec-num">09</span>實戰典範例題與五步階梯詳解</h2>
+    <div class="exam-worked-box">
+      <p class="exam-worked-stem">【113 會考自然氧化還原題型改編】金屬與氧化物共熱反應結果判讀活性順序與強弱劑：實驗室取 W、X、Y、Z 四種元素單質，分別與其氧化物 WO、XO、YO、ZO 兩兩混合並隔絕空氣強熱，測試單質能否奪取氧化物中的氧原子（發生置換反應記為「＋」，不發生反應記為「－」），實驗紀錄如下：
 1. 將單質 W 分別與 XO、YO、ZO 共熱：與 XO 不反應（－），但與 YO、ZO 皆能發生反應（＋）。
 2. 將單質 Z 分別與 WO、XO、YO 共熱：與 WO、XO 皆不反應（－），但與 YO 能發生反應（＋）。
 3. 將單質 X 與 WO、YO、ZO 共熱皆能反應（＋）；單質 Y 與 WO、XO、ZO 共熱皆不反應（－）。
-根據氧化還原原理，關於四元素對氧活性大小順序以及最強還原劑、最強氧化劑的指認，下列何者正確？
-            <ul class="a3-practice-opts"><li><strong>(A)</strong> 對氧活性大小為 X ＞ W ＞ Z ＞ Y；在各單質與氧化物中，最強還原劑為單質 X，最易失去氧的最強氧化劑為氧化物 YO</li><li><strong>(B)</strong> 對氧活性大小為 X ＞ W ＞ Z ＞ Y；因為單質 X 最容易與氧結合發生氧化反應，故單質 X 為最強的「氧化劑」</li><li><strong>(C)</strong> 對氧活性大小為 Y ＞ Z ＞ W ＞ X；且四種氧化物中以 YO 化學性質最安定、最不容易被還原</li><li><strong>(D)</strong> 對氧活性大小為 X ＞ Z ＞ W ＞ Y；若將單質 W 與 ZO 共熱反應，其中 W 擔任氧化劑、ZO 擔任還原劑</li></ul>
-          </div>
-          <p style="font-size:.78rem;color:var(--accent);font-weight:750;margin-bottom:.22rem;">正確答案：(A) · 五步階梯解析</p>
-          <ol class="a3-steps-5"><li><span class="recall-target">【第 1 步：審題定位 · 題眼與已知】題幹給出 W、X、Y、Z 四種單質與氧化物 WO、XO、YO、ZO 隔絕空氣共熱的反應紀錄（「＋」代表單質成功搶走氧化物的氧，「－」代表搶不動）。我們需先排出四元素「對氧活性大小順序」，再精準指認誰是「最強還原劑」與「最強氧化劑」！</span></li><li><span class="recall-target">【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱氧化還原與活性判準（Jc-IV-1）：
+根據氧化還原原理，關於四元素對氧活性大小順序以及最強還原劑、最強氧化劑的指認，下列何者正確？</p>
+      <ul class="exam-worked-opts"><li><strong>(A)</strong> 對氧活性大小為 X ＞ W ＞ Z ＞ Y；在各單質與氧化物中，最強還原劑為單質 X，最易失去氧的最強氧化劑為氧化物 YO</li><li><strong>(B)</strong> 對氧活性大小為 X ＞ W ＞ Z ＞ Y；因為單質 X 最容易與氧結合發生氧化反應，故單質 X 為最強的「氧化劑」</li><li><strong>(C)</strong> 對氧活性大小為 Y ＞ Z ＞ W ＞ X；且四種氧化物中以 YO 化學性質最安定、最不容易被還原</li><li><strong>(D)</strong> 對氧活性大小為 X ＞ Z ＞ W ＞ Y；若將單質 W 與 ZO 共熱反應，其中 W 擔任氧化劑、ZO 擔任還原劑</li></ul>
+      <details class="answer-panel">
+        <summary>✓ 正確答案（A）· 展開五步階梯詳解</summary>
+        <div class="answer-body">
+          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】題幹給出 W、X、Y、Z 四種單質與氧化物 WO、XO、YO、ZO 隔絕空氣共熱的反應紀錄（「＋」代表單質成功搶走氧化物的氧，「－」代表搶不動）。我們需先排出四元素「對氧活性大小順序」，再精準指認誰是「最強還原劑」與「最強氧化劑」！</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱氧化還原與活性判準（Jc-IV-1）：
 1. 置換鐵律：若單質 A ＋ 氧化物 BO → AO ＋ B 能發生反應（＋），代表「對氧活性：A ＞ B」，同時代表「氧化物安定性：AO ＞ BO」。
 2. 劑的角色反向記憶法：
    • 還原劑 ＝ 搶走別人的氧、使別人還原（自己發生氧化反應）➔ 對氧活性越大的「單質」，還原力越強！
-   • 氧化劑 ＝ 供應氧給別人、使別人氧化（自己失去氧發生還原反應）➔ 對氧活性越小之元素所形成的「氧化物」，越不安定最易失氧，氧化力越強！</span></li><li><span class="recall-target">【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+   • 氧化劑 ＝ 供應氧給別人、使別人氧化（自己失去氧發生還原反應）➔ 對氧活性越小之元素所形成的「氧化物」，越不安定最易失氧，氧化力越強！</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
 1. 排定四元素對氧活性順序：
    • 由紀錄 1：W 與 XO 不反應（W ＜ X），W 與 YO、ZO 皆反應（W ＞ Y 且 W ＞ Z）➔ 得 X ＞ W ＞ (Y, Z)。
    • 由紀錄 2：Z 與 YO 能反應（Z ＞ Y），且與 WO、XO 不反應（吻合 X ＞ W ＞ Z）➔ 完整對氧活性順序為：X ＞ W ＞ Z ＞ Y（核對紀錄 3：X 全勝、Y 全敗，100% 吻合！）。
 2. 排定氧化物安定性順序：對氧活性越大抓氧越緊，故氧化物安定性為 XO ＞ WO ＞ ZO ＞ YO（YO 最不安定、最容易把氧交出去）。
 3. 指認最強還原劑與最強氧化劑：
    • 最強還原劑（最會搶氧的單質）＝ 單質 X。
-   • 最強氧化劑（最易失氧給人的氧化物）＝ 氧化物 YO，故正確選項為 (A)。</span></li><li><span class="recall-target">【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+   • 最強氧化劑（最易失氧給人的氧化物）＝ 氧化物 YO，故正確選項為 (A)。</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
 • 選項 (B) 錯誤：國中生最常栽跟頭的名詞陷阱！看到 X 最容易「發生氧化反應」，就順口叫它「氧化劑」——錯！「清潔劑是幫別人清潔（自己變髒），還原劑是幫別人還原（自己被氧化）！」因此自身發生氧化的單質 X 叫做「還原劑」！
 • 選項 (C) 錯誤：將單質活性與氧化物安定性完全顛倒，YO 是最不安定、最容易被搶走氧的氧化物。
-• 選項 (D) 錯誤：由紀錄 1「W ＋ ZO → WO ＋ Z（＋）」可知 W ＞ Z 而非 Z ＞ W，且反應中 W 得氧為還原劑、ZO 失氧為氧化劑。</span></li><li><span class="recall-target">【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版遇到二維反應表（橫軸單質、縱軸氧化物）時有一招秒殺檢驗法：「單質欄位『＋』越多活性越大；氧化物欄位『＋』越多代表越常被搶氧，該氧化物越不安定（即越強氧化劑）！」注意氧化劑一定要從「含氧的氧化物（XO、WO、ZO、YO）」裡挑，單質 Y 本身根本沒氧可給人！</span></li></ol>
-
-      </section>
-
-      <section class="a3-card">
-        <h2><span class="sec-num">08</span>闔上筆記，試著回想（主動提取自測）</h2>
-        <ol class="questions">
-          <li>鐵表面塗漆主要如何防鏽？<ul class="options"><li>A．增加鐵的重量</li><li>B．隔離氧與水等環境因素</li><li>C．讓鐵變成塑膠</li><li>D．使鐵原子消失</li></ul></li><li>下列哪項最能評估材料是否較環保？<ul class="options"><li>A．只看顏色</li><li>B．只看是否印綠葉</li><li>C．考慮製造、使用與廢棄整體影響</li><li>D．越重一定越好</li></ul></li>
-          <li><strong>遷移任務：</strong>比較可重複使用容器與一次性容器，記錄使用次數、清洗與回收條件。</li>
-        </ol>
-        <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
-        <details class="answer-panel">
-          <summary>參考解答與自評</summary>
-          <div class="answer-body">
-            <p><strong>第 1 題：</strong>B（隔離氧與水等環境因素）。塗層形成阻隔，減少鐵與促進鏽蝕的環境接觸。</p><p><strong>第 2 題：</strong>C（考慮製造、使用與廢棄整體影響）。材料的環境影響須考慮生命週期，不能由外觀判斷。</p>
-          </div>
-        </details>
-        <div class="sr-bar">
-          <span><strong>1/3/7/14 天科學複習</strong> <small class="quiet screen-only" id="sr-status"></small></span>
-          <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
-            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1</label>
-            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3</label>
-            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7</label>
-            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14</label>
-          </div>
-          <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+• 選項 (D) 錯誤：由紀錄 1「W ＋ ZO → WO ＋ Z（＋）」可知 W ＞ Z 而非 Z ＞ W，且反應中 W 得氧為還原劑、ZO 失氧為氧化劑。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版遇到二維反應表（橫軸單質、縱軸氧化物）時有一招秒殺檢驗法：「單質欄位『＋』越多活性越大；氧化物欄位『＋』越多代表越常被搶氧，該氧化物越不安定（即越強氧化劑）！」注意氧化劑一定要從「含氧的氧化物（XO、WO、ZO、YO）」裡挑，單質 Y 本身根本沒氧可給人！</li></ol>
         </div>
-      </section>
-
+      </details>
     </div>
-  </div>
+  </section>
 
-  <footer class="a3-footer">
-    <div><strong>課綱依據：</strong><a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf" target="_blank" rel="noopener">十二年國教自然科學課程綱要</a>（Jc-IV-1 p.31、Jf-IV-2 p.32、tr-IV-1 p.25）</div>
-    <div><strong>延伸資源：</strong><a href="https://www.junyiacademy.org/topics/cooc" target="_blank" rel="noopener">均一｜酷課雲學科專區</a> · 知行學院 A3 橫式全景講義</div>
+  <!-- Active Recall Self-Test + Myth Buster + Handwriting Lines + 1/3/7/14 Spaced Repetition -->
+  <section class="recall-section">
+    <h2><span class="sec-num">10</span>闔上筆記，試著回想（主動提取自測）</h2>
+    <ol class="questions">
+      <li>鐵表面塗漆主要如何防鏽？<ul class="options"><li>A．增加鐵的重量</li><li>B．隔離氧與水等環境因素</li><li>C．讓鐵變成塑膠</li><li>D．使鐵原子消失</li></ul></li><li>下列哪項最能評估材料是否較環保？<ul class="options"><li>A．只看顏色</li><li>B．只看是否印綠葉</li><li>C．考慮製造、使用與廢棄整體影響</li><li>D．越重一定越好</li></ul></li>
+      <li><strong>費曼遷移任務：</strong>比較可重複使用容器與一次性容器，記錄使用次數、清洗與回收條件。</li>
+    </ol>
+    <div class="quick-myth-box">
+      <strong>⚡ 一句破迷思快問快答：</strong>鐵生鏽後連同鏽一起秤，比原本重，違反質量守恆嗎？<br>
+      <span class="quiet">思考提示：想想秤盤外有什麼也參與反應。</span>
+    </div>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+    <details class="answer-panel">
+      <summary>參考解答與自評</summary>
+      <div class="answer-body">
+        <p><strong>第 1 題：</strong>B（隔離氧與水等環境因素）。塗層形成阻隔，減少鐵與促進鏽蝕的環境接觸。</p><p><strong>第 2 題：</strong>C（考慮製造、使用與廢棄整體影響）。材料的環境影響須考慮生命週期，不能由外觀判斷。</p>
+        <p><strong>一句破迷思解答：</strong>氧等物質加入生成鏽，使固體增重。若把密閉容器、空氣與鐵都一起秤，反應前後總質量相同。</p>
+        <p><strong>進階自測參考：</strong>取 X、Y、Z 三種未知金屬元素與其氧化物 XO、YO、ZO 進行兩組隔絕空氣共熱實驗：① X ＋ ZO → XO ＋ Z（有反應發生）；② Y ＋ XO → 無反應發生；③ Y ＋ ZO → YO ＋ Z（有反應發生）。試排出：① X、Y、Z 三種金屬對氧活性大小；② XO、YO、ZO 三種氧化物當作「氧化劑」強弱順序。 ➔ (1) 由實驗① X 能搶走 ZO 的氧，知對氧活性 X＞Z；由實驗② Y 搶不走 XO 的氧，知對氧活性 X＞Y；由實驗③ Y 能搶走 ZO 的氧，知對氧活性 Y＞Z。綜合得金屬對氧活性（即本身擔任還原劑能力）大小為：X ＞ Y ＞ Z。(2) 金屬對氧活性越小，其氧化物越不穩定、越容易把氧讓給別人（使別人氧化），故氧化物擔任「氧化劑」強弱順序恰好相反為：ZO ＞ YO ＞ XO。</p>
+        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
+      </div>
+    </details>
+    <div class="sr-bar">
+      <span><strong>科學間隔複習追蹤（1 / 3 / 7 / 14 天）</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      </div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+    </div>
+  </section>
+
+  <!-- Official 108 Curriculum Citations & Links -->
+  <footer>
+    <p><strong>課綱依據</strong>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf" target="_blank" rel="noopener">十二年國教自然科學課程綱要</a>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=31" target="_blank" rel="noopener">Jc-IV-1（PDF 31 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=32" target="_blank" rel="noopener">Jf-IV-2（PDF 32 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=25" target="_blank" rel="noopener">tr-IV-1（PDF 25 頁）</a></p>
+
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/cooc" target="_blank" rel="noopener">均一｜酷課雲學科專區</a> · 知行學院學霸講義 A4 主版（A3 版等比放大 141%）</p>
+    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/chemistry-6">氧化還原、有機物與材料</a></p>
   </footer>
 </article>
   <nav class="chapter-seq-nav screen-only" aria-label="同科目 A3 上下章導覽">

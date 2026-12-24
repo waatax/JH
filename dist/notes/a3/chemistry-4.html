@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="知行學院國中 108 課綱完整重點講義（均一對照 × 康乃爾科學學習法），提供網頁版、完整 A4 講義與 A3 橫式全景複習海報 PDF。">
-  <title>溶液、濃度與溶解度（A3 橫式全景總整理）｜知行學院重點筆記</title>
+  <meta name="description" content="知行學院國中 108 課綱學霸重點講義（教科書級大字排版 × 雙視覺圖解 × 完整課綱與考題攻略），提供網頁版、A4 主版與 A3 等比放大版 PDF。">
+  <title>溶液、濃度與溶解度（A3 等比放大版講義）｜知行學院重點筆記</title>
   <link rel="stylesheet" href="../notes-a3.css">
   <script src="../notes.js" defer></script>
 </head>
@@ -21,17 +21,21 @@
 <main id="main" class="a3-shell">
   <div class="note-toolbar screen-only">
     <div class="actions">
-      <a class="button" download href="../pdf-a3/chemistry-4.pdf">⬇ 下載 A3 橫式全景 PDF</a>
-      <a class="button outline" href="../chapters/chemistry-4.html">📄 切換 A4 閱讀版</a>
+      <a class="button" download href="../pdf-a3/chemistry-4.pdf">⬇ 下載 A3 放大版 PDF</a>
+      <a class="button outline" href="../chapters/chemistry-4.html">📄 切換 A4 標準版</a>
       <a class="button outline" download href="../pdf/chemistry-4.pdf">⬇ 下載 A4 PDF</a>
       <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
-      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A3 橫式</button>
+      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A3 放大版</button>
     </div>
     <a href="../index.html?subject=chemistry#catalog" class="quiet">← 回理化・化學目錄</a>
   </div>
-  <article class="a3-sheet" data-note-id="chemistry-4">
-  <header class="a3-banner">
-    <div class="note-head-icon"><svg class="subject-vector-icon" width="48" height="48" viewBox="0 0 64 64" role="img" aria-label="理化・化學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
+  <div class="a3-scale-notice screen-only">
+    <span><strong>🔍 A3 等比放大版（297 × 420 mm）</strong>｜直接將 A4 完整講義無損放大 141.4%，分頁結構與圖表比例 100% 一致，字體更大、留白更寬敞，適合教室投影、大紙手寫筆記與護眼閱讀。</span>
+  </div>
+  <article class="note" data-note-id="chemistry-4" data-domain="自然科學">
+  <!-- Editorial Header -->
+  <header class="note-head">
+    <div class="note-head-icon"><svg class="subject-vector-icon" width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="理化・化學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
     <rect x="2" y="2" width="60" height="60" rx="16" fill="#f5f3ff" stroke="#6d28d9" stroke-opacity="0.28" stroke-width="1.6"/>
 
         <path d="M26 13 L38 13 M28 13 L28 24 L15 47 Q13 51 18 51 L46 51 Q51 51 49 47 L36 24 L36 13" fill="#fff" stroke="#6d28d9" stroke-width="2.2" stroke-linejoin="round"/>
@@ -41,28 +45,34 @@
         <circle cx="32" cy="28" r="1.8" fill="#6d28d9"/>
 
   </svg></div>
-    <div class="a3-banner-title">
+    <div class="note-head-text">
       <div class="note-head-meta">
-        <span class="metadata">理化・化學 · 國二下學期 · A3 橫式全景複習講義</span>
+        <span class="metadata">自然科學領域 · 理化・化學 · 國二下學期</span>
         <span class="pill">核心章節講義</span>
         <span class="pill">108 課綱 Jb-IV-4 · tr-IV-1</span>
+        <span class="pill cap-hot">🔥 會考近七年 8 題</span>
       </div>
       <h1>溶液、濃度與溶解度</h1>
-      <p class="core">質量百分濃度＝溶質質量÷溶液質量×100%。溶液質量是溶質加溶劑。溶解度描述指定溫度下的溶解上限。</p>
+      <p class="core"><strong class="core-tag">核心直覺｜</strong>質量百分濃度＝溶質質量÷溶液質量×100%。溶液質量是溶質加溶劑。溶解度描述指定溫度下的溶解上限。</p>
     </div>
-    <aside class="a3-mnemonic-box">
-      <strong>記憶錨點與破題題眼</strong>
-      <p style="margin-bottom:.25rem;">① 抓基準：過濾法原理看仔細（利用顆粒孔徑大小差異，孔隙允許液體與溶解粒子通過，截） ② 分左右：濃度對照溶解度，關鍵就在「蒸發結晶與蒸餾」 ③ 避陷阱：小心「濃度分母不是只有水的質量；攪拌加快溶解，不必然提」別中計 ④ 穩驗算：最後代回「不能把 20/180 當原濃度；題目須確認完全溶」拿滿分！</p>
-      <p style="color:var(--muted);">題幹出現「定溫下每 100 g 水最多溶 S g 溶質」、「50 g 水加入不同克數食鹽求沉澱與重量百分濃度」、「高濃度溶液加水稀釋求需加水量」或「汽水冒泡／魚塭午後缺氧／粗鹽過濾蒸發」。</p>
-    </aside>
   </header>
 
-  <div class="a3-bento">
-    <!-- COLUMN 1: Visual Diagram + Full Key-Points Table + 3-Publisher Focus -->
-    <div class="a3-col">
-      <section class="a3-card">
-        <h2><span class="sec-num">01</span>視覺結構圖解（SVG）</h2>
-        <div class="a3-diagram-wrap">
+  <!-- Learning Outpost: Symmetric 2-Column Cue & Mnemonic Strip -->
+  <div class="prep-strip" aria-label="康乃爾提取線索與記憶口訣">
+    <div class="prep-box">
+      <div class="prep-box-label">▸ 康乃爾提取線索・考場題眼</div>
+      <p>題幹出現「定溫下每 100 g 水最多溶 S g 溶質」、「50 g 水加入不同克數食鹽求沉澱與重量百分濃度」、「高濃度溶液加水稀釋求需加水量」或「汽水冒泡／魚塭午後缺氧／粗鹽過濾蒸發」。</p>
+    </div>
+    <div class="prep-box mnemonic-box">
+      <div class="prep-box-label">★ 學霸記憶口訣錨點</div>
+      <p><span class="recall-target">① 抓基準：過濾法原理看仔細（利用顆粒孔徑大小差異，孔隙允許液體與溶解粒子通過，截） ② 分左右：濃度對照溶解度，關鍵就在「蒸發結晶與蒸餾」 ③ 避陷阱：小心「濃度分母不是只有水的質量；攪拌加快溶解，不必然提」別中計 ④ 穩驗算：最後代回「不能把 20/180 當原濃度；題目須確認完全溶」拿滿分！</span></p>
+    </div>
+  </div>
+
+  <!-- FIGURE 1: Concept Structure Visual Diagram -->
+  <section class="note-diagram-card">
+    <h2><span class="sec-num">01</span>視覺結構圖解（圖 1：建立核心直覺）</h2>
+
     <div class="diagram-box">
       <div class="diagram-header">
         <span class="diagram-icon">📐</span>
@@ -73,148 +83,268 @@
       </div>
       <div class="diagram-svg-wrap">
         <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="電解質解離導電" xmlns="http://www.w3.org/2000/svg">
-    <rect width="540" height="210" rx="10" fill="#fbfcfb" stroke="#d6dfd9" stroke-width="1.2"/>
+    <rect width="540" height="210" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/>
 
       <!-- Beaker -->
-      <rect x="130" y="60" width="280" height="120" rx="6" fill="none" stroke="#3b789e" stroke-width="2.5"/>
-      <rect x="132" y="85" width="276" height="93" fill="#e8f3fa" fill-opacity="0.5"/>
+      <rect x="130" y="60" width="280" height="120" rx="6" fill="none" stroke="var(--svg-blue, #3b789e)" stroke-width="2.5"/>
+      <rect x="132" y="85" width="276" height="93" fill="var(--svg-tint-blue, #e8f3fa)" fill-opacity="0.5"/>
       <!-- Electrodes -->
-      <rect x="190" y="40" width="16" height="110" fill="#1e3831"/>
-      <text x="198" y="32" font-size="12" font-weight="800" fill="#b84735" text-anchor="middle">正極 (+)</text>
-      <rect x="330" y="40" width="16" height="110" fill="#1e3831"/>
-      <text x="338" y="32" font-size="12" font-weight="800" fill="#3b789e" text-anchor="middle">負極 (−)</text>
+      <rect x="190" y="40" width="16" height="110" fill="var(--svg-ink, #1e3831)"/>
+      <text x="198" y="32" font-size="12" font-weight="800" fill="var(--svg-red, #b84735)" text-anchor="middle">正極 (+)</text>
+      <rect x="330" y="40" width="16" height="110" fill="var(--svg-ink, #1e3831)"/>
+      <text x="338" y="32" font-size="12" font-weight="800" fill="var(--svg-blue, #3b789e)" text-anchor="middle">負極 (−)</text>
       <!-- Ions -->
-      <circle cx="280" cy="115" r="14" fill="#faece8" stroke="#b84735" stroke-width="1.8"/>
-      <text x="280" y="120" font-size="11" font-weight="800" fill="#b84735" text-anchor="middle">Na⁺</text>
-      <path d="M 296 115 L 320 115" stroke="#b84735" stroke-width="2"/>
-      <polygon points="320,115 313,111 313,119" fill="#b84735"/>
-      <circle cx="250" cy="145" r="16" fill="#e6f3eb" stroke="#45825b" stroke-width="1.8"/>
-      <text x="250" y="150" font-size="11" font-weight="800" fill="#2d5c48" text-anchor="middle">Cl⁻</text>
-      <path d="M 232 145 L 210 145" stroke="#45825b" stroke-width="2"/>
-      <polygon points="210,145 217,141 217,149" fill="#45825b"/>
-      <text x="270" y="198" font-size="12" font-weight="700" fill="#2d5c48" text-anchor="middle">解離關鍵：陰陽離子「總電量相等」，溶液整體恆維持電中性</text>
+      <circle cx="280" cy="115" r="14" fill="var(--svg-tint-red, #faece8)" stroke="var(--svg-red, #b84735)" stroke-width="1.8"/>
+      <text x="280" y="120" font-size="11" font-weight="800" fill="var(--svg-red, #b84735)" text-anchor="middle">Na⁺</text>
+      <path d="M 296 115 L 320 115" stroke="var(--svg-red, #b84735)" stroke-width="2"/>
+      <polygon points="320,115 313,111 313,119" fill="var(--svg-red, #b84735)"/>
+      <circle cx="250" cy="145" r="16" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-green, #45825b)" stroke-width="1.8"/>
+      <text x="250" y="150" font-size="11" font-weight="800" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">Cl⁻</text>
+      <path d="M 232 145 L 210 145" stroke="var(--svg-green, #45825b)" stroke-width="2"/>
+      <polygon points="210,145 217,141 217,149" fill="var(--svg-green, #45825b)"/>
+      <text x="270" y="198" font-size="12" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">解離關鍵：陰陽離子「總電量相等」，溶液整體恆維持電中性</text>
 
   </svg>
       </div>
       <p class="diagram-caption">通電時，帶正電陽離子移向負極，帶負電陰離子移向正極，陰陽離子定向移動形成電流，使外電路燈泡發光。</p>
     </div>
+
+  </section>
+
+  <!-- Core Knowledge Comparison Table + Concept Contrasts -->
+  <section class="note-section">
+    <h2><span class="sec-num">02</span>章節核心重點完整比較表<span class="sec-subtitle">108 課綱關鍵定義 × 課本實例</span></h2>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:21%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:34%;">課本實例與應用</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">過濾法原理</th><td><span class="recall-target">利用顆粒孔徑大小差異，孔隙允許液體與溶解粒子通過，截留不溶性固體顆粒</span></td><td><span class="recall-target">分離沙子與食鹽水混合液；漏斗濾紙潤濕貼緊壁面，濾液沿玻璃棒緩緩倒入</span></td></tr><tr><th scope="row">蒸發結晶與蒸餾</th><td><span class="recall-target">利用沸點不同；蒸發皿加熱除去揮發性溶劑回收結晶溶質；蒸餾則冷凝收集低沸點揮發蒸氣</span></td><td><span class="recall-target">海水曬鹽利用蒸發結晶；釀酒濃縮乙醇利用酒精沸點 (78°C) 低於水 (100°C) 進行蒸餾分離</span></td></tr><tr><th scope="row">萃取與分液</th><td><span class="recall-target">利用溶質在兩種互不相溶的溶劑中「溶解度差異」進行轉移分離</span></td><td><span class="recall-target">用碘酒加己烷振盪萃取，紫紅色碘分子大量轉移至上層有機己烷相中</span></td></tr><tr><th scope="row">濾紙色層分析（層析法）</th><td><span class="recall-target">利用各組分對固定相（濾紙纖維）之吸附力及對移動相（展開劑）之溶解度移動速度差異</span></td><td><span class="recall-target">將彩色水性筆墨水印點在濾紙底端，浸入水中展開，可分離出多種不同顏色的色素斑點</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="contrast-block">
+      <div class="contrast-title">▲ 易混觀念紅綠燈辨析（考場最常搞混的成對概念）</div>
+      <div class="note-table-wrap">
+        <table class="note-table contrast-table">
+          <thead><tr><th style="width:23%;">易混成對概念</th><th style="width:45%;">關鍵分界與辨析</th><th style="width:32%;">經典對照實例</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">溶解度（g／100 g 水） vs 飽和重量百分濃度（%）</th><td><span class="recall-target">這是全單元最致命的混淆點！溶解度 S 的定義是「定溫下，每 100 g 純水（溶劑）最多能溶解的溶質公克數」，基準分母是純水 100 g；而該溫度下飽和溶液的重量百分濃度 P%，分母是「整個飽和溶液（100 g 水＋S g 溶質）」，因此兩者的精確換算公式為 P% ＝ [S ÷ (100 ＋ S)] × 100%，數值上飽和重量百分濃度永遠嚴格小於溶解度數字！</span></td><td><span class="recall-target">若某鹽類在 20℃ 時溶解度為 25 g／100 g 水，代表 100 g 水最多溶 25 g 鹽，形成 125 g 飽和溶液；其重量百分濃度為 25 ÷ 125 × 100% ＝ 20%，絕非 25%。</span></td></tr><tr><th scope="row">重量百分濃度（%）、體積百分濃度（% v/v） vs 百萬分點濃度（ppm）</th><td><span class="recall-target">不同生活情境採用不同濃度標示法：重量百分濃度（w/w %）為「溶質質量÷溶液總質量×100%」，常用於鹽水、糖水與食品標示；體積百分濃度（v/v %）為「溶質體積÷溶液總體積×100%」，常用於酒類與 75% 消毒酒精；百萬分點濃度（ppm）表示每百萬份溶液含幾份溶質，在稀薄水溶液中約等於「1 mg 溶質／1 kg 溶液（或 1 mg／L）」，常用於自來水餘氯、重金屬或空氣汙染物等極微量偵測。</span></td><td><span class="recall-target">一瓶 500 mL 礦泉水標示含鈣離子 20 ppm，代表每公升（1000 mL）約含 20 mg 鈣離子，故這瓶 500 mL 礦泉水含鈣約 10 mg；而一瓶 75% 消毒用酒精 100 mL 中則含有 75 mL 純乙醇。</span></td></tr><tr><th scope="row">溶解「速率」 vs 平衡「溶解度」</th><td><span class="recall-target">「溶解速率」指單位時間內溶質溶解的快慢，可用攪拌、把固體磨成細粉增加接觸面積或升高溫度來加快；「溶解度」則是達到溶解平衡時的「最大溶解上限」，對固體溶質而言只受溶質本性、溶劑種類與「溫度」影響，與攪拌快慢、顆粒大小或水量多寡完全無關（氣體溶解度則同時受溫度與壓力影響：降溫、加壓可增加氣體溶解度）。</span></td><td><span class="recall-target">將冰糖敲碎並用力攪拌，可以讓冰糖在幾秒內就溶完（加快溶解速率），但 25℃ 下 100 g 水能溶進去的蔗糖最大上限並不會因為你攪拌一小時而變多。</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Publisher Comparison Horizontal Matrix -->
+  <section class="note-section pub-section">
+    <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材焦點對照</h2>
+    <div class="note-table-wrap">
+      <table class="note-table pub-table">
+        <thead><tr><th style="width:28%;">版本與編排焦點</th><th style="width:72%;">課本切入重點與學習提醒</th></tr></thead>
+        <tbody>
+          <tr><td><span class="pub-badge knsh">康軒</span><span class="pub-tag">從實例理解</span></td><td>過濾法原理：利用顆粒孔徑大小差異，孔隙允許液體與溶解粒子通過，截留不溶性固體顆粒。</td></tr><tr><td><span class="pub-badge hl">翰林</span><span class="pub-tag">比較判準</span></td><td>利用沸點不同；蒸發皿加熱除去揮發性溶劑回收結晶溶質；蒸餾則冷凝收集低沸點揮發蒸氣｜實例與界線：海水曬鹽利用蒸發結晶。</td></tr><tr><td><span class="pub-badge nani">南一</span><span class="pub-tag">動手推理</span></td><td>解題三步思維鏈：初始溶液質量為 20＋180＝200 g，濃度＝20/200×100%＝10%。 ➔ 加水後總質量 300 g，鹽仍為 20 g。</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Deep Supplement & Boundary Verification Table (Core Units) -->
+  <section class="full-section">
+    <h2><span class="sec-num">04</span>深度補充與邊界檢核：重量百分濃度稀釋混合、定溫溶解度飽和換算與溫度氣壓效應</h2>
+    <ul class="deep-points">
+      <li>重量百分濃度 P%＝[溶質重÷(溶質重＋溶劑水重)]×100%，最常見失分是把分母誤代為水的質量！當定溫下水對某鹽類的溶解度為 S（g / 100 g 水）時，該溫度下飽和溶液的重量百分濃度必為 [S÷(100＋S)]×100%，絕不等於 S%（例如 S＝25 g/100 g 水時，飽和濃度為 25/125＝20%！）。</li><li>未達飽和前投入溶質可提高濃度；一旦燒杯底部已出現「無法再溶解的固體沉澱」即代表已達該溫度飽和上限，此時在定溫下無論再加入更多同種固體溶質或持續攪拌，溶液濃度皆維持飽和定值不變（除非升溫改變溶解度或加水溶解殘餘固體）。</li><li>氣體在水中的溶解度與大多數固體相反：氣體在「溫度越低、液面上方氣體壓力越大」時溶解度越大！因此汽水工廠以低溫高壓灌入 CO₂，開瓶瞬間減壓使溶解度驟降冒出大量氣泡；夏季炎熱湖水升溫導致溶氧量下降，魚群常浮出水面張口呼吸。</li>
+    </ul>
+    <div class="note-table-wrap">
+      <table class="note-table">
+        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">加水稀釋溶質守恆</th><td><span class="recall-target">取 200 g 濃度 15% 食鹽水，加入 100 g 純水均勻稀釋</span></td><td><span class="recall-target">溶質重恆為 200×15%＝30 g，新溶液總重 300 g，新濃度＝(30/300)×100%＝10%</span></td></tr><tr><th scope="row">兩溶液混合求濃度</th><td><span class="recall-target">100 g 的 20% 糖水與 300 g 的 8% 糖水混合</span></td><td><span class="recall-target">總溶質＝20＋24＝44 g，總溶液＝400 g，混合濃度＝(44/400)×100%＝11%</span></td></tr><tr><th scope="row">百萬分點濃度 ppm</th><td><span class="recall-target">礦泉水標示含鈣離子 40 ppm（稀薄水溶液 1 ppm≈1 mg/L）</span></td><td><span class="recall-target">喝下 500 mL（0.5 L）該礦泉水，攝入鈣離子質量＝40×0.5＝20 mg＝0.020 g</span></td></tr><tr><th scope="row">反常固體溶解度</th><td><span class="recall-target">硝酸鉀 KNO₃（吸熱溶解）vs 氫氧化鈣 Ca(OH)₂（熟石灰，放熱溶解）</span></td><td><span class="recall-target">KNO₃ 隨水溫升高溶解度急遽增大；Ca(OH)₂ 升溫溶解度反而減小，加熱澄清石灰水會變混濁！</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- FIGURE 2: Exam-Solving Decision & Strategy Flowchart SVG -->
+  <section class="note-diagram-card">
+    <h2><span class="sec-num">05</span>考場破題心智路線圖（圖 2：題型分流與解題決策）</h2>
+    <div class="diagram-box">
+    <div class="diagram-header">
+      <div class="diagram-title-group">
+        <strong>溶液、濃度與溶解度 · 考場解題四步心智路線圖</strong>
+        <span class="subtle">考場反射路徑：抓題眼 ➔ 分流題型 ➔ 套用破題策略 ➔ 避坑驗算</span>
+      </div>
+    </div>
+    <div class="diagram-svg-wrap">
+      <svg class="exam-flow-svg" viewBox="0 0 640 326" width="100%" style="height:auto" role="img" aria-label="溶液、濃度與溶解度 考場解題四步心智路線圖" xmlns="http://www.w3.org/2000/svg">
+        <rect x="1" y="1" width="638" height="324" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
+
+    <g transform="translate(14, 14)">
+      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#1a6345" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#e7f5ee"/>
+      <rect y="22" width="290" height="10" fill="#e7f5ee"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1a6345"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">01</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#1a6345">審題抓題眼（題幹關鍵訊號）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">題幹出現「定溫下每 100 g 水最多溶 S</tspan><tspan x="11" dy="18">g 溶質」、「50 g 水加入不同克數食鹽</tspan><tspan x="11" dy="18">求沉澱與重量百分濃度」。</tspan>
+      </text>
+    </g><path d="M 308 92 L 327 92" stroke="#1a6345" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,92 325,87 325,97" fill="#1a6345"/>
+    <g transform="translate(336, 14)">
+      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#1d588a" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#e8f2fa"/>
+      <rect y="22" width="290" height="10" fill="#e8f2fa"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1d588a"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">02</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#16466f">鎖定必考題型（段考 × 會考）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">1. 定溫溶解度上限判別與含杯底沉澱之</tspan><tspan x="11" dy="18">飽和溶液重量百分濃度</tspan><tspan x="11" dy="18">2. 水溶液加水稀釋、蒸發濃縮與兩杯同</tspan><tspan x="11" dy="18">溶質溶液混合濃度及 ppm 換算</tspan><tspan x="11" dy="18">3. 氣體與特殊固體（熟石灰）溶解度變</tspan><tspan x="11" dy="18">化及粗鹽精製四步驟規範</tspan>
+      </text>
+    </g><path d="M 481 171.2 L 481 181.2 L 159 181.2 L 159 185.2" fill="none" stroke="#1d588a" stroke-width="2" stroke-linejoin="round"/><polygon points="159,191.2 154,183.2 164,183.2" fill="#1d588a"/>
+    <g transform="translate(14, 193.2)">
+      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#1c6b48" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#e8f6ef"/>
+      <rect y="22" width="290" height="10" fill="#e8f6ef"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1c6b48"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">03</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#155237">核心破題路徑（出手 SOP）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">算重量百分濃度 P% 前「必先檢查溶質</tspan><tspan x="11" dy="18">是否全部溶解」！超過溶解度上限的未溶</tspan><tspan x="11" dy="18">沉澱不屬於溶液的一部分，分子只計「實</tspan><tspan x="11" dy="18">際溶入的克數」。</tspan>
+      </text>
+    </g><path d="M 308 252.2 L 327 252.2" stroke="#c97b1e" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,252.2 325,247.2 325,257.2" fill="#c97b1e"/>
+    <g transform="translate(336, 193.2)">
+      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#c97b1e" stroke-width="1.6"/>
+      <rect width="290" height="32" rx="10" fill="#fdf3e2"/>
+      <rect y="22" width="290" height="10" fill="#fdf3e2"/>
+      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#9a5208"/>
+      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">04</text>
+      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#7d4105">紅燈避坑防線（必檢驗算）</text>
+      <text x="11" y="51" font-size="12" fill="#162627">
+        <tspan x="11" dy="0">濃度分母不是只有水的質量；攪拌加快溶</tspan><tspan x="11" dy="18">解，不必然提高平衡溶解度。</tspan>
+      </text>
+    </g>
+      </svg>
+    </div>
   </div>
-      </section>
+  </section>
 
-      <section class="a3-card">
-        <h2><span class="sec-num">02</span>章節核心重點完整比較表</h2>
-        <table class="a3-table">
-          <thead><tr><th style="width:22%;">辨識</th><th style="width:46%;">核心規則與定義</th><th style="width:32%;">實例核對</th></tr></thead>
-          <tbody>
-            <tr><td><strong>過濾法原理</strong></td><td><span class="recall-target">利用顆粒孔徑大小差異，孔隙允許液體與溶解粒子通過，截留不溶性固體顆粒</span></td><td><span class="recall-target">分離沙子與食鹽水混合液；漏斗濾紙潤濕貼緊壁面，濾液沿玻璃棒緩緩倒入</span></td></tr><tr><td><strong>蒸發結晶與蒸餾</strong></td><td><span class="recall-target">利用沸點不同；蒸發皿加熱除去揮發性溶劑回收結晶溶質；蒸餾則冷凝收集低沸點揮發蒸氣</span></td><td><span class="recall-target">海水曬鹽利用蒸發結晶；釀酒濃縮乙醇利用酒精沸點 (78°C) 低於水 (100°C) 進行蒸餾分離</span></td></tr><tr><td><strong>萃取與分液</strong></td><td><span class="recall-target">利用溶質在兩種互不相溶的溶劑中「溶解度差異」進行轉移分離</span></td><td><span class="recall-target">用碘酒加己烷振盪萃取，紫紅色碘分子大量轉移至上層有機己烷相中</span></td></tr><tr><td><strong>濾紙色層分析（層析法）</strong></td><td><span class="recall-target">利用各組分對固定相（濾紙纖維）之吸附力及對移動相（展開劑）之溶解度移動速度差異</span></td><td><span class="recall-target">將彩色水性筆墨水印點在濾紙底端，浸入水中展開，可分離出多種不同顏色的色素斑點</span></td></tr>
-          </tbody>
-        </table>
-      </section>
-
-      <section class="a3-card accent-card">
-        <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材對照</h2>
-        <ul class="cue-pub-list" style="gap:.28rem;">
-          <li><b>康軒（從實例理解）：</b>過濾法原理：利用顆粒孔徑大小差異，孔隙允許液體與溶解粒子通過，截留不溶性固體顆粒。</li><li><b>翰林（比較判準）：</b>利用沸點不同；蒸發皿加熱除去揮發性溶劑回收結晶溶質；蒸餾則冷凝收集低沸點揮發蒸氣｜實例與界線：海水曬鹽利用蒸發結晶；釀酒濃縮乙醇利用酒精沸點 (78°C) 低於水 (100°C) 進行蒸餾分離</li><li><b>南一（動手推理）：</b>解題三步思維鏈：初始溶液質量為 20＋180＝200 g，濃度＝20/200×100%＝10%。 ➔ 加水後總質量 300 g，鹽仍為 20 g。</li>
-        </ul>
-      </section>
+  <!-- School Midterm & CAP Exam Archetypes (Full-Width Stacked Cards) -->
+  <section class="full-section" id="cap-prep">
+    <h2><span class="sec-num">06</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
+    <div class="exam-radar-bar">
+      <p><strong>【命題定位】</strong>近七年會考考查 7 次 · 八上第二次段考絕對核心、跨年級酸鹼與化學計量基礎</p>
+      <p><strong>【會考實況】</strong>本單元在歷屆國中教育會考累計 8 題，代表題包含 109 年第 13、15 題、110 年第 5 題，以及近年極具鑑別度的 113 年會考第 32 題（了解水溶液概念，全國通過率僅 39%！）與 113 年第 49 題（通過率 60%）</p>
+      <p><strong>【核心破題心法】</strong><span class="recall-target">算重量百分濃度 P% 前「必先檢查溶質是否全部溶解」！超過溶解度上限的未溶沉澱不屬於溶液的一部分，分子只計「實際溶入的克數」、分母只計「水重＋實際溶入克數」；加水稀釋問題一律列「稀釋前溶質重 ＝ 稀釋後溶質重」破題！</span></p>
     </div>
-
-    <!-- COLUMN 2: School/CAP Exam Archetypes + Deep Supplement Table + Pitfall Defense -->
-    <div class="a3-col">
-      <section class="a3-card">
-        <h2><span class="sec-num">04</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
-        <p style="font-size:.79rem;margin-bottom:.38rem;"><strong>破題核心策略：</strong>算重量百分濃度 P% 前「必先檢查溶質是否全部溶解」！超過溶解度上限的未溶沉澱不屬於溶液的一部分，分子只計「實際溶入的克數」、分母只計「水重＋實際溶入克數」；加水稀釋問題一律列「稀釋前溶質重 ＝ 稀釋後溶質重」破題！</p>
-        <div class="a3-arch-list">
-          <div class="a3-arch-item">
-            <div class="a3-arch-head"><span class="pill">段考題型 I</span><strong>定溫溶解度上限判別與含杯底沉澱之飽和溶液重量百分濃度</strong><span class="quiet">（八上第二次段考必考計算與陷阱題）</span></div>
-            <div>回推必備知識：溶解度定義為定溫下「每 100 g 水最多可溶溶質克數」（先按實際水量等比例縮放上限！）。同一溫度下，任何「飽和溶液」的重量百分濃度皆相等且為該溫度的最大值 ＝ [S ÷ (100 ＋ S)] × 100%，再多加溶質只會沉在杯底，不會讓溶液變濃！</div>
-            <div class="a3-arch-sop">⚡ SOP：第 1 步依實際水量算出該杯「最多可溶克數 W_max ＝ 水重 × (S/100)」 ➔ 第 2 步比較投入克數 W_投 與 W_max（若超過則沉澱重 ＝ W_投 − W_max，實際溶質只取 W_max） ➔ 第 3 步代入 P% ＝ 實際溶質 ÷ (水重 ＋ 實際溶質) × 100%。</div>
-          </div><div class="a3-arch-item">
-            <div class="a3-arch-head"><span class="pill">段考題型 II</span><strong>水溶液加水稀釋、蒸發濃縮與兩杯同溶質溶液混合濃度及 ppm 換算</strong><span class="quiet">（八上第二次段考核心計算題）</span></div>
-            <div>回推必備知識：加純水稀釋（或純蒸發水分無晶體析出）前後，「溶質質量恆不變」！即 W_前 × P_前% ＝ (W_前 ＋ W_加水) × P_後%。此外稀薄水溶液百萬分點濃度 1 ppm ＝ 10⁻⁶ ≈ 1 mg 溶質 ÷ 1 kg（或 1 L）溶液。</div>
-            <div class="a3-arch-sop">⚡ SOP：第 1 步先用「原溶液總重 × 原濃度%」算出鎖定不變的溶質克數 ➔ 第 2 步用「溶質克數 ÷ 目標濃度%」反推稀釋後的目標溶液總重 ➔ 第 3 步將「目標溶液總重 − 原溶液總重」即得需加入的純水克數（切勿忘記相減！）。</div>
-          </div><div class="a3-arch-item">
-            <div class="a3-arch-head"><span class="pill">段考題型 III</span><strong>氣體與特殊固體（熟石灰）溶解度變化及粗鹽精製四步驟規範</strong><span class="quiet">（八上第二次段考實驗與觀念綜合題）</span></div>
-            <div>回推必備知識：多數固體（如 KNO₃）溶解度隨升溫大增，食鹽（NaCl）隨升溫變化極小，唯獨「氫氧化鈣 Ca(OH)₂（熟石灰）」溶解度隨溫度升高反而降低！氣體（O₂、CO₂）在「低溫、高壓」下溶解度大。粗鹽過濾利用顆粒大小（溶解度差異），蒸發結晶利用沸點高低差異。</div>
-            <div class="a3-arch-sop">⚡ SOP：第 1 步分辨溶質是氣體（低溫高壓易溶）還是固體（注意 Ca(OH)₂ 升溫析出變混濁例外！） ➔ 第 2 步核對粗鹽精製順序「溶解→過濾→蒸發→結晶」及分離物理原理 ➔ 第 3 步檢查過濾操作細節（濾紙撕外角貼壁、玻棒引流、漏斗頸緊靠燒杯內壁防濺）。</div>
-          </div>
+    <div class="archetype-stack">
+      <div class="archetype-card">
+        <div class="arch-header">
+          <span class="pill">段考題型 I</span>
+          <strong class="arch-title">定溫溶解度上限判別與含杯底沉澱之飽和溶液重量百分濃度</strong>
+          <span class="arch-timing">八上第二次段考必考計算與陷阱題</span>
         </div>
-      </section>
-
-      <section class="a3-card">
-        <h2><span class="sec-num">05</span>深度補充判準表：重量百分濃度稀釋混合、定溫溶解度飽和換算與溫度氣壓效應</h2>
-        <p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">重量百分濃度 P%＝[溶質重÷(溶質重＋溶劑水重)]×100%，最常見失分是把分母誤代為水的質量！當定溫下水對某鹽類的溶解度為 S（g / 100 g 水）時，該溫度下飽和溶液的重量百分濃度必為 [S÷(100＋S)]×100%，絕不等於 S%（例如 S＝25 g/100 g 水時，飽和濃度為 25/125＝20%！）。</p><p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">未達飽和前投入溶質可提高濃度；一旦燒杯底部已出現「無法再溶解的固體沉澱」即代表已達該溫度飽和上限，此時在定溫下無論再加入更多同種固體溶質或持續攪拌，溶液濃度皆維持飽和定值不變（除非升溫改變溶解度或加水溶解殘餘固體）。</p><p style="font-size:.78rem;margin-bottom:.28rem;line-height:1.42;">氣體在水中的溶解度與大多數固體相反：氣體在「溫度越低、液面上方氣體壓力越大」時溶解度越大！因此汽水工廠以低溫高壓灌入 CO₂，開瓶瞬間減壓使溶解度驟降冒出大量氣泡；夏季炎熱湖水升溫導致溶氧量下降，魚群常浮出水面張口呼吸。</p>
-        <table class="a3-table">
-          <thead><tr><th style="width:24%;">辨識</th><th style="width:42%;">做法與公式</th><th style="width:34%;">檢核防線</th></tr></thead>
-          <tbody>
-            <tr><td><strong>加水稀釋溶質守恆</strong></td><td><span class="recall-target">取 200 g 濃度 15% 食鹽水，加入 100 g 純水均勻稀釋</span></td><td><span class="recall-target">溶質重恆為 200×15%＝30 g，新溶液總重 300 g，新濃度＝(30/300)×100%＝10%</span></td></tr><tr><td><strong>兩溶液混合求濃度</strong></td><td><span class="recall-target">100 g 的 20% 糖水與 300 g 的 8% 糖水混合</span></td><td><span class="recall-target">總溶質＝20＋24＝44 g，總溶液＝400 g，混合濃度＝(44/400)×100%＝11%</span></td></tr><tr><td><strong>百萬分點濃度 ppm</strong></td><td><span class="recall-target">礦泉水標示含鈣離子 40 ppm（稀薄水溶液 1 ppm≈1 mg/L）</span></td><td><span class="recall-target">喝下 500 mL（0.5 L）該礦泉水，攝入鈣離子質量＝40×0.5＝20 mg＝0.020 g</span></td></tr><tr><td><strong>反常固體溶解度</strong></td><td><span class="recall-target">硝酸鉀 KNO₃（吸熱溶解）vs 氫氧化鈣 Ca(OH)₂（熟石灰，放熱溶解）</span></td><td><span class="recall-target">KNO₃ 隨水溫升高溶解度急遽增大；Ca(OH)₂ 升溫溶解度反而減小，加熱澄清石灰水會變混濁！</span></td></tr>
-          </tbody>
-        </table>
-      </section>
-
-      <section class="a3-card warn-card">
-        <h2><span class="sec-num">06</span>易錯避坑雷達與防呆驗算</h2>
-        <p style="font-size:.8rem;line-height:1.46;">濃度分母不是只有水的質量；攪拌加快溶解，不必然提高平衡溶解度。</p>
-        <p style="font-size:.78rem;margin-top:.32rem;padding-top:.28rem;border-top:1px dashed var(--warn-border);color:var(--muted);"><strong>防呆驗算：</strong>不能把 20/180 當原濃度；題目須確認完全溶解且沒有灑漏。</p>
-      </section>
+        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：溶解度定義為定溫下「每 100 g 水最多可溶溶質克數」（先按實際水量等比例縮放上限！）。同一溫度下，任何「飽和溶液」的重量百分濃度皆相等且為該溫度的最大值 ＝ [S ÷ (100 ＋ S)] × 100%，再多加溶質只會沉在杯底，不會讓溶液變濃！</p>
+        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步依實際水量算出該杯「最多可溶克數 W_max ＝ 水重 × (S/100)」 ➔ 第 2 步比較投入克數 W_投 與 W_max（若超過則沉澱重 ＝ W_投 − W_max，實際溶質只取 W_max） ➔ 第 3 步代入 P% ＝ 實際溶質 ÷ (水重 ＋ 實際溶質) × 100%。</span></p>
+      </div><div class="archetype-card">
+        <div class="arch-header">
+          <span class="pill">段考題型 II</span>
+          <strong class="arch-title">水溶液加水稀釋、蒸發濃縮與兩杯同溶質溶液混合濃度及 ppm 換算</strong>
+          <span class="arch-timing">八上第二次段考核心計算題</span>
+        </div>
+        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：加純水稀釋（或純蒸發水分無晶體析出）前後，「溶質質量恆不變」！即 W_前 × P_前% ＝ (W_前 ＋ W_加水) × P_後%。此外稀薄水溶液百萬分點濃度 1 ppm ＝ 10⁻⁶ ≈ 1 mg 溶質 ÷ 1 kg（或 1 L）溶液。</p>
+        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步先用「原溶液總重 × 原濃度%」算出鎖定不變的溶質克數 ➔ 第 2 步用「溶質克數 ÷ 目標濃度%」反推稀釋後的目標溶液總重 ➔ 第 3 步將「目標溶液總重 − 原溶液總重」即得需加入的純水克數（切勿忘記相減！）。</span></p>
+      </div><div class="archetype-card">
+        <div class="arch-header">
+          <span class="pill">段考題型 III</span>
+          <strong class="arch-title">氣體與特殊固體（熟石灰）溶解度變化及粗鹽精製四步驟規範</strong>
+          <span class="arch-timing">八上第二次段考實驗與觀念綜合題</span>
+        </div>
+        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：多數固體（如 KNO₃）溶解度隨升溫大增，食鹽（NaCl）隨升溫變化極小，唯獨「氫氧化鈣 Ca(OH)₂（熟石灰）」溶解度隨溫度升高反而降低！氣體（O₂、CO₂）在「低溫、高壓」下溶解度大。粗鹽過濾利用顆粒大小（溶解度差異），蒸發結晶利用沸點高低差異。</p>
+        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步分辨溶質是氣體（低溫高壓易溶）還是固體（注意 Ca(OH)₂ 升溫析出變混濁例外！） ➔ 第 2 步核對粗鹽精製順序「溶解→過濾→蒸發→結晶」及分離物理原理 ➔ 第 3 步檢查過濾操作細節（濾紙撕外角貼壁、玻棒引流、漏斗頸緊靠燒杯內壁防濺）。</span></p>
+      </div>
     </div>
+  </section>
 
-    <!-- COLUMN 3: Worked Example + Full 5-Step Exam Solution + Active Recall & Spaced Repetition -->
-    <div class="a3-col">
-      <section class="a3-card">
-        <h2><span class="sec-num">07</span>實戰典範例題與完整五步詳解</h2>
+  <!-- Worked Reasoning + Pitfall Defense Radar (Balanced 2-Column Strip) -->
+  <div class="dual-strip">
+    <section class="work-card">
+      <h2><span class="sec-num">07</span>示範與推理</h2>
+      <p class="ex-prompt">將 20 g 鹽加入 180 g 水並完全溶解，再加 100 g 水，前後濃度各多少？</p>
+      <ol class="steps"><li><span class="recall-target">初始溶液質量為 20＋180＝200 g，濃度＝20/200×100%＝10%。</span></li><li><span class="recall-target">加水後總質量 300 g，鹽仍為 20 g。</span></li><li><span class="recall-target">新濃度＝20/300×100%≈6.67%。</span></li></ol>
+    </section>
+    <section class="pitfall-card">
+      <h2><span class="sec-num">08</span>易錯避坑雷達</h2>
+      <p>濃度分母不是只有水的質量；攪拌加快溶解，不必然提高平衡溶解度。</p>
+      <p class="supp-tip"><strong>【防呆驗算檢核】</strong>不能把 20/180 當原濃度；題目須確認完全溶解且沒有灑漏。</p>
 
-          <div class="a3-practice-stem">
-            <strong>【113 會考自然溶解度與濃度改編】定溫下未飽和與飽和有沉澱水溶液之濃度比較：</strong>已知在 25°C 定溫下，食鹽（氯化鈉）對水的溶解度為 36 g / 100 g 水。小睿在 25°C 環境中取甲、乙兩個相同燒杯，各裝入 50 g 的純水，接著在甲杯中加入 15 g 食鹽、在乙杯中加入 22 g 食鹽，充分攪拌至不再溶解並靜置於 25°C 下。關於甲、乙兩杯溶液是否飽和、杯底未溶沉澱質量以及上層澄清液「重量百分濃度」的比較，下列敘述何者正確？
-            <ul class="a3-practice-opts"><li><strong>(A)</strong> 甲、乙兩杯皆達飽和狀態，乙杯杯底有 4 g 食鹽沉澱，且兩杯重量百分濃度相等皆為 36%</li><li><strong>(B)</strong> 甲杯為未飽和溶液，乙杯杯底有 4 g 食鹽沉澱，且乙杯水溶液重量百分濃度為 (22 ÷ 72) × 100% ≈ 30.6%</li><li><strong>(C)</strong> 甲杯無沉澱為未飽和溶液，乙杯杯底有 4 g 食鹽沉澱，且重量百分濃度甲杯（約 23.1%）＜ 乙杯（約 26.5%）</li><li><strong>(D)</strong> 甲杯重量百分濃度為 (15 ÷ 50) × 100% ＝ 30%，而乙杯因有沉澱故濃度反而比甲杯低</li></ul>
-          </div>
-          <p style="font-size:.78rem;color:var(--accent);font-weight:750;margin-bottom:.22rem;">正確答案：(C) · 五步階梯解析</p>
-          <ol class="a3-steps-5"><li><span class="recall-target">【第 1 步：審題定位 · 題眼與已知】鎖定關鍵數據：① 25°C 食鹽溶解度 ＝ 每 100 g 水最多溶 36 g 食鹽；② 甲杯：50 g 水 ＋ 15 g 食鹽；③ 乙杯：50 g 水 ＋ 22 g 食鹽。注意水量只有 50 g（100 g 的一半），必須先折算 50 g 水的溶解上限，絕不能直接拿 22 g 跟 36 g 比！</span></li><li><span class="recall-target">【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱溶解度與重量百分濃度公式（Jb-IV-4）：
+    </section>
+  </div>
+
+  <!-- Authentic 5-Step Exam Practice (Core Units) OR CAP Pattern Variation (Supplements) -->
+  <section class="full-section">
+    <h2><span class="sec-num">09</span>實戰典範例題與五步階梯詳解</h2>
+    <div class="exam-worked-box">
+      <p class="exam-worked-stem">【113 會考自然溶解度與濃度改編】定溫下未飽和與飽和有沉澱水溶液之濃度比較：已知在 25°C 定溫下，食鹽（氯化鈉）對水的溶解度為 36 g / 100 g 水。小睿在 25°C 環境中取甲、乙兩個相同燒杯，各裝入 50 g 的純水，接著在甲杯中加入 15 g 食鹽、在乙杯中加入 22 g 食鹽，充分攪拌至不再溶解並靜置於 25°C 下。關於甲、乙兩杯溶液是否飽和、杯底未溶沉澱質量以及上層澄清液「重量百分濃度」的比較，下列敘述何者正確？</p>
+      <ul class="exam-worked-opts"><li><strong>(A)</strong> 甲、乙兩杯皆達飽和狀態，乙杯杯底有 4 g 食鹽沉澱，且兩杯重量百分濃度相等皆為 36%</li><li><strong>(B)</strong> 甲杯為未飽和溶液，乙杯杯底有 4 g 食鹽沉澱，且乙杯水溶液重量百分濃度為 (22 ÷ 72) × 100% ≈ 30.6%</li><li><strong>(C)</strong> 甲杯無沉澱為未飽和溶液，乙杯杯底有 4 g 食鹽沉澱，且重量百分濃度甲杯（約 23.1%）＜ 乙杯（約 26.5%）</li><li><strong>(D)</strong> 甲杯重量百分濃度為 (15 ÷ 50) × 100% ＝ 30%，而乙杯因有沉澱故濃度反而比甲杯低</li></ul>
+      <details class="answer-panel">
+        <summary>✓ 正確答案（C）· 展開五步階梯詳解</summary>
+        <div class="answer-body">
+          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】鎖定關鍵數據：① 25°C 食鹽溶解度 ＝ 每 100 g 水最多溶 36 g 食鹽；② 甲杯：50 g 水 ＋ 15 g 食鹽；③ 乙杯：50 g 水 ＋ 22 g 食鹽。注意水量只有 50 g（100 g 的一半），必須先折算 50 g 水的溶解上限，絕不能直接拿 22 g 跟 36 g 比！</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱溶解度與重量百分濃度公式（Jb-IV-4）：
 1. 按水量比例換算最大可溶溶質克數：W_上限 ＝ 實際水重 × (S ÷ 100)。
-2. 重量百分濃度 P% ＝ [實際溶解溶質重 ÷ (實際溶解溶質重 ＋ 溶劑水重)] × 100%（切記：分母是「溶液總重」而非單獨水重，且杯底未溶解的固體沉澱絕對不可計入溶質或溶液總重！）。</span></li><li><span class="recall-target">【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
+2. 重量百分濃度 P% ＝ [實際溶解溶質重 ÷ (實際溶解溶質重 ＋ 溶劑水重)] × 100%（切記：分母是「溶液總重」而非單獨水重，且杯底未溶解的固體沉澱絕對不可計入溶質或溶液總重！）。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
 1. 計算 50 g 水在 25°C 的最大可溶食鹽量：W_上限 ＝ 50 × (36 ÷ 100) ＝ 18 g。
 2. 分析甲杯（50 g 水 ＋ 15 g 食鹽）：因為 15 g ＜ 18 g，食鹽全部溶解，杯底無沉澱（0 g），屬於「未飽和溶液」。
    • 甲杯重量百分濃度 P_甲 ＝ [15 ÷ (50 ＋ 15)] × 100% ＝ (15 ÷ 65) × 100% ＝ (3 ÷ 13) × 100% ≈ 23.1%。
 3. 分析乙杯（50 g 水 ＋ 22 g 食鹽）：因為 22 g ＞ 18 g，最多僅能溶入 18 g 食鹽，杯底留下 22 − 18 ＝ 4 g 未溶食鹽沉澱，上層澄清液為「飽和溶液」。
    • 乙杯重量百分濃度 P_乙 ＝ [18 ÷ (50 ＋ 18)] × 100% ＝ (18 ÷ 68) × 100% ＝ (9 ÷ 34) × 100% ≈ 26.5%。
-4. 綜合比較：甲未飽和無沉澱、乙飽和有 4 g 沉澱，且 P_甲（23.1%）＜ P_乙（26.5%），故正確選項為 (C)。</span></li><li><span class="recall-target">【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
+4. 綜合比較：甲未飽和無沉澱、乙飽和有 4 g 沉澱，且 P_甲（23.1%）＜ P_乙（26.5%），故正確選項為 (C)。</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
 • 選項 (A) 錯誤：雙重誤解！甲杯 15 g ＜ 18 g 尚未飽和；且把「溶解度 36 g / 100 g 水」直接當成「重量百分濃度 36%」（25°C 飽和食鹽水真實濃度是 36 ÷ 136 ≈ 26.5%，永遠小於 36%！）。
 • 選項 (B) 錯誤：八上二段頭號計算陷阱！明明已算出乙杯有 4 g 沉澱沒溶解，算濃度時卻還把整包 22 g 丟進分子與分母算成 22 ÷ (50＋22)！未溶沉澱只是躺在杯底的固體，根本不在水溶液裡。
-• 選項 (D) 錯誤：算甲杯濃度時分母漏加溶質重 15 g（誤用 15 ÷ 50），且誤以為有沉澱濃度會變低。</span></li><li><span class="recall-target">【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版皆強調定溫飽和公式：「若某溫度溶解度為 S g / 100 g 水，則該溫度飽和溶液重量百分濃度必為 S / (100 ＋ S) × 100%！」用此公式驗算乙杯：36 / (100 ＋ 36) ＝ 36 / 136 ＝ 18 / 68 ≈ 26.5%，與 50 g 水算出的結果分毫不差！</span></li></ol>
-
-      </section>
-
-      <section class="a3-card">
-        <h2><span class="sec-num">08</span>闔上筆記，試著回想（主動提取自測）</h2>
-        <ol class="questions">
-          <li>20 g 糖溶於 80 g 水，質量百分濃度？<ul class="options"><li>A．20%</li><li>B．25%</li><li>C．80%</li><li>D．100%</li></ul></li><li>同一杯鹽水加入純水後，何者維持不變？<ul class="options"><li>A．濃度</li><li>B．溶液質量</li><li>C．食鹽質量</li><li>D．水的質量</li></ul></li>
-          <li><strong>遷移任務：</strong>比較在兩杯等量水中加入不同鹽量的濃度，列清分子分母。</li>
-        </ol>
-        <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
-        <details class="answer-panel">
-          <summary>參考解答與自評</summary>
-          <div class="answer-body">
-            <p><strong>第 1 題：</strong>A（20%）。溶液質量 20＋80＝100 g，20/100×100%＝20%。</p><p><strong>第 2 題：</strong>C（食鹽質量）。沒有鹽離開，食鹽質量不變；水量與溶液量增加，濃度下降。</p>
-          </div>
-        </details>
-        <div class="sr-bar">
-          <span><strong>1/3/7/14 天科學複習</strong> <small class="quiet screen-only" id="sr-status"></small></span>
-          <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
-            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1</label>
-            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3</label>
-            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7</label>
-            <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14</label>
-          </div>
-          <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+• 選項 (D) 錯誤：算甲杯濃度時分母漏加溶質重 15 g（誤用 15 ÷ 50），且誤以為有沉澱濃度會變低。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版皆強調定溫飽和公式：「若某溫度溶解度為 S g / 100 g 水，則該溫度飽和溶液重量百分濃度必為 S / (100 ＋ S) × 100%！」用此公式驗算乙杯：36 / (100 ＋ 36) ＝ 36 / 136 ＝ 18 / 68 ≈ 26.5%，與 50 g 水算出的結果分毫不差！</li></ol>
         </div>
-      </section>
-
+      </details>
     </div>
-  </div>
+  </section>
 
-  <footer class="a3-footer">
-    <div><strong>課綱依據：</strong><a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf" target="_blank" rel="noopener">十二年國教自然科學課程綱要</a>（Jb-IV-4 p.31、tr-IV-1 p.25）</div>
-    <div><strong>延伸資源：</strong><a href="https://www.junyiacademy.org/topics/cooc" target="_blank" rel="noopener">均一｜酷課雲學科專區</a> · 知行學院 A3 橫式全景講義</div>
+  <!-- Active Recall Self-Test + Myth Buster + Handwriting Lines + 1/3/7/14 Spaced Repetition -->
+  <section class="recall-section">
+    <h2><span class="sec-num">10</span>闔上筆記，試著回想（主動提取自測）</h2>
+    <ol class="questions">
+      <li>20 g 糖溶於 80 g 水，質量百分濃度？<ul class="options"><li>A．20%</li><li>B．25%</li><li>C．80%</li><li>D．100%</li></ul></li><li>同一杯鹽水加入純水後，何者維持不變？<ul class="options"><li>A．濃度</li><li>B．溶液質量</li><li>C．食鹽質量</li><li>D．水的質量</li></ul></li>
+      <li><strong>費曼遷移任務：</strong>比較在兩杯等量水中加入不同鹽量的濃度，列清分子分母。</li>
+    </ol>
+    <div class="quick-myth-box">
+      <strong>⚡ 一句破迷思快問快答：</strong>20 克鹽加入 180 克水完全溶解，蒸發 100 克水且未析晶，濃度變多少？<br>
+      <span class="quiet">思考提示：追蹤不隨水蒸發的鹽。</span>
+    </div>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
+    <details class="answer-panel">
+      <summary>參考解答與自評</summary>
+      <div class="answer-body">
+        <p><strong>第 1 題：</strong>A（20%）。溶液質量 20＋80＝100 g，20/100×100%＝20%。</p><p><strong>第 2 題：</strong>C（食鹽質量）。沒有鹽離開，食鹽質量不變；水量與溶液量增加，濃度下降。</p>
+        <p><strong>一句破迷思解答：</strong>原濃度 20/200＝10%，後來溶液剩 100 克，鹽仍有 20 克，故為 20%。分母應含鹽的質量。</p>
+        <p><strong>進階自測參考：</strong>已知硝酸鉀在 20°C 時對水的溶解度為 30 g / 100 g 水，在 60°C 時溶解度為 110 g / 100 g 水。今在 60°C 下將 50 g 硝酸鉀完全溶於 50 g 純水中配成水溶液，隨後緩慢冷卻降溫至 20°C。求：(1) 降溫至 20°C 時會析出多少公克硝酸鉀晶體？(2) 此時 20°C 上層澄清溶液的重量百分濃度約為多少？（四捨五入至小數第 1 位） ➔ (1) 燒杯中純水質量固定為 50 g。在 60°C 時 50 g 水最多可溶 110×(50/100)＝55 g 硝酸鉀（放入 50 g 全部溶解未飽和）；冷卻至 20°C 時，50 g 水最多只能溶解 30×(50/100)＝15 g 硝酸鉀，故析出晶體質量＝50−15＝35 g。(2) 20°C 上層澄清液即為 20°C 飽和溶液，含溶質 15 g、水 50 g（溶液重 65 g），重量百分濃度＝[15÷(15＋50)]×100%＝(15/65)×100%＝(3/13)×100%≈23.1%。</p>
+        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
+      </div>
+    </details>
+    <div class="sr-bar">
+      <span><strong>科學間隔複習追蹤（1 / 3 / 7 / 14 天）</strong> <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      </div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+    </div>
+  </section>
+
+  <!-- Official 108 Curriculum Citations & Links -->
+  <footer>
+    <p><strong>課綱依據</strong>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf" target="_blank" rel="noopener">十二年國教自然科學課程綱要</a>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=31" target="_blank" rel="noopener">Jb-IV-4（PDF 31 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=25" target="_blank" rel="noopener">tr-IV-1（PDF 25 頁）</a></p>
+
+    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/cooc" target="_blank" rel="noopener">均一｜酷課雲學科專區</a> · 知行學院學霸講義 A4 主版（A3 版等比放大 141%）</p>
+    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/chemistry-4">溶液、濃度與溶解度</a></p>
   </footer>
 </article>
   <nav class="chapter-seq-nav screen-only" aria-label="同科目 A3 上下章導覽">
