@@ -112,7 +112,6 @@ const units = cur.units.map((u) => {
     ex: u.example || '',
     pf: u.pitfall || '',
     m: u.minutes,
-    h: exists(`downloads/handouts/${u.id}.pdf`) ? 1 : 0,
     nt: exists(`notes/pdf/${u.id}.pdf`) ? 1 : 0,
     cap: unitCapCounts.get(u.id) || 0,
     codes,

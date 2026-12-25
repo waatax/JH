@@ -1,0 +1,514 @@
+{
+ "english-4": {
+  "dialogue": [
+   {
+    "student": "老師，我在寫「這張桌子比那張高」時寫了 more taller，同學說錯了。可是「更」不是 more，「高」不是 taller 嗎？兩個加在一起不是更清楚表達「更高」嗎？",
+    "teacher": "我們把這個想法驗算一次。中文「更」和「高」分開寫，但英文 -er 本身就是 more。tall 變成 taller 後再加 more，就變「更更高」了。對比這兩句：The desk is taller than that one.（單音節加 -er）與 The sofa is more comfortable than that one.（多音節用 more），兩句的「更」都只標記一次。good 已變成 better，絕不能寫 more better；safe 已有 e 只加 r 成 safer，也禁寫 more safer。判準很簡單：看念出的音節數，單音節多加 -er，三音節以上用 more，兩套規則只能擇一。",
+    "insight": "英文比較級的 -er 與 more 是互相替代的同一把鑰匙，不是疊加用的兩層漆；選了字尾變化就別再放 more。"
+   },
+   {
+    "student": "那音節數要怎麼算才準？我看到 safe 有四個字母、thin 也有四個字母，為什麼 safe 加 r 變成 safer，thin 卻要重複一個 n 寫成 thinner，slow 反而不能寫 slowwer？",
+    "teacher": "這要「看聲音不看字母數」。safe 念 /sef/，字尾 e 不發音，屬單音節，只要加 r。thin 念 /θɪn/，是「短母音 i＋單子音 n」，不重複 n 寫成 thiner 會誤讀成長母音，所以要寫 thinner、bigger、hotter、wetter 來鎖住短母音。slow 的字尾 w 是半母音，與 o 組成雙母音 /oʊ/，不符合重複條件，故只加 er 成 slower；同理 new → newer、low → lower、clean → cleaner。至於 heavy、early 這類「子音＋y」雙音節字，才去 y 改加 ier。",
+    "insight": "拼字規則其實在保護發音：單一短母音加單子音才重複字尾，字尾 w、x、y 永不重複，母音音節數永遠以耳朵聽到的為準。"
+   },
+   {
+    "student": "我發現 friendly 和 quickly 字尾都有 -ly，那它們都是副詞、比較級都一定用 more 嗎？還有 early、fast 當副詞的時候，為什麼課本沒有寫 more early 或 more fast？",
+    "teacher": "這是段考常見的拼字陷阱！字尾 -ly 不必都是副詞。quickly、carefully、slowly 是「形容詞＋ly」副詞，比較級用 more quickly、more carefully。但 friendly、lovely、lonely 是「名詞＋ly」形容詞，形容性格態度，friendly 比較級在現代英語常見 friendlier 與 more friendly 並用。而 early、fast、hard、late 的形容詞與副詞同形，並未加 -ly，故為 arrive earlier、run faster、study harder。提防 hardly，它意指「幾乎不」，不是努力地。",
+    "insight": "辨識 -ly 先分詞性再談規則：名詞加 -ly 是形容詞，fast 與 hard 等同形副詞不套 more，以免把努力寫成幾乎不。"
+   },
+   {
+    "student": "比較句有時候只寫 than that 或 than yours，有時候又寫 than him。我怎麼知道 than 後面到底該接什麼？像「臺南的天氣比基隆熱」，寫 hotter than Keelung 錯在哪裡？",
+    "teacher": "比較句像天平，兩端須放同類對象。The weather in Tainan is hotter than Keelung. 把「天氣」和「基隆城市」誤比了！應寫 hotter than that in Keelung，用 that 代替單數不可數名詞 the weather；複數名詞（如 bikes）則改用 those in that shop。人與人比較寫 My bag is lighter than yours.（等於 your bag）。另注意修飾禁區：加強比較級只能用 much、a lot、far、even、a little，禁放 very，故寫 much taller，不能寫 very taller。",
+    "insight": "比較句的左右兩端必須是同類對象，單數用 that、複數用 those 替身補位；加強比較級請換成 much，把 very 留給原級。"
+   },
+   {
+    "student": "老師，不定詞和動名詞我都翻成「閱讀」，為什麼不能統一寫 I enjoy to read，而一定要寫 I want to read 和 I enjoy reading 呢？",
+    "teacher": "英文用結構區分動作的時間方向與語氣。to V 帶有朝向未來目標的箭頭感，因此 want、plan、decide、hope、need、promise、agree 都接 to V，表尚未發生卻打算去做。反觀 V-ing 像正在放映的體驗畫面，所以 enjoy、finish、keep、practice、mind、avoid 全接 V-ing。必考雙義詞是 stop 與 remember：stop to rest 是停下來去休息；stop resting 是停止休息。另注意 look forward to 的 to 是介系詞，後方仍必接 V-ing！",
+    "insight": "to V 像指向未來的箭頭，V-ing 像正在放映的影片；背動詞搭配別死記中文，先看它後面期待的是目標還是體驗。"
+   }
+  ],
+  "refutations": [
+   {
+    "myth": "只要看見英文句子裡出現 two things 或中文有「比」，就隨便把形容詞改成 more ＋ 字尾 -er 最保險。",
+    "verdict": "迷思破解",
+    "counterexample": "誤句如 This bag is more lighter than mine, and it feels more better. 母語者會立刻皺眉：light 的比較級是 lighter，good 是不規則字 better，前面加 more 純屬重複。原級比較 as safe as 連 -er 都不能加，寫成 as safer as 同樣違反規則。",
+    "mechanism": "英文的比較標記遵循「唯一標記原則」：一個形容詞或副詞在單一比較關係中只能標記一次比較級。單音節字與子音加 y 的雙音節字使用字尾形態標記（-er）；三音節以上形容詞、多數 -ly 副詞則使用分析型標記（more）。兩者功能完全重疊，併用只會構成冗餘。原級句型 as＋原級＋as 則是等量對照，不含高低差，因此必須維持最原始詞形。",
+    "quickCheck": {
+     "q": "A. He runs more faster. B. He runs much faster. 哪句對？",
+     "a": "B 正確。fast 是單音節副詞，比較級已變為 faster，不可再疊加 more；much 是程度副詞，可修飾比較級表達「快得多」，結構完全合法。"
+    }
+   },
+   {
+    "myth": "動詞後面如果有「to」，後面一定緊接著原形動詞，永遠不會出現 V-ing 的形式。",
+    "verdict": "迷思破解",
+    "counterexample": "比較 I plan to join the club. 與 I look forward to joining the club.；還有 He is used to waking up early. 以及 the key to improving。後三句的 to 後全接 V-ing，套用「to 後必接原形」就會全盤答錯。",
+    "mechanism": "英語的 to 分成兩種身分：一是不定詞記號（infinitive marker），本身無介系詞意義，後接原形動詞（want to go）；二是貨真價實的介系詞，後依鐵律只能接名詞或動名詞 V-ing。速測法是試著把動詞換成名詞：look forward to the trip 通順，證實 to 是介系詞，故配 V-ing。",
+    "quickCheck": {
+     "q": "套用名詞測試，She agreed to ___ (help/helping) us. 應填何者？",
+     "a": "應填 help。你不能說 She agreed to the book 來表「同意做事」；這裡的 to 是不定詞記號，配合 agree 的未來承諾語氣，後面必接原形動詞 help。"
+    }
+   },
+   {
+    "myth": "最高級前面一定要加 the，而且只要句子裡出現三個東西，就可以直接寫 tallest 或 most expensive。",
+    "verdict": "部分成立但缺關鍵條件",
+    "counterexample": "雖常寫 Amy is the tallest student in her class.，卻有兩個條件例外：第一，最高級前若有所有格（my, her）就不可加 the，須寫 my best memory；第二，只比較兩者如 Which bag is better, red or blue? 必須改用比較級而非最高級。",
+    "mechanism": "the 與所有格都屬於「限定詞（determiner）」，同一個名詞片語的前置核心限定詞位置通常只能放一個，因此 my best 已完成「唯一鎖定」的功能，再加 the 反倒語法衝突。而最高級之所以需要搭配範圍詞，是因為「最……」必須有明確母體才有定義：in Taiwan 鎖定地理集合，of the three 鎖定數量集合；若數量只有二，英文系統預設使用比較級配 of the two 或 A or B 問句。",
+    "quickCheck": {
+     "q": "Of the two bikes, which is ___ (cheap)? 填哪個最高級或比較級？",
+     "a": "填 the cheaper（兩者特定其一較便宜時，比較級前可加 the；日常問句也常寫 cheaper）。重點在於只有兩輛車，絕對不能誤用最高級 the cheapest。"
+    }
+   }
+  ],
+  "fadedLadder": {
+   "fullExample": {
+    "title": "完整示範：跨維度比較兩條上學路線並決定行動動詞結構",
+    "problem": "小妍從家裡到校有兩條路線：河堤道距離 2.4 公里、騎車需 12 分鐘、2 個紅綠燈、安全評分 9 分；市場路距離 1.6 公里、走路需 20 分鐘、5 個紅綠燈、安全評分 6 分。請寫出同時運用「比較級＋than」「程度副詞修飾」「不定詞／動名詞正確搭配」的兩句完整報告句。",
+    "steps": [
+     {
+      "step": "步驟一：先整理數值差異，決定每句要對照的兩個維度。河堤道（Riverbank Path）比市場路（Market Road）多 0.8 公里（較遠）、少 8 分鐘（較快）、少 3 個紅綠燈且安全評分高出 3 分（較安全）。",
+      "why": "沒有先釐清誰高誰低與差距大小，很容易在寫英文時把比較方向寫反，或者漏掉 safe/long 這類精準的形容詞配對，導致句意與數據衝突。"
+     },
+     {
+      "step": "步驟二：檢查各形容詞與副詞的音節數與詞尾拼法。long（單音節）→ longer；fast（單音節）→ faster；safe（單音節，e 結尾）→ safer；convenient（三音節）→ more convenient；carefully（-ly 副詞）→ more carefully。",
+      "why": "預先列出變化形能防止考場上寫出 more longer、saffer（誤重複 f）或 convenienter 等典型錯拼，把文法錯誤在動筆前就排除乾淨。"
+     },
+     {
+      "step": "步驟三：撰寫第一句距離與安全比較句，並加上程度修飾。The riverbank path is a little longer than the market road, but it is much safer than that one.（河堤道稍微長一點，但比那條安全得多。）",
+      "why": "0.8 公里屬小差距用 a little，安全分數 9 分對 6 分屬明顯優勢用 much（絕不用 very）；句尾用 that one 代替 road，避免名詞重複又能清楚對等比較。"
+     },
+     {
+      "step": "步驟四：確認後半段「通勤習慣與未來決定」的動詞後接結構。enjoy 後必接動名詞（riding），want / decide 後必接不定詞（to take / to keep），若談到停止危險抄近路則用 stop taking。",
+      "why": "題目要求結合比較級與不定詞／動名詞，把動詞與後續動作拆開核對，才能確認 enjoy 與 riding 配對、decide 與 to take 配對，不會寫出 enjoy to ride。"
+     },
+     {
+      "step": "步驟五：組合第二句時間比較與動詞搭配，並通讀檢查單複數與冠詞。Taking the riverbank path takes eight minutes less than walking along the market road, so I enjoy riding my bike there and decide to choose it every morning.",
+      "why": "動名詞片語 Taking the riverbank path 作主詞視為單數，因此動詞用 takes；less 修飾不可數的時間單位差距（eight minutes less），前後兩個對等結構均為動名詞，流暢又精確。"
+     }
+    ],
+    "takeaway": "高分寫作的秘密是「先列數據差距表，再寫比較變化形，最後配對動詞後接結構」；動名詞當主詞配單數動詞，比較級用 much 或 a little 修飾而非 very，就能讓句子既準確又道地。"
+   },
+   "completion": {
+    "title": "半鷹架填空：完成「停止做」與「停下來去做」的語意判斷",
+    "problem": "班導師在朝會提醒全班騎車上學時的安全規範，特別針對尖峰車潮與黃燈路口提出警示。請根據前後文邏輯與動詞搭配規則，補上唯一正確的句子片段。",
+    "givenBefore": "On our way to school, the road near the market gets much busier than the riverbank path after 7:30 a.m. So please remember to wear your helmet, and when the yellow light blinks,",
+    "blankPrompt": "請選出在動詞搭配、副詞修飾與騎乘安全語意上皆完全正確無誤的後半句片段：",
+    "options": [
+     "avoid to ride faster and stop checking your phone at the crossing.",
+     "stop riding at once and practice to wait patiently behind the white line.",
+     "stop riding forward and avoid crossing the street carelessly.",
+     "remember stopping before the line and enjoy to arrive safely."
+    ],
+    "answer": 2,
+    "explain": "本題同時測試四組核心搭配：avoid、practice、enjoy 後面都必須接 V-ing（動名詞），因此選項 A 的 avoid to ride、選項 B 的 practice to wait 以及選項 D 的 enjoy to arrive 全都違反動詞配對規則。再看語意：黃燈閃爍時，騎士應「停止繼續往前騎」，所以要用 stop riding forward（停止正在進行的動作），若寫 stop to ride 會變成「停下來去騎車」，完全荒謬；且 avoid crossing the street carelessly 正確結合了 avoid＋V-ing 與副詞 carelessly 修飾動詞 crossing。故唯一正確答案為 C。"
+   },
+   "challenge": {
+    "title": "獨立挑戰：一次檢驗比較句對等、修飾語與雙重語意動詞",
+    "stem": "閱讀下列四個關於社團訓練與校園天氣的英文句子，哪一個句子在比較級拼法、比較對象對等性、修飾語選擇以及不定詞／動名詞搭配上完全沒有錯誤？",
+    "options": [
+     "The weather in Hsinchu is much windier than Taipei, so we decided practicing inside the gym today.",
+     "Taking the MRT to the library is far more convenient than driving a car, and I don't mind waiting ten minutes.",
+     "She forgot bringing her umbrella this morning, so her clothes got very wetter than mine during the heavy rain.",
+     "Of the two backpacks on the table, the black one is the lightest, and it helps me carry books more easier."
+    ],
+    "answer": 1,
+    "steps": [
+     "第一步：逐句掃描「比較級拼法與修飾語」。C 句的 very wetter 違反「very 不修飾比較級」且濕 wet 應為 wetter 配 much；D 句的 more easier 是雙重比較錯誤，且兩者比較不應用最高級 the lightest。",
+     "第二步：核對「比較對象是否對等」。A 句寫 The weather in Hsinchu ... than Taipei，把「天氣」與「臺北這座城市」誤比，應改為 than that in Taipei；B 句比較 Taking the MRT 與 driving a car，左右皆為動名詞片語，完全對等。",
+     "第三步：檢驗「動詞後接結構與語意」。A 句的 decide 後應接不定詞 to practice（錯寫 practicing）；C 句忘記帶傘是「還沒做、忘了去做」，應寫 forgot to bring（而非 forgot bringing）；B 句 don't mind 後接動名詞 waiting 完全正確。",
+     "第四步：綜合全部檢核結果，只有選項 (B) 的多音節比較級 more convenient、程度副詞 far、動名詞對等比較與 mind＋V-ing 四項皆無懈可擊，故正確答案為 (B)。"
+    ],
+    "diagnostics": [
+     "錯誤：A 句犯了兩項經典錯誤。第一是比較對象錯位（新竹的天氣不能直接和臺北城市比，須補 that in Taipei）；第二是 decide 屬未來決定類動詞，應接 to practice 而非 practicing。",
+     "正確：B 句的 far 可用來加強多音節比較級 more convenient；左右兩邊都是動名詞片語（Taking the MRT 與 driving a car），結構對等；mind 後接動名詞 waiting 也完全符合規則。",
+     "錯誤：C 句同樣有兩處陷阱。其一，忘記把傘帶出門屬於「沒做到該做的事」，須用 forgot to bring；其二，very 不可修飾比較級 wetter，應改用 much wetter 或 a lot wetter。",
+     "錯誤：D 句出現三個錯誤。兩件物品比較應用比較級 lighter（非最高級 the lightest）；動詞 carry 的修飾語須用副詞 easily 而非形容詞 easy 的比較級 easier，且禁止將 more 與 -er 字尾疊加。"
+    ],
+    "trapAlert": "整合題常在同一句裡埋兩顆地雷：前半放比較級錯誤（對象不對等或 very＋比較級），後半放動詞配對錯誤（decide＋V-ing），答題時務必把每一句切開逐段掃雷。"
+   }
+  },
+  "decisionTree": [
+   {
+    "trigger": "題目出現空格要填入形容詞或副詞，且句中看得到 than、much/far/even、as...as 或 in/of 範圍片語。",
+    "model": "四步判定流程：比較範圍與數量 → 句型外殼 → 音節詞尾拼法 → 程度修飾語檢查",
+    "steps": "第一先數比較母體總數：只比兩者且出現 than 就鎖定比較級；出現 as...as 立刻鎖定原級，不管後面有多複雜都不變形；母體達三者以上且有 in＋單數團體或 of＋複數群體時鎖定最高級。第二檢查特殊修飾詞：若空格前有 very、so、too、quite，代表必須填原級；若空格前有 much、a lot、far、a little、even，則指向比較級。第三依念出的音節數決定拼法：單音節加 -er/-est（短母音＋單子音重複字尾，去 e 加 r），子音＋y 改 ier/iest，多音節與 -ly 副詞加 more/most，不規則組（good/bad/many/much/little/far）直接背替換詞。第四回讀整句檢查有沒有重複寫成 more＋-er。",
+    "distinguish": "最容易混淆的是「同形副詞 vs. -ly 形容詞」以及「比較級 vs. 最高級」。例如 fast、early、hard、late 當副詞都沒有加 -ly，比較級是 faster、earlier、harder、later；但 carefully、slowly、clearly 是 -ly 副詞，必用 more carefully。另外遇到 Of the two... 別看到 of 就急著寫最高級，必須看後面的數字 two，只要母體只有二，仍須使用比較級。",
+    "verify5s": "花五秒掃三個紅燈：① 有沒有出現 more＋-er 或 most＋-est？② 比較級前面有沒有誤放 very？③ than 後面兩個比較對象是不是同類事物（單數補 that、複數補 those）？"
+   },
+   {
+    "trigger": "句子中已經有一個主要限定動詞，緊接著的第二個動詞位置挖空，需要判斷填原形、to V 還是 V-ing。",
+    "model": "動詞後接三叉路判定：介系詞檢查 → 未來目標與體驗分類 → 雙義動詞語意核對",
+    "steps": "先看空格前「緊鄰的那個字」是不是介系詞（at、in、on、for、about、of、without、before、after）：如果是，直接填 V-ing，連「look forward to」「be used to」裡的介系詞 to 也算在內。如果不是介系詞，就判斷前一個主要動詞的屬性：屬於「未來計畫、意願、承諾、請求」族群（want、plan、decide、hope、need、promise、agree、ask sb.）就選 to V；屬於「享受、持續、完成、練習、避開、建議」族群（enjoy、finish、keep、practice、mind、avoid、give up、spend 時間）就選 V-ing。若遇到 stop、remember、forget、try 這四位雙面人，立刻翻譯前後文確認動作「已經發生／正在做」還是「尚未發生／接下來要去做」。",
+    "distinguish": "關鍵盲點在於把所有 to 都當成不定詞記號，或把 like / start 這類「兩者皆可」的動詞跟 stop / remember 混為一談。判斷介系詞 to 的速效測試是試著在 to 後面放一個名詞（如 the trip、music）：放得進去的代表是介系詞，動詞形態必選 V-ing；放不進去而要表示「去做某事」的，才是不定詞 to＋原形 V。",
+    "verify5s": "默念這兩組防線：看到 remember / forget / stop 先問自己「這件事做了沒？」還沒做選 to V，做了或正做著選 V-ing；看到動名詞片語當句首主詞，馬上把動詞鎖定單數形。"
+   },
+   {
+    "trigger": "閱讀或改錯遇到「It is ＋ 形容詞 ＋ for/of ＋ 人 ＋ to V」虛主詞句型，或句子中出現 V-ing 開頭的長片語。",
+    "model": "句法骨架還原檢驗：辨識真正主詞位置並區分評估對象（事物屬性 vs. 個人品格）",
+    "steps": "先抓出真正的主詞事件：若句首以 It is 開頭，代表真正的主詞「不定詞片語 to V」被移到句尾以維持頭輕腳重。接著檢查形容詞評估的是哪個對象：若形容詞描述「做這件事本身的難度、重要性、安全性或速度」（如 easy、hard、important、necessary、safe、dangerous、convenient），介系詞選 for；若形容詞直接稱讚或批評「這個人的性格、禮貌與聰明度」（如 kind、nice、polite、rude、smart、careless、generous），介系詞選 of。反過來若句首出現 V-ing 開頭的片語（如 Riding bikes every day），不要被裡面的複數名詞 bikes 騙了，整串動作是一件事，後面限定動詞仍須配單數 is / helps / makes。",
+    "distinguish": "考生常犯兩個相反錯誤：把 It is important of you to study early. 寫反，或看到 Eating vegetables and fruits are healthy. 就以為主詞是 fruits。檢驗 for 與 of 的小技巧是把人提到句首造句：可以說 You are kind.（通順）就用 of；如果說 You are important.（原意變成「你這個人很重要」，而非「這件事對你很重要」）就必須用 for。",
+    "verify5s": "用五秒驗算：試讀「人＋be＋該形容詞」，通順代表評人用 of，語意走樣代表評事用 for；遇到動名詞主詞先畫底線圈出「單一動作」，只在兩個獨立動作加 and 並列時才改用複數動詞。"
+   }
+  ],
+  "inquiryLab": {
+   "title": "安晴國中的綠色通勤評估：三條上學路線實測資料表",
+   "context": "為了改善早晨校門口交通擁擠並降低交通事故，安晴國中八年級交通糾察隊連續兩週實測全校學生最常走的三條上學路線，整理出距離、通勤耗時、路口紅綠燈數、照明評分與風險指數。學生會打算在下週朝會用英文簡報發表評估結果，並提出具體的路線選擇與騎乘習慣建議。",
+   "passage": "【安晴國中早晨 07:15–07:45 通勤路線實測紀錄表（單程平均數據）】\n• Route A — Riverbank Bike Path（河堤自行車道，騎車）：距離 2.4 km ｜ 耗時 12 分鐘（均速 12.0 km/h）｜ 紅綠燈數 2 個 ｜ 路面照明 8.5 / 10 ｜ 視線死角 0 處 ｜ 風險評級：低（1 / 10）\n• Route B — Zhongshan Road Walk（中山路騎樓步行）：距離 1.6 km ｜ 耗時 20 分鐘（均速 4.8 km/h）｜ 紅綠燈數 5 個 ｜ 路面照明 9.2 / 10 ｜ 視線死角 2 處 ｜ 風險評級：中（4 / 10）\n• Route C — Back Alley Shortcut（後巷穿行步行）：距離 1.2 km ｜ 耗時 15 分鐘（均速 4.8 km/h）｜ 紅綠燈數 1 個 ｜ 路面照明 4.5 / 10 ｜ 視線死角 6 處 ｜ 風險評級：高（7 / 10）\n\n【糾察隊訪談摘錄】\n1. \"Many students choose Route C because they want to save five minutes in the morning, yet they often forget to slow down near the six narrow corners.\"\n2. \"Riding along Route A takes eight minutes less than walking on Route B, and students enjoy breathing fresh air beside the river. However, remember to wear a helmet and stop riding when the crosswalk light flashes.\"\n3. \"Although Route B is the brightest of the three roads, waiting at five traffic lights makes it feel much slower than the other two options.\"",
+   "questions": [
+    {
+     "stem": "根據實測數據表，下列哪一句英文陳述在「數值計算、比較級／最高級選用以及介系詞範圍搭配」上完全正確？",
+     "options": [
+      "Route C is the shortest in the three routes, and its lighting score is much higher than Route B.",
+      "Route A is twice longer than Route C, and walking on Route B takes five minutes less than walking on Route C.",
+      "Route B has three more traffic lights than Route A, so it is the most convenient route of the two walking roads.",
+      "Route B is brighter than Route A, and Route A is the safest of the three routes."
+     ],
+     "answer": 3,
+     "steps": [
+      "第一步：檢核各路線數值。距離：A (2.4) > B (1.6) > C (1.2)；耗時：B (20) > C (15) > A (12)；紅綠燈：B (5) > A (2) > C (1)；照明：B (9.2) > A (8.5) > C (4.5)；風險最低最安全：A (1) < B (4) < C (7)。",
+      "第二步：檢查選項 A 的範圍介系詞與數值。in the three routes 應改為 of the three routes；且 C 照明 4.5 遠低於 B 的 9.2，寫 higher 事實完全相反。",
+      "第三步：檢查選項 B 與選項 C。B 句 Route B 耗時 20 分鐘比 C 的 15 分鐘多 5 分鐘（five minutes more，非 less），且英文倍數多用 twice as long as；C 句比較兩條步行道路（two walking roads）卻誤用最高級 the most convenient。",
+      "第四步：檢查選項 D。照明 B (9.2) > A (8.5) → brighter than 正確；風險指數 A 最低（1/10）→ safest of the three routes（三者之中用最高級配 of）文法與事實完全吻合，故正確答案為 (D)。"
+     ],
+     "diagnostics": [
+      "錯誤：介系詞誤用，複數同類範圍 the three routes 前應搭配 of 而非 in；且數值嚴重錯置，後巷照明 4.5 分遠低於中山路 9.2 分，應為 much lower。",
+      "錯誤：時間算反了。Route B 步行需 20 分鐘、Route C 步行需 15 分鐘，B 比 C 多出 5 分鐘，應寫 five minutes more 而非 less；倍數結構也應寫 twice as long as。",
+      "錯誤：題意寫明「兩條步行路線（the two walking roads）」，母體只有二，不應使用最高級 the most convenient；況且 B 紅綠燈數最多、耗時最久，稱最方便也與資料不符。",
+      "正確：中山路照明評分 9.2 高於河堤道 8.5，使用 brighter than 精準；河堤道風險指數 1/10 為三條最低，三者母體搭配 the safest of the three routes 完全合法。"
+     ]
+    },
+    {
+     "stem": "糾察隊打算把訪談重點改寫成給七年級新生的安全提醒句，哪一個選項在「不定詞／動名詞搭配」與「語意邏輯」上完全正確？",
+     "options": [
+      "Stop taking the dark alley shortcut, and remember to slow down if you want to stay safe.",
+      "Avoid to use Route C after sunset, because students enjoy breathing clean air and feel more safe on Route A.",
+      "Many freshmen plan taking Route A, so they practice to ride smoothly along the riverbank.",
+      "It is dangerous of students to cross Route C, because they often forget slowing down at narrow corners."
+     ],
+     "answer": 0,
+     "steps": [
+      "第一步：檢驗選項 A 的動詞搭配。stop＋V-ing（停止正在做的習慣：別再走暗巷捷徑）、remember＋to V（記得未來要去做：記得減速）、want＋to V（想要保持安全），三組完全吻合語意與文法。",
+      "第二步：檢驗選項 B。avoid 後必接 V-ing（應為 Avoid using，非 Avoid to use），且單音節 safe 的比較級是 safer，寫 more safe 屬錯誤形態。",
+      "第三步：檢驗選項 C。plan（計畫）後必接不定詞 to take；practice（練習）後必接動名詞 riding，兩組搭配全部顛倒寫反。",
+      "第四步：檢驗選項 D。dangerous 描述的是「穿過後巷這件事」的風險，虛主詞介系詞應用 for（非評人品格的 of）；且「忘記要減速」屬未發生的必要動作，應寫 forget to slow down。因此正確答案為 (A)。"
+     ],
+     "diagnostics": [
+      "正確：stop taking 表「停止走後巷這項行為」、remember to slow down 表「記得將來要減速」、want to stay safe 表「想保持安全」，三組語意邏輯與動詞結構皆精確無誤。",
+      "錯誤：出現兩項典型錯誤。avoid 屬於必須接動名詞的動詞，應改寫為 Avoid using；此外 safe 是單音節形容詞，比較級是 safer，不可寫成 more safe。",
+      "錯誤：把兩組動詞結構寫反了。plan 指向未來計畫須接 to take，practice 指向反覆練習須接 riding，選項恰好全部顛倒。",
+      "錯誤：兩處錯誤。dangerous 評價的是「過馬路這件事」而非「學生的性格」，介系詞應用 for students；「忘了要減速（結果沒減）」應填不定詞 forget to slow down。"
+     ]
+    }
+   ],
+   "openTask": {
+    "prompt": "請化身安晴國中交通糾察隊代表，依據上方三條路線的真實數據，寫一段 4 到 5 句的英文建議短文給新生：至少須包含「1 個比較級句（含程度修飾語）」「1 個最高級句（含清楚範圍）」「2 組不同的不定詞或動名詞搭配（其中至少 1 組為 stop / remember / forget 之語意精準用法）」，並確保所有數值與表格一致。",
+    "sampleResponse": "Welcome to Anqing Junior High! Among the three routes, Route A is the safest and the fastest option, because taking the riverbank bike path takes eight minutes less than walking on Route B. Although Route B is much brighter than Route C, waiting at five traffic lights makes it twenty minutes long. If you ride to school, please enjoy riding carefully beside the river and avoid taking the narrow back alley. Also, stop checking your phone near crossings and remember to wear a helmet every day. Following these simple rules helps everyone arrive at school safely.",
+    "rubric": [
+     "數值與邏輯正確：正確引述三條路線之距離、時間、紅綠燈數或安全風險比較，方向與差距完全吻合實測表。",
+     "比較級與最高級精準：同時包含至少一組正確比較級（含 much / a little 等合法修飾）與一組界定範圍的最高級（of / among the three），零雙重比較錯誤。",
+     "動詞後接結構與語意：正確運用兩組以上不定詞或動名詞搭配（如 enjoy riding、avoid taking、remember to wear、stop checking），且主詞與動詞單複數一致。"
+    ]
+   }
+  },
+  "prepStudio": {
+   "clinic": {
+    "problem": "學生改寫中文「騎車比走路快很多，所以我決定每天練習騎得更小心」時，在作業本寫出下列三步驟草稿，請找出錯在哪一步並開出處方。",
+    "work": [
+     "先判斷兩者比較：Riding a bike vs. walking（左右同為動名詞片語，結構對等）。",
+     "判斷 fast 屬單音節副詞，比較級寫 faster；程度「很多」用 much 修飾。",
+     "組合全句：Riding a bike is much faster than walking, so I decide practicing riding more carefully."
+    ],
+    "errorAt": 3,
+    "why": "前兩步驟的主詞對等設計與副詞比較級判斷完全正確，錯誤出在第三步驟的動詞後接結構：學生把 decide（決定，指向未來行動）誤接了動名詞 practicing，寫成 decide practicing。此外「練習做某事」的 practice 後接 riding 倒是對的，但前面的 decide 沒有接不定詞 to practice，導致整個動詞鏈條在前段就斷裂。",
+    "fix": "將 decide practicing 修正為 decide to practice，形成「decide ＋ to V（不定詞）＋ practice ＋ V-ing（動名詞）」的正確嵌套鏈條。完整正確句為：Riding a bike is much faster than walking, so I decide to practice riding more carefully. 交卷前固定圈出每個連續動詞的前一個字，確認「未來決策類」後面一定帶著 to 原形動詞。"
+   },
+   "written": {
+    "stem": "請依臺灣國中生真實上學情境，完成一段雙句英文比較任務：假設「搭公車（距離 3.5 km、耗時 18 分鐘、座位較少）」對比「步行（距離 1.2 km、耗時 15 分鐘、更健康且省錢）」，請分別寫出一句「比較級＋than」距離與時間句，以及一句結合「enjoy 或 want」與安全提醒的建議句，並交代每步驟的檢核邏輯。",
+    "solution": [
+     "步驟一（確立對等主詞與數據）：公車路線 3.5 公里比步行 1.2 公里遠 2.3 公里（much longer）；耗時 18 分鐘比步行 15 分鐘多 3 分鐘（a little longer / three minutes more）。",
+     "步驟二（核對比較詞變化與修飾）：long → longer（單音節直接加 -er），healthy → healthier（子音＋y 改 ier），兩者差距大小不同，分別搭配 much 與 a little，絕不使用 very。",
+     "步驟三（撰寫第一句）：Taking the bus is much longer in distance than walking, and it takes three minutes more than going on foot.",
+     "步驟四（鎖定動詞後接與語意）：想表達享受健康步行用 enjoy walking（V-ing）；想表達省錢的目標用 want to save money（to V）；提醒過馬路停下看車用 remember to look both ways。",
+     "步驟五（撰寫第二句並全句驗算）：If you enjoy walking and want to save money, choose the shorter way, and remember to look both ways before crossing the street.（核對 before 介系詞後接 V-ing crossing，完全無誤。）"
+    ],
+    "checks": [
+     "檢查每一組比較句是否都符合「單一標記原則」，沒有出現 more longer 或 very shorter 等雙重／誤修問題。",
+     "檢查距離數字 3.5 − 1.2 ＝ 2.3 公里、時間 18 − 15 ＝ 3 分鐘，句中的 much / three minutes more 是否與數據一致。",
+     "檢查所有連續動詞：enjoy 後接 V-ing、want 與 remember（未來提醒）後接 to V、before 介系詞後接 V-ing。"
+    ]
+   },
+   "drills": [
+    {
+     "q": "填空：The air in the mountains is much ___ (fresh) than ___ in the crowded city.",
+     "a": "fresher；that",
+     "why": "fresh 為單音節形容詞，比較級直接加 -er 成 fresher（不可寫 more fresher）；第二格代替前面不可數單數名詞 the air，維持比較對象對等，須填 that（不能直接拿空氣和城市相比）。"
+    },
+    {
+     "q": "改錯並寫出正確句子：Did you remember locking the door? It's wide open now!",
+     "a": "把 locking 改為 to lock：Did you remember to lock the door?",
+     "why": "後句說明「門現在大開著」，代表當初根本沒鎖門。remember to V 指「記得要去做某事（提醒未來／該做卻沒做）」；remember V-ing 則是「記得曾做過某事（記憶確認）」。依語意必須改為 to lock。"
+    },
+    {
+     "q": "填入正確詞形：My sister looks forward to ___ (visit) Tainan, because she loves ___ (try) local snacks.",
+     "a": "visiting；trying（或 to try）",
+     "why": "look forward to 的 to 是介系詞，後面必須接名詞或動名詞 visiting；love 屬於兩者皆可且語意相近的動詞，接 trying 與 to try 皆合法，但考場寫作選動名詞與前段更呼應。"
+    }
+   ]
+  }
+ },
+ "english-5": {
+  "dialogue": [
+   {
+    "student": "老師，我寫「我昨天已經完成作業了」寫成 I have finished my homework yesterday.，結果整題被扣光。可是「已經完成」中文不就是現在完成式嗎？為什麼 yesterday 不能放進去？",
+    "teacher": "這是英文時態的「鏡頭視角」問題。現在完成式 have/has＋p.p. 連接過去與現在，鏡頭停在現在的結果（作業好了，能安心去睡）。但 yesterday、last night、two days ago、in 2018 這些時間副詞像剪刀切斷聯繫，把鏡頭鎖死在結束的過去。英文不容許同句又連現在又鎖過去，故只能二選一：拿掉剪刀寫 I have already finished my homework.；或保留剪刀改過去式寫 I finished my homework yesterday.",
+    "insight": "現在完成式的鏡頭停在「現在的結果」，yesterday 把鏡頭鎖死在「結束的過去」；兩者不同框，時間點一出就換過去式。"
+   },
+   {
+    "student": "那「他買這支手機兩年了」呢？我用 have/has 加上 bought，寫 He has bought this phone for two years.，老師又畫叉！買了兩年不是持續到現在嗎，哪裡不對？",
+    "teacher": "問題出在「動詞壽命」！buy（付款當下）屬瞬間動詞，你不可能連續一直刷卡買兩年；同類還有 die、leave、arrive、start、borrow、lose。句尾拖著持續時間 for two years 或 since 2024，前面須換成能拉長的持續狀態：buy 換 have → He has had this phone for two years.；borrow 換 keep、die 換 be dead、leave 換 be away。若保留 bought，句尾要改過去時間點 two years ago。",
+    "insight": "for 一段時間就像量長度的捲尺，只能去量「能持續的狀態動詞」（had/lived/been），瞬間動詞一秒結束，不能配捲尺。"
+   },
+   {
+    "student": "被動語態 be＋p.p. 我大致會寫，可是只要加上時間變化就亂掉，像「這座橋在 2000 年完工」和「這間教室從上週起已經被打掃過三次了」，我分不清該變哪個字。",
+    "teacher": "記住分工原則：時態、否定、疑問和單複數全交給 be 動詞扛，後面的 p.p. 永遠不動！第一句「2000 年」是過去單數，be 變 was 加 built → The bridge was built in 2000. 第二句「從上週起三次」是完成式疊被動（has/have been＋p.p.），教室單數 → The classroom has been cleaned three times since last week. 驗算口訣：過去 was/were＋p.p.、完成 has/have been＋p.p.、情態 can/must be＋p.p.。",
+    "insight": "被動語態是一場分工合作：be 動詞負責穿各種時態與單複數的衣服，p.p. 永遠保持原貌不動，合體起來就不會亂。"
+   },
+   {
+    "student": "課本說有些動詞就算中文翻起來像「被」，英文也絕對不能寫成被動！像「昨天發生了一場車禍」，為什麼不能寫 A car accident was happened yesterday.？",
+    "teacher": "關鍵在動詞有沒有「受詞」！主動變被動是把受詞搬到句首當新主詞，例如 clean the classroom → The classroom was cleaned. 但 happen、occur、take place、appear、disappear、arrive、die、cost、belong to 全是不及物動詞，後面根本沒受詞可搬！硬寫 was happened 邏輯錯誤，故正確永遠是主動：A car accident happened yesterday. 與 The game took place yesterday.",
+    "insight": "只有後面帶得出受詞的及物動詞才有資格變身被動；happen、appear、take place 沒有受詞可搬，永遠保持主動。"
+   },
+   {
+    "student": "老師，關係子句好難！為什麼 The book which my teacher gave me it yesterday is fun. 要刪掉 it？還有 who 跟 which 到底什麼時候能省略？",
+    "teacher": "把關係子句想成合併貼標籤：The book is fun.＋My teacher gave me the book yesterday. 合併時用 which 取代 the book 移到子句開頭。既然 which 已是替身，句尾再留 it 就變「那本書它」，重複了！故必刪 it。至於省略條件，看關代在子句內的格位：gave me 缺受詞，which 是受格可省（The book my teacher gave me yesterday is fun.）；但 who wears glasses 缺主詞，who 是主格絕不能省！",
+    "insight": "關代已經取代了重複名詞，後頭絕不可再殘留 it 或 him；省略規則只看一秒：子句裡缺受詞（受格）可省，缺主詞（主格）必留。"
+   }
+  ],
+  "refutations": [
+   {
+    "myth": "只要看見中文有「已經」或「過」，就一律把動詞寫成 have/has ＋ p.p.，後面時間照原句翻成英文就行。",
+    "verdict": "迷思破解",
+    "counterexample": "誤句如 My brother has visited Tainan last summer. 與 Did you have already eaten dinner? 第一句 last summer 鎖定過去，須改過去式 visited；第二句把 Did 與完成式混搭，應寫 Have you eaten dinner yet?（already 配肯定，yet 配疑問否定）。",
+    "mechanism": "中文沒有嚴格的動詞時態屈折，僅靠副詞「了、過、已經」區別時間感受；英文卻要求動詞時態與時間副詞「邏輯一致」。只要句中明示具體且已結束的過去時間點（yesterday、ago、last＋時間、in＋過去年份、when I was young），英文視角即轉為敘述過去歷史事件，強制使用過去簡單式，只有省略特定時間點或延伸至今的時段（since＋過去時間點、for＋一段時間）才啟用現在完成式。",
+    "quickCheck": {
+     "q": "A. two weeks ago B. since two weeks ago 哪個配完成式？",
+     "a": "B 可以搭配。two weeks ago 鎖定在過去單一點，必須配過去式；加上 since 後，語意轉為「從兩週前一直持續到現在」，正好符合現在完成式的橋梁條件。"
+    }
+   },
+   {
+    "myth": "凡是關係子句裡的動詞，一律跟著整個大句子的「主詞」或關係代名詞本身去變化單數或複數。",
+    "verdict": "迷思破解",
+    "counterexample": "如 The volunteers who fix the desks live here. 不可誤寫 fixes；又如 She is one of the students who have read it. 大主詞 She 雖單數，先行詞卻是複數 the students，故子句動詞必配複數 have read，不能寫成 has read。",
+    "mechanism": "關係代名詞 who、which、that 本身沒有單複數形狀變化，它們只是「透明的轉接頭」，直接繼承緊接在前面的先行詞（antecedent）的數。這意味著要決定關係子句裡面動詞的單複數，視線永遠只要「往左退一格」找到它所修飾的那個名詞即可。若遇到 one of the ＋ 複數名詞 ＋ who/that，修飾的是整個複數群體，故子句動詞配複數（例外是 the only one of the...，才改回單數）。",
+    "quickCheck": {
+     "q": "The girl knows the workers who ___ (build/builds) it.",
+     "a": "填 build。雖然大句子的主詞 The girl 是單數，但關係代名詞 who 緊鄰的先行詞是複數名詞 the workers，轉接過去仍是複數，故動詞用原形 build。"
+    }
+   },
+   {
+    "myth": "被動語態一定要把原句主詞用 by 寫在句尾，少了 by 這個字句子就不完整、算錯。",
+    "verdict": "部分成立但缺關鍵條件",
+    "counterexample": "「有人昨天打掃教室」若寫 The classroom was cleaned by someone yesterday. 頗累贅。課本道地句如 English is spoken here.、My bike was stolen.、This bridge was built in 2000. 皆省略 by。僅特定施動者（如 by J.K. Rowling）才須保留。",
+    "mechanism": "被動語態存在的首要目的，就是把焦點轉移到「承受動作的對象」，同時自然淡化「不知道、不重要、或泛指大眾」的動作執行者（如 someone、people、they）。當資訊焦點落在教室已乾淨、腳踏車不見了、橋何時建成時，強行補回 by someone 或 by people 反而違背使用被動語態的溝通本意。只有當執行者能回答「是誰做的這件非凡之事？」時，by ＋ 受格才真正具有資訊價值。",
+    "quickCheck": {
+     "q": "改寫「人們在臺灣種茶」成被動句，句尾需要寫 by people 嗎？",
+     "a": "不需要。people 是泛指大眾，沒有提供特定辨識資訊，最自然道地的寫法是 Tea is grown in Taiwan.，把焦點留給茶與產地即可。"
+    }
+   }
+  ],
+  "fadedLadder": {
+   "fullExample": {
+    "title": "完整示範：把「有人昨天打掃教室」與關係子句融合成高階長句",
+    "problem": "假設校園新聞要報導：「這間昨天被打掃的教室，已經在三年內被重新粉刷兩次了，而且學生很喜歡在裡面讀書。」請一步步完成基礎被動改寫，再升級結合現在完成被動與關係子句。",
+    "steps": [
+     {
+      "step": "步驟一：先完成基礎題「有人昨天打掃教室」的主動轉被動。主動句為 Someone cleaned the classroom yesterday. 把受詞 the classroom 拉到句首，因時間為 yesterday 且主詞單數，配過去被動 was cleaned。",
+      "why": "先把原句的動作時間鎖定為過去式，避免後面受「打掃完成」的中文影響而誤套 has been cleaned yesterday；同時省略不具資訊價值的 by someone。"
+     },
+     {
+      "step": "步驟二：處理第二句「這間教室在三年內已被重新粉刷兩次」。這裡強調從過去延續到現在的次數（twice in three years），因此使用現在完成被動：The classroom has been painted twice in the past three years.",
+      "why": "完成式（has＋been）加上被動（been＋p.p.），合起來固定為 has been p.p.；主詞 the classroom 是單數，故助動詞用 has 而非 have。"
+     },
+     {
+      "step": "步驟三：將兩句合併為單一句，利用關係子句修飾先行詞 The classroom。把第一句的 was cleaned yesterday 改成關係子句 which was cleaned yesterday（或 that was cleaned yesterday），緊貼先行詞後方。",
+      "why": "此時 which 在關係子句裡擔任主詞（主格），後面直接接動詞 was cleaned，因此絕對不可省略 which；同時不可殘留 it 或重複寫 the classroom。"
+     },
+     {
+      "step": "步驟四：確認合併後大句子的骨架完整無衝突。The classroom [which was cleaned yesterday] has been painted twice in the past three years. 主詞是 The classroom，主要動詞是 has been painted。",
+      "why": "用中括號把關係子句暫時括起來抽掉，剩下的骨架必須依然是一句完整的英文句子，這是防範「出現雙動詞」或「漏掉動詞」的終極驗算術。"
+     },
+     {
+      "step": "步驟五：補上第三個補充細節「而且學生很喜歡這間教室」，檢查代名詞與時態一致性。and the students who study there really love it.（此處 who 指代複數 students，故 study 不加 s、love 不加 s。）",
+      "why": "整句橫跨過去簡單被動、現在完成被動、單數先行詞主格關係子句與複數先行詞關係子句，每個動詞都回到自己所屬的主詞或先行詞核對單複數，滴水不漏。"
+     }
+    ],
+    "takeaway": "長難句一點都不可怕：先寫出各個短句的正確時態與被動結構，再透過關係代名詞黏合，最後用「括號遮蔽法」核對大句子主詞與主要動詞，就能寫出零失誤的九年級高階長句。"
+   },
+   "completion": {
+    "title": "半鷹架填空：整合完成式、been/gone 辨析與被動改寫",
+    "problem": "社區報記者正在撰寫河濱老橋的年度安全巡檢報導，並向讀者說明工程師今日缺席辦公室的原因。請根據語意邏輯與時態一致性，補上最精準的句子。",
+    "givenBefore": "The stone bridge near the river was built in 1996, and it has stayed strong for thirty years. However, the engineer who checks the bridge every month isn't in the office today because he",
+    "blankPrompt": "請選出在時態、been/gone 辨析、主謂一致與被動語態上全對的後半句：",
+    "options": [
+     "has been to the bridge since last night, and two lamps have replaced already.",
+     "has gone to the bridge to inspect the lights that were broken by the typhoon.",
+     "went to the bridge for two days, and the lights which was broken are fixing now.",
+     "has gone to the bridge yesterday, where workers have painted the rails since 2024."
+    ],
+    "answer": 1,
+    "explain": "本題串聯三個高頻考點：首先前句說明工程師「今天不在辦公室」，表示人去了現場還沒回來，必須用 has gone to（A 的 has been to 表「去過已回」語意矛盾）；其次 D 句將 has gone to 與明確過去時間 yesterday 混用，違反完成式禁區；第三 C 句的 went... for two days 時態衝突，且先行詞 lights 為複數卻配 was，又漏寫被動 are being fixed。只有選項 B 同時正確使用 has gone to（人未回）、過去被動 were broken by the typhoon（颱風吹壞發生在過去且為複數 lights），故正確答案為 B。"
+   },
+   "challenge": {
+    "title": "獨立挑戰：一次驗收完成式時間限制、不及物禁被動與關代省留",
+    "stem": "以下四句取自九年級學生的英文小論文草稿，分別涵蓋現在完成式、被動語態與關係子句。請選出唯一在文法規則、時態搭配與代名詞使用上完全正確的句子。",
+    "options": [
+     "The museum that was built in 1998 was happened to close during the earthquake two years ago.",
+     "I have borrowed this history book for three weeks, and the author wrote it lives in Tainan.",
+     "The park which my grandfather built it last year has been visited by thousands of people since then.",
+     "The bridge that was repaired in 2024 has been open for two years, and the residents love the new lamps."
+    ],
+    "answer": 3,
+    "steps": [
+     "第一步：檢核選項 A 的被動限制。happen 是不及物動詞，沒有受詞，絕不可寫成被動 was happened；應直接用主動 happened 或改寫句子結構。",
+     "第二步：檢核選項 B 的瞬間動詞與主格關代。borrow（借入）是瞬間動詞，不能直接搭配 for three weeks（應改為 have kept）；且後半段 the author wrote it lives 缺少主格關代 who，出現雙動詞撞車。",
+     "第三步：檢核選項 C 的重複代名詞錯誤。關係子句 which my grandfather built it 中，which 已經代表 the park，句尾再留 it 屬嚴重冗餘，必須刪除 it。",
+     "第四步：檢核選項 D 的全部結構。was repaired in 2024（2024 年過去單數被動）、主格 that 不可省正確保留、has been open for two years（狀態持續兩年用完成式＋形容詞 open）、後半段獨立子句時態自然，故正確答案為 (D)。"
+    ],
+    "diagnostics": [
+     "錯誤：A 句將不及物動詞 happen 誤改為被動 was happened。happen 後面不接受詞，英文中任何情況都必須維持主動語態 happened。",
+     "錯誤：B 句犯了兩錯：borrow 為瞬間動詞，不可配持續時間 for three weeks（須換成 have kept）；後段修飾 author 的子句漏掉主格關係代名詞 who，導致 wrote 與 lives 兩個動詞衝突。",
+     "錯誤：C 句在關係子句裡殘留了受詞代名詞 it。關係代名詞 which 已經取代了先行詞 the park，不可在 built 後面重複放置 it。",
+     "正確：D 句精準運用過去被動 that was repaired in 2024（保留主格關代），主句配合狀態形容詞完成式 has been open for two years，後句邏輯與時態皆完全正確。"
+    ],
+    "trapAlert": "複合長句最愛把「been open（狀態持續）」和「been opened（動作被打開）」混淆，也常在關係子句句尾偷偷塞一個多餘的 it 或 them，讀題時務必先數清楚每個子句裡的主詞、受詞與動詞數。"
+   }
+  },
+  "decisionTree": [
+   {
+    "trigger": "題目空格要填動詞時態，且選項混雜過去簡單式（V-ed）、現在完成式（have/has＋p.p.）與不同時間片語。",
+    "model": "時間訊號篩檢 → 動詞壽命檢查 → been/gone/already 核對",
+    "steps": "第一先找句尾或句中的「時間線索」：只要出現 yesterday、last night/week/year、時間＋ago、in＋過去年份、when＋過去式子句，立刻淘汰完成式、鎖定過去簡單式。若出現 since＋過去時間點、for＋一段時間、ever/never、already/yet、just、so far、in the past three years，就鎖定現在完成式 have/has＋p.p.。第二檢查動詞壽命：遇見 for＋一段時間時，把 buy/borrow/die/leave/start 這類瞬間動詞，確認是否需要換成可延續的 had/kept/been dead/been away。第三如果出現去某地，看語意：人已回來選 have been to，人仍在外頭還沒回來選 have gone to。",
+    "distinguish": "最隱蔽的陷阱是「since＋過去式子句」，例如 He has lived here since he moved from Taichung. 學生常因為主句是完成式，就把後面也錯寫成 since he has moved；其實 since 引導的是一個「過去起點」，後面子句永遠必須用過去簡單式。另外注意 already 用於肯定句，yet 用於疑問句或否定句尾。",
+    "verify5s": "五秒快篩：句子裡有沒有「已結束的過去時間剪刀」？有剪刀→過去式；有 for 捲尺→確認動詞能不能像橡皮筋一樣拉長；主詞 I / you 通常不搭 have gone to。"
+   },
+   {
+    "trigger": "判斷一個句子中的動詞該用主動語態還是被動語態（be＋p.p.），尤其遇到進行、完成或情態助動詞疊加時。",
+    "model": "三關被動檢核：主詞角色測試 → 動詞及物性安檢 → 對應時態 be 動詞拼裝",
+    "steps": "第一問：句首這個主詞是「自己發出動作的執行者」，還是「承受動作的對象」？橋樑無法自己蓋自己、教室無法自己掃自己，主詞屬承受者即進入被動流程。第二關做「及物性安檢」：如果這個動詞是 happen、occur、take place、appear、disappear、arrive、die、fall、belong to，直接宣告禁止被動，立刻改回主動！第三關將動詞切為「be＋p.p.」雙模組：依照句子時態與主詞單複數決定 be 的形狀（過去單數 was、過去複數 were、未來 will be、現在進行 is/are being、現在完成 has/have been），最後接上拼法正確的過去分詞 p.p.。",
+    "distinguish": "高頻混淆是「現在完成主動（has painted）」對比「現在完成被動（has been painted）」，很多學生一緊張就漏寫 been，變成 The wall has painted（牆壁自己拿刷子塗油漆！）。另一個盲點是感官與使役動詞 make 的被動：主動 make sb. do sth. 不加 to，但變成被動時必須把 to 還原成 sb. be made to do sth.。",
+    "verify5s": "默唸公式三遍：「過去被動 was/were p.p.、未來被動 will be p.p.、完成被動 have/has been p.p.」。看到 p.p. 後立刻檢查：主詞真的能「被」這樣做嗎？不能的話就拿掉 be 改回主動！"
+   },
+   {
+    "trigger": "兩個子句合併成含 who、which、that、whose 的關係子句，或在選項中判斷關代能否省略與子句動詞單複數。",
+    "model": "關係子句三步定位：圈出先行詞 → 判斷主／受／所有格位 → 刪除殘留代名詞",
+    "steps": "先在空格左邊抓緊「先行詞」，確認它是人、事物還是「人＋物」混合，或是帶有最高級 / the only / all / everything（必須改用 that）。接著進入關係子句內部，遮住關代看看少了什麼成分：如果緊接動詞、子句缺主詞，代表關代是「主格」，不可省略，且該動詞單複數必須「往左退一格」配合先行詞；如果後面有完整主詞＋動詞、缺了受詞，代表關代是「受格」，可以省略；如果空格前後呈現「名詞＋名詞」的擁有關係，必須填入所有格 whose（不可省）。最後掃描整個關係子句末尾，檢查有沒有多出與先行詞指涉相同的 it、them、him、her，有就立刻刪除。",
+    "distinguish": "學生常混淆「連接詞 that」與「關係代名詞 that」，以及誤把關係子句裡動詞寫成跟整句主詞一致。另外記住介系詞緊貼其前時（例如 the house in ___ we live），絕對不能用 that，必須改用 which（指物）或 whom（指人）；且關係子句若缺主詞即使出現 that 也不能省去。",
+    "verify5s": "用括號把整條關係子句框起來暫時遮住：外面的主句是否完整且只有一個主幹動詞？裡面的子句是否沒有多餘的 it/them？兩者皆過關才算安全。"
+   }
+  ],
+  "inquiryLab": {
+   "title": "安溪老街「橋頭書屋」修復與再生專案紀錄（截至 2026 年 12 月）",
+   "context": "安溪老街旁有一棟木造老倉庫，經過社區居民與工匠團隊合作修繕後，轉型為免費開放的「橋頭書屋」。志工隊為了向九年級跨領域雙語課程介紹地方創生歷程，整理了一份從 1996 年建屋至今（2026 年底）的雙語大事記與量化統計表，供學生撰寫報導並驗算英文語法。",
+   "passage": "【橋頭書屋（Bridgehead Reading House）重要里程碑】\n• 1996 年：當地工匠建造這棟木造倉庫，最初用來存放稻米與農具。\n• 2018 年：強颱掀翻部分屋頂，倉庫因安全考量暫時封閉（距離 2026 年已 8 年）。\n• 2021 年：修復計畫正式啟動，由在地木工師傅與大學建築系學生共同施工。\n• 2022 年 12 月：橋頭書屋重新對外開放（截至 2026 年 12 月，剛好滿 4 年）。\n• 2024 年：加裝屋頂太陽能板與無障礙斜坡，改善節能與行動不便者動線。\n\n【居民捐書與志工參與統計表（2022–2026）】\n• 捐書數量：2022 年 1,850 本 ｜ 2023–2024 年 640 本 ｜ 2025–2026 年 510 本（累計總藏書 3,000 本）\n• 志工服務時數：2022 年 320 小時 ｜ 2023–2024 年 680 小時 ｜ 2025–2026 年 500 小時（累計 1,500 小時）\n• 週末共讀會：2022 年 12 月開館以來平均每年舉辦 6 場，4 年累計已舉辦 24 場。\n\n【書屋導覽英文摘錄】\n\"The wooden house that was built in 1996 has been open to the public for four years. Every book which residents have donated since 2022 is carefully labeled by student volunteers.\"",
+   "questions": [
+    {
+     "stem": "依據上述截至 2026 年 12 月的專案紀錄，下列哪一句英文報導同時符合「真實數據、時態搭配與被動語態規則」？",
+     "options": [
+      "The old warehouse has been built in 1996, and it was closed because of a typhoon since 2018.",
+      "Twenty-four reading clubs have been held in 2022, and 3,000 books were donated since 2022.",
+      "The wooden house was built in 1996, and it has been open as a reading house since December 2022.",
+      "Over 1,500 volunteer hours have spent on the house, which repaired solar panels in 2024."
+     ],
+     "answer": 2,
+     "steps": [
+      "第一步：檢核選項 A。in 1996 是已結束的過去年份，禁止搭配現在完成被動 has been built（應改為 was built）；且 since 2018 應配完成式（不能配過去式 was closed）。",
+      "第二步：檢核選項 B。24 場共讀會是 4 年累計（非全在 2022 一年內完成，且 in 2022 不能配現在完成式 have been held）；後半段 since 2022 應配現在完成被動 have been donated。",
+      "第三步：檢核選項 C。1996 年建造用過去被動 was built in 1996（正確）；2022 年 12 月重開至 2026 年 12 月整整 4 年，狀態持續用 has been open since December 2022（完全精準！）。",
+      "第四步：檢核選項 D。volunteer hours（服務時數）是被「花費」，漏了 been 變成主動；且房屋無法自己修理太陽能板（主動 repaired 錯），還把數字 1,500 誇大成 Over 1,500，故正確答案為 (C)。"
+     ],
+     "diagnostics": [
+      "錯誤：時態與時間片語全部錯配。in 1996 須用過去簡單被動 was built，不可用現在完成被動；since 2018 指向從過去延伸至今，不應使用過去簡單式 was closed。",
+      "錯誤：事實與文法雙重出錯。24 場共讀會是 2022 至 2026 四年總計，in 2022 禁配 have been held；而 since 2022 必須搭配完成式被動 have been donated 而非過去式 were donated。",
+      "正確：過去年份 1996 配過去單數被動 was built，2022 年 12 月重開至今持續開放配完成狀態 has been open since December 2022，年份、語態與句意全數吻合。",
+      "錯誤：漏寫被動與事實不符。時數是被投入的，應寫 have been spent；房子不能主動 repaired 太陽能板（應改被動）；且累計剛好 1,500 小時，不宜誤寫成 Over 1,500。"
+     ]
+    },
+    {
+     "stem": "學生想把「截至 2026 年，居民已經捐贈的 3,000 本書都已經被仔細編號了」與志工資訊合併成關係子句，哪個選項完全正確？",
+     "options": [
+      "All the books that residents have donated since 2022 have been carefully labeled by volunteers.",
+      "The 3,000 books which residents donated them have already labeled by the young volunteers.",
+      "The residents who has worked for 1,500 hours donated the wooden house that built in 1996.",
+      "All the books which were donated by residents have been labeled in 2022 and 2026 yesterday."
+     ],
+     "answer": 0,
+     "steps": [
+      "第一步：檢核選項 A。先行詞有 All 修飾，用 that 極道地；關係子句 residents have donated since 2022 時間與時態完全一致（1,850＋640＋510＝3,000 本）；主句主詞 books 為複數，現在完成被動用 have been carefully labeled，全對。",
+      "第二步：檢核選項 B。關係子句 which residents donated them 多餘殘留了 them；且主句「書被編號」漏了 been（寫成主動 have already labeled），雙重錯誤。",
+      "第三步：檢核選項 C。先行詞 residents 為複數，子句動詞卻誤配單數 has worked；而且居民並未「捐贈木屋」，且屋子「被建造」漏了 was（應為 was built）。",
+      "第四步：檢核選項 D。句子將現在完成被動 have been labeled 與明確過去時間片語 yesterday 強制並用，且 in 2022 and 2026 yesterday 邏輯混亂。故正確答案為 (A)。"
+     ],
+     "diagnostics": [
+      "正確：All 搭配關係代名詞 that 合乎規範，子句內沒有殘留代名詞；主詞 books 為複數，正確搭配現在完成被動 have been carefully labeled，完全符合語意與數據。",
+      "錯誤：犯了兩個高頻失誤：其一是關係子句 donated 後多留了重複受詞 them；其二是書本屬於承受者，主句漏寫被動標記 been，導致語態錯誤。",
+      "錯誤：先行詞 residents 是複數，轉接過去應使用 have worked 而非 has worked；此外「木屋被建造」漏了 be 動詞 was，且居民捐贈的是書而非整棟木屋。",
+      "錯誤：把現在完成被動 have been labeled 和明確結束的過去時間 yesterday 塞進同一句，違反時態一致鐵律，時間表達 in 2022 and 2026 yesterday 也語意矛盾。"
+     ]
+    }
+   ],
+   "openTask": {
+    "prompt": "請擔任橋頭書屋雙語導覽員，根據 1996–2026 年的真實數據，寫一段 4 到 5 句的英文介紹短文。內容須至少涵蓋「1 個過去簡單被動句（含明確年份）」「1 個現在完成式句子（含 for 或 since，符合 2026 年推算）」「1 個關係子句（who / which / that 擇一，含正確單複數核對）」，且數字驗算零錯誤。",
+    "sampleResponse": "Welcome to Bridgehead Reading House, which was built as a wooden rice warehouse in 1996. After a strong typhoon damaged the roof in 2018, local carpenters and students repaired it, and the space has been open to everyone since December 2022. Over the past four years, 3,000 books have been donated by residents, and twenty-four reading clubs have been held here. Moreover, the volunteers who have spent 1,500 hours helping the library always greet visitors warmly. Solar panels and a ramp were also added in 2024 to make this place greener and friendlier.",
+    "rubric": [
+     "史實與數據計算正確：1996 建屋、2018 災損、2022 開放至今滿 4 年（for four years / since December 2022）、總藏書 3,000 本、志工時數 1,500 小時與 24 場共讀會皆核對無誤。",
+     "三大句型完整並正確：同時具備過去被動（was built / were added）、現在完成式（has been open / have been donated）與關係子句（which / who），無時間衝突。",
+     "形態與細節檢核：被動語態皆包含正確時態的 be 與 p.p.，關係子句動詞單複數與先行詞一致，且無多餘代名詞殘留。"
+    ]
+   }
+  },
+  "prepStudio": {
+   "clinic": {
+    "problem": "九年級同學想把「那棟在 2018 年被颱風損壞的屋頂昨天已經修好了」翻成英文，寫下以下三個作法步驟，請抓出錯在哪一步並開出精準處方。",
+    "work": [
+     "確認主詞為「屋頂（the roof）」，屬承受動作對象，故須改寫成被動語態。",
+     "加上關係子句補充說明：the roof that was damaged by the typhoon in 2018。",
+     "結合句尾時間「昨天」組成全句：The roof that was damaged by the typhoon in 2018 has been repaired yesterday."
+    ],
+    "errorAt": 3,
+    "why": "步驟一確認被動方向正確，步驟二的過去簡單被動關係子句（單數主格 that 不可省＋was damaged＋in 2018）也完全合法；唯一致命傷出在步驟三：學生受中文「已經修好了」干擾，把現在完成被動 has been repaired 與明確已結束的過去時間 yesterday 硬拼在同一句裡，破壞了英文時態一致性。",
+    "fix": "若要保留明確時間 yesterday，主句必須同步降回過去簡單被動 was repaired：The roof that was damaged by the typhoon in 2018 was repaired yesterday.；若想強調現在完成式 has been repaired，則必須拿掉 yesterday（可改寫為 already 或 just）。交卷前務必圈出句中所有時間字，確認完成式絕不與過去時間點同框。"
+   },
+   "written": {
+    "stem": "請將下列中文任務轉譯為道地英文：「這座在 2000 年興建的橋樑，從 2020 年起已經被市民使用了六年；昨天有人打掃了旁邊的教室。」要求第一句融合過去被動、現在完成被動與關係子句，第二句以「教室」當主詞改寫為被動語態，並列出完整五步建構流程。",
+    "solution": [
+     "步驟一（驗算年份與主詞）：2020 年至 2026 年共 6 年（for six years / since 2020）；第一句主詞為單數 The bridge，第二句主詞為單數 The classroom。",
+     "步驟二（建構第一句關係子句）：「在 2000 年興建」為過去時間點被動，改寫為主格關係子句 which was built in 2000（which 為主格不可省）。",
+     "步驟三（建構第一句主句完成被動）：「已經被市民使用六年」須用現在完成被動 has been used by citizens for six years，合併得：The bridge which was built in 2000 has been used by citizens for six years.",
+     "步驟四（轉寫第二句被動並去冗詞）：「有人昨天打掃旁邊的教室」主動為 Someone cleaned the classroom next to it yesterday. 轉被動時把 the classroom next to it 搬到句首，時間 yesterday 鎖定過去單數被動 was cleaned，並省略不具辨識價值的 by someone。",
+     "步驟五（全句驗算）：The classroom next to it was cleaned yesterday.（核對無誤：未誤用 has been cleaned，未殘留多餘代名詞，主格關代保留完整，年份 2026 − 2020 ＝ 6 年完全準確。）"
+    ],
+    "checks": [
+     "遮蔽檢查：把 which was built in 2000 括起遮住後，剩下 The bridge has been used by citizens for six years. 必須仍是完整句。",
+     "時間防線：in 2000 配 was built、yesterday 配 was cleaned、for six years 配 has been used，三組時態絕不混搭。",
+     "省略判定：主動主詞 someone 泛指不明人物，被動句尾省略 by someone 更自然；關係代名詞 which 為主格，絕不可省。"
+    ]
+   },
+   "drills": [
+    {
+     "q": "把主動句 Someone took these photos two days ago. 改寫成以這些照片為主詞的被動句（省略無意義施動者）。",
+     "a": "These photos were taken two days ago.",
+     "why": "photos 為複數名詞，時間 two days ago 鎖定過去簡單式，因此 be 動詞選 were；take 的過去分詞是 taken（非 took）；someone 泛指不明對象，省略 by someone 最道地。"
+    },
+    {
+     "q": "填空（判斷 have been to / have gone to）：Where is David? He ___ Kaohsiung for a meeting, so he won't be back until Friday.",
+     "a": "has gone to",
+     "why": "後句說明「週五之前不會回來」，代表大衛人已經出發前往高雄且尚未返回，主詞為第三人稱單數，應填 has gone to（has been to 表示「去過已回來」，語意不符）。"
+    },
+    {
+     "q": "合併兩句為含關係子句的單一句（並說明關代是否可省）：I lost the notebook. My aunt gave it to me last week.",
+     "a": "I lost the notebook (which / that) my aunt gave to me last week.（可省略，且必刪 it）",
+     "why": "先行詞為物 the notebook，關係代名詞取代原句中的受詞 it（必須把 it 刪除以免重複）。由於 which/that 在子句中擔任 gave 的受詞（受格），口語與書寫皆可省略。"
+    }
+   ]
+  }
+ }
+}

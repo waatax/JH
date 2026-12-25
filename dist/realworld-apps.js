@@ -84,7 +84,7 @@ export function renderFourPillarBanner(state, units, allQuestions, opts = {}) {
       </div>
       <div class="actions" style="margin:0;">
         ${isApplyHub ? '<a class="button small" href="#/ultralearning">🚀 前往超學習總部 →</a>' : '<a class="button small" href="#/apply">🌍 進入學以致用館 →</a>'}
-        <a class="button small secondary" href="#/labs">🧪 玩 14 座互動實驗室</a>
+        <a class="button small secondary" href="#/labs">🧪 玩 17 座互動實驗室</a>
       </div>
     </div>
     <div class="rwa-pillar-grid">
@@ -281,7 +281,7 @@ export function renderApplyHubPage(state, units, subjects, allQuestions, activeT
       <h1>🌍 知行學以致用館｜用國中全科解決 188 個真實生活問題</h1>
       <p>不再問「學這個到底有什麼用？」——直接從你關心的<strong>省錢決策、科技演算法、身體健康、旅遊防災、法律權益與創意表達</strong>切入，動手玩 14 座互動實驗室，把 21 科 188 單元真正用進真實世界！</p>
       <div class="actions" style="margin-top:14px;">
-        <a class="button" href="#/labs">🧪 體驗全部 14 座互動實驗室 →</a>
+        <a class="button" href="#/labs">🧪 體驗全部 17 座互動實驗室 →</a>
         <a class="button secondary" href="#/ultralearning">🚀 前往超學習・會考頂標總部</a>
       </div>
     </header>
@@ -292,7 +292,7 @@ export function renderApplyHubPage(state, units, subjects, allQuestions, activeT
     <section class="panel">
       <div class="row" style="flex-wrap:wrap;gap:8px;">
         <div>
-          <span class="tag accent">🧪 動手玩 ➔ 學會 ➔ 有興趣（跨 8 科 14 座模擬器）</span>
+          <span class="tag accent">🧪 動手玩 ➔ 學會 ➔ 有興趣（跨 9 科 17 座模擬器）</span>
           <h2>互動實驗室精選直達（拉滑桿立刻驗證原理）</h2>
         </div>
         <a class="button small ghost" href="#/labs">開啟完整實驗室頁面 →</a>

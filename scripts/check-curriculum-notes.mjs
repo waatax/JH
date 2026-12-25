@@ -1,5 +1,5 @@
 // scripts/check-curriculum-notes.mjs
-// Comprehensive quality gate for Large-Typography Dual-Diagram A4 & √2-Enlarged A3 Portrait Curriculum Notes (Web + PDF).
+// Quality gate for figure-led A4 & √2-Enlarged A3 Portrait Curriculum Notes (Web + PDF).
 
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -50,19 +50,17 @@ function checkPdf(relPath, { minPages = 1, paper = 'a4-portrait' } = {}) {
 }
 
 const requiredHeadings = [
-  '康乃爾提取線索',
-  '視覺結構圖解',
-  '章節核心重點完整比較表',
-  '考場破題心智路線圖',
-  '段考 × 會考',
+  '先看圖，再照編號讀',
+  '看著圖，解一題',
+  '重點整理',
   '示範與推理',
-  '易錯避坑雷達',
+  '本章提醒',
   '闔上筆記，試著回想',
-  '參考解答與自評',
+  '參考解答',
   '課綱依據',
 ];
 
-// 2. Verify all 232 chapters across A4 Web, A3 Enlarged Web, A4 Portrait PDF, and A3 Portrait PDF (1:1 page parity, >=2 pages, >=2 SVG diagrams)
+// 2. Verify all 232 chapters across A4 Web, A3 Enlarged Web, A4 Portrait PDF, and A3 Portrait PDF (1:1 page parity, >=2 pages, figure + matching reading steps)
 for (const note of notes) {
   assert.ok(catalog.includes(`href="./chapters/${note.id}.html"`), `${note.id} A4 reading link in catalog`);
   assert.ok(catalog.includes(`href="./a3/${note.id}.html"`), `${note.id} A3 enlarged link in catalog`);
@@ -74,7 +72,9 @@ for (const note of notes) {
     assert.ok(a4Html.includes(heading), `${note.id} A4 web missing section: ${heading}`);
   }
   const a4SvgCount = (a4Html.match(/<svg\b/g) || []).length;
-  assert.ok(a4SvgCount >= 3, `${note.id} A4 web expected subject icon + >=2 study SVG diagrams (>=3 total <svg>), got ${a4SvgCount}`);
+  assert.equal(a4SvgCount, 2, `${note.id} A4 web expected subject icon + one main figure, got ${a4SvgCount}`);
+  assert.equal((a4Html.match(/class="hn-no"/g) || []).length, 4, `${note.id} A4 web: 讀圖步驟應與圖上 ①–④ 對應`);
+  assert.doesNotMatch(a4Html, /undefined|NaN|\[object|學霸|秒殺|➔/, `${note.id} A4 web: 殘字或口號`);
   assert.ok(a4Html.includes(`href="../pdf/${note.id}.pdf"`), `${note.id} A4 download link`);
   assert.ok(a4Html.includes(`href="../a3/${note.id}.html"`), `${note.id} A3 switch link`);
   assert.ok(a4Html.includes(`href="../pdf-a3/${note.id}.pdf"`), `${note.id} A3 download link`);
@@ -86,7 +86,9 @@ for (const note of notes) {
     assert.ok(a3Html.includes(heading), `${note.id} A3 web missing section: ${heading}`);
   }
   const a3SvgCount = (a3Html.match(/<svg\b/g) || []).length;
-  assert.ok(a3SvgCount >= 3, `${note.id} A3 web expected subject icon + >=2 study SVG diagrams (>=3 total <svg>), got ${a3SvgCount}`);
+  assert.equal(a3SvgCount, 2, `${note.id} A3 web expected subject icon + one main figure, got ${a3SvgCount}`);
+  assert.equal((a3Html.match(/class="hn-no"/g) || []).length, 4, `${note.id} A3 web: 讀圖步驟應與圖上 ①–④ 對應`);
+  assert.doesNotMatch(a3Html, /undefined|NaN|\[object|學霸|秒殺|➔/, `${note.id} A3 web: 殘字或口號`);
   assert.ok(a3Html.includes(`href="../pdf-a3/${note.id}.pdf"`), `${note.id} A3 PDF download link`);
   assert.ok(a3Html.includes(`href="../chapters/${note.id}.html"`), `${note.id} A4 switch link`);
   assert.ok(!a3Html.includes('<details class="answer-panel" open>'), `${note.id} A3 answer panel should start collapsed on web`);

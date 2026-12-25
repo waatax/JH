@@ -7,12 +7,46 @@ const NAV = [
   ['review', '../practice/?mode=wrong', '錯題本']
 ];
 
+const LITE_THEMES = [
+  { id: 'sage', label: '🌿 柔綠' },
+  { id: 'paper', label: '📜 米紙' },
+  { id: 'dark', label: '🌙 夜讀' }
+];
+
+function readSyncedTheme() {
+  try {
+    const saved = localStorage.getItem('jh-lite:theme');
+    if (saved && LITE_THEMES.some(t => t.id === saved)) return saved;
+    const mainRaw = localStorage.getItem('zhixing-academy-v1');
+    const mainTheme = mainRaw && JSON.parse(mainRaw)?.settings?.theme;
+    if (mainTheme === 'paper' || mainTheme === 'dark' || mainTheme === 'sage') return mainTheme;
+  } catch {}
+  return 'sage';
+}
+
+function applyLiteTheme(id, btn) {
+  const chosen = LITE_THEMES.find(t => t.id === id) || LITE_THEMES[0];
+  document.documentElement.setAttribute('data-theme', chosen.id);
+  if (btn) btn.textContent = chosen.label;
+  try { localStorage.setItem('jh-lite:theme', chosen.id); } catch {}
+}
+
 export function mountShell(active) {
   const head = document.createElement('header');
   head.className = 'site-head';
   head.innerHTML = `<div class="in"><a class="logo" href="../#/home"><b>知</b><span>知行學院・會考備戰</span></a>
-  <nav class="site-nav" aria-label="主要導覽">${NAV.map(([k, h, t]) => `<a href="${h}"${k === active ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav></div>`;
+  <nav class="site-nav" aria-label="主要導覽">${NAV.map(([k, h, t]) => `<a href="${h}"${k === active ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>
+  <button type="button" class="lite-theme-btn" id="lite-theme-btn" aria-label="切換閱讀主題">🌿 柔綠</button></div>`;
   document.body.prepend(head);
+  const btn = head.querySelector('#lite-theme-btn');
+  applyLiteTheme(readSyncedTheme(), btn);
+  if (btn) {
+    btn.onclick = () => {
+      const cur = document.documentElement.getAttribute('data-theme') || 'sage';
+      const idx = LITE_THEMES.findIndex(t => t.id === cur);
+      applyLiteTheme(LITE_THEMES[(idx + 1) % LITE_THEMES.length].id, btn);
+    };
+  }
   const skip = document.createElement('a');
   skip.className = 'skip'; skip.href = '#main'; skip.textContent = '跳至主要內容';
   document.body.prepend(skip);

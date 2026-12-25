@@ -1,0 +1,513 @@
+{
+ "english-6": {
+  "dialogue": [
+   {
+    "student": "老師，我寫閱讀測驗的主旨題時，都會直接選第一句重複最多單字的那個選項，但常常寫錯。難道作者不會把重點放在文章開頭嗎？",
+    "teacher": "我們來看一個常見例子：一段社區宣導開頭連講兩次塑化劑與塑膠杯，學生常急著選「介紹塑膠杯材質」，但第三句突然出現轉折詞 However，寫道：Our town now gives a 5-yuan discount to anyone who brings a reusable cup. 真正主角其實是「自備環保杯享優惠」。英語段落的開頭常先鋪陳背景或舊問題，轉折詞 However、Yet、Actually 後面才亮出作者真正想推動的主張。下次找主旨，先圈出全段反覆指向的核心行為，再檢查首句與轉折後的結論句是否一致，最後用「對象＋核心目的」濃縮成一句話，就不會被開頭的鋪陳字眼帶偏方向。",
+    "insight": "轉折詞前多半是背景鋪陳，轉折詞後與結尾句才藏著作者真正的寫作目的，切忌拿單字出現次數投票決定主旨。"
+   },
+   {
+    "student": "公告上明明寫著 The library closes at 5 p.m.，為什麼題目問四點五十分能不能還書，正確答案卻是不能？老師，這樣不會矛盾嗎？",
+    "teacher": "完全不矛盾，關鍵在於「總場館關閉」和「特定服務截止」是兩條獨立的時間線。我們把公告完整攤開：The library closes at 5 p.m. Please return books before 4:30. 畫成時間軸後會非常清楚：16:30 是借還書櫃檯的截止點，16:30 到 17:00 這三十分鐘館內還開著，可能用來整理書架或讓讀者收書包離場，但已經不能再辦還書。四點五十分落於 16:30 之後，因此雖然館門未鎖，仍違反 before 4:30 的限制。考場看到公告、時刻表或折扣券，務必同時圈出動詞與時間介系詞 at、before、by、until、except，分開對照每一項動作的截止點。",
+    "insight": "讀公告與時刻表時要為每個動作各自畫出時間線，總營業時間不等於單項服務或優惠的最後受理期限。"
+   },
+   {
+    "student": "遇到代名詞指涉題，像是問第二段的 they 或 it 指什麼，我都直接往前面找離它最近的那個名詞，為什麼還是會踩到陷阱？",
+    "teacher": "「找最近的名詞」只看距離，完全忽略了單複數一致與語意動作是否合理。來看這兩句：Ben brought his old headphones to the repair shop on Main Street. The clerk tested them and found a broken wire. 離 them 最近的名詞其實是 repair shop 和 Main Street，但它們都是單數地點，店員總不可能測試一條馬路吧？把候選名詞逐一代入：單複數符合 them 的只有複數名詞 headphones，再把句子讀成 The clerk tested the headphones，動作與受詞完全合乎常理。解指涉題一定要執行「單複數篩選 → 代回原句驗證語意」兩步驟，就能精準抓出真正的先行詞。",
+    "insight": "追蹤代名詞絕不能只看距離遠近，必須先過濾單複數，再把候選名詞代回原句檢查動詞語意是否通順。"
+   },
+   {
+    "student": "閱讀文章裡只要冒出三個以上看不懂的生字，我就整段卡死想翻字典，尤其考題偏偏愛問那個陌生單字的意思，我要怎麼猜？",
+    "teacher": "會考與日常閱讀原本就預期你用上下文線索猜字，而非背完所有冷門詞。給你三把實戰鑰匙：第一是同義解釋線索，例如破折號或 or、that is 後面；第二是對比轉折線索，看到 unlike、but、instead 就代表前後正負相反；第三是詞性與事件因果。我們試一句通知：Because of the heavy typhoon, the outdoor concert will be postponed to next Sunday. 假設你不認識 postponed，先看詞性，will be 後面接被動過去分詞；再看前後因果，因為颱風很大，所以音樂會改到下週日，方向很明確就是「延期」。它絕不是「取消」，因為後面還給了新日期 next Sunday。善用線索就能秒推字義。",
+    "insight": "生字不是閱讀終點，只要鎖定詞性、對比轉折詞與後續結果線索，就能在不查字典的情況下精準判斷字義方向。"
+   },
+   {
+    "student": "推論題的選項常寫得好像都很合理，例如文章說「小美沒來練球且帶著藥袋」，我可以推論她昨天淋雨著涼嗎？怎麼判斷有沒有腦補過頭？",
+    "teacher": "你抓到了推論題最容易失分的界線：生活常識不等於文本證據。文章只給兩條字面線索：沒來練球、帶著藥袋。從「藥袋」往外推最小一步，可以合理推論「她或家人最近可能身體不適、正在就醫」；至於「昨天淋雨著涼」，文本完全沒有提過天氣、淋雨或時間點，這就是憑個人想像多跨了兩步的過度腦補。同樣的道理也適用在情境對話回應題：如果朋友邀你週五看電影，你回應 I already promised Mom to stay home.，對方除了知道你無法同行，也能據此禮貌改約其他日子。切記把推論鎖在「原文線索＋最小一步邏輯」之內，才不會掉進看似合理的編故事陷阱。",
+    "insight": "合格推論必須踩在字面線索與最小邏輯橋樑上，凡是需要額外編造天氣、動機或過去劇情的選項皆屬過度臆測。"
+   }
+  ],
+  "refutations": [
+   {
+    "myth": "考場時間不夠用，寫細節題只要找題幹出現一模一樣單字的那一句，直接對過去選答案就最準確。",
+    "verdict": "迷思破解",
+    "counterexample": "假設展覽公告寫著：Visitors may bring pets to the outdoor lawn on Saturdays, but no animals are allowed inside the hall after 12:00 p.m. 題幹問「週六下午兩點能否帶狗進入室內展廳？」，如果你只鎖定相同字 pets 和 Saturdays，就會衝動回答「可以」。但真正決定答案的是後面轉折詞 but 與改寫字 animals、inside、after 12:00 p.m.，實際結果剛好相反，必須回答「不可以」。",
+    "mechanism": "優良的英文閱讀題常使用同義改寫與反轉條件來檢核是否真正讀懂文意，而不是比對文字貼圖。命題者會刻意把題幹的關鍵名詞放進肯定子句當誘餌，再把限制詞、否定詞或例外條件移到轉折詞 but、except、unless 後面，甚至換成上位詞或代名詞。因此找完關鍵詞位置後，必須完整讀完前後兩句並圈出限制條件與時間範圍，才能避免被同字誘餌騙走。",
+    "quickCheck": {
+     "q": "菜單寫 Free soup with any meal over 200 dollars, except on Sundays. 週日點 250 元套餐有送湯嗎？",
+     "a": "沒有免費送湯。雖然 250 元符合 over 200 dollars 的金額條件，但句尾有例外詞 except on Sundays，明確排除週日優惠，必須把整句讀到句點才能正確判斷。"
+    }
+   },
+   {
+    "myth": "每一篇英文文章的主旨一定寫在第一段第一句，只要讀完開頭兩行就能掌握全文重點不用再往下看。",
+    "verdict": "部分成立但缺關鍵條件",
+    "counterexample": "純新聞簡訊或直接說明文確實常把重點放在第一句，但議論文與生活情境短文往往故意反向寫作。例如一篇校園短文第一段花四行描寫小明每天喝手搖飲導致午休精神差、零用錢很快花光，直到第二段開頭才寫 This is why our school decided to install two new cold-water stations. 如果只讀開頭，就會誤以為全文主旨在勸人省零用錢。",
+    "mechanism": "文本結構會隨寫作目的而改變：告知型公告常採取開門見山的倒金字塔；勸說型或反省型文章則偏愛「先拋出生活痛點或常見迷思 → 使用轉折或因果連接詞（However、Therefore、This is why）→ 再端出真正主張或行動呼籲」。檢驗主旨句是否正確的關鍵條件是「涵蓋度」：它必須能同時包住後文各段舉例與結尾行動，而不是只解釋第一段的小插曲。",
+    "quickCheck": {
+     "q": "如果一篇文章前段說紙本筆記很好用，後段轉折大篇幅推薦平板筆記優勢，主旨通常偏向哪一邊？",
+     "a": "通常偏向後段所強調的平板筆記優勢，或說明如何善用平板改善筆記效率。前段往往扮演讓步鋪陳或對照組的角色，轉折詞後的篇幅與結尾總結才是作者真正的立場核心。"
+    }
+   },
+   {
+    "myth": "回答情境對話與推論題時，只要挑選文法正確、而且現實生活裡也常聽到的句子，分數一定拿得到。",
+    "verdict": "迷思破解",
+    "counterexample": "對話情境中，顧客在烘焙坊問店員：Excuse me, do these almond cookies contain any peanuts? 店員如果回答 Thank you, they taste wonderful and sell out fast. 這句話文法完全正確，在日常買賣中也常出現，卻完全沒有回應顧客的過敏安全疑慮。正確且得體的回應應該直接確認成分並提供提醒，例如 Yes, they may contain peanut oil. Let me show you a safe option.",
+    "mechanism": "真實溝通不只是拼湊正確文法，還要同步對齊三個維度：語用功能（是在詢價、致謝、拒絕、還是確認安全風險）、人際關係與禮貌度（對長輩、店員或陌生人需要較緩和的語氣），以及資訊銜接（必須接住對方剛才拋出的核心問題）。命題者常設計「文法漂亮但答非所問」或「語氣過於粗魯強硬」的干擾項，專門測試學生是否具備情境閱讀素養。",
+    "quickCheck": {
+     "q": "同學問你能否借他明天的英文考前筆記，但你今晚自己還要溫習，哪種拒絕方式較得體？",
+     "a": "先表達理解或抱歉，再說明客觀原因並提供替代方案，例如 Sorry, I still need it tonight. How about taking photos of the pages now? 既守住自己的需求，也維持友善合作。"
+    }
+   }
+  ],
+  "fadedLadder": {
+   "fullExample": {
+    "title": "臺南古蹟園區週末導覽英文公告整合判讀",
+    "problem": "公告原文：Anping Heritage Walk — Saturday & Sunday, 10:00 a.m. to 5:00 p.m. Free English tours start at 10:30 a.m. and 2:00 p.m. Please check in at the West Gate desk at least 15 minutes early; latecomers may join the next group. Tickets are 120 dollars for adults and 60 dollars for students with a valid school ID. In case of heavy rain, outdoor stops move to the indoor gallery. No flash photography inside. 請判斷：國中生阿哲在週六下午 1:50 抵達西門櫃檯，沒帶學生證，剛好遇到大雨，他能參加 2:00 場導覽嗎？需付多少門票？",
+    "steps": [
+     {
+      "step": "第一步：先辨識文本類型與目的，這是一則「活動導覽公告」，核心目的是通知參觀時間、報到規則、票價優惠與雨天備案，並不是勸人捐款的招募信。",
+      "why": "確認文本目的可以決定你要優先抓取的資訊欄位，避免遺漏與訪客權益直接相關的報到門檻、費用條件或天候替代方案。"
+     },
+     {
+      "step": "第二步：完成 Who / What / When 基礎三欄整理。Who 為一般成人與持學生證學生；What 為免費英文導覽與園區參觀；When 為週六日 10:00 至 17:00，導覽場次為 10:30 與 14:00。",
+      "why": "先把人物、事件與大時間框架切分清楚，可以避免後面讀進例外條款時，把整個園區開放時間與導覽起點時間混為一談。"
+     },
+     {
+      "step": "第三步：精算報到截止時間。2:00 p.m.（14:00）場次要求至少提前 15 分鐘報到，因此最晚報到時刻是 13:45。阿哲在 13:50 抵達，已經遲了 5 分鐘，無法趕上 14:00 這一場次。",
+      "why": "公告中的 at least 15 minutes early 是硬性條件，而且後面特別交代 latecomers may join the next group，而週六 14:00 已是當日最後一場，因此他只能自由參觀或改日參加。"
+     },
+     {
+      "step": "第四步：核對票價條件與大雨備案。阿哲雖然是國中生，但公告寫 students with a valid school ID 才享 60 元學生票；他沒帶學生證，所以須付成人票 120 元。大雨情況下，戶外點移至室內展廳，且室內禁止開閃光燈。",
+      "why": "票價優惠常綁定證明文件條件 with a valid ID，讀題不能只看到身分就自動套用折扣；同時注意 heavy rain 觸發場地切換，並非直接宣布全面閉園。"
+     },
+     {
+      "step": "第五步：整合所有條件形成完整結論：阿哲 13:50 到達已錯過 14:00 場次的 13:45 報到截止點（當日也無下一場導覽），若要入內參觀室內雨備展廳，須購成人票 120 元並關閉相機閃光燈。",
+      "why": "最後把時間、費用與地點規則整合成一段連貫判斷，可以確認沒有漏掉任何一個限制字眼，也能直接應對是非、計算或情境回應題。"
+     }
+    ],
+    "takeaway": "解讀英文公告一定要把「大框架（Who / What / When）」與「隱藏條件（early deadline、valid ID、weather backup、prohibition）」雙層並列檢查，先算完每個時間減法與資格門檻，再做出最終行動判斷。"
+   },
+   "completion": {
+    "title": "社區泳池歲修通知與最後入場判斷",
+    "problem": "Notice: The main pool will be closed for deep cleaning from May 12 to May 15. The kids' pool stays open from 9:00 a.m. to 5:00 p.m., with last entry at 4:15 p.m. All monthly passes will be extended by four days automatically—no need to visit the front desk. 一位家長打算在 5 月 14 日下午 4:25 帶孩子去兒童池戲水，並詢問是否得親自去櫃檯辦理月票展延。",
+    "givenBefore": "已知主池在 5 月 12 日至 15 日全天關閉歲修，但兒童池仍然開放。月票規定明確寫出 automatically 與 no need to visit the front desk，因此家長不必跑櫃檯。",
+    "blankPrompt": "請根據公告的雙重時間限制，選出關於這對親子「5 月 14 日下午 4:25 入場」與「月票處理方式」完全正確的判斷：",
+    "options": [
+     "當天兩池皆休館無法前往，且必須在五月十五日前到櫃檯登記補領四天使用期。",
+     "雖然兒童池五點才關門，但四點二十五分已錯過可入場時刻，且不需到櫃檯登記。",
+     "兒童池五點才關門，所以四點二十五分仍能準時入場，且月票會自動展延四天。",
+     "若在櫃檯現場補繳清潔費就能在四點二十五分進主池，並可手動選擇展延日期。"
+    ],
+    "answer": 1,
+    "explain": "正確答案為 B。這題同時檢驗兩個典型公告閱讀陷阱：第一是「開放結束時間 5:00 p.m.」與「最後入場時間 last entry at 4:15 p.m.」的差異，家長在 4:25 抵達兒童池，雖然距離五點關門還有三十五分鐘，但已超過 4:15 的最後入場門檻，因此當天無法進場戲水；第二是閱讀關鍵副詞與否定片語，automatically 與 no need to visit the front desk 清楚指出月票會系統自動展延四天（五月 12、13、14、15 日共四天），不需人工臨櫃登記。A 錯在誤稱兒童池也關閉且要臨櫃登記；C 錯在忽略 last entry 4:15 的限制；D 錯在憑空捏造補繳清潔費進入主池與手動展延。"
+   },
+   "challenge": {
+    "title": "校慶園遊會英文排班公告與志工群組訊息整合",
+    "stem": "公告：Eco Fair Volunteers — Shifts run from 9:00 a.m. to 3:00 p.m. this Saturday. Sign up with Ms. Lin by Thursday noon to receive a free bento box. All volunteers must wear their green badges; without them, you cannot get free drinks at the booth. 群組對話：Maya: Did you sign up yet? Leo: I emailed Ms. Lin on Thursday at 2:30 p.m., and she said she could still use me at the recycling stall! 根據以上資訊，下列敘述何者最正確？",
+    "options": [
+     "Leo 雖然週四下午才寄信，但只要週六戴著綠色名牌到場仍一定能拿到免費便當。",
+     "Leo 已獲准在回收攤位幫忙，但因為錯過週四中午的登記期限而無法取得免費便當。",
+     "句子中的 them 指涉前文的 free drinks，說明沒有免費飲料就必須自行準備綠色名牌。",
+     "所有志工不必經過林老師同意，只要週六早上九點準時穿便服抵達攤位即可領取飲料。"
+    ],
+    "answer": 1,
+    "steps": [
+     "步驟一：切分公告中的兩條獨立福利規則。免費便當綁定「sign up by Thursday noon（週四中午 12:00 前登記）」；免費飲料綁定「wear green badges（配戴綠色名牌）」。",
+     "步驟二：比對 Leo 的實際行動時間。對話顯示 Leo 在週四下午 2:30（14:30）才寄信，雖然晚了兩個半小時，但林老師仍答應讓他去回收攤位幫忙。",
+     "步驟三：追蹤代名詞 them 的先行詞。without them 位於 wear their green badges 之後，代回 green badges 語意完全通順；若換成 drinks 會變成語意矛盾。",
+     "步驟四：逐一檢核四個選項並鎖定與公告條件及對話事實完全吻合的推論，只有選項 B 同時正確呈現「獲准當志工」與「超過免費便當截止期限」，故本題正確答案為 (B)。"
+    ],
+    "diagnostics": [
+     "錯誤：混淆兩項福利的觸發條件，綠色名牌只對應免費飲料，並不能彌補錯過週四中午期限的免費便當資格。",
+     "正確：精準整合公告的 Thursday noon 門檻與對話中 2:30 p.m. 寄信的事實，推論 Leo 可支援回收攤位但不符免費便當條件。",
+     "錯誤：代名詞指涉倒置，them 在句子中指代前面的複數名詞 green badges，而非後文才出現的 free drinks。",
+     "錯誤：忽略 All volunteers must wear their green badges 的強制規定，也曲解 Leo 先寫信取得林老師確認的前提。"
+    ],
+    "trapAlert": "當一篇題組同時提供「書面公告＋即時對話」時，常出現『主角雖然遲交仍被通融參加，但原始早鳥或贈品資格已失效』的雙軌設計。務必逐條核對每項福利各自對應哪一個條件詞，切忌把『允許參加』自動畫上等號當成『享有全部優惠』。"
+   }
+  },
+  "decisionTree": [
+   {
+    "trigger": "題幹或選文出現公告、時刻表、折價券、活動海報，且含兩個以上時間點或條件詞時",
+    "model": "雙軌條件核對法（Who/What/When＋例外限制清單）",
+    "steps": "第一秒先確認這份資訊的發佈目的（告知異動、招募志工還是促銷限購）。第二秒圈出所有動詞與其對應的時間點，特別標記 at、before、by、until、no later than 與 last entry 等界線詞，把總開放時間與單項截止時間分開畫在邊欄。第三秒掃描轉折與門檻字眼 except、unless、only、with a valid ID、in case of，確認題目主角有沒有觸發例外。第四秒才把算出的時間差或金額差對回選項。",
+    "distinguish": "一般敘事題只需照發生順序整理情節，常忽略具體分鐘數或附註小字；雙軌公告題則刻意把決定勝負的關鍵藏在最後一行備註、括號說明或星號條款中，若直接把總閉館時間拿來回答還書或入場問題，立刻會落入陷阱。",
+    "verify5s": "快速自問：題目問的這個人「何時到」「帶了什麼證件」「是不是例外日」？三格都打勾對照原文才准送出答案。"
+   },
+   {
+    "trigger": "題目詢問加粗代名詞 it、they、this、them 的指涉對象，或要求判斷陌生單字在文中的意義時",
+    "model": "先行詞代入驗證法與上下文線索鎖定法",
+    "steps": "遇到代名詞指涉題，先標記它的單複數與主受格，再往前兩句圈出所有單複數符合的候選名詞，接著把候選詞逐一代回原句，檢查動詞與語意邏輯是否說得通。遇到陌生單字猜義題，先利用位置判斷它是名詞、動詞、形容詞還是副詞，再看前後有沒有破折號同義解釋、but/unlike 對比反義，或 because/so 因果結果，先鎖定正負情緒與行動方向，最後排除詞性或程度不合的干擾項。",
+    "distinguish": "指涉題靠「文法一致＋語意主客體匹配」鎖定既有資訊，絕對不能只挑離代名詞最近的名詞；猜字題則靠「邏輯關係詞」反推未知詞義，切忌因為某選項裡出現自己背過的常用中文譯名，就忽略它放進該句完全不合理。",
+    "verify5s": "把你選的詞直接蓋掉原本的代名詞或生字，輕聲默讀整句一次，確認單複數與生活語意完全順暢沒有卡頓。"
+   },
+   {
+    "trigger": "題幹出現 infer、imply、most likely、author's purpose 或情境對話要選最佳回應時",
+    "model": "最小邏輯步推論鏈與三維得體回應檢核",
+    "steps": "推論題先寫出原文明確給的字面線索，再檢查每個選項跨了幾步：只需要一步必然邏輯就能從線索連過去的才是正解，憑空增加天氣、情緒、過去習慣或絕對詞 always/never 的選項一律劃掉。對話回應題先抓上一句的溝通任務（致歉、婉拒、詢價、求助、提醒風險），接著檢查選項是否正面接住該任務、語氣是否符合雙方身分距離，以及下一句能不能自然接著聊下去。",
+    "distinguish": "細節題可以在原文畫出完全等義的明文句子，但推論題的答案永遠不會逐字照抄，必須透過線索合成；回應題則與單純文法選擇不同，文法滿分的句子若答非所問或態度生硬冒犯，在情境題裡依然屬於錯誤答案。",
+    "verify5s": "遮住選項，只看原文指給老師看：問自己「是哪三個英文字支撐這個推論？」說不出口就立刻重檢是否有腦補。"
+   }
+  ],
+  "inquiryLab": {
+   "title": "雙鐵與高雄輕軌共遊：跨運具英文行程與突發延誤溝通",
+   "context": "暑假期間，九年級的小芸要帶新加坡交換筆友 Noah 從臺北搭高鐵到高雄，再轉乘捷運與輕軌參觀駁二藝術特區。出發前一天傍晚，小芸同時收到三份英文資料：高鐵早鳥票改票規定、駁二特展公告表與 Noah 的即時英文訊息。請整合所有條件完成行程與溝通任務。",
+   "passage": "【資料一：THSR Early-Bird Ticket Summary】\nTrain 619 departs Taipei at 09:31 and arrives in Zuoying at 11:05 (travel time: 94 minutes). Early-bird 20% off fare is 1,192 dollars (regular fare: 1,490 dollars). Free changes to another train are allowed only up to 30 minutes before departure. If you change tickets after that deadline, the discount is lost and you must pay the 298-dollar difference per ticket.\n\n【資料二：Pier-2 Summer Exhibition Notice】\n| Item | Detail |\n| --- | --- |\n| Open Hours | 10:00 a.m. to 6:00 p.m. (Closed Mondays) |\n| Last Ticket Sale | 5:30 p.m. |\n| Ticket Price | Regular: 200 dollars / Student with ID: 150 dollars |\n| Rain Backup | Outdoor art walk moves to Warehouse C3 |\n| Food Note | No food or drinks inside the galleries |\n\n【資料三：Chat Message from Noah (sent Friday 17:40)】\nHi Yun! My plane is on time, so I will meet you at Taipei Station at 08:45 tomorrow. Just a quick note: I cannot eat shellfish because of an allergy, and I need a quiet 15-minute break before dinner. Also, my uncle will pick us up at Zuoying Station Exit 2 at 7:00 p.m., so let's make sure we leave Pier-2 at least an hour early—the Light Rail plus MRT ride takes about 40 minutes.",
+   "questions": [
+    {
+     "stem": "Suppose Xiaoyun wakes up late on Saturday and wants to switch two early-bird tickets to a later train at 09:10 a.m. What will happen according to the ticket rules?",
+     "options": [
+      "They can change both tickets for free because the train leaves at 09:31 a.m.",
+      "They only need to pay 298 dollars in total to keep both early-bird seats.",
+      "They must leave the exhibition before 5:30 p.m. to receive a rail refund.",
+      "They lose the discount and must pay 596 dollars in total for both tickets."
+     ],
+     "answer": 3,
+     "steps": [
+      "步驟一：先算出免費改票截止時間。Train 619 於 09:31 發車，提前 30 分鐘的截止線為 09:01。",
+      "步驟二：比對題幹行動時間。09:10 已經晚於 09:01，超過免費變更期限，早鳥折扣失效。",
+      "步驟三：計算兩人總差額。單張票差額為 1,490 − 1,192 ＝ 298 元，兩張票共需補繳 298 × 2 ＝ 596 元。",
+      "步驟四：對應四個選項並核對「兩張票總額」與「喪失折扣」的敘述，僅 D 完全相符，故正確答案為 (D)。"
+     ],
+     "diagnostics": [
+      "錯誤：誤以為只要早於發車時刻 09:31 就能免費改票，漏看 up to 30 minutes before departure 的硬性限制。",
+      "錯誤：只計算一張票的 298 元差額，忘記題幹明確說的是 two early-bird tickets。",
+      "錯誤：跨表格混淆資訊，5:30 p.m. 是駁二特展的最後售票時間，與高鐵退換票規定毫無關聯。",
+      "正確：精準掌握 09:01 截止線與雙人差額計算（298 × 2 ＝ 596），完全符合早鳥票規則。"
+     ]
+    },
+    {
+     "stem": "Which plan best fits both the exhibition notice and Noah's message if it happens to rain on Saturday afternoon?",
+     "options": [
+      "Move to Warehouse C3, leave by 6:00 p.m., and pick a meal without shellfish.",
+      "Buy tickets at 5:45 p.m., bring snacks and drinks inside C3, and leave Pier-2 at 6:30 p.m.",
+      "Take the outdoor walk with umbrellas, leave at 6:40 p.m., and order shrimp noodles.",
+      "Stay in the gallery until 6:50 p.m. since the Light Rail ride takes only 10 minutes."
+     ],
+     "answer": 0,
+     "steps": [
+      "步驟一：查核雨天備案條件，資料二註明遇到下雨戶外動線改至 Warehouse C3，且展館內禁止飲食。",
+      "步驟二：反推離開駁二的最晚時刻。叔叔 19:00 在左營站二號出口接人，Noah 要求提前至少一小時離開（即最晚 18:00），因輕軌加捷運車程約 40 分鐘，預留 20 分鐘緩衝最安全。",
+      "步驟三：確認飲食禁忌條件。Noah 明確表示對貝類蝦蟹過敏（cannot eat shellfish），並希望晚餐前能休息 15 分鐘。",
+      "步驟四：逐項比對四種方案，只有 A 同時滿足雨備展館 C3、18:00 前離開與無貝類餐點三個條件，故正確答案為 (A)。"
+     ],
+     "diagnostics": [
+      "正確：完整整合雨天轉入 Warehouse C3、最晚 18:00 動身以趕上 19:00 會合，以及避開貝類過敏原三項要件。",
+      "錯誤：一次觸犯三項禁忌——5:45 超過最後售票 5:30、展館禁飲食、6:30 離開加上 40 分鐘車程將遲到於 7:10。",
+      "錯誤：既未切換雨天室內場地，且 6:40 出發遠遲於規定時間，蝦仁麵也直接踩到 Noah 的 shellfish 過敏紅線。",
+      "錯誤：將輕軌與捷運總車程 40 分鐘誤縮為 10 分鐘，且超過駁二 6:00 p.m. 閉館時間。"
+     ]
+    }
+   ],
+   "openTask": {
+    "prompt": "請你扮演小芸，針對上方三份資料完成兩件事：一、用中文列出 Who / What / When / Restrictions 四欄精要清單；二、以友善且清晰的語氣寫一則 45 至 65 字英文回覆訊息給 Noah，提醒他記得帶學生證、雨備與不吃貝類的安排，以及最晚幾點離開駁二。",
+    "sampleResponse": "【四欄整合清單】\nWho：小芸與新加坡筆友 Noah（晚間 19:00 由 Noah 叔叔接應）。\nWhat：搭高鐵 619 車次南下高雄參觀駁二特展，並安排無貝類晚餐與短暫休息。\nWhen：週六 08:45 臺北車站會合、09:31 發車、11:05 抵左營；駁二 17:30 停止售票、18:00 閉館暨最晚離開時刻；19:00 左營站二號出口集合。\nRestrictions：免費改票須早於 09:01、學生票 150 元須帶證件、館內禁飲食、Noah 對貝類過敏。\n\n【英文回覆訊息】\nHi Noah! Looking forward to seeing you at Taipei Station at 8:45 tomorrow. Please bring your student ID so we can get the 150-dollar tickets. If it rains, we will visit Warehouse C3 instead, and we must leave by 6:00 p.m. to meet your uncle. Don't worry—I will pick a quiet, shellfish-free restaurant for dinner!",
+    "rubric": [
+     "資訊完整度：四欄清單精準涵蓋人物、活動、四組關鍵時間與至少三項限制條件，無數字誤抄。",
+     "跨資料整合與推論：英文訊息明確扣合學生證折扣、Warehouse C3 雨備、18:00 前離開與無貝類安靜晚餐。",
+     "情境語氣與文法：英文回覆達 45 至 65 字，開頭友善自然，時間與條件句文法正確且得體。"
+    ]
+   }
+  },
+  "prepStudio": {
+   "clinic": {
+    "problem": "閱讀營報名公告寫著：Register by June 20 at 5:00 p.m. to get a 500-dollar early-bird discount. Forms sent from June 21 to June 25 are still accepted at the regular fee of 2,000 dollars. 小宇寫下解題筆記，請找出他哪一步錯了並修正。",
+    "work": [
+     "判斷這則英文公告的主要目的，是招募學生參加暑期閱讀營並說明報名期限與費用。",
+     "抓出關鍵日期與金額：早鳥優惠折扣 500 元，以及原價 2,000 元的兩段費用區間。",
+     "因為公告寫 6 月 25 日前都還接受報名，所以推論 6 月 22 日寄表既能參加也能享 500 元折扣。"
+    ],
+    "errorAt": 3,
+    "why": "小宇在第三步犯了「合併雙重截止線」的閱讀大錯。公告其實切割了兩條獨立門檻：第一條「享 500 元早鳥折扣的期限」止於 6 月 20 日下午 5:00；第二條「仍受理報名的最終期限」才延伸到 6 月 25 日，但費用明寫是 regular fee of 2,000 dollars（原價）。6 月 22 日落於兩條期限之間，因此仍具報名資格，卻完全喪失折扣優惠。",
+    "fix": "正確作法是將時間軸切成三段核對：6/20 17:00 前 ＝ 可報名＋享早鳥價（1,500 元）；6/20 17:00 後至 6/25 ＝ 可報名但付原價（2,000 元）；6/26 起 ＝ 截止不受理。檢核結論：6 月 22 日交件能錄取，但須繳交全額 2,000 元，並無 500 元折扣。"
+   },
+   "written": {
+    "stem": "請閱讀下列社區公告，先整理出 Who / What / When / Conditions 四欄資訊，再用兩句禮貌得體的英文訊息提醒昨晚沒看群組的鄰居阿明：Community Book Swap: Saturday, Oct. 17, 1:00–4:00 p.m. at Maple Park. Bring up to 5 clean English books to trade. Only hardcover or paperback books in good condition are accepted—no magazines or workbooks. Check-in closes at 3:30 p.m.",
+    "solution": [
+     "Who：社區居民與對英文二手書交換有興趣的民眾（此題亦包含要提醒的鄰居阿明）。",
+     "What：於楓樹公園舉行免費英文舊書交換活動，每人最多攜帶五本狀況良好的英文書進行交換。",
+     "When：10 月 17 日（週六）下午 1:00 至 4:00 舉行，但報到收書時間提前於下午 3:30 截止。",
+     "Conditions：僅接受狀況良好的精裝或平裝書（最多 5 本），明確排除雜誌與練習本。",
+     "兩句禮貌英文提醒：Hi Ming, don't forget to join the English book swap at Maple Park this Saturday before 3:30 p.m. Please bring up to five clean books, and remember that magazines and workbooks are not accepted."
+    ],
+    "checks": [
+     "已明確區分「活動結束時間 4:00 p.m.」與「報到截止時間 3:30 p.m.」，避免讓鄰居白跑一趟。",
+     "已完整列出書籍數量上限（5 本）與兩類拒收項目（magazines、workbooks）。",
+     "兩句英文訊息包含友善稱呼與禮貌字眼 Please，完整傳遞時間與限制且文法正確。"
+    ]
+   },
+   "drills": [
+    {
+     "q": "閱讀句子：The teacher handed the new lab coats to the students and asked them to keep them clean. 第一個與第二個 them 分別指誰？",
+     "a": "第一個 them 指 the students；第二個 them 指 the new lab coats。",
+     "why": "透過語意角色與動詞檢核：ask 的對象必須是能聽懂指令的人類，所以第一個 them 必為 students；keep clean 的受詞是被穿在身上易弄髒的物品，代回 new lab coats 完全合理，絕不可機械式認定同句兩個代名詞指向同一對象。"
+    },
+    {
+     "q": "公告寫：Due to the power check, the computer room will be temporarily unavailable on Friday morning, but it will reopen at 1:00 p.m. 請猜測 temporarily 的意思。",
+     "a": "「暫時地、臨時性地」。",
+     "why": "句中轉折詞 but 後面接了 will reopen at 1:00 p.m.（下午一點就會重新開放），提供強烈的時間範圍與對比線索，代表停用並非永久關閉，因此可精準判斷 temporarily 表示短時間、暫時的狀態。"
+    },
+    {
+     "q": "同學問：Would you like to join our basketball practice after school today? 若你想去但今天要先陪妹妹看牙醫，最得體的英文回應應包含哪三個元素？",
+     "a": "先表達感謝或意願、簡短說明衝突原因，並禮貌提出替代時間。",
+     "why": "例如：Thanks for inviting me! I have to take my sister to the dentist today, but can I join you next Tuesday? 同時兼顧肯定對方邀請的善意、清楚告知拒絕原因避免誤會，以及延續互動意願，最符合真實情境溝通。"
+    }
+   ]
+  }
+ },
+ "english-7": {
+  "dialogue": [
+   {
+    "student": "老師，名詞變複數不是只要在字尾加上 s 就好了嗎？我寫 two boxs、three babyes 和 four knifes，為什麼整排都被紅筆改錯？",
+    "teacher": "我們把嘴巴借出來念一遍就知道為什麼不能全加 s！試著念 boxs，嘶嘶音撞在一起根本卡住，所以字尾是 s、x、z、ch、sh 的名詞要補一個音節加 -es，寫成 boxes、watches、buses。第二類看 baby，字尾是「子音＋y」，要把 y 變成 ies 才寫 babies；但若是「母音＋y」像 boy、key，直接加 s 成 boys、keys 就對了。第三類常見字尾 f 或 fe 如 knife、leaf、shelf，多半改成 -ves，成為 knives、leaves、shelves，例外如 roof 則是 roofs。下次變複數前，先盯住字尾最後兩個字母分類，拼字立刻穩很多。",
+    "insight": "規則名詞變複數不是盲目貼上字尾 s，而是依字尾發音與字母組合選擇 -s、-es、-ies 或 -ves 四條精準路徑。"
+   },
+   {
+    "student": "那我知道規則了，可是為什麼不能寫 two sheeps、three childs，還有我寫 This is my glasses 老師也說動詞要改成 are？",
+    "teacher": "這三題剛好撞進名詞複數的「三大特例軍團」！第一軍團是不規則變化：child 變 children、man 變 men、woman 變 women、foot 變 feet、tooth 變 teeth、mouse 變 mice，絕沒有 childs 或 foots 這種字。第二軍團是單複數同形的零複數，像是 sheep、deer，以及指同種魚數量時的 fish，兩隻綿羊仍是 two sheep。第三軍團是天生一對、常以複數出現的物品，如 glasses、scissors、pants，它們搭配指示代名詞與 be 動詞要寫 These are my glasses；如果想當單數說「一副眼鏡」，得補上量詞 a pair of，寫成 This is a pair of glasses。",
+    "insight": "不規則複數靠字形記憶、零複數保持原樣不加 s，而成對物品如 glasses 與 scissors 須配複數動詞或加 a pair of。"
+   },
+   {
+    "student": "我常在寫填空時把 this 配上 are，或者看到問句 Are those your erasers? 就順手簡答 Yes, those are.，這樣到底哪裡錯了？",
+    "teacher": "先把指示代名詞畫成「距離 × 單複數」的四格地圖！近處單數用 this、遠處單數用 that，兩個都是單數主詞，後接連綴動詞必為 is，構成 S＋V＋C 句型，例如 This is my apple.；近處複數用 these、遠處複數用 those，後接動詞必為 are，例如 Those are your books.。至於簡答句切換有一個鐵律：問句可以指著物品問 Is this / that...? 或 Are these / those...?，但回答時為了自然簡潔，單數一律退回代名詞 it（Yes, it is.），複數一律退回 they（Yes, they are.）。千萬別把問句裡的 those 直接照抄進簡答！",
+    "insight": "指示代名詞先鎖定距離與單複數再配 is 或 are，而簡答句必須將 this/that 轉成 it、these/those 轉成 they。"
+   },
+   {
+    "student": "祈使句既然省略了主詞 you，那叫別人「不要遲到」直接寫 Don't late! 不就好了嗎？還有 Please 只能擺在最前面嗎？",
+    "teacher": "你抓對了「省略主詞 you、原形動詞開頭」的核心，但差了最重要的一塊拼圖！英文每個祈使句都必須站著一個動詞：Open your book.（V＋O）有 open，Give me the pen.（V＋O＋O）有 give，Keep the room clean.（V＋O＋C）有 keep，Stand up.（V）有 stand。問題是 late 是形容詞，不是動詞！所以形容詞前一定得請出連綴動詞原形 be，肯定寫 Be quiet!、Be on time!，否定才寫 Don't be late!。至於禮貌詞 Please 可以放句首（Please open the door.），也可以移到句尾並先加逗號（Open the door, please.），兩者都很道地。",
+    "insight": "祈使句句首一定要有原形動詞支撐，遇到 quiet、careful、late 等形容詞務必補上 be，才能接出 Be 或 Don't be。"
+   },
+   {
+    "student": "可是學校走廊跟博物館明明都有寫 No smoking 和 No running 呀！為什麼我寫 No touch! 跟 Not run! 老師說全錯？",
+    "teacher": "這就是最常把國中生考倒的「句子型否定」與「短牌告示型」大混淆！完整的否定祈使句永遠只有一個公式：Don't ＋ 原形動詞，所以「不要碰」必須寫 Don't touch!，「不要跑」必須寫 Don't run!，絕不能用 Not 或 No 去接原形動詞。那為什麼牆上會看到 No smoking、No running 或 No pets 呢？因為這裡的 No 是限定詞，後面只能接名詞或動名詞 V-ing，意思其實是「禁止吸菸這件事」「禁止奔跑行為」「禁止寵物」。分辨訣竅很簡單：接原形動詞一律用 Don't，接名詞或 V-ing 告示才用 No。",
+    "insight": "否定祈使句唯一標準公式是 Don't 加原形動詞，No 後方只能搭名詞或 V-ing 構成標誌短語，切忌混寫成 No touch。"
+   }
+  ],
+  "refutations": [
+   {
+    "myth": "英語名詞只要字尾遇到字母 o 或 y，改成複數時一律要加 -es 或把 y 改成 -ies 才不會拼錯。",
+    "verdict": "部分成立但缺關鍵條件",
+    "counterexample": "雖然 baby 變 babies、tomato 變 tomatoes、potato 變 potatoes 確實如此，但若碰到字尾是「母音 a、e、o、u ＋ y」，例如 boy、day、key，複數必須直接加 s 變成 boys、days、keys；而不少外來縮寫或音樂相關的 o 結尾字，像 photo、piano、zoo，複數同樣直接加 s 成為 photos、pianos、zoos，亂加 es 反而錯誤。",
+    "mechanism": "拼字規則背後藏著語音與詞源兩道條件。y 前方若為子音，母音群會轉寫為 ie 以維持自然讀音；但 y 前方本身已有母音時，字母組合已夠穩定，只需補上 s。至於 o 結尾字，較早進入英語且常代表日常食物的字（tomato、potato、hero）多保留 -es，較晚出現的縮寫字（photo 來自 photograph）與雙母音字（zoo、radio）則簡化直接加 s。",
+    "quickCheck": {
+     "q": "請寫出 toy、city、photo、box 四個單數名詞的正確複數拼字。",
+     "a": "分別是 toys、cities、photos、boxes。toy 是母音加 y 直接加 s；city 是子音加 y 改 ies；photo 屬縮寫例外加 s；box 為 x 結尾須加 es。"
+    }
+   },
+   {
+    "myth": "對方指著桌上問 Are these your notebooks? 時，回答必須照抄問句的詞，寫成 Yes, these are. 才完整。",
+    "verdict": "迷思破解",
+    "counterexample": "當同學指著講台邊三本筆記本問 Are those your notebooks?，課本與會考標準簡答永遠是 Yes, they are. 或 No, they aren't.；同樣地，若問單數 Is that a ruler?，簡答也要寫 Yes, it is. 或 No, it isn't.。若回答 Yes, those are. 或 No, this isn't.，在國中評量與自然英文對話中都會被判定失誤。",
+    "mechanism": "指示代名詞 this、that、these、those 的首要任務是在「開啟話題並指出位置與距離」時吸引對方視線；一旦雙方已經確認正在談論同一件或同一批東西，後續對話就會交給人稱代名詞 it（單數）與 they（複數）接棒指代，避免重複指示動作。這個分工原則同時適用於主語一致性與對話流暢度。",
+    "quickCheck": {
+     "q": "問句 Is this an English dictionary? 該如何寫出簡短肯定答句與完整肯定答句？",
+     "a": "簡答寫 Yes, it is.；若寫完整詳答則可用 Yes, it is an English dictionary. 或 Yes, this is an English dictionary.，但簡答必轉用 it。"
+    }
+   },
+   {
+    "myth": "想把中文標語「不要碰展品」「不准遲到」翻成簡潔英文，直接寫 No touch! 和 Don't late! 最道地。",
+    "verdict": "迷思破解",
+    "counterexample": "走進臺北的圖書館或美術館，牆面英文會寫 Don't touch the artworks. 或 No touching.，校園海報會寫 Don't be late for class. 或 Please be on time.。你永遠不會在正確英語標誌上看到 No touch、Not run 或 Don't late，這些都是把中文逐字硬套進英文後產生的典型錯誤拼裝句。",
+    "mechanism": "英文嚴格區分詞性位置：助動詞 Don't 後面強制接「原形動詞」，而 late、quiet、noisy 屬於形容詞，缺乏動詞功能，必須先補上連綴動詞原形 be（Don't be late!）才符合 S＋V＋C 的延伸祈使構造；另一方面，No 身為限定詞，後面接名詞或動名詞 V-ing 才能組成合法的名詞片語告示（No food / No running）。",
+    "quickCheck": {
+     "q": "請把錯誤告示 Not eat in the library. 與 Don't noisy! 修正成正確的否定祈使句。",
+     "a": "應分別修正為 Don't eat in the library. 以及 Don't be noisy!；前者改用 Don't 搭配原形動詞 eat，後者補上連綴動詞 be 再接形容詞 noisy。"
+    }
+   }
+  ],
+  "fadedLadder": {
+   "fullExample": {
+    "title": "新學期教室物件盤點與班規告示雙重實戰",
+    "problem": "開學第一天，英文老師請班長介紹教室兩處物件並張貼兩則班規：一、班長手邊桌上（近）有 1 顆紅蘋果與 2 盒彩色筆（box）；二、教室後方書架（遠）有 3 本字典（dictionary）與 2 副剪刀（scissors）；三、兩則班規分別是「請準時進教室（on time）」與「不要在教室奔跑（run）」。請逐句寫出正確英文句子並說明句型與單複數依據。",
+    "steps": [
+     {
+      "step": "第一步：盤點近處物件並套用單複數指示代名詞。1 顆蘋果屬近處單數，寫 This is a red apple.（注意 apple 母音開頭應配 an，這裡有形容詞 red，故配 a）；2 盒彩色筆為近處複數，box 字尾是 x 須加 -es，寫 These are two boxes of colored pencils.",
+      "why": "檢查 this / these 時一定要同步核對後方 be 動詞（is / are）與冠詞，且不可在 a/an 後方誤放複數名詞，更不能把 box 拼成 boxs。"
+     },
+     {
+      "step": "第二步：盤點遠處物件並確認特殊複數規則。3 本字典屬遠處複數，dictionary 為「子音 r＋y」須改 -ies，寫 Those are three dictionaries.；2 副剪刀屬於成對複數名詞，須配量詞與複數，寫 Those are two pairs of scissors.",
+      "why": "遠處複數一律用 those are，dictionary 去掉 y 改 ies 是常見必考變化；剪刀若沒用 pairs 計算，則常視為複數物件 scissors。"
+     },
+     {
+      "step": "第三步：標記上述介紹句的基礎句型架構。這四句全部屬於「主詞 S ＋ 連綴動詞 V (be) ＋ 主詞補語 C」結構，說明主詞是什麼物品。",
+      "why": "看懂 S＋V＋C 能幫助七年級學生立刻確認指示代名詞後的 be 動詞必須配合主詞單複數變化，而不會亂塞一般動詞。"
+     },
+     {
+      "step": "第四步：撰寫肯定禮貌祈使句「請準時」。on time 屬形容詞性介系詞片語，缺少動詞，須補上原形 be，加上句首禮貌詞寫 Please be on time for class.（或寫 Be on time for class, please.）。",
+      "why": "如果漏掉 be 動詞寫成 Please on time，就會成為沒有核心動詞的殘缺句，這也是段考最愛出的填充陷阱。"
+     },
+     {
+      "step": "第五步：撰寫否定祈使句「不要在教室奔跑」。直接使用 Don't ＋ 原形動詞 run，寫成 Don't run in the classroom.；若要改成名詞化短牌，則可寫 No running in the classroom.",
+      "why": "清楚區隔 Don't ＋ V 句子結構與 No ＋ V-ing 告示結構，確保絕不會冒出 Not run 或 No run 這類中式誤用。"
+     }
+    ],
+    "takeaway": "寫出正確的基礎英語介紹與班規，只需要三道防線：名詞先過單複數拼法關、指示代名詞核對「距離 × 數」配對 is/are 與 a/an、祈使句檢查有沒有原形動詞（形容詞前補 be，否定必用 Don't）。"
+   },
+   "completion": {
+    "title": "學校圖書館導覽老師的行前雙重叮嚀",
+    "problem": "圖書館老師正在發給七年級新生一人一張借書闖關卡，並叮嚀大家集合不要遲到。英文句子草稿為：______ late for the library tour, and please bring these ______ with you to check out books.（pass：通行證）",
+    "givenBefore": "前半句的 late 是形容詞「遲到的」，需要完整的否定祈使結構；後半句指示代名詞為近處複數 these，因此後方的名詞 pass（字尾為 -ss）必須寫出正確的複數拼字。",
+    "blankPrompt": "請選出填入兩個空格後，文法與拼字皆完全正確的選項組合：",
+    "options": [
+     "Don't / pass",
+     "Don't be / passes",
+     "Not be / pass",
+     "Don't be / passs"
+    ],
+    "answer": 1,
+    "explain": "正確答案為 B。第一個空格接在形容詞 late 前面，構成否定祈使句時一定要使用 Don't ＋ 原形連綴動詞 be，因此只能填 Don't be，排除漏掉 be 的 A 與誤用 Not 的 C。第二個空格位於複數指示代名詞 these 之後，名詞 pass 必須改為複數；因為字尾是雙 s（-ss），規則名詞必須加 -es 而非單加一個 s，正確拼法為 passes，故排除原形單數 pass 與錯誤拼法 passs，最終確認 B 為唯一無瑕解答。"
+   },
+   "challenge": {
+    "title": "校內英文告示牌與情境句子診斷挑戰",
+    "stem": "英語社團正在審核四張即將印製並張貼於校園各角落的英文句子與告示牌。請仔細檢查名詞單複數、指示代名詞搭配與祈使句文法，選出唯一完全正確且可直接印刷的一項：",
+    "options": [
+     "Look at that three children near the tree! No pick the flowers there.",
+     "This are two knifes and an eraser. Please give they to the teacher.",
+     "Please keep the reading room quiet, and don't forget to return those books.",
+     "Are these your new watchs? Yes, these are! Please put it in my desk."
+    ],
+    "answer": 2,
+    "steps": [
+     "步驟一：檢查選項 A，three children 是遠處複數，前面卻配了單數 that（應改 those），後半句 No pick 誤用 No 接原形動詞（應改 Don't pick）。",
+     "步驟二：檢查選項 B，句中出現三處錯誤：單數指示代名詞 This 應配合複數改為 These（而非 This 配 are）、knife 複數應改 knives、動詞 give 後受格應寫 them 而非 they。",
+     "步驟三：檢查選項 D，watch 字尾是 ch 複數應為 watches；簡答句應轉成 Yes, they are.；複數手錶代回後句也應改 put them。",
+     "步驟四：確認選項 C 句構為禮貌祈使句 Please ＋ keep ＋ O ＋ C（quiet）搭配否定祈使句 don't forget to...，且 those books 遠處複數完全正確，故正確答案為 (C)。"
+    ],
+    "diagnostics": [
+     "錯誤：出現 that 配複數 children 的數不一致錯誤，同時把否定祈使句錯寫成 No pick（正確應為 Don't pick）。",
+     "錯誤：單句內連犯單數 This 錯配複數動詞 are（應改 These are）、knife 誤拼成 knifes，以及受格代名詞誤用主格 they 三項文法問題。",
+     "正確：完整示範禮貌肯定祈使句（V＋O＋C）、否定祈使句 don't＋原形動詞，以及遠處複數指示代名詞 those books，全句零瑕疵。",
+     "錯誤：watch 複數漏加 e（應為 watches），簡答照抄 these 違反代名詞轉換規則，後句 it 亦與複數主體矛盾。"
+    ],
+    "trapAlert": "審校英文長句時務必採用「分層掃雷法」：第一趟只看名詞字尾與數量詞是否一致；第二趟檢查指示代名詞配 is 還是 are、簡答是否切換 it / they；第三趟專盯祈使句有沒有漏掉 be 或誤用 No / Not。分三趟檢查幾乎能揪出所有隱藏錯誤。"
+   }
+  },
+  "decisionTree": [
+   {
+    "trigger": "題目要求把單數名詞改寫成複數，或在 a、an、two、many 後面決定名詞的正確拼字時",
+    "model": "名詞複數四層過濾樹（不規則 → 零複數 → 字尾規則 → 冠詞互斥）",
+    "steps": "第一層先檢查是不是不規則變化字（child/children、foot/feet、tooth/teeth、man/men、woman/women、mouse/mice）或是單複數同形（sheep、deer、fish）。第二層排除後，盯住字尾最後兩個字母：s/x/z/ch/sh 加 -es；子音＋y 改 -ies（母音＋y 直接加 s）；常見 f/fe 改 -ves（留意 roofs 例外）；常見食物 o 字尾如 tomato、potato 加 -es（photo、piano 直接加 s）。第三層確認數量詞互斥，a/an 絕不能搭複數，two/many 後面一定要是複數形。",
+    "distinguish": "一般學生常直接套用「加 s」或把每個 y、o 字尾都改寫，忘記先篩選不規則字群與母音組合條件；也常疏忽 glasses、scissors 這類天生複數名詞即使沒看到 two 也要當作複數處理。",
+    "verify5s": "掃一眼名詞前面有沒有 a/an、two、these 或 those，再核對字尾拼法與後方 be 動詞單複數是否完全同邊。"
+   },
+   {
+    "trigger": "填充或對話改寫題出現 this、that、these、those，並需搭配 be 動詞或寫出簡短答句時",
+    "model": "距離 × 數四象限與簡答代名詞轉換法則",
+    "steps": "第一步判斷說話者離物件的遠近（near/here 配 this、these；far/over there 配 that、those）。第二步判斷數量是單數還是複數：單數必搭 is，複數必搭 are，並確認符合 S＋V＋C 連綴句型邏輯。第三步若是問句要寫簡答，立刻執行代名詞換軌：Is this / that...? 回答轉為 it（Yes, it is. / No, it isn't.）；Are these / those...? 回答轉為 they（Yes, they are. / No, they aren't.）。第四步留意介紹人時（電話或初次見面）也固定用 This is...。",
+    "distinguish": "一般陳述句可以直接以 This is... 或 Those are... 開頭，但簡答句絕對不可照抄指示代名詞（例如 No, those aren't. 屬誤用），這是指示代名詞題型與一般 be 動詞疑問句最容易混淆的分界線。",
+    "verify5s": "確認單數配對「this/that → is → it」，複數配對「these/those → are → they」，三者同列成一條線就不會錯。"
+   },
+   {
+    "trigger": "題目要求寫出標語、指令、請求、提醒「別遲到」或「我們一起」，需判斷祈使句結構時",
+    "model": "祈使句動詞核對法（V／Be／Don't／No＋V-ing 分流）",
+    "steps": "第一判斷語氣方向：是要求聽話者做某事（省略 you，原形動詞開頭），還是建議雙方一起（Let's ＋ 原形 V；否定 Let's not ＋ V）。第二判斷後面詞性：若是一般動作如 open、give、keep，直接放原形動詞，辨認其 V＋O、V＋O＋O 或 V＋O＋C 結構；若是形容詞如 quiet、careful、late，務必補上原形連綴動詞 be。第三決定否定形式：句子一律寫 Don't ＋ 原形 V（或 Don't be ＋ 形容詞）；只有製作無動詞短標誌牌時才用 No ＋ 名詞或 V-ing。第四檢查 Please 放句首或句尾加逗號。",
+    "distinguish": "肯定祈使句沒有主詞卻依然是完整句子，切忌多加 He/You；否定句絕對不能拿 No 或 Not 接原形動詞，且必須小心 Don't 搭配一般動詞與 Don't be 搭配形容詞的兩條路線不可混寫。",
+    "verify5s": "把 Don't 或 Please 遮住，檢查剩下的第一個核心詞是不是「原形動詞（或 be）」，不是的話立刻補回！"
+   }
+  ],
+  "inquiryLab": {
+   "title": "校園圖書館雙語志工日：空間導覽清單與標語審查任務",
+   "context": "七年級上學期的英語社團受圖書館邀請，擔任「雙語閱讀小志工」，負責撰寫入口與書架區的物件介紹句，以及張貼四則禮貌雙語告示。小組先完成現場盤點表，再由兩位同學寫下初稿，請你協助校對並選出正確方案，最後產出四則合格的圖書館告示牌。",
+   "passage": "【表一：圖書館空間物件盤點表（以志工站立的借還書櫃檯為起點）】\n| 區域位置 | 物件英文原形 | 實際數量 | 補充備註 |\n| --- | --- | --- | --- |\n| 櫃檯旁（0.5 公尺，近） | dictionary | 1 本 | 供讀者現場查詢 |\n| 櫃檯旁（0.5 公尺，近） | box of pencils | 2 盒 | 每盒 12 枝，共 24 枝 |\n| 櫃檯旁（0.5 公尺，近） | pair of scissors | 1 把 | 置於筆筒旁 |\n| 後方書牆（4 公尺，遠） | shelf of magazines | 3 架 | 英文科普與故事雜誌 |\n| 後方書牆（4 公尺，遠） | paper foot decal | 5 張 | 地板引導腳印貼紙 |\n| 後方書牆（4 公尺，遠） | child in reading corner | 2 位 | 正安靜閱讀繪本 |\n\n【表二：兩位志工初稿紀錄】\n- 草稿一（阿宏）：Look at those! This is three shelves of magazines, and that are two childs reading quietly.\n- 草稿二（小晴）：Please quiet in the reading corner! No run near the bookshelves, and don't forget this books.",
+   "questions": [
+    {
+     "stem": "According to the inventory table, which sentence correctly introduces the items on the back wall (4 meters away) from the counter?",
+     "options": [
+      "These are three shelfs of magazines, and that are five paper foots.",
+      "This is three shelves of magazines, and those is five paper foot.",
+      "Those are three shelves of magazines, and those are five paper feet.",
+      "That is a box of pencils, and these are two children reading books."
+     ],
+     "answer": 2,
+     "steps": [
+      "步驟一：確認題幹指定區域為「後方書牆（4 公尺，遠）」，距離屬遠處，因此複數須使用 those，單數用 that。",
+      "步驟二：核對兩項物件的數量與不規則／字尾變化。3 架雜誌中 shelf 結尾為 f，複數須改為 shelves；5 張腳印貼紙中 foot 屬不規則變化，複數為 feet。",
+      "步驟三：確認兩者皆為複數主詞，後接連綴動詞必為 are（構成 S＋V＋C 結構）。",
+      "步驟四：比對四個選項並排除位置與拼法錯誤者，唯有選項 C 同時滿足距離、數量與正確複數拼字，故正確答案為 (C)。"
+     ],
+     "diagnostics": [
+      "錯誤：把遠處錯用成近處 These，且 shelf 未改為 shelves、foot 未改為不規則複數 feet，that 亦錯配 are。",
+      "錯誤：This is 與複數數量 three shelves 嚴重矛盾，且 those 錯配單數動詞 is、foot 未變複數。",
+      "正確：精準對應後方遠處複數 those are，且正確拼出 shelves（-f 改 -ves）與 feet（不規則變化）。",
+      "錯誤：混入位於櫃檯近處的鉛筆盒，且兩位小朋友位於遠處應改用 those 而非近處 these。"
+     ]
+    },
+    {
+     "stem": "Which revision correctly fixes the three grammar mistakes found in Xiaoching's draft (Draft 2)?",
+     "options": [
+      "Please be quiet in the reading corner! Don't run near the bookshelves, and don't forget these books.",
+      "Please quiet in the reading corner! Not run near the bookshelves, and don't forget those book.",
+      "Be quiet please in the reading corner! No running the bookshelves, and don't forget this book.",
+      "Please be quiet at the reading corner! Don't running near the shelves, and remember these book."
+     ],
+     "answer": 0,
+     "steps": [
+      "步驟一：找出草稿二第一處錯誤：Please quiet 缺少動詞，quiet 為形容詞，必須補上 be 寫成 Please be quiet。",
+      "步驟二：找出第二處錯誤：No run 誤將 No 接在原形動詞前，改成否定祈使句須寫 Don't run。",
+      "步驟三：找出第三處錯誤：this books 出現單複數衝突，對應複數 books 應改用近處複數指示代名詞 these books。",
+      "步驟四：檢視四個改寫選項，只有選項 A 同時修正上述三項核心文法且全句自然通順，故正確答案為 (A)。"
+     ],
+     "diagnostics": [
+      "正確：一次精準修正三處錯誤——補上 be（Please be quiet）、改用 Don't＋原形（Don't run）及統一複數（these books）。",
+      "錯誤：保留了漏掉 be 的原錯，並將否定錯改為 Not run，且 those 搭配單數 book 仍屬數不一致。",
+      "錯誤：Please 句尾須加逗號且應放句末而非句中，No running 後漏接介系詞 near，亦擅自改動複數名詞 books。",
+      "錯誤：Don't 後誤接動名詞 running（正確應為原形 run），且 these 後方接單數 book 違反指示代名詞一致規則。"
+     ]
+    }
+   ],
+   "openTask": {
+    "prompt": "請完成本課實戰任務：替學校圖書館設計四則禮貌雙語告示（含兩則肯定祈使句與兩則否定祈使句），必須涵蓋 Please 的使用、一則含 Don't be ＋ 形容詞的句型，以及一處正確的複數名詞；每則告示後簡短說明張貼位置與一項文法檢查點。",
+    "sampleResponse": "【告示一｜肯定祈使句】\n英文：Please keep these books clean.\n中文與位置：請保持這些書本整潔。（貼於櫃檯與新書展示區）\n文法檢查：禮貌詞 Please 置句首，接原形動詞 keep（V＋O＋C 結構），近處複數 these 正確搭配複數名詞 books。\n\n【告示二｜肯定祈使句】\n英文：Put the chairs back under the desks, please.\n中文與位置：請將椅子歸位放回桌下。（貼於自由閱讀區出口）\n文法檢查：please 後置於句尾並先加逗號；原形動詞 Put 開頭，複數 chairs 與 desks 拼法正確。\n\n【告示三｜否定祈使句】\n英文：Don't be noisy in the reading room!\n中文與位置：閱讀室內請勿喧嘩！（貼於安靜自習區門板）\n文法檢查：noisy 為形容詞，否定祈使句正確補上連綴動詞原形 be，組成 Don't be noisy，避免寫成 Don't noisy。\n\n【告示四｜否定祈使句】\n英文：Don't leave food or open drinks near the shelves.\n中文與位置：請勿將食物或開封飲料留在書架旁。（貼於雜誌書牆側）\n文法檢查：使用 Don't ＋ 原形動詞 leave，不誤寫為 No leave；shelf 的複數形正確改寫為 shelves。",
+    "rubric": [
+     "數量與正負平衡：完整產出兩則肯定祈使句與兩則否定祈使句，並符合學校圖書館真實張貼情境。",
+     "關鍵文法到位：正確運用 Please（至少一次句首或句尾加逗號）、Don't be ＋ 形容詞，且無 No/Not 接原形動詞。",
+     "名詞與結構檢核：告示內包含正確規則或 -ves 複數拼字，每則皆附清楚張貼位置與對應文法檢查說明。"
+    ]
+   }
+  },
+  "prepStudio": {
+   "clinic": {
+    "problem": "小安為學校生態角撰寫雙語解說與告示草稿，清單上有 1 隻鵝（goose）、2 隻鴨子（duck）與 3 隻綿羊（sheep）。請檢視小安的三步作法，找出哪一步出錯並修正。",
+    "work": [
+     "確認距離位置：鵝與鴨子站在面前柵欄旁（近處），三隻綿羊在遠方草坡（遠處）。",
+     "完成近處介紹句：This is a goose, and these are two ducks. 單複數與距離皆匹配。",
+     "完成遠處介紹與告示：Look at that three sheeps! No feed them and don't noisy!"
+    ],
+    "errorAt": 3,
+    "why": "小安在第三步一口氣踩中四顆七年級經典地雷：第一，遠處三隻綿羊是複數，不能用單數指示代名詞 that，應改用 those；第二，sheep 屬於單複數同形的零複數名詞，絕對沒有 sheeps；第三，否定祈使句不可用 No 接原形動詞 feed，必須寫 Don't feed；第四，noisy 是形容詞而非動詞，否定句漏掉了不可或缺的連綴動詞 be。",
+    "fix": "完整修正句為：Look at those three sheep! Don't feed them, and don't be noisy! 檢核清單：遠處複數搭配 those＋複數零變化名詞 sheep；否定動作句寫 Don't＋feed；形容詞 noisy 前補齊 be 動詞寫 don't be noisy。順便提醒若要改成無動詞標語短牌，則可寫 No feeding!"
+   },
+   "written": {
+    "stem": "請假想你站在教室門口，面前地板（近）有 2 盒粉筆（box）與 1 把美工刀（knife），後方窗台（遠）有 3 位小朋友（child）留下的 3 雙鞋子（shoe）。請寫出 2 句距離對比的指示代名詞介紹句，以及 4 則禮貌正負班級告示（須含 Please 與 Don't be）。",
+    "solution": [
+     "近處介紹句：These are two boxes of chalk, and this is a knife.（正確變化 boxes，並留意 this is 單數搭配與 a knife。）",
+     "遠處介紹句：Those are three pairs of shoes for those three children.（正確使用遠處複數 those are 與不規則複數 children。）",
+     "肯定告示一與二：Please open your books and turn to page ten. / Keep your desk clean, please.（皆以原形動詞構成，please 位置與標點皆合規。）",
+     "否定告示三與四：Don't be late for English class! / Don't touch the knives on the teacher's desk.（正確使用 Don't be＋形容詞，以及 knife 的複數 knives。）"
+    ],
+    "checks": [
+     "兩句介紹句皆正確匹配距離（近 this/these、遠 that/those）與 be 動詞（is/are），且無冠詞與複數互斥錯誤。",
+     "成功並正確寫出至少一個 -es / -ves 規則複數（boxes / knives）與一個不規則複數（children）。",
+     "四則告示涵蓋正負各兩句，正確運用 Please、Don't be 與 Don't＋原形動詞，無 No touch 等錯誤。"
+    ]
+   },
+   "drills": [
+    {
+     "q": "請依序寫出下列五個名詞的正確複數形：baby、knife、photo、tooth、deer。",
+     "a": "babies、knives、photos、teeth、deer。",
+     "why": "baby 為子音加 y 改 ies；knife 字尾 fe 改 ves；photo 屬縮寫例外直接加 s；tooth 為內部母音不規則變化成 teeth；deer 則是單複數同形的零複數名詞，不可加 s。"
+    },
+    {
+     "q": "情境問句：Are those your brothers' glasses on the chair? 請分別寫出肯定與否定的標準簡答句。",
+     "a": "肯定：Yes, they are.；否定：No, they aren't.",
+     "why": "glasses 為成對複數名詞，搭配複數指示代名詞 those，因此簡答句必須依據代名詞轉換規則將 those 退回複數人稱代名詞 they，絕不能簡答成 Yes, those are. 或誤用單數 it。"
+    },
+    {
+     "q": "請判斷下列句子各屬於哪種結構，並修正其中唯一有錯的句子：(1) Open the window. (2) Give me the map. (3) Don't sad!",
+     "a": "(1) V＋O 祈使句；(2) V＋O＋O 祈使句；(3) 錯誤，應修正為 Don't be sad!。",
+     "why": "前兩句皆具備原形動詞（open 接單一受詞、give 接人與物雙受詞），屬合法祈使句；第三句 sad 為形容詞缺少核心動詞，必須補上連綴動詞原形 be 才能組成正確的否定祈使句。"
+    }
+   ]
+  }
+ }
+}

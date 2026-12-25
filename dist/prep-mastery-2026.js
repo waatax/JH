@@ -87,14 +87,22 @@ function renderInteractiveProblem({ uid, key, badge, title, stem, options, answe
 
 const SECTION_ID = 'step-prep-mastery-2026';
 
-function renderStudio(u, st) {
+function studioLabelsFor(subject) {
+  if (subject === 'math') return { clinic: '錯解診所', item: '題目', written: '完整書寫示範（非選擇題）', summary: '先在紙上寫完，再對照完整解答', drill: '變式快練' };
+  if (subject === 'chinese' || subject === 'english') return { clinic: '閱讀與語法診所', item: '文本／句型情境', written: '完整申論與書寫示範', summary: '先寫下自己的分析或改寫，再對照示範', drill: '變式快練' };
+  if (['biology', 'physics', 'chemistry', 'earth'].includes(subject)) return { clinic: '實驗與推導診所', item: '探究／計算題目', written: '完整探究與推導書寫示範', summary: '先在紙上寫出變因或推導，再對照示範', drill: '變式快練' };
+  if (['history', 'geography', 'civics'].includes(subject)) return { clinic: '史料與圖表診所', item: '素養分析情境', written: '跨文本／圖表完整論述示範', summary: '先整理自己的推論與依據，再對照示範', drill: '變式快練' };
+  return { clinic: '做法診所', item: '情境', written: '任務完整示範', summary: '先寫下自己的作法，再對照示範', drill: '想一想' };
+}
+
+function renderStudio(u, st, pfx = 'pm26') {
   const { clinic, written, drills } = st;
-  const math = u.subject === 'math';
+  const lbl = studioLabelsFor(u.subject);
   return `
-    <div class="pm26-panel" data-pm-panel="studio" id="pm26-panel-studio" role="tabpanel" aria-labelledby="pm26-tab-studio" hidden>
+    <div class="pm26-panel" data-pm-panel="studio" id="${pfx}-panel-studio" role="tabpanel" aria-labelledby="${pfx}-tab-studio" hidden>
       <article class="pm26-card">
-        <h3>🩺 ${math ? '錯解診所' : '做法診所'}：找出從哪一步開始出錯</h3>
-        <p class="pm26-stem"><strong>${math ? '題目' : '情境'}：</strong>${rich(clinic.problem)}</p>
+        <h3>🩺 ${lbl.clinic}：找出從哪一步開始出錯</h3>
+        <p class="pm26-stem"><strong>${lbl.item}：</strong>${rich(clinic.problem)}</p>
         <p><strong>某位同學的作法：</strong></p>
         <ol class="pm26-list">${clinic.work.map(w => `<li>${rich(w)}</li>`).join('')}</ol>
         <details class="pm26-task-item"><summary>想好是哪一步之後，再看診斷</summary>
@@ -102,9 +110,9 @@ function renderStudio(u, st) {
         </details>
       </article>
       <article class="pm26-card pm26-gap">
-        <h3>✍️ ${math ? '完整書寫示範（非選擇題）' : '任務完整示範'}</h3>
+        <h3>✍️ ${lbl.written}</h3>
         <p class="pm26-stem">${rich(written.stem)}</p>
-        <details class="pm26-task-item"><summary>${math ? '先在紙上寫完，再對照完整解答' : '先寫下自己的作法，再對照示範'}</summary>
+        <details class="pm26-task-item"><summary>${lbl.summary}</summary>
           <div class="pm26-task-guide"><ol class="pm26-list">${written.solution.map(s => `<li>${rich(s)}</li>`).join('')}</ol></div>
         </details>
         <div class="pm26-rubric-box"><h4>對照自己的寫法</h4>
@@ -114,7 +122,7 @@ function renderStudio(u, st) {
         </div>
       </article>
       <article class="pm26-card pm26-gap">
-        <h3>🔁 ${math ? '變式快練' : '想一想'}（${drills.length} 題）</h3>
+        <h3>🔁 ${lbl.drill}（${drills.length} 題）</h3>
         <div class="pm26-tasks-stack">${drills.map((d, i) => `
           <details class="pm26-task-item"><summary>${i + 1}. ${rich(d.q)}</summary>
             <div class="pm26-task-guide"><p><strong>答案：</strong>${rich(d.a)}</p><p>${rich(d.why)}</p></div>
@@ -125,18 +133,21 @@ function renderStudio(u, st) {
 }
 
 // 資料尚未下載時先輸出外框，由 wirePrepMasterySection 下載後補上內容
-export function renderPrepMasterySection(u) {
+export function renderPrepMasterySection(u, { idPrefix = 'step' } = {}) {
+  const secId = `${idPrefix}-prep-mastery-2026`;
   const m = packs.get(u.subject)?.data?.[u.id];
-  if (m) return renderPrepMasteryContent(u, m);
+  if (m) return renderPrepMasteryContent(u, m, { idPrefix });
   return `
-  <section class="lesson-step pm26-section" id="${SECTION_ID}" data-unit="${esc(u.id)}" data-pm-pending="1">
+  <section class="lesson-step pm26-section" id="${esc(secId)}" data-unit="${esc(u.id)}" data-pm-prefix="${esc(idPrefix)}" data-pm-pending="1">
     <div class="step-label">預備 × 段考 × 會考</div>
     <h2>🎓 ${esc(u.title)}：預備、段考、會考完整教學</h2>
     <p class="pm26-loading muted" role="status">教學內容載入中…</p>
   </section>`;
 }
 
-export function renderPrepMasteryContent(u, m) {
+export function renderPrepMasteryContent(u, m, { idPrefix = 'step' } = {}) {
+  const secId = `${idPrefix}-prep-mastery-2026`;
+  const pfx = idPrefix === 'step' ? 'pm26' : `${idPrefix}-pm26`;
   const subj = subjectById[u.subject]?.name || u.subject;
   const pb = m.prepBridge;
   const td = m.teachingDeepDive;
@@ -145,7 +156,7 @@ export function renderPrepMasteryContent(u, m) {
   const termTxt = `${u.grade}年級${u.term === 1 ? '上' : '下'}學期`;
 
   return `
-  <section class="lesson-step pm26-section" id="${SECTION_ID}" data-unit="${esc(u.id)}">
+  <section class="lesson-step pm26-section" id="${esc(secId)}" data-unit="${esc(u.id)}" data-pm-prefix="${esc(idPrefix)}">
     <div class="step-label">預備 × 段考 × 會考</div>
     <div class="pm26-hero">
       <div>
@@ -160,15 +171,15 @@ export function renderPrepMasteryContent(u, m) {
     </div>
 
     <div class="pm26-tabs" role="tablist" aria-label="預備、教學、例題、應用切換">
-      <button type="button" class="pm26-tab active" role="tab" aria-selected="true" id="pm26-tab-prep" aria-controls="pm26-panel-prep" data-pm-tab="prep">🌱 1. 課前預備與觀念辨析</button>
-      <button type="button" class="pm26-tab" role="tab" aria-selected="false" id="pm26-tab-teach" aria-controls="pm26-panel-teach" data-pm-tab="teach">📐 2. 解題方法與考點</button>
-      <button type="button" class="pm26-tab" role="tab" aria-selected="false" id="pm26-tab-examples" aria-controls="pm26-panel-examples" data-pm-tab="examples">✍️ 3. 分級例題（${exs.length}題）</button>
-      <button type="button" class="pm26-tab" role="tab" aria-selected="false" id="pm26-tab-apply" aria-controls="pm26-panel-apply" data-pm-tab="apply">🌍 4. 生活應用</button>
-      ${m.studio ? '<button type="button" class="pm26-tab" role="tab" aria-selected="false" id="pm26-tab-studio" aria-controls="pm26-panel-studio" data-pm-tab="studio">🩺 5. 找錯與完整示範</button>' : ''}
+      <button type="button" class="pm26-tab active" role="tab" aria-selected="true" id="${pfx}-tab-prep" aria-controls="${pfx}-panel-prep" data-pm-tab="prep">🌱 1. 課前預備與觀念辨析</button>
+      <button type="button" class="pm26-tab" role="tab" aria-selected="false" id="${pfx}-tab-teach" aria-controls="${pfx}-panel-teach" data-pm-tab="teach">📐 2. 解題方法與考點</button>
+      <button type="button" class="pm26-tab" role="tab" aria-selected="false" id="${pfx}-tab-examples" aria-controls="${pfx}-panel-examples" data-pm-tab="examples">✍️ 3. 分級例題（${exs.length}題）</button>
+      <button type="button" class="pm26-tab" role="tab" aria-selected="false" id="${pfx}-tab-apply" aria-controls="${pfx}-panel-apply" data-pm-tab="apply">🌍 4. 生活應用</button>
+      ${m.studio ? `<button type="button" class="pm26-tab" role="tab" aria-selected="false" id="${pfx}-tab-studio" aria-controls="${pfx}-panel-studio" data-pm-tab="studio">🩺 5. 找錯與完整示範</button>` : ''}
     </div>
 
     <!-- Panel 1: Prep Bridge -->
-    <div class="pm26-panel active" data-pm-panel="prep" id="pm26-panel-prep" role="tabpanel" aria-labelledby="pm26-tab-prep">
+    <div class="pm26-panel active" data-pm-panel="prep" id="${pfx}-panel-prep" role="tabpanel" aria-labelledby="${pfx}-tab-prep">
       <div class="pm26-two-col">
         <article class="pm26-card">
           <h3>🔗 先備知識銜接橋樑</h3>
@@ -211,7 +222,7 @@ export function renderPrepMasteryContent(u, m) {
     </div>
 
     <!-- Panel 2: Teaching Deep Dive & Exam Spectrum -->
-    <div class="pm26-panel" data-pm-panel="teach" id="pm26-panel-teach" role="tabpanel" aria-labelledby="pm26-tab-teach" hidden>
+    <div class="pm26-panel" data-pm-panel="teach" id="${pfx}-panel-teach" role="tabpanel" aria-labelledby="${pfx}-tab-teach" hidden>
       <article class="pm26-card">
         <h3>🧭 本單元的 ${(td.keyFrameworks || []).length} 個解題方法</h3>
         <div class="pm26-framework-grid">
@@ -247,7 +258,7 @@ export function renderPrepMasteryContent(u, m) {
     </div>
 
     <!-- Panel 3: 3-Tier Worked Examples -->
-    <div class="pm26-panel" data-pm-panel="examples" id="pm26-panel-examples" role="tabpanel" aria-labelledby="pm26-tab-examples" hidden>
+    <div class="pm26-panel" data-pm-panel="examples" id="${pfx}-panel-examples" role="tabpanel" aria-labelledby="${pfx}-tab-examples" hidden>
       <p class="muted" style="margin-top:0;">${exs.length} 道原創例題由淺到深。先自己作答，再看解題步驟與每個選項的診斷。</p>
       <jh-short unit="${u.id}"></jh-short>
       <div class="pm26-examples-stack">
@@ -268,7 +279,7 @@ export function renderPrepMasteryContent(u, m) {
     </div>
 
     <!-- Panel 4: Real-World Applied Lab -->
-    <div class="pm26-panel" data-pm-panel="apply" id="pm26-panel-apply" role="tabpanel" aria-labelledby="pm26-tab-apply" hidden>
+    <div class="pm26-panel" data-pm-panel="apply" id="${pfx}-panel-apply" role="tabpanel" aria-labelledby="${pfx}-tab-apply" hidden>
       <article class="pm26-card pm26-lab-card">
         <span class="pm26-tier-badge">🌍 學以致用・真實情境應用工坊</span>
         <h3 style="margin-top:8px;">${esc(lab.scenarioTitle)}</h3>
@@ -296,12 +307,13 @@ export function renderPrepMasteryContent(u, m) {
         </div>
       </article>
     </div>
-    ${m.studio ? renderStudio(u, m.studio) : ''}
+    ${m.studio ? renderStudio(u, m.studio, pfx) : ''}
   </section>`;
 }
 
-export function wirePrepMasterySection(root, u, helpers = {}) {
-  const sec = root?.querySelector?.(`#${SECTION_ID}`);
+export function wirePrepMasterySection(root, u, helpers = {}, { idPrefix = 'step' } = {}) {
+  const secId = `${idPrefix}-prep-mastery-2026`;
+  const sec = root?.querySelector?.(`#${secId}`);
   if (!sec) return;
   if (sec.dataset?.pmPending) {
     if (typeof fetch !== 'function') return;
@@ -310,11 +322,11 @@ export function wirePrepMasterySection(root, u, helpers = {}) {
       if (!sec.isConnected) return; // 已切換到別的頁面
       if (!data[u.id]) throw new Error('missing unit');
       const box = document.createElement('div');
-      box.innerHTML = renderPrepMasteryContent(u, data[u.id]);
-      const next = box.querySelector(`#${SECTION_ID}`);
+      box.innerHTML = renderPrepMasteryContent(u, data[u.id], { idPrefix });
+      const next = box.querySelector(`#${secId}`);
       sec.replaceChildren(...next.childNodes);
       delete sec.dataset.pmPending;
-      wirePrepMasterySection(root, u, helpers);
+      wirePrepMasterySection(root, u, helpers, { idPrefix });
     }).catch(() => {
       if (!status || !sec.isConnected) return;
       status.textContent = '這一區的內容沒有載入成功，請確認網路後再試一次。 ';
@@ -322,7 +334,7 @@ export function wirePrepMasterySection(root, u, helpers = {}) {
       retry.type = 'button';
       retry.className = 'button small secondary';
       retry.textContent = '重新載入';
-      retry.onclick = () => { status.textContent = '教學內容載入中…'; wirePrepMasterySection(root, u, helpers); };
+      retry.onclick = () => { status.textContent = '教學內容載入中…'; wirePrepMasterySection(root, u, helpers, { idPrefix }); };
       status.append(retry);
     });
   }

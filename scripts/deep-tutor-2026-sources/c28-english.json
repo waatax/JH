@@ -1,0 +1,514 @@
+{
+ "english-12": {
+  "dialogue": [
+   {
+    "student": "老師，附加問句我只要看到前句沒有 not，後面就加上否定縮寫嗎？上次寫 He seldom goes to the movies, doesn't he? 結果竟然被打大叉，讓我覺得規則一直騙人。",
+    "teacher": "你的直覺抓住了「正負相反」的大原則，只是忽略了英文裡有一批「不帶 not 卻表達否定」的隱形否定詞。像 seldom、never、rarely、hardly、little、few、nothing 和 nobody，雖然字面沒有 n-o-t，整句語意卻已經偏向否定，翻譯成中文就是「他很少去看電影」。這時附加問句必須反過來用肯定，所以正確答案是 does he?。判讀時請先讀懂整句的語意正負，再決定助動詞：一般現在式且主詞是 he，借用 does，最後依前句正負配對用 does 或 doesn't 就不會出錯。相對地，a little 和 a few 帶有「有一些」的肯定意義，後面仍要接否定附加問句，例如 There is a little milk left, isn't there? 兩組對比記住最穩。",
+    "insight": "判斷附加問句的正負，不能只盯著字面有沒有 not，必須先確認整句語意；隱形否定詞配肯定尾巴，a few 與 a little 仍算肯定。"
+   },
+   {
+    "student": "可是遇到 Everyone enjoys the concert 和 I am late 的時候，後面的主詞跟 be 動詞要怎麼變？我寫 isn't everyone 和 amn't I，結果班上同學都在笑我。",
+    "teacher": "這兩題確實是九年級最常考的特殊規則，先記住第一個原則：附加問句的逗點後，只能放「人稱代名詞主格」，不能直接抄名詞或不定代名詞。當主詞是指人的 everyone、everybody、someone、somebody、no one 或 nobody 時，英文慣用複數代名詞 they 銜接，因此動詞也要同步切換成複數型態，所以 Everyone enjoys the concert, don't they?，而 Nobody called me, did they?。至於第二句 I am late，傳統英文不寫 amn't I，肯定句後固定借用 aren't I?；反過來，如果前句是否定 I am not late，後面就正常寫回 am I?。你只要把這兩條特殊配對單獨圈起來，考場就不會再卡關。",
+    "insight": "附加問句尾巴只收人稱代名詞主格；指人的複合不定代名詞一律配 they 與對應動詞，肯定句 I am 後固定接 aren't I?。"
+   },
+   {
+    "student": "回答否定附加問句時我超級容易講反，像是 You aren't coming to the party, are you? 我想表達「對，我不會去」，自然就寫成 Yes, I'm not. 這樣錯在哪裡呢？",
+    "teacher": "錯在把中文的「對、沒錯」直接套成英文的 Yes！中文回答是在回應「對方猜測得準不準」，英文的 Yes 或 No 卻永遠只忠實綁定「你自己的事實動作」。因此後面的縮寫與前面的 Yes、No 必須同陣營：要表達不去，前後都否定，寫 No, I'm not.；要表達其實會去，前後都肯定，寫 Yes, I am.。在英文裡，Yes, I'm not. 與 No, I am. 這兩種混搭句型都是文法錯誤。下次在考卷上碰到這類題目，先把對方的問句遮住，只問自己一個簡單問題：這件事到底有沒有發生？有就選 Yes 配肯定，沒有就選 No 配否定，就再也不會被中文語感牽著走了。",
+    "insight": "英文回答附加問句不看對方語氣，只對齊客觀事實：肯定就 Yes 配肯定，否定就 No 配否定，絕不能出現 Yes 配否定的矛盾組合。"
+   },
+   {
+    "student": "換到間接問句之後，我明明照題目寫 Could you tell me where does he live? 結果老師說我留著 does 還倒裝，可是原句不是問句嗎，為什麼不能保留問句語序？",
+    "teacher": "因為整句的「問句任務」已經交給最前面的 Could you tell me 負責了，後面的 where 子句不再是獨立發問，而是充當 tell 的「受詞」，屬於名詞子句的一員。英文規定同一個句子裡不能出現雙重倒裝，所以內嵌的子句必須恢復成「疑問詞＋主詞＋動詞」的直述語序，同時拿掉只用來幫忙倒裝的助動詞 do、does、did。還要記得把時態和第三人稱單數變化「還原」給主要動詞：原句 Where does he live? 拿掉 does 後，s 要回到 live 身上變成 lives，合起來是 Could you tell me where he lives?。另外原句若用過去式 did，拿掉後動詞要變過去式，像 when did the train leave 要改寫成 when the train left。",
+    "insight": "間接問句只有外層主句負責發問，內層名詞子句必須退回直述語序；抽掉助動詞 do、does、did 後，別忘了把單三變化或過去式還給動詞。"
+   },
+   {
+    "student": "名詞子句的 if 跟條件句的 if 長得一模一樣，為什麼 I wonder if it will rain 可以用 will，另一句 If it rains, I will stay home 卻不能寫 If it will rain 呢？",
+    "teacher": "關鍵在於先判斷這個 if 子句在整句裡扮演什麼角色。當它跟在 wonder、ask、know、be not sure 這類動詞或形容詞後面，翻成「是否」時，它是名詞子句當受詞，未來事件就要誠實寫未來式，所以 I wonder if it will rain tomorrow. 完全正確。相對地，當 if 翻成「如果、假如」，引導條件副詞子句表達發生前提時，英文採用「現在式代替未來式」的規則，所以要寫 If it rains tomorrow, I will stay home.。更進階的檢查點是：如果「是否」子句放在句首當主詞、接在介系詞後面，或緊接著 or not，那就只能用 whether，不能用 if，例如 Whether he comes or not doesn't matter.。",
+    "insight": "看到 if 先翻譯「是否」還是「如果」：表「是否」的名詞子句未來式照寫 will，且受限於句首與介系詞；表「如果」的副詞子句須用現在式代未來式。"
+   }
+  ],
+  "refutations": [
+   {
+    "myth": "只要句尾出現 whether 或 if 引導的名詞子句，兩者任何時候都可以完全互換，改寫答案不用特別檢查。",
+    "verdict": "部分成立但缺關鍵條件",
+    "counterexample": "在 I don't know whether she will join the club. 這句中，子句作 know 的受詞，換成 if 確實完全通順。但只要把位置改到句首當主詞，寫成 If she will join the club is still unknown. 就會變成錯誤句子，必須用 Whether。同樣地，接在介系詞後面的 It depends on if it is sunny.、緊貼 or not 的 Tell me if or not you agree.，以及接不定詞的 I can't decide if to go.，在正式英文文法中全部不成立。",
+    "mechanism": "whether 是專門標記「二選一選擇」的名詞子句引導詞，語意界線清楚，能安全站在主詞、介系詞受詞與不定詞前面。if 則身兼「如果」這個高頻條件副詞子句功能，如果放到句首或緊接 or not，讀者大腦會先誤判成條件假設句，直到讀到動詞才發現語構撞車，因此英文文法限制 if 只能用於動詞受詞且不得緊黏 or not，也不可直接搭配不定詞 to V。",
+    "quickCheck": {
+     "q": "為什麼這句「I haven't decided ___ to buy the red jacket or the blue one.」只能填 whether？",
+     "a": "因為空格緊接著不定詞片語 to buy，形成「疑問詞或 whether＋to V」的簡化名詞子句結構，if 不能直接與不定詞連用，所以這題唯一正確的答案是 whether。"
+    }
+   },
+   {
+    "myth": "把所有直接問句改成間接問句時，一律要把疑問詞後面的動詞往後搬，再根據主詞重新調整單複數或時態。",
+    "verdict": "部分成立但缺關鍵條件",
+    "counterexample": "面對一般疑問句 Where is the MRT station? 確實需要把 is 移到主詞後面，改成 Could you tell me where the MRT station is?。但如果你遇到 Who broke the classroom window? 或 What happened during the earthquake? 這兩句，硬去搬動動詞反而會把句子改壞。因為疑問詞 Who 和 What 本身就擔任主詞，原本的語序就已經是「主詞＋動詞」，直接整串放進 Do you know who broke the classroom window? 即可。",
+    "mechanism": "間接問句的底層規則是「恢復直述語序」，也就是讓結構符合「主詞＋動詞」。大多數 wh- 疑問詞詢問的是受詞、地點或時間，所以原句需要倒裝把助動詞或 be 動詞提到主詞前，改寫時自然必須還原。可是當疑問詞 who、what 或 which 直接充當主詞時，直接問句本來就沒有倒裝也沒有助動詞 do、does、did，當然不需要多此一舉搬動位置，只需要確認主句的標點符號即可。",
+    "quickCheck": {
+     "q": "將「Which bus goes to Kenting?」併入「Please tell me...」時，語序與句尾標點分別怎麼處理？",
+     "a": "Which bus 本身就是主詞，原句已是直述語序，不需更動動詞位置；外層 Please tell me 是祈使直述句，句尾改用句號，寫成 Please tell me which bus goes to Kenting.。"
+    }
+   },
+   {
+    "myth": "句子裡的 have、has 或 had 只要出現，附加問句後面就可以直接照抄 haven't、hasn't 或 hadn't。",
+    "verdict": "迷思破解",
+    "counterexample": "檢驗兩句對比就會立刻穿幫：第一句 Tina has finished her science report, hasn't she?，這裡的 has 是完成式助動詞，可以安全搬到句尾變成 hasn't she?。但第二句 Tina has three cute hamsters, hasn't she? 在臺灣國中與美式日常用法中會被判錯，正確應寫 doesn't she?。更明顯的例子是 We had a wonderful lunch in Tainan yesterday.，必須借用過去式助動詞寫成 didn't we?，絕不是 hadn't we?。",
+    "mechanism": "英文的 have 身兼「助動詞」與「一般動詞」兩種身分。判斷方法很單純：檢查它後面有沒有緊接「過去分詞 p.p.」。有接過去分詞才是完成式助動詞，具備自行移位與加 not 的權力；若後面只接名詞，表達「擁有、吃、度過、舉辦」等具體動作或狀態時，它就是普通一般動詞，在肯定否定與附加問句裡必須乖乖借用助動詞 do、does 或 did 來支援。",
+    "quickCheck": {
+     "q": "比較「Kevin has been to Japan.」與「Kevin has a meeting at three.」，兩者的附加問句有何不同？",
+     "a": "前句 has 後接過去分詞 been，屬完成式助動詞，附加問句寫 hasn't he?；後句 has 後接名詞表「有會議」，屬一般動詞，須借用助動詞寫 doesn't he?。"
+    }
+   }
+  ],
+  "fadedLadder": {
+   "fullExample": {
+    "title": "四步檢核法：整合附加問句、名詞子句與間接問句",
+    "problem": "九年級英文模擬題要求將直接問句「When did the school bus leave the station?」改寫為以「Could you tell me」開頭的禮貌間接問句，並同時判斷「I don't think Kevin passed the audition, ____?」應填入哪一組附加問句。",
+    "steps": [
+     {
+      "step": "步驟一：先分析第一題的外層主句型態與標點。Could you tell me 是禮貌疑問句開頭，因此合併後的整句仍屬問句，句尾必須維持問號，內層問句則須轉為名詞子句受詞。",
+      "why": "間接問句的句尾標點完全由「外層主要子句」決定，若誤以為出現 wh- 疑問詞就一定要問號，遇到 I wonder... 或 Please tell me... 時就會失分。"
+     },
+     {
+      "step": "步驟二：處理第一題的疑問詞、主詞與助動詞 did。保留疑問詞 when，把主詞 the school bus 往前排，抽掉只負責倒裝的助動詞 did，再將原形動詞 leave 還原為過去式 left。",
+      "why": "抽掉 do、does、did 後若忘記還原動詞時態，寫成 when the school bus leave 就會出現單三或時態斷層，這是改寫題最常見的半對扣分點。"
+     },
+     {
+      "step": "步驟三：將第一題的合併結果完整讀過一次：Could you tell me when the school bus left the station? 確認內層沒有任何倒裝，也沒有多餘的助動詞或漏掉時間受詞。",
+      "why": "完成組裝後回頭檢查「疑問詞＋主詞＋動詞」三要素順序，能立刻攔截不小心寫成 left the school bus 或漏抄地點片語的粗心錯誤。"
+     },
+     {
+      "step": "步驟四：解析第二題的複合句附加問句。主句主詞是第一人稱 I，搭配認知動詞 think 且發生否定轉移 don't think，因此附加問句必須「以從屬子句為準」，並將前句的否定意義轉移到子句判斷。",
+      "why": "英文習慣把否定放在 I don't think，但實質語意是「我認為 Kevin 沒通過徵選」，屬於少數需要改看後段名詞子句的特殊附加問句規則。"
+     },
+     {
+      "step": "步驟五：對照後段子句 Kevin passed the audition，主詞 Kevin 改代名詞 he，動詞 passed 是過去式一般動詞，借用 did；再配合前句 I don't think 的否定立場，尾巴轉為肯定，填入 did he?。",
+      "why": "若只盯著前句 I don't think 就錯寫成 do I?，或漏看否定轉移而誤填 didn't he?，兩邊都會直接失分，必須同時鎖定子句主詞、時態與整句正負。"
+     }
+    ],
+    "takeaway": "解複合句文法題先辨識外層主句與內層名詞子句的界線：間接問句退回直述語序並還原助動詞時態；I think 類型的附加問句要以內層子句為主並留意否定轉移。"
+   },
+   "completion": {
+    "title": "半填空鷹架：判斷 whether 與 if 及間接問句時態",
+    "problem": "小晴在撰寫園遊會聯絡訊息時寫了半句草稿：We haven't decided ____ our class booth will sell pearl milk tea or shaved ice, so please wait for our notice. 她想填入最精準且零爭議的引導詞。",
+    "givenBefore": "先分析句型：We haven't decided 是主要子句，空格後面接著完整子句 our class booth will sell ... or ...，整串名詞子句擔任 decided 的受詞，表達「是否」的選擇意思，而且未來動作明確使用 will sell。",
+    "blankPrompt": "請根據文法精準度，選出最適合填入底線的選項：",
+    "options": [
+     "that",
+     "if or not",
+     "whether",
+     "what"
+    ],
+    "answer": 2,
+    "explain": "空格需要表達「是否」，在兩項飲料方案之間做出選擇，因此要選名詞子句引導詞 whether。選項 A 的 that 只能陳述確定事實，語意與前面的 haven't decided（還沒決定）矛盾，也無法搭配句中的選擇結構 or。選項 B 的 if or not 違反文法禁忌，因為 or not 不能緊貼在 if 後面，而且原句後半並未刪去重複動詞。選項 D 的 what 在子句中必須充當主詞或受詞，但 sell 後面已經有明確受詞 pearl milk tea or shaved ice，會造成雙重受詞錯誤。因此選項 C 的 whether 才是唯一正確解答。"
+   },
+   "challenge": {
+    "title": "九年級綜合挑戰：易錯附加問句與間接問句合併判斷",
+    "stem": "下列四個英語句子中，哪一個在附加問句規則、名詞子句引導詞及間接問句語序與標點上「完全正確」？",
+    "options": [
+     "She rarely forgets her English homework, doesn't she?",
+     "Do you know how long it takes to walk from the station to the museum?",
+     "I'm curious about if the new library will open on Sunday morning.",
+     "Could you tell me why did Ben leave the meeting room so early?"
+    ],
+    "answer": 1,
+    "steps": [
+     "先逐句定位句型核心：A 屬附加問句，B 與 D 屬間接問句，C 屬介系詞後的名詞子句，分別調用對應的判準檢驗。",
+     "檢驗 A：rarely 是隱含否定副詞「很少」，整句視為否定，附加問句必須用肯定 does she?，不能寫 doesn't she?。檢驗 C：介系詞 about 後面只能接 whether，不可接 if。",
+     "檢驗 D：Could you tell me 後的 why 子句屬於名詞子句，必須移除助動詞 did 並把 leave 還原成過去式 left，改寫成 why Ben left the meeting room so early。",
+     "檢驗 B：外層 Do you know 採問號結尾，內層 how long 後接主詞 it 與動詞 takes，語序直述且搭配不定詞補充距離，整句完全正確，故本題選 B。"
+    ],
+    "diagnostics": [
+     "句中出現 rarely 代表「幾乎不、很少」，已具否定語意，附加問句尾巴要反向轉為肯定 does she?，不可再放否定附加問句 doesn't。",
+     "外層主句 Do you know 負責提問並使用問號，內層名詞子句維持疑問詞 how long＋主詞 it＋單三動詞 takes 的直述語序，結構與標點完全無誤。",
+     "介系詞 about 後方接名詞子句表達「是否」時，英文文法嚴格限制只能使用 whether，不能放入 if，須改為 about whether the new library will open。",
+     "間接問句保留了倒裝用的助動詞 did，犯了雙重問句語序錯誤；正確應刪去 did 並將動詞改為過去式 left，寫成 why Ben left the meeting room so early?。"
+    ],
+    "trapAlert": "考場常把 rarely、hardly、seldom 藏在長句中，或把介系詞 about、on 緊貼 if 前方；審題時請拿筆圈出「隱含否定詞」與「介系詞」，最後再掃描間接問句內是否殘留 do、does、did。"
+   }
+  },
+  "decisionTree": [
+   {
+    "trigger": "題幹句尾出現逗點與簡短尾巴空格（____?），或要求根據前句進行是非確認回應。",
+    "model": "附加問句「四關卡檢核模型」：語意正負 → 動詞身分 → 代名詞轉換 → 特殊句型",
+    "steps": "第一關讀整句語意有無 not 或 seldom、never、hardly、little、few 等隱形否定詞，決定尾巴要正或負；第二關檢查前句是 be 動詞、情態／完成式助動詞（後接 p.p.），還是一般動詞（須借 do、does、did，且留意 have 表擁有屬一般動詞）；第三關將名詞主詞換成對應的人稱代名詞主格（this／that→it、these／those→they、there be→there、指人不定代名詞→they）；第四關排查特殊句型，包含肯定 I am→aren't I?、Let's→shall we?、祈使句→will you?。",
+    "distinguish": "最容易與「普通簡答句」混淆的地方在於回答否定問句：若前句含 not 或隱含否定，中文常習慣說「對，沒有」，但英文一定要依真實狀況回答 No＋否定，或 Yes＋肯定。另外也要區分 I don't think he will come, will he?（第一人稱主句轉看子句）與 He doesn't think she will come, does he?（第三人稱主句仍看主句）。",
+    "verify5s": "花五秒鐘回讀逗點前後：主詞確定是代名詞了嗎？否定詞是否寫成縮寫了嗎？兩端正負號是否一正一負互補？"
+   },
+   {
+    "trigger": "題目要求合併兩句、改寫禮貌問句（Could you tell me / Do you know / I wonder），或出現 wh- 詞接長子句。",
+    "model": "間接問句「降階直述三步法」：外層定標點 → 內層去助動詞 → 主詞動詞對位",
+    "steps": "第一步看外層主要子句決定整句標點：Do you know、Can you tell me、Could you tell me 這類外層本身是問句就打問號；I wonder、Please tell me、I have no idea、Tell me 這類直述或祈使句一律打句號。第二步將內層疑問句變成名詞子句：若原句是 Yes/No 問句，先補上 whether 或 if 當連接詞；若是 wh- 問句則保留疑問詞。第三步調整語序為「主詞＋動詞」，抽掉倒裝用 do、does、did，把單三變化或過去式還原回動詞；但若 who 或 what 本身是主詞，則保持原序不動。",
+    "distinguish": "務必區別「間接問句」與「直接引述句」。直接引述句有冒號或雙引號，例如 She asked, \"Where does he live?\"，引號裡保留完整倒裝與問號；去掉引號改為間接問句 She asked where he lived. 後，不只語序要恢復直述，時態也需視主要動詞過去式進行調整，且句尾問號須變成句號。",
+    "verify5s": "用五秒鐘遮住外層主句，單獨唸內層子句：它聽起來像一句平穩的陳述句嗎？句中還有沒有多餘的 do、does 或 did？"
+   },
+   {
+    "trigger": "選項同時出現 that、if、whether、what 等名詞子句引導詞，要求判斷受詞、主詞或「是否」用法。",
+    "model": "名詞子句引導詞「功能與位置雙軸判準」：缺不缺成分 × 語意限制",
+    "steps": "先做第一軸「結構缺不缺主詞或受詞」：如果子句裡主詞、受詞與意思都完整，只是陳述一件事，就選 that 或是否詞（whether/if）；若子句裡缺了主詞或受詞（例如 ____ surprised me 或 I bought ____），則選 what 或其他具備名詞功能的疑問詞。接著進入第二軸「是否詞的禁區檢查」：語意為「是否」時，若子句位在句首當主詞、緊跟介系詞後、緊貼 or not 或搭配不定詞 to V，一律鎖定 whether；唯有在動詞受詞位置且不緊鄰 or not 時，if 才與 whether 並駕齊驅。",
+    "distinguish": "最易混淆的是「if 是否名詞子句」與「if 如果副詞子句」，以及「what 疑問代名詞」與「that 連接詞」。測試 if 只要替換成 whether 唸得通，就屬名詞子句，談未來動作照寫 will；測試 that 與 what 只要拿掉引導詞，後面句子還能獨立成句的才是 that，少一個主詞或受詞骨架的就是 what。",
+    "verify5s": "快速掃描空格前面有沒有介系詞（on、about、of）、空格是不是句首第一個字、後面是否緊接 to V 或 or not，任一項符合就立即排掉 if。"
+   }
+  ],
+  "inquiryLab": {
+   "title": "淡水老街英語導覽志工的提問腳本修訂紀錄",
+   "context": "新北市一所國中的英語導覽社團即將在週六接待日本姊妹校學生，前往淡水紅毛城與老街進行半日文化走讀。社團幹部先寫好四句迎賓與路線溝通草稿，由指導老師協助檢視附加問句、名詞子句與間接問句的正確度與禮貌感，並整理成下列校訂紀錄表。",
+   "passage": "【淡水導覽腳本一審對照表】\n編號 1｜情境：確認學生是否喜歡淡水魚丸湯\n原草稿：You tried the fish ball soup at the market, aren't you?\n問題標記：動詞與附加問句不一致，需改用過去式一般動詞對應之助動詞。\n\n編號 2｜情境：禮貌詢問姊妹校帶隊老師想先參觀哪個景點\n原草稿：Could you tell us which place do you want to visit first?\n問題標記：外層已使用禮貌問句，內層出現倒裝助動詞 do。\n\n編號 3｜情境：向組員說明行程取決於下午會不會下雨\n原草稿：Our ferry plan depends on if it will rain this afternoon.\n問題標記：介系詞 on 後面不可接 if，且需確認未來式是否保留。\n\n編號 4｜情境：集合確認沒有任何人忘記帶悠遊卡\n原草稿：Nobody left the EasyCard on the bus, didn't they?\n問題標記：Nobody 為否定主詞，須檢查附加問句正負號與代名詞。",
+   "questions": [
+    {
+     "stem": "根據表內編號 1 與編號 4 的問題標記，下列哪一組修訂後的附加問句「兩句皆完全正確」？",
+     "options": [
+      "編號 1 改為 wasn't you?；編號 4 改為 did he?",
+      "編號 1 改為 don't you?；編號 4 改為 doesn't they?",
+      "編號 1 改為 didn't you?；編號 4 改為 didn't he?",
+      "編號 1 改為 didn't you?；編號 4 改為 did they?"
+     ],
+     "answer": 3,
+     "steps": [
+      "分析編號 1：原句主詞是 You，動詞 tried 為過去式一般動詞且為肯定句，因此附加問句須借用過去式否定助動詞，寫成 didn't you?。",
+      "分析編號 4：原句主詞 Nobody 是「沒有人」，自帶否定語意，故附加問句必須反轉為肯定，排除含 not 的選項。",
+      "處理編號 4 的主詞與時態：指人的複合不定代名詞 Nobody 在附加問句固定換成複數代名詞 they，動詞 left 為過去式，借用肯定助動詞 did，組成 did they?。",
+      "整合兩句確認選項：編號 1 為 didn't you?、編號 4 為 did they?，與選項 D 完全一致。"
+     ],
+     "diagnostics": [
+      "wasn't you 不符合主詞人稱且原句動詞是 tried 而非 be 動詞；指人不定代名詞 Nobody 應配複數代名詞 they，慣例不用單數 he。",
+      "tried 與 left 都是過去式動詞，不可使用現在式助動詞 don't 或 doesn't；且 Nobody 已屬否定，尾巴必須用肯定型態。",
+      "編號 1 修訂正確，但編號 4 同時犯了兩個錯誤：Nobody 為否定詞不可再配否定縮寫 didn't，代名詞也應使用 they 而非 he。",
+      "兩句皆精準對應過去式一般動詞與正負反轉規則，且 Nobody 正確轉換為複數主格 they，完全符合標準文法。"
+     ]
+    },
+    {
+     "stem": "檢視表內編號 2 與編號 3，下列哪一組修訂版本完全符合間接問句與名詞子句的規則？",
+     "options": [
+      "Could you tell us which place you want to visit first? ／ Our ferry plan depends on whether it will rain this afternoon.",
+      "Could you tell us which place you want to visit first. ／ Our ferry plan depends on if it rains this afternoon.",
+      "Could you tell us which place do you want to visit first? ／ Our ferry plan depends on whether does it rain this afternoon.",
+      "Could you tell us what you wanted to visit first? ／ Our ferry plan depends on whether it rains this afternoon."
+     ],
+     "answer": 0,
+     "steps": [
+      "檢查編號 2：外層為禮貌疑問句 Could you tell us，故句尾保留問號；內層移除助動詞 do 並還原直述語序，得到 which place you want to visit first?。",
+      "檢查編號 3 的引導詞：depend on 的 on 是介系詞，後面名詞子句表達「是否」時只能用 whether，不可保留 if。",
+      "檢查編號 3 的時態：此處談論的是今天下午是否會下雨的未來事件，名詞子句（表「是否」）不是條件副詞子句，保留 will rain 才能準確表達未來可能。",
+      "比對四個選項，唯有選項 A 同時符合間接問句問號與語序、介系詞後用 whether，以及名詞子句保留未來式三項準則，故選 A。"
+     ],
+     "diagnostics": [
+      "編號 2 拿掉 do 且保留外層問句應有的問號；編號 3 介系詞 on 後改用 whether 並正確在名詞子句中使用未來式 will rain，兩句均完全合規。",
+      "編號 2 外層是 Could you tell us 的疑問句，句尾誤用句號；編號 3 介系詞 on 後仍誤留 if，且誤套條件句規則拿掉了表達未來可能的 will。",
+      "編號 2 沒有刪去多餘的助動詞 do；編號 3 在 whether 後面誤加倒裝助動詞 does，違背名詞子句直述語序鐵律。",
+      "編號 2 擅自將現在表達意願的 want 改為過去式 wanted，且換掉了 which place；編號 3 的介系詞子句也建議保留未來式 will rain 以切合下午天氣預測語境。"
+     ]
+    }
+   ],
+   "openTask": {
+    "prompt": "假如你是該社團的總召，請幫淡水導覽行程再寫兩句全新的英語提示（一句用 Could you tell me... 的間接問句詢問集合資訊，另一句含 whether 的名詞子句），並用中文各解釋一項你避免掉的文法陷阱。",
+    "sampleResponse": "第一句（禮貌間接問句）：Could you tell me what time the last ferry leaves for Bali?（請問您能告訴我最後一班開往八里的渡輪幾點出發嗎？）這句我避免掉兩個常見陷阱：第一是移除直接問句 What time does the last ferry leave...? 裡的助動詞 does，並把單三變化 s 還原到動詞 leaves 身上；第二是句尾保留問號，因為外層主句 Could you tell me 本身就是問句。\n第二句（含 whether 的名詞子句）：Whether the students can buy souvenirs depends on how much free time we have.（學生能不能買紀念品取決於我們有多少自由時間。）這句中，我將「是否」子句放在句首當主詞，刻意選用 whether 而不是 if，避免誤犯句首禁用 if 的錯誤；同時整句把名詞子句視為單數主詞，後面的動詞因此加上 s 寫成 depends on，後半的 how much 子句也維持直述語序。",
+    "rubric": [
+     "間接問句符合「疑問詞＋主詞＋動詞」直述語序，移除 do/does/did 且時態與句尾標點正確。",
+     "whether 名詞子句位置合規（句首主詞、介系詞後、緊貼 or not 或搭配 to V），且動詞單複數一致。",
+     "中文說明能明確點出自己避開的具體文法錯誤，與英文示範句一一對應而不流於空泛。"
+    ]
+   }
+  },
+  "prepStudio": {
+   "clinic": {
+    "problem": "小宇把直接問句「Where did Leo buy his new sneakers?」改成以「I want to know」開頭的間接問句，以下是他的解題過程，請抓出錯在哪一步。",
+    "work": [
+     "先判斷外層 I want to know 是直述句，所以決定最後句尾不使用問號，改用句號結尾。",
+     "接著將原句疑問詞 where 保留下來，把主詞 Leo 移到動詞前面，組成 where Leo ... 的骨架。",
+     "最後把助動詞 did 刪掉，保留原形動詞 buy 接上受詞，完成 I want to know where Leo buy his new sneakers.。"
+    ],
+    "errorAt": 3,
+    "why": "錯誤發生在第 3 步（刪掉助動詞 did 後沒有還原動詞時態）。英語一般疑問句裡，did 的功能是幫忙把時態資訊搬到主詞前面，讓後面的實義動詞暫時退回原形 buy。一旦進入間接問句並刪掉 did，這個「過去式」的標記不會自動消失，必須歸還給實義動詞 buy。此外，第三人稱單數主詞 Leo 若改配現在式，也不可能接原形 buy，因此這句在時態與主詞動詞一致性上雙雙失誤。",
+    "fix": "正確作法是在移除 did 的同時，將 buy 改寫為過去式 bought，形成 I want to know where Leo bought his new sneakers.。檢核技巧很簡單：每次從間接問句刪掉 do、does、did 時，立刻在草稿紙寫下「原形／＋s／過去式」對應箭頭——刪 does 就補 s 或 es，刪 did 就變過去式，最後再檢查外層主句的句號或問號是否正確。"
+   },
+   "written": {
+    "stem": "請將下列兩句直接問句改寫為指定的英語間接問句，並再補寫一句以「You haven't visited Alishan,」開頭的完整附加問句與符合事實的肯定回應。",
+    "solution": [
+     "題一：直接問句「Does the train arrive at 6:30 p.m.?」搭配「Do you know...」。因屬 Yes/No 問句，先補上 whether 或 if，再拿掉 does 並將 arrive 改為單三形式 arrives，寫成 Do you know if/whether the train arrives at 6:30 p.m.?",
+     "題二：直接問句「What is Mia doing in the gym?」搭配「Please tell me...」。保留 what，將 be 動詞 is 移回主詞 Mia 後面，外層為祈使句改用句號，寫成 Please tell me what Mia is doing in the gym.",
+     "題三：附加問句「You haven't visited Alishan,」。句中 haven't 是完成式否定助動詞（後接 p.p. visited），故尾巴反轉為肯定，寫成 You haven't visited Alishan, have you?",
+     "題三肯定回應：若對方其實去過阿里山，必須依客觀事實回答前後皆肯定，寫成 Yes, I have.，絕不可因中文語感誤寫成 No, I have. 或 Yes, I haven't.。",
+     "最終全卷檢查：逐句核對內層子句有無殘留助動詞 do/does/did、句尾問號與句號是否依外層主句決定，以及附加問句主詞是否為代名詞主格 you。"
+    ],
+    "checks": [
+     "Yes/No 間接問句有無確實補上 whether 或 if，且拿掉 does 後有沒有將動詞還原為單三 arrives。",
+     "Please tell me 開頭的間接問句是否維持直述語序 Mia is doing 且使用句號結尾。",
+     "完成式否定附加問句是否搭配肯定 have you?，肯定事實回應是否前後同為 Yes, I have.。"
+    ]
+   },
+   "drills": [
+    {
+     "q": "將直接問句「How much did the blue backpack cost?」改寫為「Can you tell me...」開頭的間接問句。",
+     "a": "Can you tell me how much the blue backpack cost?",
+     "why": "外層 Can you tell me 是問句故保留問號；內層移除 did 後，cost 須還原為過去式，但 cost 的三態同形（cost-cost-cost），故寫 cost 並維持直述語序即可。"
+    },
+    {
+     "q": "填空完成附加問句：Let's practice the English speech together after school, ____?",
+     "a": "shall we",
+     "why": "以 Let's 開頭表示「我們一起……吧」的提議句型，英文固定搭配 shall we?，不同於普通祈使句（如 Open the window）常用的 will you?。"
+    },
+    {
+     "q": "改錯題：I don't know if to join the basketball team or the guitar club.（改出一字）",
+     "a": "將 if 改為 whether",
+     "why": "名詞子句簡化為「是否＋不定詞 to V」時，文法規定只能使用 whether to V，不能使用 if to V，因此改為 whether to join。"
+    }
+   ]
+  }
+ },
+ "english-13": {
+  "dialogue": [
+   {
+    "student": "老師，in、on、at 都可以翻成「在」，我背的時候常搞混，上次寫 my birthday is in May 5th，還有 see you on 2024，考試被扣了兩分，到底怎麼記才不會一直互撞？",
+    "teacher": "請放棄死背中文翻譯，改用「漏斗大小」來視覺化這三個時間介系詞！最底層最尖、最精準的「時間點」交給 at，例如時刻 at 7:30、正午 at noon 或半夜 at night；中間層剛好「一天」或帶有具體日期、星期幾的平面，全部交給 on，所以是 on Monday、on May 5th、on my birthday；最上層包覆「超過一天以上」的大區間——月份、年份、季節與世紀，全部交給 in，像 in July、in 2024、in winter。回頭看你的兩句：May 5th 是特定某一天，應該用 on May 5th；2024 是整整一年，屬於大區間，應該用 in 2024。只要先問「這個時間有多長」，答案幾乎一秒浮現。",
+    "insight": "時間介系詞用漏斗大小判讀：精準時刻用 at，具體單日與日期用 on，跨越多日的月、年、季與長區間一律用 in。"
+   },
+   {
+    "student": "那早中晚我記得要說 in the morning，為什麼有時候考題會出現 on Friday morning？星期五早上不也是早上嗎，為什麼 in 突然被換成 on 了？",
+    "teacher": "這是七年級段考最愛設的疊加陷阱！規矩很乾脆：只要「泛指某個早上、下午或晚上」，例如每天早上的習慣 in the morning、in the afternoon、in the evening，我們用區間概念配 in。但只要你幫這個早上「貼上了特定日期、星期幾或形容詞」把它縮小成具體某一天的一段時間，決定權就由大變小交給「那一天」，介系詞立刻升級成 on。所以週五早上是 on Friday morning、一個下雨的下午是 on a rainy afternoon、我生日那晚是 on my birthday evening。記住口訣「光說早午晚配 in，加上星期日期或特徵詞就變 on」，以後看到早中晚先往前後偷看有沒有修飾字。",
+    "insight": "泛指早午晚用 in the morning；一旦加上星期、日期或形容詞限定成特定某天的一部分，就由「那一天」主導並改用 on。"
+   },
+   {
+    "student": "我還有一個疑問，昨天寫 I will visit my grandma on next Sunday，老師卻把 on 劃掉了，可是 Sunday 前面不是規定一定要加 on 嗎，為什麼這裡反而不能寫介系詞？",
+    "teacher": "因為 Sunday 前面多了一個「指向限定詞」next！在英文的語法分工裡，像 next、last、this、that、every、each 這些字，還有 yesterday、today、tomorrow、tonight 本身就已經兼具時間定位的功能。如果前面再塞一個 on、in 或 at，就像講中文時重複說「在在下禮拜天」一樣多餘。因此 next Sunday、last month、every morning、this afternoon 前面一律採用「零介系詞」，不加任何介系詞。不過要順手提醒兩個例外搭配：at this moment 和 on that day 因為習慣結構固定，反而要保留介系詞，把常見的省略族群記熟就能輕鬆閃開這顆地雷。",
+    "insight": "當時間名詞前面遇到 next、last、this、every 或副詞 yesterday、tomorrow 等詞時，原則上省略 at、on、in，避免重複標示時間。"
+   },
+   {
+    "student": "換成空間跟移動之後我也常常卡住，穿過森林跟走過馬路中文都有「過」，為什麼森林要寫 walk through the forest，馬路卻寫 walk across the street，不能都用 across 嗎？",
+    "teacher": "關鍵在於你的眼睛要看「三維空間」還是「二維平面」！想像一下當你過馬路或走過操場時，你是踩在平坦開闊的表面上從這一側橫跨到另一側，沒有東西從頭頂或四面八方包住你，這種「跨過平面」的移動叫 across，像 walk across the bridge 或 swim across the river。反之，當你進入隧道、濃密森林、房間或擁擠人群，周圍與上下都有物體包圍著你，你是鑽進「立體體積內部」再穿出來，這時就要用 through，例如 walk through the tunnel 或 run through the park。如果只是沿著河岸或走廊的線條平行往前走，不跨越邊界，那就選 along。",
+    "insight": "空間移動先看維度：踩在二維平面橫跨用 across，鑽進三維立體內部穿出用 through，貼著一維線條平行移動則用 along。"
+   },
+   {
+    "student": "坐車的時候我更困惑，公車跟計程車都是車子，為什麼教科書寫 on the bus 跟 on the train，卻偏偏規定計程車一定要寫 in a taxi 或 in a car，英文到底有沒有統一邏輯？",
+    "teacher": "其實背後的身體經驗非常統一，只要想像「你上車之後能不能站起來走動」！公車、火車、捷運、飛機和郵輪都是大型交通工具，車廂地板像一塊平坦的移動平台，乘客走上去後可以直立行走、找座位，英文把你視為踩在「二維表面上」，所以用 on the bus、on the MRT、on the plane；腳踏車和馬也是跨坐在表面上，一樣用 on。可是轎車和計程車車頂很低，你必須彎腰鑽進「三維狹小封閉空間」裡坐著，無法站起來走動，所以改用 in a car、in a taxi。同理，到達某地點時若無需介系詞配合 get home，就留意空間感而非硬背單字清單。",
+    "insight": "交通工具介系詞看身體空間感：可直立走動的大型載具或跨坐載具視作表面用 on；需鑽入坐下的小型封閉車廂用 in。"
+   }
+  ],
+  "refutations": [
+   {
+    "myth": "只要看見英文句子裡出現樹 tree，東西「在樹上」一律都寫 on the tree 就對了。",
+    "verdict": "迷思破解",
+    "counterexample": "觀察兩幅畫面就知道差別：如果你要描述「蘋果長在樹上」，寫成 There are many sweet apples on the tree. 完全正確；但如果你想寫「有一隻小鳥停在樹上唱歌」，寫 on the tree 就會讓英文母語者覺得怪怪的，標準表達應該寫 There is a bird singing in the tree.。同樣地，風箏卡在樹枝葉間或貓咪躲在樹冠裡休息，全都要使用介系詞 in。",
+    "mechanism": "英文區分 on 與 in 並非看樹這個字，而是判斷該物體與樹木之間的空間歸屬關係。蘋果、花朵和葉子原本就是樹木身體的一部分，緊密附著在樹枝的表面，符合二維「表面接觸」的 on；相對地，小鳥、猴子、貓咪或卡住的風箏都是外來物體，置身於樹葉與樹枝所圍成的立體陰影空間裡面，符合三維「內部包圍」的 in。相同邏輯也能判斷 in bed（蓋著被子在被窩裡）與 on the bed（坐在床墊表面上）。",
+    "quickCheck": {
+     "q": "要表達「教室牆上有一張地圖」與「一隻風箏卡在榕樹裡」，介系詞分別該用哪一個？",
+     "a": "地圖平貼在牆壁二維表面，所以用 on the wall；風箏是外來物被困在枝葉圍出的立體樹冠空間中，所以用 in the banyan tree。"
+    }
+   },
+   {
+    "myth": "表達「準時」跟「及時」可以隨意互換使用，in time 和 on time 都是指人沒有遲到的意思。",
+    "verdict": "部分成立但缺關鍵條件",
+    "counterexample": "想像火車時刻表寫著上午八點整發車。如果火車剛好八點零零分進站，要寫 The train arrived on time.，絕不能寫 in time。相反地，如果你匆忙跑向月台，在七點五十八分氣喘吁吁跳上車門，順利趕在發車關門前抵達，這叫 You arrived just in time to catch the train.。兩者雖在口語結果上都算「沒誤事」，但精準語意截然不同。",
+    "mechanism": "on time 綁定的是「既定時間表、約定點或精準刻度」，強調分秒不差地對齊表定時間，例如交作業期限或會議開場。in time 綁定的則是「某個關鍵事件或最後底線之前的一段緩衝區間」，強調還有時間來得及應變或挽救，後面常接不定詞 to V 或介系詞 for。另一個常見時間雙胞胎也是同樣道理：in the end 單純表示「最後結局」，而 at the end of 則指「在……的結尾處」。",
+    "quickCheck": {
+     "q": "填入適當介系詞：The firefighters arrived ____ time to save the puppy from the fire.",
+     "a": "應填 in。此句強調消防員在危險發生前「及時」趕到救出小狗，重點不是對齊預定時刻表，而是趕在關鍵事件前，故用 in time to V。"
+    }
+   },
+   {
+    "myth": "寫「過馬路」或「經過郵局」時，只要把 across 和 past 當成動詞來用，就能寫成 across the road。",
+    "verdict": "迷思破解",
+    "counterexample": "許多七年級學生寫日記時會寫出 I usually across the street carefully. 或 Please past the bakery on your right.，這兩句在英文裡都缺少了真正的「動詞」，屬於嚴重的詞性錯置。正確寫法必須二選一：把 across 與 past 留當介系詞並補上動作動詞，寫成 I walk across the street.、walk past the bakery；或直接改用真正的動詞 cross 與 pass，寫成 I cross the street.、Please pass the bakery.。",
+    "mechanism": "across 和 past 的詞性是「介系詞」，本身沒有時態變化，也無法獨立扛起句子裡的謂語功能，必須依附在 walk、run、swim、drive、go 等動作動詞後面補充方向。而 cross 與 pass 才是道地的「動詞」，能加上 s、ed 或 ing，而且後面已經可以直接接名詞當受詞，千萬不能畫蛇添足再重複加上介系詞，寫成 cross across 或 pass past 都會變成文法錯誤。",
+    "quickCheck": {
+     "q": "請判斷「The runner went past the park gate.」與「The runner passed the park gate.」是否都正確？",
+     "a": "兩句都完全正確！前句用動詞片語 went 搭配介系詞 past；後句直接用過去式及物動詞 passed 接名詞受詞，意思相同但詞性結構不同。"
+    }
+   }
+  ],
+  "fadedLadder": {
+   "fullExample": {
+    "title": "五維定位法：一次搞定複合時空介系詞長句",
+    "problem": "小妍想用英文寫出活動預告：「健行活動將於 2026 年 11 月 15 日星期日上午八點半集合，地點在陽明山國家公園入口，我們會沿著步道前進、穿過竹林並走過小木橋。」請一步步決定每個空格的介系詞。",
+    "steps": [
+     {
+      "step": "步驟一：處理精準集合時間「上午八點半」。8:30 a.m. 屬於鐘錶上的零維時間點，因此選用 at，寫成 at 8:30 a.m.。",
+      "why": "英文排列複合時間常由小到大排序（時刻→星期日期→月年），先鎖定最精準的時刻用 at，能避免把整串時間誤套成同一個介系詞。"
+     },
+     {
+      "step": "步驟二：處理具體日期「2026 年 11 月 15 日星期日」。雖然同時提到年、月、日，但核心落在「特定的那一天（11 月 15 日星期日）」，因此選用 on，寫成 on Sunday, November 15, 2026。",
+      "why": "當日期與月、年連寫成同一個時間片語時，必須看「最小且最具體的單位」來決定介系詞；唯有單獨只寫月份或年份時才用 in。"
+     },
+     {
+      "step": "步驟三：處理集合地點「陽明山國家公園入口」。公園入口相對於整座廣大的國家公園，是一個明確會合的地標點，故用 at the entrance of Yangmingshan National Park；若改指整個園區範圍內則用 in。",
+      "why": "相同地點常因視角不同而切換介系詞：強調「碰面機能點」用 at，強調「身處封閉大範圍內」用 in，審題時先問自己是要定位點還是面積區域。"
+     },
+     {
+      "step": "步驟四：處理第一與第二段移動「沿著步道」與「穿過竹林」。步道屬於一維線狀路徑，沿線前進用 along the trail；竹林從四面與頭頂包圍健行者，屬三維立體穿行，用 through the bamboo forest。",
+      "why": "把路徑想像成攝影機畫面最準確：沿線平行移動抓 along，被樹木包覆在內部鑽過去抓 through，兩種動態畫面完全不會重疊。"
+     },
+     {
+      "step": "步驟五：處理最後一段移動「走過小木橋」。行人踩在平坦橋面上從溪流的一端跨越到另一端，屬於二維平面橫跨，故用 walk across the small wooden bridge。",
+      "why": "bridge 雖然橫跨溪流上方，但人走在其「橋面表面」而非鑽進橋底隧道，因此跨橋必配 across，與過斑馬線和過街邏輯完全一致。"
+     }
+    ],
+    "takeaway": "寫複合時空句遵循兩套法則：時間複合片語看「最小明確單位」（點 at、單日 on、大區間 in）；空間移動靠「維度鏡頭」（線 along、面 across、體 through）。"
+   },
+   "completion": {
+    "title": "半填空鷹架：判斷 arrive 的大小地點與星期早午晚",
+    "problem": "閱讀這則校外教學通知：The tour bus will arrive ____ Kaohsiung Station ____ Friday morning, and students should wait ____ the entrance. 選出依序填入三個空格最正確的組合。",
+    "givenBefore": "先分析三個關鍵線索：第一格接的是特定地點 Kaohsiung Station（車站屬於小地點而非整座城市）；第二格接 Friday morning（早上加上星期五限定詞）；第三格指集合碰面的地標入口點 the entrance。",
+    "blankPrompt": "請根據時空精準判準，選出依序對應這三格的唯一正確選項：",
+    "options": [
+     "in / in / on",
+     "to / on / in",
+     "at / in / at",
+     "at / on / at"
+    ],
+    "answer": 3,
+    "explain": "第一格 Kaohsiung Station 是單一車站建築，屬於較小的特定地點點位，搭配 arrive 必須用 arrive at（若是整座高雄市 Kaohsiung 才用 arrive in；選項 B 的 to 只能搭配 get to 或 go to，不可搭配 arrive to）。第二格的 morning 前面多了星期五 Friday 作為限定，已從泛指早上轉變成具體單日的一段時間，介系詞須改用 on Friday morning，排除使用 in 的選項。第三格的 the entrance 是明確的會合機能點，故用 at the entrance。綜合三格依序為 at / on / at，對應選項 D。"
+   },
+   "challenge": {
+    "title": "七年級綜合挑戰：空間移動與時間省略陷阱",
+    "stem": "下列四個描述日常行程與校園生活的英語句子中，哪一個在時間、空間與移動介系詞的用法上「完全正確」？",
+    "options": [
+     "My uncle drives across the Hsuehshan Tunnel every weekend to visit us.",
+     "Our English club is going to have a welcome party in next Thursday evening.",
+     "Walk along the river path, go past the bookstore, and you will see the MRT station on your left.",
+     "Look! The bus is coming! Let's get in the bus quickly before the door closes."
+    ],
+    "answer": 2,
+    "steps": [
+     "逐項圈出關鍵名詞與介系詞：A 針對 tunnel，B 針對 next Thursday evening，C 針對沿線、經過與方位左右側，D 針對公車 bus。",
+     "檢驗 A：雪山隧道是封閉的三維立體內部空間，開車穿過隧道應用 through the Hsuehshan Tunnel，不可用平面的 across。檢驗 B：next 前面不可加任何介系詞，須刪去 in。",
+     "檢驗 D：bus 屬於可以直立走動的大型大眾運輸，上車應寫 get on the bus，下車寫 get off the bus；get in 只用於小型封閉車輛如 taxi 或 car。",
+     "檢驗 C：along the river path（沿一維線狀步道）、go past the bookstore（從書店旁經過）、on your left（左側固定配 on），三處介系詞均完全精準，故選 C。"
+    ],
+    "diagnostics": [
+     "隧道屬於上下左右都被包圍的三維空間，穿越隧道應該使用 through，across 只適用於道路、橋梁或沙漠等平坦表面。",
+     "時間名詞前面已經出現指示詞 next，具備完整定位功能，前面必須省略介系詞，不可再寫 in，應直接寫 next Thursday evening。",
+     "沿線走用 along、動作經過某建築用 go past、表達左右方位用 on your left，三組空間與方向介系詞全數精準無誤。",
+     "搭乘可站立走動的大型公車應使用 get on（下車 get off），get in 適用於無法直立的小型轎車或計程車，屬於常見交通載具介系詞誤用。"
+    ],
+    "trapAlert": "本題集結三大段考熱門地雷：隧道誤用 across、next 前誤留介系詞、公車誤配 get in；答題時先畫出「平面 vs 隧道」、「有沒有 next/last」、「能不能在車上站起來」三個簡易標記。"
+   }
+  },
+  "decisionTree": [
+   {
+    "trigger": "題幹要求在時間名詞前方填入 at、on、in，或選項包含「不填（×）」這個誘答。",
+    "model": "時間介系詞「零介系詞優先 → 漏斗由小到大」判定流程",
+    "steps": "第一步先掃描時間名詞前有無 next、last、this、that、every、each 或詞彙 yesterday、today、tomorrow、tonight，有的話優先考慮省略介系詞（留意 at this moment、on that day 等固定詞組例外）。第二步若確定要填介系詞，檢查時間範圍有多大：如果是幾點幾分或短暫節點（noon、night、midnight、the moment）填 at；如果是特定單日（星期、日期、含 Day 節日、加上修飾詞的特定早午晚）填 on；如果是跨越多日的月份、年份、季節、世紀，或泛指 morning、afternoon、evening，以及表「多久之後」搭配未來式的數字時間（in ten minutes），一律填 in。",
+    "distinguish": "最容易混淆的是「in + 一段時間」與「after + 一段時間」，以及「on time」與「in time」。表示「從現在起過十分鐘後」搭配未來式，要用 in ten minutes；敘述過去故事中「過了十分鐘後（發生某事）」則用 after ten minutes 或 ten minutes later。另外，日期與年份並列（May 5, 2026）時仍視作單日，用 on 而非 in。",
+    "verify5s": "五秒回讀：時間詞前面有偷藏 next 或 every 嗎？如果是早中晚，前面有沒有黏著星期幾或 rainy 等形容詞？"
+   },
+   {
+    "trigger": "句子描述人或物體在室內外的位置、街道門牌地址，或搭乘各式交通工具移動。",
+    "model": "空間介系詞「維度與接觸面」三分判準：點 at × 面／線 on × 體／範圍 in",
+    "steps": "首先把目標物放進空間幾何中想像：如果是一個精準的小地標點、機能據點或含門牌號碼的完整地址（at 108 Heping East Road），選擇 at；如果是一個二維接觸面（wall、floor、ceiling、table）、一維線狀街道（on Heping East Road）、樓層（on the second floor）或左右邊（on the left），選擇 on；如果是一個三維封閉盒體（box、pocket、room）或大型地理區塊（city、country、park），選擇 in。碰到交通工具時，則問「上車能否直立走動或跨坐」，能者配 on，必須彎腰鑽進去坐的小型車配 in。",
+    "distinguish": "常考的成對細微差別有三組：第一，arrive at（車站／學校等小點）vs arrive in（城市／國家等大範圍），而 reach 不加介系詞；第二，in front of（物件外部前方）vs in the front of（物件內部前排，如公車司機後方座位）；第三，in the tree（鳥、風箏等外來物躲於枝葉間）vs on the tree（果實、葉子長在樹上）。",
+    "verify5s": "五秒想像畫面：地址裡到底有沒有「門牌號碼」？這隻鳥是長在樹上的嗎？我在這輛車上能不能站起來走去刷卡？"
+   },
+   {
+    "trigger": "選項出現 across、through、along、over、past，或同時混入動詞 cross 與 pass。",
+    "model": "動態移動介系詞「詞性檢查 → 路徑形狀」雙層過濾法",
+    "steps": "第一層先檢查句子裡「有沒有真正的主要動詞」：如果主詞後面直接就是空格，沒有 walk、run、go、swim、drive 等動作動詞，空格需要的是動詞 cross 或 pass，不能放介系詞 across 或 past。第二層確定句子已有動詞、只需要方向介系詞時，就在腦中畫出移動軌跡：平行沿著線段走用 along；橫越二維平面到另一端用 across；鑽過三維隧道、森林或人潮內部用 through；從障礙物正上方跳過或飛越用 over；從目標旁邊經過則用 past。",
+    "distinguish": "最易失誤的是把 across 與 cross、past 與 pass 混寫，例如寫出 walk cross the street 或 pass past the shop。只要記住鐵律「一山不容二虎，介系詞必須搭動詞，及物動詞直接接名詞」，就能避開重複。另外，toward 只表朝某方向前進（未必到達），to 則強調移動到目的地。",
+    "verify5s": "五秒檢查主詞後第一個字：句子裡已經有動詞了嗎？這段路徑是「踩過去平面」、「鑽進去立體」，還是「沿著邊線平行走」？"
+   }
+  ],
+  "inquiryLab": {
+   "title": "臺南孔廟周邊通勤與走讀路線手冊英文校對任務",
+   "context": "臺南一所國中七年級雙語社團製作了一張「府城早晨步行上學與古蹟走讀」英語導覽圖，打算在週五早上的國際交流日發給外國交換學生參考。導覽圖附有五段簡短路線提示與集合資訊，請你擔任英文小編輯，逐項驗收時間與空間介系詞是否精準無誤。",
+   "passage": "【臺南雙語社團路線草稿】\n① Meeting Info：Let's meet in the school gate at 7:45 a.m. in Friday morning.\n② Stop 1（離家出發）：Every morning, Tom walks out of his apartment building and waits at the bus stop on Zhongzheng Road.\n③ Stop 2（跨過路口）：After getting off the bus, walk across the zebra crossing and go through the shady archway of the Confucius Temple.\n④ Stop 3（林蔭步道）：Then stroll along the red brick wall. You will see a stone plaque on the wall and several sparrows singing on the big banyan tree.\n⑤ Stop 4（準時集合）：Remember, the museum opens at 8:30, so please arrive in the main hall on time!",
+   "questions": [
+    {
+     "stem": "檢視草稿中編號 ① 與編號 ⑤ 的兩段集合資訊，哪一個選項完整修正了這兩句裡所有的介系詞錯誤？",
+     "options": [
+      "① 改為 on the school gate ／ in Friday morning；⑤ 改為 arrive at ／ in time",
+      "① 改為 at the school gate ／ on Friday morning；⑤ 改為 arrive at ／ on time",
+      "① 改為 at the school gate ／ in Friday morning；⑤ 改為 arrive in ／ on time",
+      "① 改為 in the school gate ／ on Friday morning；⑤ 改為 arrive to ／ on time"
+     ],
+     "answer": 1,
+     "steps": [
+      "檢驗 ① 的地點：「校門口」是明確會合點而非封閉室內，應將 in the school gate 修正為 at the school gate。",
+      "檢驗 ① 的時間：「Friday morning」前有星期五修飾特定某天早上，故將 in Friday morning 修正為 on Friday morning。",
+      "檢驗 ⑤ 的到達地點：「the main hall（大廳）」是建築內單一特定地點（小地點），搭配 arrive 應從 in 修正為 at；而「準時」對齊 8:30 開放時間，保留 on time 完全正確。",
+      "比對四個選項，唯有選項 B 將三處錯誤全數改對並保留正確的 on time，故本題選 B。"
+     ],
+     "diagnostics": [
+      "校門口並非平面，不可用 on the school gate；Friday morning 需用 on；且對齊開放時刻表應用 on time 而非表及時的 in time。",
+      "精準校對校門口定點 at、特定單日早晨 on、小地點 arrive at，並保留對齊表定時間的 on time，四處關鍵判斷全數正確。",
+      "Friday morning 屬於特定日期早上，不可維持 in；大廳屬於小地點而非國家或城市，不可維持 arrive in。",
+      "校門口應使用 at 而非 in；英語裡沒有 arrive to 這個錯誤搭配，表達到達應使用 arrive at、arrive in 或 get to。"
+     ]
+    },
+    {
+     "stem": "檢視草稿中編號 ②、③、④ 的空間與動態移動描寫，哪一項判斷與修正建議「完全正確」？",
+     "options": [
+      "② 的 Every morning 前面應該補上 in，變成 in every morning；④ 的 on the wall 必須改成 in the wall。",
+      "② 的 on Zhongzheng Road 應改成 at Zhongzheng Road，因為馬路屬於點狀地址。",
+      "③ 的 across the zebra crossing 應改成 through the zebra crossing，因為路上有很多車包圍著行人。",
+      "④ 句尾的 sparrows singing on the big banyan tree 應修正為 in the big banyan tree，而 ② 與 ③ 皆完全正確。"
+     ],
+     "answer": 3,
+     "steps": [
+      "檢驗 ②：Every morning 含限定詞 every 應省略介系詞；walks out of（從室內出來）、at the bus stop（車站定點）、on Zhongzheng Road（無門牌的街道）全數正確。",
+      "檢驗 ③：getting off the bus（大型公車下車）、walk across the zebra crossing（橫越平面斑馬線）、go through the shady archway（穿過立體拱門）全數正確。",
+      "檢驗 ④：沿著紅牆用 along，石牌平貼牆面用 on the wall，皆正確；唯獨麻雀 sparrows 是外來動物置身於榕樹枝葉立體樹冠內，應把 on 改成 in。",
+      "核對選項敘述，選項 D 精準抓出麻雀誤用 on the tree 並確認 ② 與 ③ 皆無錯誤，故本題選 D。"
+     ],
+     "diagnostics": [
+      "every 前方不可加上介系詞 in；石牌是固定平貼在牆壁二維表面上的，應該保留 on the wall，in the wall 會變成埋在磚牆裡面。",
+      "沒有門牌號碼的道路名稱代表線狀延伸，英文慣用 on Zhongzheng Road；唯有附上確切門牌號碼時才會升級改用 at。",
+      "斑馬線屬於踩在腳底下的二維平坦地面，橫越過街必用 across；through 只適用於隧道、拱門或森林等三維包圍空間。",
+      "精準指出外來鳥類停在樹冠裡需用 in the big banyan tree，且正確核實了第 ② 與第 ③ 段的全部空間及動態移動介系詞。"
+     ]
+    }
+   ],
+   "openTask": {
+    "prompt": "請你用英文寫出三句描寫「自己早晨從家裡通勤上學」的真實路線句子，必須至少使用三種不同的地點與移動介系詞（例如 out of、along、across、through 或 into），並補上中文簡述每一個介系詞的選擇理由。",
+    "sampleResponse": "1. Every morning, I walk out of my apartment building at 7:15 and wait at the bus stop near the park.（我每天早上七點十五分走出公寓大樓，並在公園旁的公車站等車。）\n選擇理由：Every morning 前省略介系詞；at 7:15 是精準時間點；out of 表達從封閉住宅空間出來；at the bus stop 是定點位置。\n2. I get on the bus, ride along Nanjing East Road, and get off right in front of the MRT station.（我搭上公車，沿著南京東路前進，並在捷運站正前方下車。）\n選擇理由：公車可站立走動故用 get on 與 get off；無門牌的道路沿線前進用 along；in front of 表達在建築物外部前方。\n3. Finally, I walk across the zebra crossing and go through the school gate into the classroom.（最後，我走過斑馬線，穿過校門並走進教室。）\n選擇理由：斑馬線是二維平坦表面用 across；拱狀校門框與走廊具立體穿過感用 through；into 則強調由外部進入封閉教室內的動態動作。",
+    "rubric": [
+     "確實完成三句通順的英文晨間通勤描寫，動詞時態（現在簡單式描述習慣）與基本拼字無誤。",
+     "至少精準運用三種不同的地點與動態移動介系詞，且符合維度邏輯（如面 across、體 through、線 along、進出 out of／into）。",
+     "中文理由能對應解釋每個介系詞背後的時間層級或空間維度，而非只重複翻譯成中文「在」或「過」。"
+    ]
+   }
+  },
+  "prepStudio": {
+   "clinic": {
+    "problem": "小翔寫了一句暑期計畫：「My family will fly to Tokyo in August 12th, and we will walk across the bridge over the river.」請檢查他整理的三個判讀步驟，抓出錯誤藏在哪一步。",
+    "work": [
+     "先檢查出發目的地：Tokyo 屬於城市名稱，搭配 fly to 表示移動到目的地，寫成 fly to Tokyo。",
+     "接著檢查空間與移動：橋面是平坦表面故用 walk across the bridge，位於河面正上方不接觸則用 over the river。",
+     "最後判斷日期時間：看到 August 屬於八月，便決定在整個日期前方填入 in，寫成 in August 12th。"
+    ],
+    "errorAt": 3,
+    "why": "錯誤發生在第 3 步的日期時間判斷。許多七年級學生只要瞄到 August、July 這些月份單字，反射動作就會填入 in，卻忽略後面緊跟著的 12th 已經把時間範圍縮小並鎖定為「特定單日」。一旦時間片語具體到「幾號」或「星期幾」，它就不再是長達三十一天的大月份區間，而是單一日期平面，介系詞的決定權必須移交給「日」，也就是使用 on。",
+    "fix": "正確作法應把 in August 12th 修正為 on August 12th，搭配原句已寫對的目的地與橋樑方位，完整句子為 My family will fly to Tokyo on August 12th, and we will walk across the bridge over the river.。以後只要看見「月＋日」或「月＋日＋年」並列，先拿筆圈出「幾號」或星期幾，用最小且最具體的單位決定介系詞就絕對不會失手。"
+   },
+   "written": {
+    "stem": "請用英文完成三句連貫的週日博物館行程預告，分別涵蓋以下指定元素：(1) 含時刻、星期與月份的複合時間、(2) 搭乘捷運或公車上下車、(3) 使用 across 與 through 各一次。",
+    "solution": [
+     "檢視要素 (1)：先列出時刻（at 9:30 a.m.）、星期日期（on Sunday, July 19）、年份（in 2026）；英文順序由小到大排列，在日期與年份連寫時由單日主導，故寫成 at 9:30 a.m. on Sunday, July 19, 2026。",
+     "檢視要素 (2)：捷運與公車屬可站立走動的大型大眾運輸，上車用 get on，下車用 get off，示範句：We will get on the MRT at Taipei Main Station and get off at the museum exit.",
+     "檢視要素 (3) 的 across：挑選平坦二維地面或橋面，示範句：After exiting the station, we will walk across the wide square to buy our tickets.",
+     "檢視要素 (3) 的 through：挑選三維立體內部區域（如大廳、隧道或展區人潮），示範句：Then we will walk through the bright glass hallway into the history gallery.",
+     "綜合檢查：核對三句是否都沒有誤寫 on July、in Sunday 或 get in the MRT，並確認跨廣場與穿長廊的動態介系詞詞性均正確搭配動詞 walk。"
+    ],
+    "checks": [
+     "複合時間是否依照「精準時刻 at → 具體單日 on」排列，且未把月份與日期混用成 in Sunday。",
+     "捷運或公車是否精準配對 get on 與 get off，並未誤寫成小型轎車專用的 get in。",
+     "是否同時正確使用 across（平坦表面）與 through（三維立體空間），且兩者皆搭配動作動詞。"
+    ]
+   },
+   "drills": [
+    {
+     "q": "填入適當介系詞：The convenience store is ____ the corner of Minsheng Road and Park Street, and you can wait ____ me there.",
+     "a": "at（或 on）；for",
+     "why": "室外兩條街道交會的街角定點慣用 at the corner 或 on the corner（室內房間角落才用 in the corner）；動詞 wait 後接等候的人或物固定配介系詞 for。"
+    },
+    {
+     "q": "判斷應填 in、on 或 ×：The baseball game will start ____ ten minutes, and we have another game ____ next Saturday.",
+     "a": "in；×（不填）",
+     "why": "「十分鐘之後」搭配未來式表達未來區間終點，用 in ten minutes；next Saturday 前已有指示限定詞 next，依法則省略介系詞。"
+    },
+    {
+     "q": "選出正確介系詞填入空格：Because the old man couldn't climb ____ the fence, he walked ____ the park entrance to meet his friend.",
+     "a": "over；toward（或 to / through）",
+     "why": "翻越或跨過障礙物（圍籬）正上方使用 over the fence；走到公園入口處用 to，若表達朝入口方向走但未必抵達則用 toward，穿過入口拱門則用 through。"
+    }
+   ]
+  }
+ }
+}

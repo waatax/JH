@@ -1,6 +1,5 @@
-/* dist/notes/notes.css
-   知行學院｜國中 108 課綱學霸重點講義 — 教科書級大字排版 × 雙視覺圖解 × A4 印刷主版
-   所有列印尺寸皆以 :root (10.5pt = 1rem) 為基準，確保 A4 舒適易讀、A3 141% 等比無損放大 */
+/* dist/notes/notes.css — 國中各科講義：網頁與 A4 列印
+   列印尺寸都以 :root（1rem = 10.5pt）為準，A3 版便能等比放大。 */
 
 :root, html[data-theme="sage"] {
   color-scheme: light;
@@ -101,26 +100,26 @@ button, input, select { font: inherit; color: inherit; }
 /* Masthead */
 .masthead { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--surface) 93%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 .masthead nav { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem 1.25rem; padding-block: .72rem; }
-.masthead a { color: var(--ink); font-size: .94rem; font-weight: 550; text-decoration: none; }
+.masthead a { color: var(--ink); font-size: .94rem; font-weight: 700; text-decoration: none; }
 .masthead a:hover { color: var(--accent); }
-.masthead .brand { display: inline-flex; align-items: center; gap: .5rem; font-weight: 800; font-size: 1rem; margin-right: auto; letter-spacing: -.01em; }
-.brand-dot { display: inline-grid; place-items: center; width: 1.75rem; height: 1.75rem; border-radius: .42rem; background: var(--accent); color: #fff; font-size: .88rem; font-weight: 800; }
+.masthead .brand { display: inline-flex; align-items: center; gap: .5rem; font-weight: 700; font-size: 1rem; margin-right: auto; letter-spacing: -.01em; }
+.brand-dot { display: inline-grid; place-items: center; width: 1.75rem; height: 1.75rem; border-radius: .42rem; background: var(--accent); color: #fff; font-size: .88rem; font-weight: 700; }
 html[data-theme="dark"] .brand-dot { color: #0f201d; }
-.theme-toggle-btn { padding: .3rem .68rem; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface-alt); font-size: .84rem; font-weight: 600; cursor: pointer; }
+.theme-toggle-btn { padding: .3rem .68rem; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface-alt); font-size: .84rem; font-weight: 700; cursor: pointer; }
 .theme-toggle-btn:hover { border-color: var(--accent); }
 
 /* Headings & Base Text */
 h1, h2, h3, p, figure, dl { margin: 0; }
 h1, h2, h3 { line-height: 1.32; }
-h1 { font-size: clamp(1.85rem, 1.4rem + 1.8vw, 2.75rem); letter-spacing: -.025em; font-weight: 800; }
-h2 { font-size: 1.22rem; font-weight: 780; letter-spacing: -.01em; }
+h1 { font-size: clamp(1.85rem, 1.4rem + 1.8vw, 2.75rem); letter-spacing: -.025em; font-weight: 700; }
+h2 { font-size: 1.22rem; font-weight: 700; letter-spacing: -.01em; }
 .lede { color: var(--muted); font-size: 1.04rem; max-width: 54rem; line-height: 1.72; }
 .overline, .metadata { color: var(--accent); font-size: .9rem; font-weight: 700; letter-spacing: .02em; }
 .quiet { color: var(--muted); font-size: .9rem; }
 
 /* Buttons & Chips */
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem .7rem; }
-.button { display: inline-flex; align-items: center; justify-content: center; gap: .38rem; min-height: 2.5rem; padding: .42rem .92rem; border: 1px solid var(--accent); border-radius: .45rem; background: var(--accent); color: #fff; font-size: .92rem; font-weight: 650; text-decoration: none; cursor: pointer; transition: background .15s ease, border-color .15s ease; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: .38rem; min-height: 2.5rem; padding: .42rem .92rem; border: 1px solid var(--accent); border-radius: .45rem; background: var(--accent); color: #fff; font-size: .92rem; font-weight: 700; text-decoration: none; cursor: pointer; transition: background .15s ease, border-color .15s ease; }
 .button:hover { background: var(--accent-hover); color: #fff; }
 html[data-theme="dark"] .button { color: #0c1f1c; }
 .button.outline { background: var(--surface); color: var(--accent); border-color: var(--line-strong); }
@@ -137,7 +136,7 @@ html[data-theme="dark"] .button { color: #0c1f1c; }
 .progress-pill { display: inline-flex; align-items: center; gap: .4rem; padding: .28rem .78rem; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); font-size: .86rem; font-weight: 700; color: var(--ink); }
 .study-guide { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; margin-block: 1.25rem .75rem; }
 .study-guide div { background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: .6rem; padding: .85rem .95rem; box-shadow: var(--shadow); }
-.study-guide dt { font-weight: 750; font-size: .95rem; color: var(--ink); margin-bottom: .25rem; }
+.study-guide dt { font-weight: 700; font-size: .95rem; color: var(--ink); margin-bottom: .25rem; }
 .study-guide dd { margin: 0; color: var(--muted); font-size: .87rem; line-height: 1.55; }
 
 /* Download Packs */
@@ -157,20 +156,20 @@ html[data-theme="dark"] .button { color: #0c1f1c; }
 .catalog { scroll-margin-top: 4.5rem; margin-block: 1rem 2.2rem; }
 .filters { display: grid; grid-template-columns: minmax(12rem, 1.8fr) repeat(3, minmax(8rem, 1fr)); gap: .65rem; margin-block: .75rem; }
 .filter-field { display: grid; align-content: start; gap: .25rem; }
-.filter-field label { font-weight: 650; font-size: .86rem; color: var(--muted); }
+.filter-field label { font-weight: 700; font-size: .86rem; color: var(--muted); }
 .filters input, .filters select { width: 100%; min-height: 2.6rem; padding: .4rem .6rem; color: var(--ink); border: 1px solid var(--line-strong); border-radius: .42rem; background: var(--surface); }
 .filter-footer { display: flex; flex-wrap: wrap; gap: .5rem 1rem; justify-content: space-between; align-items: center; margin-bottom: .9rem; }
 .filter-toggle { display: inline-flex; align-items: center; gap: .4rem; font-size: .88rem; color: var(--muted); cursor: pointer; }
 .clear { padding: .32rem .55rem; color: var(--accent); background: none; border: 0; text-decoration: underline; cursor: pointer; font-size: .88rem; }
 .group { background: var(--surface); border: 1px solid var(--line); margin-block: .6rem; border-radius: .6rem; overflow: hidden; box-shadow: var(--shadow); }
-.group > summary { padding: .82rem 1.05rem; font-weight: 750; cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: .5rem; background: var(--surface-alt); }
+.group > summary { padding: .82rem 1.05rem; font-weight: 700; cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: .5rem; background: var(--surface-alt); }
 .group > summary::-webkit-details-marker { display: none; }
 .group > summary::after { content: '▾'; color: var(--muted); font-size: .9rem; transition: transform .15s; }
 .group[open] > summary::after { transform: rotate(180deg); }
 .group ul { list-style: none; padding: 0; margin: 0; }
 .list-row { padding: .6rem 1.05rem; border-top: 1px solid var(--line); display: grid; grid-template-columns: 10.5rem minmax(0, 1fr) auto auto; align-items: center; gap: .35rem .75rem; }
 .list-row:hover { background: var(--accent-soft); }
-.list-row .row-title { font-weight: 650; overflow-wrap: anywhere; text-decoration: none; color: var(--ink); }
+.list-row .row-title { font-weight: 700; overflow-wrap: anywhere; text-decoration: none; color: var(--ink); }
 .list-row .row-title:hover { color: var(--accent); text-decoration: underline; }
 .row-sr-badge { font-size: .78rem; font-weight: 700; padding: .14rem .5rem; border-radius: 999px; background: var(--surface-alt); border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
 .row-sr-badge.done { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
@@ -186,113 +185,50 @@ html[data-theme="dark"] .button { color: #0c1f1c; }
    ========================================================================== */
 .note-shell { max-width: 58rem; padding-block: 1.35rem 3rem; }
 .note-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem; margin-bottom: 1rem; padding: .72rem .95rem; background: var(--surface); border: 1px solid var(--line); border-radius: .6rem; box-shadow: var(--shadow); }
-.note { padding: clamp(1.25rem, 3.2vw, 2.25rem); background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--accent); border-radius: .75rem; box-shadow: var(--shadow); }
+.note { padding: clamp(1.25rem, 3.2vw, 2.25rem); background: var(--surface); border: 1px solid var(--line); border-radius: .75rem; box-shadow: var(--shadow); }
 
-/* Editorial Header */
-.note-head { display: flex; align-items: flex-start; gap: 1rem; padding-bottom: 1rem; border-bottom: 2px solid var(--accent); }
-.note-head-icon { flex-shrink: 0; margin-top: .12rem; }
+/* 講義本文 */
+.note > section { margin-top: 2.1rem; }
+.note-head { display: flex; align-items: flex-start; gap: 1.2rem; }
+.note-head-icon { flex-shrink: 0; opacity: .9; }
 .note-head-text { flex: 1; min-width: 0; }
-.note-head-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .55rem; margin-bottom: .35rem; }
-.note-head h1 { font-size: clamp(1.55rem, 1.28rem + 1.2vw, 2.2rem); margin: 0 0 .55rem; color: var(--ink); }
-.core { padding: .7rem .95rem; border-left: 4px solid var(--accent); background: var(--accent-soft); border-radius: 0 .45rem .45rem 0; font-size: .98rem; line-height: 1.65; color: var(--ink); }
-.core strong.core-tag { color: var(--accent); margin-right: .35rem; }
-
-/* Symmetric Top Cue & Mnemonic Strip (replaces tall narrow sidebar!) */
-.prep-strip { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; margin-top: 1.05rem; }
-.prep-box { background: var(--accent-tint); border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: .55rem; padding: .78rem .95rem; min-width: 0; }
-.prep-box.mnemonic-box { background: var(--warn-bg); border-color: var(--warn-border); border-top-color: var(--warn-ink); }
-.prep-box-label { display: flex; align-items: center; gap: .38rem; font-size: .88rem; font-weight: 800; color: var(--accent); margin-bottom: .32rem; letter-spacing: .02em; }
-.prep-box.mnemonic-box .prep-box-label { color: var(--warn-ink); }
-.prep-box p { font-size: .93rem; line-height: 1.58; color: var(--ink); overflow-wrap: anywhere; }
-
-/* Editorial Section Blocks & Numbered Badges */
-.sec-num { display: inline-grid; place-items: center; min-width: 1.65em; height: 1.5em; padding: 0 .32em; margin-right: .45em; border-radius: .32em; background: var(--accent); color: #fff; font-size: .78em; font-weight: 800; vertical-align: 1px; letter-spacing: .02em; }
-html[data-theme="dark"] .sec-num { color: #0c1f1c; }
-.pitfall-card .sec-num { background: var(--warn-ink); color: #fff; }
-.supp-code { display: inline-block; padding: 0 .32em; border-radius: .22rem; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .88em; background: var(--accent-soft); color: var(--accent); border: 1px solid var(--line); }
-
-.note-section { margin-top: 1.25rem; }
-.note-section > h2,
-.note-diagram-card > h2,
-.full-section > h2,
-.recall-section > h2 { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem; font-size: 1.14rem; color: var(--accent); margin: 0 0 .62rem; padding-bottom: .35rem; border-bottom: 1.5px solid color-mix(in srgb, var(--accent) 30%, var(--line)); }
-.sec-subtitle { margin-left: auto; font-size: .82rem; font-weight: 600; color: var(--muted); }
-
-/* Visual Figure Cards (Figure 1 Concept Diagram + Figure 2 Exam Decision Map) */
-.note-diagram-card { margin-top: 1.2rem; border: 1px solid var(--line); border-radius: .62rem; padding: .95rem 1.05rem; background: var(--surface); }
-.note-diagram-card .diagram-header { display: flex; align-items: baseline; gap: .45rem; margin-bottom: .4rem; }
-.note-diagram-card .diagram-icon { display: none; }
-.note-diagram-card .diagram-title-group { display: flex; flex-direction: column; gap: .12rem; }
-.note-diagram-card .diagram-title-group strong { font-size: .96rem; color: var(--ink); }
-.note-diagram-card .diagram-title-group .subtle { font-size: .85rem; color: var(--muted); }
-.note-diagram-card .diagram-svg-wrap { background: var(--surface-alt); border: 1px solid var(--line); border-radius: .48rem; padding: .5rem; }
-.note-diagram-card svg { width: 100%; max-width: 100%; height: auto; display: block; margin: 0 auto; }
-.note-diagram-card .diagram-caption { font-size: .88rem; color: var(--muted); margin-top: .48rem; line-height: 1.55; padding-left: .55rem; border-left: 2.5px solid var(--line-strong); }
-
-/* Tables (Core Comparison, Concept Contrasts, Deep Supplement, 3-Publisher) */
-.note-table-wrap { width: 100%; overflow-x: auto; margin-top: .45rem; }
-.note-table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: .94rem; line-height: 1.58; background: var(--surface); }
-.note-table th, .note-table td { border: 1px solid var(--line); padding: .58rem .72rem; vertical-align: top; text-align: left; overflow-wrap: anywhere; }
-.note-table thead th { background: var(--accent-soft); color: var(--accent); font-weight: 780; font-size: .92rem; }
-.note-table tbody tr:nth-child(even) td { background: var(--surface-alt); }
-.note-table tbody th { font-weight: 750; color: var(--accent); background: var(--accent-tint); }
-
-/* Concept Contrasts Sub-block (易混觀念紅綠燈辨析) */
-.contrast-block { margin-top: .95rem; }
-.contrast-title { font-size: .98rem; font-weight: 780; color: var(--warn-ink); margin-bottom: .4rem; display: flex; align-items: center; gap: .38rem; }
-.contrast-table thead th { background: var(--warn-bg); color: var(--warn-ink); border-color: var(--warn-border); }
-.contrast-table tbody th { background: color-mix(in srgb, var(--warn-bg) 55%, var(--surface)); color: var(--warn-ink); }
-.contrast-table th, .contrast-table td { border-color: color-mix(in srgb, var(--warn-border) 55%, var(--line)); }
-
-/* 3-Publisher Horizontal Matrix */
-.pub-badge { display: inline-block; padding: .14rem .55rem; border-radius: .35rem; font-weight: 800; font-size: .86rem; color: #fff; }
-.pub-badge.knsh { background: #1c6b48; }
-.pub-badge.hl { background: #1d588a; }
-.pub-badge.nani { background: #9c5215; }
-.pub-tag { display: block; font-size: .82rem; font-weight: 700; color: var(--muted); margin-top: .22rem; }
-
-/* Deep Supplement & Exam Archetype Sections */
-.full-section { margin-top: 1.2rem; border: 1px solid var(--line); border-radius: .62rem; padding: 1rem 1.1rem; background: var(--surface-alt); }
-.full-section p { font-size: .94rem; line-height: 1.62; }
-.full-section p + p { margin-top: .45rem; }
-.deep-points { margin: 0 0 .65rem; padding-left: 1.35rem; font-size: .94rem; line-height: 1.6; }
-.deep-points li + li { margin-top: .32rem; }
-
-/* Exam Trend & CAP Radar Banner */
-.exam-radar-bar { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: .45rem; padding: .62rem .85rem; margin-bottom: .75rem; font-size: .92rem; line-height: 1.56; }
-.exam-radar-bar p + p { margin-top: .28rem; }
-
-/* Full-Width Stacked Archetype Cards (NEVER 3 skinny columns!) */
-.archetype-stack { display: flex; flex-direction: column; gap: .72rem; margin-top: .55rem; }
-.archetype-card { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: .5rem; padding: .78rem .95rem; font-size: .94rem; line-height: 1.58; }
-.archetype-card .arch-header { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .6rem; margin-bottom: .38rem; }
-.archetype-card .arch-title { font-size: 1.02rem; font-weight: 780; color: var(--ink); }
-.archetype-card .arch-timing { margin-left: auto; font-size: .82rem; font-weight: 650; color: var(--muted); background: var(--surface-alt); padding: .12rem .5rem; border-radius: 999px; border: 1px solid var(--line); }
-.archetype-card .arch-know { margin: 0; color: var(--ink); }
-.archetype-card .arch-sop { margin-top: .45rem; padding: .46rem .68rem; border-radius: .38rem; background: var(--accent-soft); color: var(--accent); font-weight: 650; font-size: .92rem; line-height: 1.55; }
-
-/* Dual Strip: Worked Reasoning + Pitfall Defense */
-.dual-strip { display: grid; grid-template-columns: minmax(0, 1.06fr) minmax(0, .94fr); gap: .95rem; margin-top: 1.2rem; }
-.work-card, .pitfall-card { border: 1px solid var(--line); border-radius: .6rem; padding: .95rem 1.05rem; background: var(--surface-alt); min-width: 0; overflow-wrap: anywhere; }
-.work-card h2, .pitfall-card h2 { display: flex; align-items: center; font-size: 1.08rem; margin: 0 0 .5rem; padding-bottom: .3rem; border-bottom: 1px solid var(--line); color: var(--accent); }
-.work-card .ex-prompt { font-weight: 700; font-size: .96rem; line-height: 1.58; margin-bottom: .48rem; color: var(--ink); }
-.steps { margin: .25rem 0 0; padding-left: 1.4em; font-size: .94rem; line-height: 1.58; }
-.steps li + li { margin-top: .28rem; }
-.pitfall-card { background: var(--warn-bg); border-color: var(--warn-border); }
-.pitfall-card h2 { color: var(--warn-ink); border-bottom-color: var(--warn-border); }
-.pitfall-card p { font-size: .94rem; line-height: 1.6; color: var(--ink); }
-.pitfall-card .supp-tip { margin-top: .55rem; padding-top: .5rem; border-top: 1px dashed var(--warn-border); font-size: .91rem; color: var(--muted); }
-.clinic-box { margin-top: .58rem; padding: .52rem .68rem; border-radius: .42rem; background: var(--surface); border: 1px solid var(--danger-border); border-left: 3.5px solid var(--danger-ink); font-size: .88rem; line-height: 1.54; }
-.clinic-box strong.clinic-hd { display: block; color: var(--danger-ink); margin-bottom: .2rem; font-size: .89rem; }
-.clinic-box p + p { margin-top: .22rem; }
-
-/* Authentic 5-Step Exam Worked Example */
-.exam-worked-box { background: var(--surface); border: 1px solid var(--line); border-radius: .55rem; padding: .92rem 1.05rem; margin-top: .5rem; }
-.exam-worked-stem { font-weight: 700; font-size: .98rem; line-height: 1.62; white-space: pre-wrap; margin-bottom: .58rem; color: var(--ink); }
-.exam-worked-opts { list-style: none; padding: 0; margin: 0 0 .68rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .38rem 1rem; font-size: .94rem; }
-.exam-worked-opts li { background: var(--surface-alt); border: 1px solid var(--line); border-radius: .38rem; padding: .36rem .62rem; }
-.exam-steps-list { margin: .48rem 0 0; padding-left: 1.4rem; display: flex; flex-direction: column; gap: .46rem; font-size: .93rem; line-height: 1.6; }
-.exam-steps-list li { white-space: pre-wrap; overflow-wrap: anywhere; }
+.note-head h1 { font-size: clamp(1.6rem, 1.3rem + 1.3vw, 2.3rem); margin: .3rem 0 .6rem; text-wrap: balance; }
+.core { font-size: 1.04rem; line-height: 1.85; max-width: 46em; }
+.note h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .55rem; margin: 0 0 .7rem; font-size: 1.28rem; line-height: 1.45; color: var(--ink); }
+.note h2 small { font-size: .84rem; font-weight: 400; color: var(--muted); letter-spacing: 0; }
+.note h3 { font-size: 1.02rem; line-height: 1.6; }
+.hn-sec { color: var(--accent); font-weight: 700; }
+.hn-sec::after { content: '、'; }
+.note section > p, .note section li, .hn-myth p { line-height: 1.82; }
+.note b { font-weight: 700; }
+.hn-intro { max-width: 48em; margin-bottom: .9rem; }
+.hn-plate { margin: 0 0 1rem; }
+.hn-plate svg { display: block; width: 100%; max-width: 780px; height: auto; margin-inline: auto; }
+.hn-guide { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem 1.8rem; }
+.hn-guide li { display: flex; gap: .6rem; }
+.hn-guide p { margin: 0; line-height: 1.8; }
+.hn-no { flex: 0 0 1.45rem; height: 1.45rem; margin-top: .18rem; display: grid; place-items: center; border-radius: 50%; background: #b03f2e; color: #fff; font-size: .82rem; font-weight: 700; }
+.hn-misread { margin-top: .9rem; }
+.hn-misread.is-right { margin-top: .1rem; }
+.hn-misread b, .hn-check b, .hn-reminder b, .hn-why b { margin-right: .8em; color: var(--accent); }
+.hn-misread:not(.is-right) b { color: var(--danger-ink); }
+.hn-problem { font-weight: 700; margin-bottom: .5rem; line-height: 1.8; }
+.hn-check { margin-top: .6rem; }
+.steps { margin: .25rem 0 0; padding-left: 1.6em; }
+.steps li + li { margin-top: .3rem; }
+.hn-myth + .hn-myth, .hn-reminder { margin-top: 1.05rem; }
+.hn-myth h3 { color: var(--danger-ink); margin-bottom: .2rem; }
+.hn-myth h3::before { content: '「'; }
+.hn-myth h3::after { content: '」'; }
+.hn-reminder { padding: .7rem .95rem; background: var(--accent-tint); border-radius: .45rem; }
+.note-table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: .96rem; line-height: 1.72; }
+.note-table th, .note-table td { border-bottom: 1px solid var(--line); padding: .6rem .7rem; vertical-align: top; text-align: left; overflow-wrap: anywhere; }
+.note-table thead th { border-bottom: 1.5px solid var(--accent); color: var(--muted); font-size: .88rem; font-weight: 700; padding-block: .35rem; }
+.note-table tbody th { font-weight: 700; color: var(--accent); }
+.note-table th:first-child, .note-table td:first-child { padding-left: 0; }
+.note-table th:last-child, .note-table td:last-child { padding-right: 0; }
+.hn-step-no { margin-right: .6em; color: var(--accent); }
+.note sub { font-size: .72em; line-height: 0; }
 
 /* Active-Recall Blur Mask */
 body.recall-mode .recall-target {
@@ -308,21 +244,20 @@ body.recall-mode .recall-target:hover { background: var(--line-strong); }
 body.recall-mode .recall-target.is-revealed { background: var(--accent-soft); color: inherit !important; user-select: auto; }
 
 /* Active Recall Self-Test & Writing Space & Spaced Repetition */
-.recall-section { margin-top: 1.2rem; border: 1px solid var(--line); border-radius: .62rem; padding: 1rem 1.1rem; background: var(--surface); }
-.questions { padding-left: 1.45rem; margin: 0; font-size: .96rem; line-height: 1.62; }
-.questions li + li { margin-top: .48rem; }
-.options { display: flex; flex-wrap: wrap; list-style: none; margin: .28rem 0 0; padding: 0; gap: .25rem 1.25rem; font-size: .93rem; }
-.quick-myth-box { margin-top: .78rem; padding: .62rem .85rem; border-radius: .46rem; background: var(--accent-tint); border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--line)); font-size: .93rem; line-height: 1.56; }
-.quick-myth-box strong { color: var(--accent); }
+.questions { padding-left: 1.6em; margin: 0; }
+.questions li + li { margin-top: .75rem; }
+.options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; margin: .3rem 0 0; padding: 0; gap: .15rem 1.4rem; }
+.questions .options li { margin: 0; line-height: 1.7; }
 .writing-lines { display: none; }
 .answer-panel { margin-top: .78rem; border: 1px solid var(--line); border-radius: .46rem; padding: .5rem .8rem; background: var(--surface-alt); }
-.answer-panel summary { width: fit-content; cursor: pointer; color: var(--accent); font-weight: 750; font-size: .94rem; }
+.answer-panel summary { width: fit-content; cursor: pointer; color: var(--accent); font-weight: 700; font-size: .94rem; }
 .answer-body { margin-top: .42rem; font-size: .92rem; line-height: 1.6; }
-.answer-body > p + p { margin-top: .32rem; }
+.answer-body { padding-left: 1.6em; }
+.answer-body li + li { margin-top: .5rem; }
 
-.sr-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .55rem .85rem; margin-top: .95rem; padding: .62rem .88rem; border-radius: .48rem; background: var(--cue-bg); border: 1px solid var(--line); font-size: .9rem; }
+.sr-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .55rem .85rem; margin-top: 1rem; font-size: .92rem; }
 .sr-checks { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .9rem; }
-.sr-check-label { display: inline-flex; align-items: center; gap: .32rem; cursor: pointer; font-weight: 650; color: var(--ink); }
+.sr-check-label { display: inline-flex; align-items: center; gap: .32rem; cursor: pointer; font-weight: 700; color: var(--ink); }
 .sr-check-label input { accent-color: var(--accent); width: 1rem; height: 1rem; cursor: pointer; }
 .sr-print-boxes { display: none; }
 
@@ -352,11 +287,18 @@ body.recall-mode .recall-target.is-revealed { background: var(--accent-soft); co
 /* Responsive (Screen Only — strictly isolated from Print/PDF) */
 @media screen and (max-width: 52rem) {
   .study-guide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .prep-strip, .dual-strip, .exam-worked-opts { grid-template-columns: 1fr; }
+  .hn-guide, .options { grid-template-columns: 1fr; }
   .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media screen and (max-width: 38rem) {
   .shell { width: calc(100% - 1.25rem); }
+  .note { padding: 1.1rem .95rem; }
+  .note-head-icon { display: none; }
+  .note-table { font-size: .93rem; }
+  .note-table thead { display: none; }
+  .note-table, .note-table tbody, .note-table tr, .note-table th, .note-table td { display: block; width: auto; }
+  .note-table tr { padding-block: .7rem; border-bottom: 1px solid var(--line); }
+  .note-table tbody th, .note-table td { border: 0; padding: .1rem 0; }
   .study-guide { grid-template-columns: 1fr; }
   .list-row { grid-template-columns: minmax(0, 1fr) auto auto; }
   .list-row .quiet { grid-column: 1 / -1; }
@@ -408,112 +350,57 @@ body.recall-mode .recall-target.is-revealed { background: var(--accent-soft); co
   .screen-only { display: none !important; }
   .shell, .note-shell, .cap-guide { max-width: none; width: auto; padding: 0; margin: 0; }
 
-  .note { border: 0; border-top: 0.32rem solid var(--accent); padding: 0.65rem 0 0; border-radius: 0; box-shadow: none; background: #fff; width: 100%; max-width: 100%; overflow: visible; }
+  .note { border: 0; padding: 0; border-radius: 0; box-shadow: none; background: #fff; width: 100%; max-width: 100%; }
   .note + .note { break-before: page; }
-
-  /* Header */
-  .note-head { gap: 0.8rem; padding-bottom: 0.55rem; border-bottom: 0.16rem solid var(--accent); break-inside: avoid; }
-  .note-head-icon svg { width: 3rem; height: 3rem; }
-  .note-head-meta { margin-bottom: 0.2rem; gap: 0.3rem 0.45rem; }
-  .metadata, .pill { font-size: 0.84rem; }
-  .pill { padding: 0.08rem 0.5rem; }
-  .note-head h1 { font-size: 1.85rem; line-height: 1.22; margin: 0 0 0.36rem; }
-  .core { padding: 0.46rem 0.72rem; border-left-width: 0.28rem; font-size: 0.98rem; line-height: 1.5; }
-
-  /* Cue & Mnemonic Strip */
-  .prep-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.68rem; margin-top: 0.62rem; break-inside: avoid; }
-  .prep-box { padding: 0.5rem 0.68rem; border-radius: 0.38rem; border-top-width: 0.22rem; }
-  .prep-box-label { font-size: 0.86rem; margin-bottom: 0.18rem; }
-  .prep-box p { font-size: 0.92rem; line-height: 1.46; }
-
-  /* Section Headings */
-  .note-section { margin-top: 0.72rem; }
-  .pub-section { break-inside: avoid; }
-  .note-section > h2,
-  .note-diagram-card > h2,
-  .full-section > h2,
-  .recall-section > h2 { font-size: 1.15rem; margin: 0 0 0.42rem; padding-bottom: 0.22rem; border-bottom-width: 0.12rem; break-after: avoid; }
-  .sec-subtitle { font-size: 0.82rem; }
-
-  /* Diagrams (Figure 1 & Figure 2) */
-  .note-diagram-card { margin-top: 0.72rem; padding: 0.6rem 0.74rem; border-radius: 0.42rem; break-inside: avoid; }
-  .note-diagram-card .diagram-title-group strong { font-size: 0.96rem; }
-  .note-diagram-card .diagram-title-group .subtle { font-size: 0.84rem; }
-  .note-diagram-card .diagram-svg-wrap { padding: 0.36rem; border-radius: 0.35rem; }
-  .note-diagram-card svg { max-width: 100%; max-height: 24rem; }
-  .note-diagram-card .diagram-caption { font-size: 0.86rem; line-height: 1.45; margin-top: 0.34rem; }
-
-  /* Tables */
-  .note-table-wrap { overflow: visible; margin-top: 0.34rem; }
-  .note-table { font-size: 0.92rem; line-height: 1.46; }
-  .note-table th, .note-table td { padding: 0.38rem 0.54rem; }
-  .note-table thead th { font-size: 0.92rem; }
-  .note-table tr { break-inside: avoid; }
+  .note > section { margin-top: 1.25rem; }
+  .note-head { gap: 1rem; break-inside: avoid; }
+  .note-head h1 { font-size: 1.95rem; margin: 0.15rem 0 0.35rem; }
+  .metadata { font-size: 0.86rem; }
+  .core { font-size: 1rem; line-height: 1.68; max-width: none; }
+  .note h2 { font-size: 1.22rem; margin-bottom: 0.4rem; break-after: avoid; }
+  .note h2 small { font-size: 0.8rem; }
+  .note h3 { font-size: 1rem; break-after: avoid; break-inside: avoid; }
+  .note section > p, .note section li, .hn-myth p, .hn-guide p { line-height: 1.62; orphans: 2; widows: 2; }
+  .hn-intro { max-width: none; margin-bottom: 0.55rem; }
+  .hn-plate { margin-bottom: 0.65rem; break-inside: avoid; }
+  .hn-plate svg { max-width: 41rem; }
+  .hn-guide { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.45rem 1.4rem; }
+  .hn-guide li { break-inside: avoid; }
+  .hn-misread { margin-top: 0.5rem; break-inside: avoid; }
+  .hn-problem { break-after: avoid; margin-bottom: 0.3rem; line-height: 1.62; }
+  .steps li { break-inside: avoid; }
+  .steps li + li { margin-top: 0.15rem; }
+  .hn-check { margin-top: 0.35rem; break-inside: avoid; }
+  .hn-myth + .hn-myth, .hn-reminder { margin-top: 0.65rem; }
+  .hn-reminder { padding: 0.5rem 0.7rem; break-inside: avoid; }
+  .note-table { font-size: 0.95rem; line-height: 1.55; }
+  .note-table th, .note-table td { padding: 0.36rem 0.55rem; }
+  .note-table thead th { font-size: 0.84rem; padding-block: 0.2rem; }
   .note-table thead { display: table-header-group; }
-
-  .contrast-block { margin-top: 0.72rem; }
-  .contrast-title { font-size: 0.96rem; margin-bottom: 0.3rem; break-after: avoid; }
-  .pub-badge { font-size: 0.86rem; padding: 0.1rem 0.48rem; }
-  .pub-tag { font-size: 0.8rem; margin-top: 0.16rem; }
-
-  /* Full Sections */
-  .full-section { margin-top: 0.68rem; padding: 0.62rem 0.78rem; border-radius: 0.42rem; }
-  .full-section p { font-size: 0.94rem; line-height: 1.48; }
-  .full-section p + p { margin-top: 0.3rem; }
-  .deep-points { margin: 0 0 0.44rem; padding-left: 1.28rem; font-size: 0.93rem; line-height: 1.46; }
-  .deep-points li { break-inside: avoid; }
-
-  /* Exam Radar & Stacked Archetype Cards */
-  .exam-radar-bar { padding: 0.44rem 0.68rem; margin-bottom: 0.5rem; font-size: 0.9rem; line-height: 1.46; break-inside: avoid; }
-  .archetype-stack { gap: 0.5rem; margin-top: 0.38rem; }
-  .archetype-card { padding: 0.54rem 0.72rem; font-size: 0.93rem; line-height: 1.48; border-left-width: 0.28rem; break-inside: avoid; }
-  .archetype-card .arch-header { margin-bottom: 0.24rem; gap: 0.32rem 0.48rem; }
-  .archetype-card .arch-title { font-size: 1rem; }
-  .archetype-card .arch-timing { font-size: 0.82rem; padding: 0.08rem 0.45rem; }
-  .archetype-card .arch-sop { margin-top: 0.32rem; padding: 0.34rem 0.54rem; font-size: 0.91rem; line-height: 1.45; }
-
-  /* Dual Strip: Worked Example + Pitfall Defense */
-  .dual-strip { grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 0.68rem; margin-top: 0.68rem; }
-  .work-card, .pitfall-card { padding: 0.6rem 0.76rem; border-radius: 0.42rem; break-inside: avoid; }
-  .work-card h2, .pitfall-card h2 { font-size: 1.06rem; margin-bottom: 0.34rem; padding-bottom: 0.2rem; }
-  .work-card .ex-prompt { font-size: 0.94rem; line-height: 1.46; margin-bottom: 0.32rem; }
-  .steps { font-size: 0.92rem; line-height: 1.46; padding-left: 1.32rem; }
-  .steps li + li { margin-top: 0.2rem; }
-  .pitfall-card p { font-size: 0.93rem; line-height: 1.48; }
-  .pitfall-card .supp-tip { margin-top: 0.4rem; padding-top: 0.34rem; font-size: 0.88rem; }
-  .clinic-box { margin-top: 0.4rem; padding: 0.38rem 0.54rem; font-size: 0.86rem; line-height: 1.44; }
-
-  /* Authentic 5-Step Exam Practice */
-  .exam-worked-box { padding: 0.6rem 0.76rem; margin-top: 0.38rem; border-radius: 0.42rem; }
-  .exam-worked-stem { font-size: 0.96rem; line-height: 1.5; margin-bottom: 0.4rem; break-after: avoid; }
-  .exam-worked-opts { grid-template-columns: repeat(2, minmax(0, 1fr)); font-size: 0.93rem; gap: 0.28rem 0.7rem; margin-bottom: 0.44rem; break-inside: avoid; }
-  .exam-worked-opts li { padding: 0.24rem 0.5rem; }
-  .exam-steps-list { font-size: 0.92rem; line-height: 1.48; gap: 0.3rem; padding-left: 1.32rem; }
-  .exam-steps-list li { break-inside: avoid; }
-
-  /* Active Recall, Handwriting Lines & Spaced Repetition */
-  .recall-section { margin-top: 0.68rem; padding: 0.62rem 0.78rem; border-radius: 0.42rem; }
-  .questions { font-size: 0.95rem; line-height: 1.5; padding-left: 1.38rem; }
+  .note-table tr { break-inside: avoid; }
   .questions li { break-inside: avoid; }
-  .questions li + li { margin-top: 0.32rem; }
-  .options { font-size: 0.92rem; gap: 0.18rem 0.95rem; margin-top: 0.18rem; }
-  .quick-myth-box { margin-top: 0.52rem; padding: 0.44rem 0.64rem; font-size: 0.91rem; line-height: 1.46; break-inside: avoid; }
-  .writing-lines { display: block; margin-block: 0.42rem 0.54rem; break-inside: avoid; }
-  .writing-lines span { display: block; height: 1.75rem; border-bottom: 0.07rem dashed #8ca39d; }
-
-  .answer-panel { margin-top: 0.55rem; padding: 0.48rem 0.72rem; border-radius: 0.38rem; }
-  .answer-panel::details-content { content-visibility: visible; }
-  .answer-panel summary { list-style: none; font-size: 0.92rem; break-after: avoid; }
-  .answer-panel .answer-body { display: block !important; font-size: 0.9rem; line-height: 1.48; margin-top: 0.28rem; }
-  .answer-body > p { break-inside: avoid; }
-
-  .sr-bar { margin-top: 0.68rem; padding: 0.46rem 0.72rem; font-size: 0.88rem; border-radius: 0.38rem; break-inside: avoid; }
+  .questions li + li { margin-top: 0.4rem; }
+  .questions .options li { line-height: 1.55; margin: 0; }
+  .writing-lines { display: block; margin-block: 0.4rem 0.6rem; break-inside: avoid; }
+  .writing-lines span { display: block; height: 1.9rem; border-bottom: 0.07rem solid #c3cfca; }
+  .sr-bar { margin-top: 0.6rem; font-size: 0.9rem; break-inside: avoid; }
   .sr-checks { display: none; }
-  .sr-print-boxes { display: flex; flex-wrap: wrap; gap: 1rem; font-weight: 700; color: var(--ink); }
+  .sr-print-boxes { display: flex; flex-wrap: wrap; gap: 1rem; }
+  .answer-panel { margin-top: 0.9rem; padding: 0; border: 0; background: none; }
+  .answer-panel::details-content { content-visibility: visible; }
+  .answer-panel summary { list-style: none; font-size: 1.05rem; break-after: avoid; }
+  .answer-panel .answer-body { display: block !important; font-size: 0.92rem; margin-top: 0.2rem; }
+  .answer-body li + li { margin-top: 0.25rem; }
+  .note footer { margin-top: 1rem; padding-top: 0.4rem; font-size: 0.82rem; line-height: 1.5; break-inside: avoid; overflow-wrap: anywhere; }
 
-  /* Footer */
-  .note footer { margin-top: 0.78rem; padding-top: 0.5rem; font-size: 0.84rem; line-height: 1.46; break-inside: avoid; width: 100%; overflow-wrap: anywhere; }
-  .note footer p + p { margin-top: 0.2rem; }
+  /* 收緊行距，可少一頁時才使用 */
+  .is-compact.note > section { margin-top: 0.9rem; }
+  .is-compact .core, .is-compact.note section > p, .is-compact.note section li, .is-compact .hn-myth p, .is-compact .hn-guide p { line-height: 1.53; }
+  .is-compact .note-table { line-height: 1.48; }
+  .is-compact .note-table th, .is-compact .note-table td { padding-block: 0.27rem; }
+  .is-compact .hn-myth + .hn-myth, .is-compact .hn-reminder { margin-top: 0.45rem; }
+  .is-compact .writing-lines span { height: 1.55rem; }
+  .is-compact.note footer { margin-top: 0.6rem; }
 
   /* CAP Guide Print */
   .cap-group { margin: 0; }
@@ -523,4 +410,10 @@ body.recall-mode .recall-target.is-revealed { background: var(--accent-soft); co
   .cap-card h3 { font-size: 1.12rem; margin: 0.1rem 0 0.35rem; }
   .cap-card p, .cap-card .steps { font-size: 0.94rem; line-height: 1.5; }
   .cap-sources { font-size: 0.84rem; }
+}
+
+/* 手機：章節序號與標題同行 */
+@media screen and (max-width: 720px) {
+  .note h2 { display: block; }
+  .note h2 small { display: block; }
 }

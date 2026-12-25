@@ -72,10 +72,10 @@ test('2. Joyful Learning Quality Guard: Zero fake 80% stats & zero cartoon Blitz
   }
 });
 
-test('3. Interactive Labs Expansion: 14 labs across 8 subjects with multi-subject lesson deep links', () => {
-  assert.equal(LAB_CATALOG.length, 14);
+test('3. Interactive Labs Expansion: 17 labs across 9+ subjects with multi-subject lesson deep links', () => {
+  assert.ok(LAB_CATALOG.length >= 17, `Expected >= 17 labs, got ${LAB_CATALOG.length}`);
   const coveredSubjects = new Set(LAB_CATALOG.map(l => l.subject));
-  for (const s of ['math', 'physics', 'chemistry', 'biology', 'earth', 'english', 'civics', 'computing']) {
+  for (const s of ['math', 'chinese', 'physics', 'chemistry', 'biology', 'earth', 'english', 'civics', 'computing']) {
     assert.ok(coveredSubjects.has(s), `Missing lab coverage for subject ${s}`);
   }
   const labsSource = fs.readFileSync('dist/labs.js', 'utf8');
@@ -86,6 +86,9 @@ test('3. Interactive Labs Expansion: 14 labs across 8 subjects with multi-subjec
   assert.ok(getLabsForUnit(units.find(u => u.id === 'civics-5')).some(l => l.id === 'lab-supply'));
   assert.ok(getLabsForUnit(units.find(u => u.id === 'computing-1')).some(l => l.id === 'lab-search'));
   assert.ok(getLabsForUnit(units.find(u => u.id === 'math-19')).some(l => l.id === 'lab-prob'));
+  assert.ok(getLabsForUnit(units.find(u => u.id === 'math-10')).some(l => l.id === 'lab-pythagoras'));
+  assert.ok(getLabsForUnit(units.find(u => u.id === 'earth-11')).some(l => l.id === 'lab-plate'));
+  assert.ok(getLabsForUnit(units.find(u => u.id === 'chinese-4')).some(l => l.id === 'lab-rhetoric'));
 });
 
 test('4. Real-World Application Dataset & 4-Pillar Mastery Engine: 100% 188-unit coverage & clean rendering', () => {

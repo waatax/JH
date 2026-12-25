@@ -3,35 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="知行學院國中 108 課綱學霸重點講義（教科書級大字排版 × 雙視覺圖解 × 完整課綱與考題攻略），提供網頁版、A4 主版與 A3 等比放大版 PDF。">
-  <title>功、能量與簡單機械（A4 學霸重點講義）｜知行學院重點筆記</title>
+  <meta name="description" content="知行學院國中講義：每章一張主圖、逐步讀圖、附理由的例題與自測解答，提供網頁、A4 與 A3 放大版 PDF。">
+  <title>功、能量與簡單機械講義｜知行學院重點筆記</title>
   <link rel="stylesheet" href="../notes.css">
   <script src="../notes.js" defer></script>
 </head>
 <body>
 <a class="skip screen-only" href="#main">跳到主要內容</a>
 <header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
-  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 講義</span></a>
   <a href="../index.html#catalog">章節目錄</a>
   <a href="../index.html#downloads">A4 / A3 整冊下載</a>
   <a href="../cap.html">會考題型總覽</a>
-  <a href="../index.html#sources">均一與課綱依據</a>
+  <a href="../index.html#sources">參考資料</a>
   <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
 </nav></header>
 <main id="main" class="shell note-shell">
   <div class="note-toolbar screen-only">
     <div class="actions">
-      <a class="button" download href="../pdf/physics-6.pdf">⬇ 下載 A4 重點講義 PDF</a>
-      <a class="button outline" href="../a3/physics-6.html">🔍 切換 A3 放大版（141%）</a>
-      <a class="button outline" download href="../pdf-a3/physics-6.pdf">⬇ 下載 A3 放大版 PDF</a>
-      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
-      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+      <a class="button" download href="../pdf/physics-6.pdf">下載 A4 PDF</a>
+      <a class="button outline" href="../a3/physics-6.html">看 A3 放大版</a>
+      <a class="button outline" download href="../pdf-a3/physics-6.pdf">下載 A3 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>遮住重點</button>
+      <button class="button outline" type="button" id="print-note" hidden>列印</button>
     </div>
     <a href="../index.html?subject=physics#catalog" class="quiet">← 回理化・物理目錄</a>
   </div>
   <article class="note" data-note-id="physics-6" data-domain="自然科學">
-  <!-- Editorial Header -->
   <header class="note-head">
+    <div class="note-head-text">
+      <p class="metadata">理化・物理　國三上學期　近七年會考 12 題</p>
+      <h1>功、能量與簡單機械</h1>
+      <p class="core">力在位移方向的分量做功，方向相同時 W＝Fs。理想機械可省力但通常增加移動距離，不能憑空省功。能量可以轉換，總量遵守守恆。</p>
+    </div>
     <div class="note-head-icon"><svg class="subject-vector-icon" width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="理化・物理學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
     <rect x="2" y="2" width="60" height="60" rx="16" fill="#eff6ff" stroke="#1d4ed8" stroke-opacity="0.28" stroke-width="1.6"/>
 
@@ -42,318 +46,76 @@
         <circle cx="46" cy="24" r="3" fill="#1d4ed8"/>
 
   </svg></div>
-    <div class="note-head-text">
-      <div class="note-head-meta">
-        <span class="metadata">自然科學領域 · 理化・物理 · 國三上學期</span>
-        <span class="pill">核心章節講義</span>
-        <span class="pill">108 課綱 Ba-IV-5 · Ba-IV-7 · Eb-IV-7 · tr-IV-1</span>
-        <span class="pill cap-hot">🔥 會考近七年 12 題</span>
-      </div>
-      <h1>功、能量與簡單機械</h1>
-      <p class="core"><strong class="core-tag">核心直覺｜</strong>力在位移方向的分量做功，方向相同時 W＝Fs。理想機械可省力但通常增加移動距離，不能憑空省功。能量可以轉換，總量遵守守恆。</p>
-    </div>
   </header>
 
-  <!-- Learning Outpost: Symmetric 2-Column Cue & Mnemonic Strip -->
-  <div class="prep-strip" aria-label="康乃爾提取線索與記憶口訣">
-    <div class="prep-box">
-      <div class="prep-box-label">▸ 康乃爾提取線索・考場題眼</div>
-      <p>題幹出現「提重物水平等速行走做功多少」、「槓桿支點力臂力矩平衡」、「定滑輪 vs 動滑輪 vs 輪軸 vs 斜面」或「同爬一層樓誰的功率較大」。</p>
-    </div>
-    <div class="prep-box mnemonic-box">
-      <div class="prep-box-label">★ 學霸記憶口訣錨點</div>
-      <p><span class="recall-target">① 抓基準：做功的物理定義看仔細（W = F · s · cosθ；力與位移同向做正功） ② 分左右：省力對照做功，關鍵就在「功率物理意義」 ③ 避陷阱：小心「力臂不是任意量到施力點的長度；靜止提著物品時物品」別中計 ④ 穩驗算：最後代回「前提是兩力皆垂直槓桿且忽略桿重；若改斜拉，力臂需」拿滿分！</span></p>
-    </div>
-  </div>
-
-  <!-- FIGURE 1: Concept Structure Visual Diagram -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">01</span>視覺結構圖解（圖 1：建立核心直覺）</h2>
-
-    <div class="diagram-box">
-      <div class="diagram-header">
-        <span class="diagram-icon">📐</span>
-        <div class="diagram-title-group">
-          <strong>簡單機械與機械利益：動滑輪與斜面模型</strong>
-          <span class="subtle">功的原理：理想機械絕不省功（W＝F×s），省力必費時、省時必費力</span>
-        </div>
-      </div>
-      <div class="diagram-svg-wrap">
-        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="簡單機械與功的原理" xmlns="http://www.w3.org/2000/svg">
-    <rect width="540" height="210" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/>
-
-      <!-- Left: Pulley -->
-      <g transform="translate(50, 20)">
-        <rect x="0" y="0" width="200" height="165" rx="8" fill="var(--svg-card, #ffffff)" stroke="var(--svg-border, #d6dfd9)"/>
-        <text x="100" y="25" font-size="13" font-weight="800" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">動滑輪 (Movable Pulley)</text>
-        <circle cx="95" cy="75" r="22" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-teal, #2d5c48)" stroke-width="2"/>
-        <rect x="80" y="105" width="30" height="25" rx="3" fill="var(--svg-tint-amber, #fdf4e3)" stroke="var(--svg-amber, #c4821a)"/>
-        <text x="95" y="122" font-size="11" font-weight="700" fill="var(--svg-amber, #c4821a)" text-anchor="middle">W</text>
-        <line x1="95" y1="97" x2="95" y2="105" stroke="var(--svg-teal, #2d5c48)" stroke-width="1.8"/>
-        <!-- Rope -->
-        <line x1="73" y1="35" x2="73" y2="75" stroke="var(--svg-muted, #687b74)" stroke-width="2"/>
-        <path d="M 73 75 A 22 22 0 0 0 117 75" fill="none" stroke="var(--svg-muted, #687b74)" stroke-width="2"/>
-        <line x1="117" y1="75" x2="117" y2="40" stroke="var(--svg-muted, #687b74)" stroke-width="2"/>
-        <polygon points="117,35 113,43 121,43" fill="var(--svg-red, #b84735)"/>
-        <text x="140" y="42" font-size="11" font-weight="800" fill="var(--svg-red, #b84735)">F ＝ ½ W</text>
-        <text x="100" y="150" font-size="11" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">省力 50%，拉繩長度加倍 2h</text>
-      </g>
-      <!-- Right: Inclined Plane -->
-      <g transform="translate(280, 20)">
-        <rect x="0" y="0" width="210" height="165" rx="8" fill="var(--svg-card, #ffffff)" stroke="var(--svg-border, #d6dfd9)"/>
-        <text x="105" y="25" font-size="13" font-weight="800" fill="var(--svg-blue, #3b789e)" text-anchor="middle">斜面 (Inclined Plane)</text>
-        <polygon points="30,120 180,120 180,50" fill="var(--svg-tint-blue, #e8f3fa)" stroke="var(--svg-blue, #3b789e)" stroke-width="2"/>
-        <!-- Box on slope -->
-        <rect x="85" y="70" width="25" height="20" rx="2" transform="rotate(-25 97 80)" fill="var(--svg-tint-amber, #fdf4e3)" stroke="var(--svg-amber, #c4821a)" stroke-width="1.5"/>
-        <text x="105" y="138" font-size="11" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">斜面長 L ； 垂直高 h</text>
-        <text x="105" y="155" font-size="11" font-weight="800" fill="var(--svg-blue, #3b789e)" text-anchor="middle">拉力 F ＝ W × (h / L)</text>
-      </g>
-
-  </svg>
-      </div>
-      <p class="diagram-caption">動滑輪省力 1/2（施力為物重一半），但拉繩距離為物體上升高度的 2 倍；斜面施力 F＝物重 W × (高度 h / 長度 L)。</p>
-    </div>
-
+  <section class="hn-figure">
+    <h2><span class="hn-sec">一</span>省力，還是省距離<small>先看圖，再照編號讀</small></h2>
+    <p class="hn-intro">用開瓶器、推斜坡、搭電扶梯，都像在和大自然商量：我想少用一點力，它便要我多走一點路。機械能改變力的大小與方向，卻不能憑空多給能量。看懂這筆交換，槓桿、滑輪與斜面就不再是三套公式。</p>
+    <figure class="hn-plate"><svg class="concept-svg" viewBox="0 0 540 246" width="100%" style="height:auto" role="img" aria-label="省力，還是省距離" xmlns="http://www.w3.org/2000/svg"><rect x=".6" y=".6" width="538.8" height="244.8" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/><polygon points="142,112 130,136 154,136" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-teal, #2d5c48)" stroke-width="2" stroke-linejoin="round"/><line x1="28" y1="118" x2="254" y2="104" stroke="var(--svg-ink, #1e3831)" stroke-width="4"/><rect x="38" y="86" width="34" height="30" rx="7" fill="var(--svg-tint-amber, #fdf4e3)" stroke="var(--svg-amber, #a8690c)" stroke-width="1.6"/><text x="55" y="106" font-size="14" font-weight="700" fill="var(--svg-amber, #a8690c)" text-anchor="middle">60</text><line x1="232" y1="106" x2="232" y2="158" stroke="var(--svg-red, #b03f2e)" stroke-width="3"/><polygon points="232,158 226.3,147.2 237.7,147.2" fill="var(--svg-red, #b03f2e)"/><text x="232" y="176" font-size="13" font-weight="700" fill="var(--svg-red, #b03f2e)" text-anchor="middle">施力 F</text><line x1="56" y1="146" x2="142" y2="146" stroke="var(--svg-amber, #a8690c)" stroke-width="1.6"/><polygon points="142,146 133.4,150.4 133.4,141.6" fill="var(--svg-amber, #a8690c)"/><polygon points="56,146 64.6,141.6 64.6,150.4" fill="var(--svg-amber, #a8690c)"/><line x1="142" y1="146" x2="222" y2="146" stroke="var(--svg-red, #b03f2e)" stroke-width="1.6"/><polygon points="222,146 213.4,150.4 213.4,141.6" fill="var(--svg-red, #b03f2e)"/><polygon points="142,146 150.6,141.6 150.6,150.4" fill="var(--svg-red, #b03f2e)"/><text x="98" y="164" font-size="12" font-weight="700" fill="var(--svg-amber, #a8690c)" text-anchor="middle">抗力臂 1</text><text x="182" y="164" font-size="12" font-weight="700" fill="var(--svg-red, #b03f2e)" text-anchor="middle">施力臂 2</text><text x="142" y="84" font-size="13" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">支點</text><text x="142" y="28" font-size="14" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">槓桿平衡：F × 2 ＝ 60 × 1</text><text x="142" y="52" font-size="15" font-weight="700" fill="var(--svg-red, #b03f2e)" text-anchor="middle">F ＝ 30 N</text><text x="142" y="206" font-size="12.5" fill="var(--svg-ink, #1e3831)" text-anchor="middle">力臂＝支點到力作用線的垂直距離</text><polygon points="300,140 500,140 500,60" fill="var(--svg-tint-blue, #e8f3fa)" stroke="var(--svg-blue, #2f6c93)" stroke-width="2" stroke-linejoin="round"/><polygon points="374,96 404,84 412,104 382,116" fill="var(--svg-tint-amber, #fdf4e3)" stroke="var(--svg-amber, #a8690c)" stroke-width="2" stroke-linejoin="round"/><line x1="414" y1="88" x2="456" y2="71" stroke="var(--svg-red, #b03f2e)" stroke-width="2.6"/><polygon points="456,71 448.6,79.8 444.6,69.9" fill="var(--svg-red, #b03f2e)"/><text x="380" y="72" font-size="12.5" font-weight="700" fill="var(--svg-red, #b03f2e)" text-anchor="middle">施力</text><text x="396" y="158" font-size="12.5" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">斜面長 L</text><text x="514" y="104" font-size="12.5" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">高 h</text><rect x="290" y="172" width="234" height="60" rx="7" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-teal, #2d5c48)" stroke-width="1.6"/><text x="407" y="188" font-size="13" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">理想時：施力×L ＝ 物重×h</text><text x="407" y="206.7" font-size="13" fill="var(--svg-ink, #1e3831)" text-anchor="middle">力變小，距離就變長</text><text x="407" y="225.3" font-size="13" fill="var(--svg-ink, #1e3831)" text-anchor="middle">功不能省</text><circle cx="160" cy="98" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="160" y="102.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">1</text><circle cx="222" cy="134" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="222" y="138.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">2</text><circle cx="346" cy="92" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="346" y="96.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">3</text><circle cx="290" cy="172" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="290" y="176.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">4</text></svg></figure>
+    <ol class="hn-guide" aria-label="照著編號讀圖"><li><span class="hn-no" aria-hidden="true">1</span><p><strong>先找到支點</strong>　<span class="recall-target">槓桿繞支點轉動，支點本身的力不產生轉動效果。剪刀的支點在中間，開瓶器與筷子可能在一端，形狀不同，找法相同。</span></p></li><li><span class="hn-no" aria-hidden="true">2</span><p><strong>力臂要畫垂線</strong>　<span class="recall-target">當力斜著拉，力臂不是桿長，而是支點到力線的垂直距離。垂直施力時力臂最大，因此最容易轉動。</span></p></li><li><span class="hn-no" aria-hidden="true">3</span><p><strong>斜面長一點，力就小一點</strong>　<span class="recall-target">沿斜面拉上去，距離變長。若有摩擦，實際施力要再增加，部分能量變成熱，得到的有用功會少於輸入功。</span></p></li><li><span class="hn-no" aria-hidden="true">4</span><p><strong>提著不動，沒有做功</strong>　<span class="recall-target">功等於力乘上沿力方向的位移。書包靜止在肩上，手很累，但對書包做功為零；把它往上提，重力反方向的施力才做功。</span></p></li></ol>
+    <p class="hn-misread"><b>容易看成</b>用斜面推箱子，做的功會變少。</p><p class="hn-misread is-right"><b>其實是</b>力變小，路卻變長，理想情形下乘起來一樣；若有摩擦，總共要做的功反而更多。</p>
   </section>
 
-  <!-- Core Knowledge Comparison Table + Concept Contrasts -->
-  <section class="note-section">
-    <h2><span class="sec-num">02</span>章節核心重點完整比較表<span class="sec-subtitle">108 課綱關鍵定義 × 課本實例</span></h2>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:21%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:34%;">課本實例與應用</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">做功的物理定義</th><td><span class="recall-target">W = F · s · cosθ；力與位移同向做正功 (W&gt;0)；反向做負功 (W&lt;0)；垂直做功為零 (W=0)</span></td><td><span class="recall-target">背書包水平等速行走，垂直向上支撐力不做功；手提水桶等速上樓梯，向上拉力做正功</span></td></tr><tr><th scope="row">功率物理意義</th><td><span class="recall-target">功率 P = W / t，代表單位時間內所做的功，即做功的快慢速率</span></td><td><span class="recall-target">單位為瓦特 (W = J/s)；1 馬力約 746 W；兩起重機做相同的功，耗時較短者輸出功率較大</span></td></tr><tr><th scope="row">槓桿原理與力矩平衡</th><td><span class="recall-target">力矩 L = 力 × 力臂；順時針力矩 = 逆時針力矩時維持轉動平衡</span></td><td><span class="recall-target">省力槓桿（動力臂 &gt; 抗力臂，如開瓶器、剪鐵皮剪刀）；費力槓桿（動力臂 &lt; 抗力臂，如鑷子、掃帚）</span></td></tr><tr><th scope="row">機械功不省原則</th><td><span class="recall-target">使用任何輪軸、滑輪、斜面等簡單機械均無法省功；省力必費距離，省距離必費力</span></td><td><span class="recall-target">斜面高度 h、長度 L：拉力 F = W·(h/L)，斜面越平緩 (L 越大) 越省力，但推動距離等比例增加</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="contrast-block">
-      <div class="contrast-title">▲ 易混觀念紅綠燈辨析（考場最常搞混的成對概念）</div>
-      <div class="note-table-wrap">
-        <table class="note-table contrast-table">
-          <thead><tr><th style="width:23%;">易混成對概念</th><th style="width:45%;">關鍵分界與辨析</th><th style="width:32%;">經典對照實例</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">力對物體「做正功・做負功・不做功（W＝0）」三大判準</th><td><span class="recall-target">① 正功（W＞0）：力與位移同方向（使物體加速增加動能或抬高增位能）；② 負功（W＜0）：力與位移反方向（如摩擦力、煞車力，消耗力學能）；③ 不做功（W＝0）三大經典情況：沒有施力（F＝0）、推不動沒移動（S＝0）、施力方向與位移方向互相垂直（θ＝90°），例如手提水桶走平路、單擺擺線拉力、衛星繞地球的萬有引力（向心力永遠 ⊥ 切線速度，做功恆為 0！）！</span></td><td><span class="recall-target">功的單位是焦耳（J＝N·m）；功率則是「做功快慢（P ＝ W ÷ t）」，單位是瓦特（W＝J/s）！同重物搬上三樓，慢慢走與跑步上樓「對物體做的重力功完全相同」，但跑步花的時間短，故功率較大！</span></td></tr><tr><th scope="row">力矩（τ ＝ F × d_⊥，讓物體轉動）vs. 功（W ＝ F × S_∥，讓物體移動）</th><td><span class="recall-target">兩者單位都貌似「力×長度」，但幾何方向完全相反：功取與位移平行的分量；力矩（槓桿原理）取支點到力作用線的垂直距離（力臂 d_⊥）！順時針總力矩＝逆時針總力矩時達轉動平衡（靜止或等速轉動）。注意：靜止不動必須同時滿足「合力＝0」且「合力矩＝0」！</span></td><td><span class="recall-target">門把為什麼裝在遠離門軸（支點）的外側？為了最大化「垂直力臂 d_⊥」，用極小推力就能產生足夠開門的力矩！施力線若剛好通過支點，力臂＝0，力矩＝0，怎麼推門都不會轉！</span></td></tr><tr><th scope="row">四大簡單機械省力比對照（槓桿・滑輪・輪軸・斜面）</th><td><span class="recall-target">不計摩擦與機械自重時皆遵守功的原理（F_施×S_施＝W_物×h_物）：① 定滑輪：不省力也不費力（F＝W），僅改變施力方向；② 動滑輪：省力一半（F＝W/2），但拉繩距離變 2 倍（S＝2h）！③ 輪軸：施力在大輪上省力（F×R＝W×r，如方向盤、螺絲起子）；施力在小軸上費力但省時／放大轉動距離（如竹蜻蜓、擀麵棍）；④ 光滑斜面：斜面長 L、高 h → 推力 F ＝ W × (h / L)，越平緩（L 越長）越省力，但推的距離越長，總做功皆等於 W·h！</span></td><td><span class="recall-target">記住「有重量的動滑輪」考點：若動滑輪本身重 W_輪，則拉繩力變為 F ＝ (W_物 ＋ W_輪) ÷ 2（不計繩重摩擦），但拉繩距離依然是物體上升高度的 2 倍！</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+  <section class="hn-worked">
+    <h2><span class="hn-sec">二</span>看著圖，解一題</h2>
+    <p class="hn-problem">用 40 N 的力沿 5 公尺斜面，把重 90 N 的箱子推到 2 公尺高，輸入、有用與損失的功各多少？</p>
+    <ol class="steps"><li><span class="recall-target">輸入功是 40×5＝200 焦耳。</span></li><li><span class="recall-target">箱子增加重力位能 90×2＝180 焦耳，這是有用的功。</span></li><li><span class="recall-target">相差 20 焦耳，主要因摩擦變成熱。</span></li></ol>
+    <p class="hn-check"><b>回頭檢查</b>效率是 180÷200＝90%。若算出有用功大於輸入，表示測量或計算有誤，因為機械不能創造能量。</p>
   </section>
 
-  <!-- 3-Publisher Comparison Horizontal Matrix -->
-  <section class="note-section pub-section">
-    <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材焦點對照</h2>
-    <div class="note-table-wrap">
-      <table class="note-table pub-table">
-        <thead><tr><th style="width:28%;">版本與編排焦點</th><th style="width:72%;">課本切入重點與學習提醒</th></tr></thead>
-        <tbody>
-          <tr><td><span class="pub-badge knsh">康軒</span><span class="pub-tag">從實例理解</span></td><td>做功的物理定義：W = F · s · cosθ；力與位移同向做正功 (W&gt;0)；反向做負功 (W&lt;0)；垂直做功為零 (W=0)。</td></tr><tr><td><span class="pub-badge hl">翰林</span><span class="pub-tag">比較判準</span></td><td>功率 P = W / t，代表單位時間內所做的功，即做功的快慢速率｜實例與界線：單位為瓦特 (W = J/s)；1 馬力約 746 W。</td></tr><tr><td><span class="pub-badge nani">南一</span><span class="pub-tag">動手推理</span></td><td>解題三步思維鏈：右側力矩＝20×0.3＝6 N·m。 ➔ 左右轉動方向相反，平衡時 F×0.6＝6，因此 F＝10 N。</td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section>
+    <h2><span class="hn-sec">三</span>重點整理<small>規則、意思與例子</small></h2>
+    <table class="note-table">
+      <thead><tr><th style="width:20%">項目</th><th style="width:44%">規則與意思</th><th>例子</th></tr></thead>
+      <tbody><tr><th scope="row">做功的物理定義</th><td><span class="recall-target">W = F · s · cosθ；力與位移同向做正功 (W&gt;0)；反向做負功 (W&lt;0)；垂直做功為零 (W=0)</span></td><td>背書包水平等速行走，垂直向上支撐力不做功；手提水桶等速上樓梯，向上拉力做正功</td></tr><tr><th scope="row">功率物理意義</th><td><span class="recall-target">功率 P = W / t，代表單位時間內所做的功，即做功的快慢速率</span></td><td>單位為瓦特 (W = J/s)；1 馬力約 746 W；兩起重機做相同的功，耗時較短者輸出功率較大</td></tr><tr><th scope="row">槓桿原理與力矩平衡</th><td><span class="recall-target">力矩 L = 力 × 力臂；順時針力矩 = 逆時針力矩時維持轉動平衡</span></td><td>省力槓桿（動力臂 &gt; 抗力臂，如開瓶器、剪鐵皮剪刀）；費力槓桿（動力臂 &lt; 抗力臂，如鑷子、掃帚）</td></tr><tr><th scope="row">機械功不省原則</th><td><span class="recall-target">使用任何輪軸、滑輪、斜面等簡單機械均無法省功；省力必費距離，省距離必費力</span></td><td>斜面高度 h、長度 L：拉力 F = W·(h/L)，斜面越平緩 (L 越大) 越省力，但推動距離等比例增加</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- Deep Supplement & Boundary Verification Table (Core Units) -->
-  <section class="full-section">
-    <h2><span class="sec-num">04</span>深度補充與邊界檢核：有效分力做功判別、槓桿垂直力臂幾何與滑輪組省力不省功</h2>
-    <ul class="deep-points">
-      <li>機械功定義 W＝F∥×s（單位：1 J＝1 N·m，切記將公克重 gw 先換算為牛頓 N、公分 cm 換算為公尺 m！）；當施力方向與運動位移方向互相垂直（如手提水桶在水平走廊等速前進、地球萬有引力對正圓軌道衛星），做功必為 0 J。</li><li>力矩 τ＝F×d⊥ 中，力臂 d⊥ 是「支點到力作用線（可無限延伸）的垂直距離」，絕非支點到施力點的桿長！當施力不垂直於槓桿（夾角 30°）時，有效力臂縮短為桿長的一半，欲維持力矩平衡則所需施力加倍。</li><li>理想簡單機械遵守功能原理（輸入功＝輸出功）：定滑輪相當於等臂槓桿（F＝W，拉繩長 s＝上升高 h，只改變施力方向）；單一理想動滑輪支點在邊緣相當於抗力臂為施力臂一半（F＝W/2，s＝2h，若計動滑輪重 W₀ 則 F＝(W＋W₀)/2）。</li>
-    </ul>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">水平提重物做功</th><td><span class="recall-target">手向上施力 50 N 提書包，沿水平路面等速走 20 m</span></td><td><span class="recall-target">提力向上、位移水平，兩者夾角 90°，手對書包做功 W＝0 J</span></td></tr><tr><th scope="row">斜向推拉槓桿</th><td><span class="recall-target">長 1.0 m 輕桿一端為支點，末端施力與桿夾 30° 角</span></td><td><span class="recall-target">垂直力臂 d⊥＝1.0×sin30°＝0.5 m，力矩 τ＝F×0.5 N·m</span></td></tr><tr><th scope="row">動滑輪計輪重</th><td><span class="recall-target">動滑輪重 10 N，下方掛 90 N 重物等速拉升 2 m（無摩擦）</span></td><td><span class="recall-target">繩端拉力 F＝(90＋10)÷2＝50 N，拉繩長 s＝4 m，手做功 200 J</span></td></tr><tr><th scope="row">斜面機械效率</th><td><span class="recall-target">沿長 5 m、高 2 m 粗糙斜面用 100 N 推升 200 N 木箱</span></td><td><span class="recall-target">手做功 W入＝500 J，增加位能 W出＝400 J，克服摩擦生熱 100 J</span></td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section>
+    <h2><span class="hn-sec">四</span>示範與推理<small>左邊寫步驟，右邊說理由</small></h2>
+    <p class="hn-problem">一根均勻木棒長 4 m、自身重量 80 N（重心位於正中央），在距左端 1 m 處架設支點。另有一個 100 N 重物掛在距左端 3.5 m 處。今欲於右端（距左端 4 m 處）用細繩向右上方以與木棒夾 30° 角施力 F 拉住，使木棒保持水平靜止平衡（提示：30°-60°-90° 直角三角形邊長比為 1：√3：2）。求所需拉力 F 的大小。</p>
+    <table class="note-table hn-steps">
+      <thead><tr><th style="width:52%">步驟</th><th>為什麼可以這樣做</th></tr></thead>
+      <tbody><tr><td><b class="hn-step-no">1</b>標定所有外力與各自作用點座標：以左端為 0 m，支點在 1 m；均勻木棒自重 80 N 向下作用於中央 2 m 處；外掛重物 100 N 向下作用於 3.5 m 處；拉力 F 沿 30° 斜向右上方作用於 4 m 處。</td><td><span class="recall-target">均勻物體的重量不可省略，必須集中畫在幾何中心，否則會少算一個關鍵力矩；先把座標統一可大幅降低加減出錯機率。</span></td></tr><tr><td><b class="hn-step-no">2</b>計算使木棒傾向順時針轉動的兩項力矩：木棒自重距支點右側 2−1＝1 m，力矩為 80×1＝80 N·m；重物距支點右側 3.5−1＝2.5 m，力矩為 100×2.5＝250 N·m；順時針總力矩為 80＋250＝330 N·m。</td><td><span class="recall-target">先判斷沒有拉力時木棒會往哪邊倒，就能確定順逆時針歸屬；兩項重量皆垂直向下且在支點右側，力臂就是水平座標差。</span></td></tr><tr><td><b class="hn-step-no">3</b>求出斜向拉力 F 的有效垂直力臂 d<sub>F</sub>：右端距支點水平距離為 4−1＝3 m，將拉力作用線延長後從支點作垂線，構成斜邊 3 m 的 30°-60°-90° 直角三角形，對邊垂直距離為 3÷2＝1.5 m。</td><td><span class="recall-target">直接把 3 m 代作力臂是最常見錯法；斜拉時只有垂直於力作用線的垂距才是力臂，利用特殊直角三角形比值即可精準算出 1.5 m。</span></td></tr><tr><td><b class="hn-step-no">4</b>依靜力平衡列出逆時針力矩等於順時針力矩：右端向上拉造成逆時針轉動趨勢，故 F×1.5＝330，解得拉力 F＝330÷1.5＝220 N。</td><td><span class="recall-target">木棒維持水平不轉動代表淨力矩為零；驗算若改為垂直上拉（90°），所需力為 330÷3＝110 N，斜成 30° 後力臂減半，所需拉力確實加倍成 220 N。</span></td></tr></tbody>
+    </table>
+    <p class="hn-check"><b>帶走一句</b>處理非等臂且含棒重的槓桿題，一律照「標支點與重心 → 算各力距支點座標差 → 遇斜力先找垂直力臂 → 順時針等於逆時針」四步走，就不會漏掉棒重或誤代斜長。</p>
   </section>
 
-  <!-- FIGURE 2: Exam-Solving Decision & Strategy Flowchart SVG -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">05</span>考場破題心智路線圖（圖 2：題型分流與解題決策）</h2>
-    <div class="diagram-box">
-    <div class="diagram-header">
-      <div class="diagram-title-group">
-        <strong>功、能量與簡單機械 · 考場解題四步心智路線圖</strong>
-        <span class="subtle">考場反射路徑：抓題眼 ➔ 分流題型 ➔ 套用破題策略 ➔ 避坑驗算</span>
-      </div>
-    </div>
-    <div class="diagram-svg-wrap">
-      <svg class="exam-flow-svg" viewBox="0 0 640 311.2" width="100%" style="height:auto" role="img" aria-label="功、能量與簡單機械 考場解題四步心智路線圖" xmlns="http://www.w3.org/2000/svg">
-        <rect x="1" y="1" width="638" height="309.2" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
-
-    <g transform="translate(14, 14)">
-      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#1a6345" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e7f5ee"/>
-      <rect y="22" width="290" height="10" fill="#e7f5ee"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1a6345"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">01</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#1a6345">審題抓題眼（題幹關鍵訊號）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">題幹出現「提重物水平等速行走做功多少」</tspan><tspan x="11" dy="18">、「槓桿支點力臂力矩平衡」、「定滑輪</tspan><tspan x="11" dy="18">vs 動滑輪 vs 輪軸 vs 斜面」或「同爬</tspan><tspan x="11" dy="18">一層樓誰的功率較大」。</tspan>
-      </text>
-    </g><path d="M 308 92 L 327 92" stroke="#1a6345" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,92 325,87 325,97" fill="#1a6345"/>
-    <g transform="translate(336, 14)">
-      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#1d588a" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e8f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1d588a"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">02</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#16466f">鎖定必考題型（段考 × 會考）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">1. 物理作功為正、為負或為零的生活情</tspan><tspan x="11" dy="18">境快篩</tspan><tspan x="11" dy="18">2. 槓桿轉動平衡、斜向施力垂直力臂與</tspan><tspan x="11" dy="18">省力／費力工具分類</tspan><tspan x="11" dy="18">3. 定滑輪、動滑輪、輪軸與光滑斜面之</tspan><tspan x="11" dy="18">施力、拉繩長與作功比較</tspan>
-      </text>
-    </g><path d="M 481 171.2 L 481 181.2 L 159 181.2 L 159 185.2" fill="none" stroke="#1d588a" stroke-width="2" stroke-linejoin="round"/><polygon points="159,191.2 154,183.2 164,183.2" fill="#1d588a"/>
-    <g transform="translate(14, 193.2)">
-      <rect width="290" height="104" rx="10" fill="#ffffff" stroke="#1c6b48" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f6ef"/>
-      <rect y="22" width="290" height="10" fill="#e8f6ef"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1c6b48"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">03</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#155237">核心破題路徑（出手 SOP）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">算功 W＝F×s 先檢查「力與位移是否平</tspan><tspan x="11" dy="18">行」：若力與位移垂直（如提水桶水平走、</tspan><tspan x="11" dy="18">單擺擺繩張力、向心力）。</tspan>
-      </text>
-    </g><path d="M 308 245.2 L 327 245.2" stroke="#c97b1e" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,245.2 325,240.2 325,250.2" fill="#c97b1e"/>
-    <g transform="translate(336, 193.2)">
-      <rect width="290" height="104" rx="10" fill="#ffffff" stroke="#c97b1e" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#fdf3e2"/>
-      <rect y="22" width="290" height="10" fill="#fdf3e2"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#9a5208"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">04</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#7d4105">紅燈避坑防線（必檢驗算）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">力臂不是任意量到施力點的長度；靜止提</tspan><tspan x="11" dy="18">著物品時物品沒有位移，不對它做機械功。</tspan>
-      </text>
-    </g>
-      </svg>
-    </div>
-  </div>
+  <section class="hn-myths">
+    <h2><span class="hn-sec">五</span>常見的想法，哪裡不對</h2>
+    <div class="hn-myth"><h3>只要物體受到力的作用，而且確實往前移動了一段距離，這個外力就一定對物體做了正功。</h3><p>在光滑水平桌面上用細繩綁著 2 公斤鐵球做等速率圓周運動，半徑 0.5 公尺、繩子張力固定 16 牛頓。鐵球明明不斷受力且繞了一大圈移動 3.14 公尺，但張力始終指向圓心，每一瞬間都垂直於鐵球的切線位移，因此繞完整圈下來，張力對鐵球做的功是 0 焦耳。又例如煞車滑行的汽車，摩擦力方向與前進方向完全相反，做的是負功。</p><p class="hn-why"><b>原因</b>機械功的完整判斷式看「力在位移方向上的投影分量」。同向時力量替物體灌注能量，做正功；反向時力量抽離物體動能，做負功；一旦夾角恰好 90°，位移方向完全沒有力的分量，該力就無法改變物體沿移動方向的速率，做功必為零。單純看到 F≠0 與 s≠0，卻漏檢視兩者夾角關係，正是考場最常見的判斷盲點。</p></div><div class="hn-myth"><h3>像鑷子、筷子、掃把這類費力槓桿既要出比較大的力又不划算，日常生活中完全沒有存在價值。</h3><p>想像一下拿掃把掃走廊：上方手握處當支點，下方手握點距支點 0.3 公尺，掃把頭距支點 1.2 公尺，力臂比是 1：4。你雖然必須出 4 倍的力氣，但下方手腕只需輕鬆擺動 0.1 公尺，掃頭就能橫掃過 0.4 公尺的地面，掃除效率大大提升。同樣道理，夾取晶片或細刺時用鑷子，才能用指尖細微動作精準控制前端夾力與移動範圍。</p><p class="hn-why"><b>原因</b>由槓桿平衡 F₁×d₁＝F₂×d₂ 可知，施力臂 d₁ 小於抗力臂 d₂ 時確實會費力（F₁＞F₂）。但槓桿是剛體，繞支點轉過同一角度時，兩點移動的弧長正比於半徑，也就是位移比 s₁：s₂＝d₁：d₂。所以這類槓桿換來的是「省時」與「放大操作距離」，總輸出功依舊等於輸入功，專攻需要靈活度或快速擺幅的任務。</p></div><div class="hn-myth"><h3>動滑輪能把所需拉力減半，所以用動滑輪把重物吊上三樓，比直接用繩子拉省了一半的功。</h3><p>把 60 牛頓的水泥袋垂直拉高 4 公尺，直接拉只需拉出 4 公尺繩子，做功 60×4＝240 焦耳。換成理想動滑輪後，拉力降為 30 牛頓，但因兩股向上繩段必須同時縮短 4 公尺，手部得往上拉出 8 公尺繩長，總做功 30×8＝240 焦耳，毫無減少。若真實動滑輪自身重 10 牛頓，拉力升至 (60＋10)÷2＝35 牛頓，做功達 280 焦耳。</p><p class="hn-why"><b>原因</b>動滑輪的本質是移動式槓桿，支點落在固定端繩索相切處，抗力位於輪心，施力在另一端邊緣，施力臂恆為抗力臂的 2 倍。這使兩段繩子平均分攤物重而省力一半，代價卻是自由端移動距離必須加倍（s＝2h）。只要忽略摩擦，W<sub>施</sub>＝(W÷2)×(2h)＝Wh，機械功不省；現實中多了滑輪重與軸承摩擦，耗功只會更多。</p></div>
+    <p class="hn-reminder"><b>本章提醒</b>力臂不是任意量到施力點的長度；靜止提著物品時物品沒有位移，不對它做機械功。</p>
   </section>
 
-  <!-- School Midterm & CAP Exam Archetypes (Full-Width Stacked Cards) -->
-  <section class="full-section" id="cap-prep">
-    <h2><span class="sec-num">06</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
-    <div class="exam-radar-bar">
-      <p><strong>【命題定位】</strong>近七年會考（109～115）考查 7 次 · 九上第三次段考絕對主力考點（國三上 · 第三次段考）</p>
-      <p><strong>【會考實況】</strong>依 109–115 年會考題目與單元對應整理，本單元「功、能量與簡單機械」七年累計出題 12 題（111–115 年官方統計平均通過率約 54%），年度分布為 109年2題、110年2題、111年2題、112年1題、113年1題、114年1題、115年3題。</p>
-      <p><strong>【核心破題心法】</strong><span class="recall-target">算功 W＝F×s 先檢查「力與位移是否平行」：若力與位移垂直（如提水桶水平走、單擺擺繩張力、向心力），作功必為 0！算力矩 L＝F×d 先從支點向「力的延長線」畫直角找垂直力臂 d；所有無摩擦簡單機械皆遵守「施力作功 ＝ 物體增加的重力位能 mgh（省幾倍力，繩子就要多拉幾倍長）」。</span></p>
-    </div>
-    <div class="archetype-stack">
-      <div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 I</span>
-          <strong class="arch-title">物理作功為正、為負或為零的生活情境快篩</strong>
-          <span class="arch-timing">九上第三次段考基礎必考觀念題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：W ＝ F × s（同向作正功、反向如摩擦力作負功）；當位移 s＝0（推牆不動、舉重選手舉著槓鈴靜止定格）或施力 F 與位移 s 互相垂直（提重物水平走時提力向上、位移水平；圓周運動向心力恆垂直切線速度）時，該力作功嚴格等於 0 J！</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步畫出「該指定力 F 的箭頭方向」與「物體位移 s 的箭頭方向」 ➔ 第 2 步檢查 s 是否為 0 或兩箭頭夾 90°（是則 W＝0） ➔ 第 3 步同向用 ＋F·s（注意單位換成牛頓 N 與公尺 m 得焦耳 J），反向用 −F·s。</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 II</span>
-          <strong class="arch-title">槓桿轉動平衡、斜向施力垂直力臂與省力／費力工具分類</strong>
-          <span class="arch-timing">九上第三次段考核心計算題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：合力矩＝0 時順時針力矩和＝逆時針力矩和（F₁d₁ ＝ F₂d₂）；力臂 d 是支點到「力作用線的垂直距離」而非到施力點的桿長；施力臂 ＞ 抗力臂時省力費時（如開瓶器、獨輪車、拔釘器），施力臂 ＜ 抗力臂時費力省時（如筷子、掃把、麵包夾、釣魚竿）。</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步先在圖上圈出固定轉軸「支點 O」 ➔ 第 2 步自支點向各力作用線作垂線量出真實力臂 d₁、d₂ ➔ 第 3 步列順時針力矩＝逆時針力矩求解。</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 III</span>
-          <strong class="arch-title">定滑輪、動滑輪、輪軸與光滑斜面之施力、拉繩長與作功比較</strong>
-          <span class="arch-timing">九上第三次段考與會考整合壓軸題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識（不計摩擦與滑輪重）：① 定滑輪為等臂槓桿（F＝W，拉繩長＝h，只改施力方向不省力）；② 單一動滑輪為抗力點在中間的省力槓桿（F＝W/2，拉繩長＝2h）；③ 光滑斜面長 L、高 h 時，由功能原理 F×L ＝ W×h 得 F ＝ W×(h/L)；④ 四種方法施力作功通通等於 W×h（簡單機械絕不省功）！</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步看到「不計摩擦與滑輪重抬升同高 h」直接鎖定「各裝置作功全部相等＝mgh」 ➔ 第 2 步用「省幾倍力就拉幾倍長（F·s＝W·h）」秒算各裝置施力 ➔ 第 3 步若計入動滑輪重量 W_輪，動滑輪施力修正為 (W＋W_輪)/2。</span></p>
-      </div>
-    </div>
+  <section>
+    <h2><span class="hn-sec">六</span>遇到題目，怎麼選方法<small>從題目的線索開始</small></h2>
+    <table class="note-table hn-choose">
+      <thead><tr><th style="width:27%">題目這樣說</th><th style="width:43%">可以這樣做</th><th>別和什麼弄混</th></tr></thead>
+      <tbody><tr><th scope="row">題幹出現「提著書包走」「等速推車」「圓周運動」「靜止舉重」並詢問某力做功多少或正負號時</th><td>第一步圈出題目究竟問「哪一個力」做的功（是人推力、摩擦力、重力還是合力），切勿混為一談。第二步標出受力物體實際移動的位移向量 s，確認 s 是否為零。第三步比較力與位移方向：同向或有同向分量為正功（＋Fs）；反向或有反向分量為負功（−Fs）；彼此嚴格垂直（90°）或 s＝0 時，一律判定為零功（0 J）。</td><td>易與「生物感覺很累」及「合力做功」混淆。物體等速滑行時「合力做功為零」，但這不代表個別力都做零功——推力做正功，摩擦力同時做等量負功，兩者恰好抵消；只有該力單獨垂直於位移時才算零功。</td></tr><tr><th scope="row">題目提到「均勻木棒」「轉軸支點」「斜向拉繩夾角」「最小施力」或「剛好撬起」等平衡描述時</th><td>第一步找出不會移動的轉軸支點 O。第二步檢查槓桿本身是否寫「均勻」或「忽略重量」：若寫均勻且給質量，務必在棒中央補畫向下的重量向量。第三步對每個力延長其作用線，由 O 作垂線算出真實力臂 d⊥；題目若問「最小施力」，力臂就必須選支點到施力點的最長距離（垂直棒身）。第四步將順時針力矩總和與逆時針力矩總和列等式求解。</td><td>易與「力的平衡（向上＝向下）」混淆。剛體不傾倒同時需要合力為零與淨力矩為零；若只算上下力平衡會漏掉位置分布，且若支點提供未知支撐力，把轉軸設為參考點就能直接讓支撐力的力臂歸零而免算它。</td></tr><tr><th scope="row">題幹涵蓋「斜面／滑輪組省力」「力學能轉換」「光滑軌道接粗糙地面」「最後靜止」等跨段情境時</th><td>第一步判斷系統有無摩擦力、空氣阻力或非理想滑輪重量。第二步若完全無耗損，直接套用力學能守恆 K₁＋U₁＝K₂＋U₂（對機械寫輸入功＝輸出功 F×s＝W×h）。第三步若有阻力，立刻改寫能量總帳本：W<sub>外力</sub>＝(K₂−K₁)＋(U₂−U₁)＋Q<sub>熱能</sub>，其中克服摩擦的熱能等於 f×s<sub>滑行</sub>。第四步確認重力位能的共同零位面，避免前後標準不一致。</td><td>易將「機械效率」與「省力程度」畫上等號，或誤以為滑輪省力就省功。省力比看阻力與施力之比（理想滑輪看承重繩數）；機械效率則看「有效重力位能增加 ÷ 實際輸入總功」，斜面越長越平緩省力，但總摩擦熱可能反而越高。</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- Worked Reasoning + Pitfall Defense Radar (Balanced 2-Column Strip) -->
-  <div class="dual-strip">
-    <section class="work-card">
-      <h2><span class="sec-num">07</span>示範與推理</h2>
-      <p class="ex-prompt">水平槓桿右側 20 N 重物距支點 0.3 m，左側施向下力距支點 0.6 m，平衡需多少力？</p>
-      <ol class="steps"><li><span class="recall-target">右側力矩＝20×0.3＝6 N·m。</span></li><li><span class="recall-target">左右轉動方向相反，平衡時 F×0.6＝6，因此 F＝10 N。</span></li><li><span class="recall-target">施力臂為阻力臂兩倍，所以所需力為一半，與計算一致。</span></li></ol>
-    </section>
-    <section class="pitfall-card">
-      <h2><span class="sec-num">08</span>易錯避坑雷達</h2>
-      <p>力臂不是任意量到施力點的長度；靜止提著物品時物品沒有位移，不對它做機械功。</p>
-      <p class="supp-tip"><strong>【防呆驗算檢核】</strong>前提是兩力皆垂直槓桿且忽略桿重；若改斜拉，力臂需重新判定。</p>
-
-    </section>
-  </div>
-
-  <!-- Authentic 5-Step Exam Practice (Core Units) OR CAP Pattern Variation (Supplements) -->
-  <section class="full-section">
-    <h2><span class="sec-num">09</span>實戰典範例題與五步階梯詳解</h2>
-    <div class="exam-worked-box">
-      <p class="exam-worked-stem">【111 會考自然科精選改編】光滑斜面、定滑輪與動滑輪抬升重物之施力與作功比較：阿宏想將一個重量為 120 牛頓的貨箱，由地面等速抬升至高度 2 公尺的貨車車斗上。若不計任何摩擦力、繩重與滑輪重量，他設計了甲、乙、丙三種裝置：
-• 甲裝置：透過固定在支架高處的「單一定滑輪」往下拉繩抬升貨箱
-• 乙裝置：透過掛在貨箱上的「單一動滑輪」往上拉繩抬升貨箱
-• 丙裝置：沿著長度為 6 公尺、高度為 2 公尺的光滑斜面將貨箱等速推上車斗
-比較甲、乙、丙三種方式所需的「最小施力大小 F」以及「人對貨箱系統所作的總功 W」，下列關係何者正確？</p>
-      <ul class="exam-worked-opts"><li><strong>(A)</strong> 施力大小：甲 ＞ 乙 ＞ 丙；所作總功：甲 ＝ 乙 ＝ 丙 ＝ 240 焦耳</li><li><strong>(B)</strong> 施力大小：甲 ＞ 乙 ＞ 丙；所作總功：甲 ＞ 乙 ＞ 丙</li><li><strong>(C)</strong> 施力大小：丙 ＞ 乙 ＞ 甲；所作總功：甲 ＝ 乙 ＝ 丙 ＝ 240 焦耳</li><li><strong>(D)</strong> 施力大小：甲 ＝ 乙 ＞ 丙；所作總功：丙 ＝ 720 焦耳 ＞ 甲 ＝ 乙</li></ul>
-      <details class="answer-panel">
-        <summary>✓ 正確答案（A）· 展開五步階梯詳解</summary>
-        <div class="answer-body">
-          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】貨箱重 W_物 ＝ 120 N，目標垂直抬升高度 h ＝ 2 m，且明確宣告「不計摩擦、繩重與滑輪重（理想簡單機械）」。比較甲（定滑輪）、乙（動滑輪）、丙（長 6 m 高 2 m 斜面）的施力 F 與總作功 W。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱功與簡單機械原理（Ba-IV-5、Eb-IV-7）：
-1. 功的原理（能量守恆）：理想機械只能省力或省時，絕對不能省功！等速抬升重物時，人所作的功皆等於貨箱增加的重力位能 W ＝ W_物 × h。
-2. 定滑輪 F＝W_物；動滑輪 F＝W_物 / 2；斜面 F ＝ W_物 × (h / L)。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
-1. 計算總作功 W：三種裝置最終都讓 120 N 的貨箱等速升高 2 m（動能不變、無摩擦熱損耗），故 W_甲 ＝ W_乙 ＝ W_丙 ＝ 120 N × 2 m ＝ 240 J。
-2. 分別計算施力大小 F：
-   • 甲（定滑輪）：等臂槓桿不省力，F_甲 ＝ 120 N（拉繩 2 m，120×2＝240 J）。
-   • 乙（動滑輪）：施力臂為抗力臂 2 倍，省一半力，F_乙 ＝ 120 ÷ 2 ＝ 60 N（拉繩 4 m，60×4＝240 J）。
-   • 丙（斜面 L＝6 m, h＝2 m）：由 F_丙 × 6 ＝ 240 J 得 F_丙 ＝ 120 × (2/6) ＝ 40 N。
-3. 排序施力：F_甲（120 N）＞ F_乙（60 N）＞ F_丙（40 N），且作功皆為 240 J，故選 (A)！</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
-• 選項 (B) 錯誤：誤以為「省力就等於省功」，忘記乙拉繩距離變 2 倍（4 m）、丙推移距離變 3 倍（6 m），乘積 W＝F·s 完全不變！
-• 選項 (C) 錯誤：把省力順序排反（斜面越平緩越省力，施力最小而非最大）。
-• 選項 (D) 錯誤：算丙斜面作功時誤拿物重 120 N 直接乘斜面長 6 m 得 720 J（物重方向向下，只對應鉛直高度 2 m！）。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】會考延伸提醒：若題目改為「動滑輪本身重 20 N（不可忽略）」，則乙裝置人除了抬貨箱還要多抬起那顆動滑輪，此時 F_乙 變為 (120＋20)/2 ＝ 70 N，且人作總功變為 280 J ＞ 甲！</li></ol>
-        </div>
-      </details>
-    </div>
-  </section>
-
-  <!-- Active Recall Self-Test + Myth Buster + Handwriting Lines + 1/3/7/14 Spaced Repetition -->
-  <section class="recall-section">
-    <h2><span class="sec-num">10</span>闔上筆記，試著回想（主動提取自測）</h2>
-    <ol class="questions">
-      <li>沿位移方向施力 8 N，移動 3 m，做功？<ul class="options"><li>A．5 J</li><li>B．11 J</li><li>C．24 J</li><li>D．64 J</li></ul></li><li>左側 20 N、力臂 30 cm；右側力臂 60 cm，平衡需多少力？<ul class="options"><li>A．5 N</li><li>B．10 N</li><li>C．20 N</li><li>D．40 N</li></ul></li>
-      <li><strong>費曼遷移任務：</strong>用互動槓桿調整力與距離，找出三組平衡組合。</li>
-    </ol>
-    <div class="quick-myth-box">
-      <strong>⚡ 一句破迷思快問快答：</strong>用無摩擦斜面將重 60 牛頓的箱子等速升高 1 公尺，沿坡走 3 公尺需多大拉力？<br>
-      <span class="quiet">思考提示：假設拉力平行斜面，比較輸入與輸出功。</span>
-    </div>
-    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
-    <details class="answer-panel">
-      <summary>參考解答與自評</summary>
-      <div class="answer-body">
-        <p><strong>第 1 題：</strong>C（24 J）。W＝F×s＝8×3＝24 J。</p><p><strong>第 2 題：</strong>B（10 N）。20×30＝F×60，所以 F＝10 N。</p>
-        <p><strong>一句破迷思解答：</strong>增加位能 60 焦耳，拉力乘 3 公尺也要等於 60 焦耳，故拉力 20 牛頓。省力的代價是多走距離。</p>
-        <p><strong>進階自測參考：</strong>使用一個質量可忽略、無摩擦的理想動滑輪，在 5 秒內將重 120 N 的水泥袋等速鉛直吊高 3.0 m。求：(1) 工人拉繩的施力大小與拉下繩子的長度；(2) 工人施力的平均功率為多少瓦特（W）？ ➔ (1) 理想動滑輪省一半力、費兩倍距離：拉繩施力 F＝120÷2＝60 N；水泥袋升高 h＝3.0 m，故拉下繩子長度 s＝2×3.0＝6.0 m。(2) 工人做功 W＝F×s＝60×6.0＝360 J（恰等於水泥袋增加之重力位能 120×3.0＝360 J，機械不省功！），平均功率 P＝W÷t＝360÷5＝72 W。</p>
-        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
-      </div>
-    </details>
+  <section class="recall-section" id="cap-prep">
+    <h2><span class="hn-sec">七</span>闔上筆記，試著回想<small>先寫，再看解答</small></h2>
+    <ol class="questions"><li>用動滑輪把 100 N 的物體提高 2 公尺，忽略滑輪重與摩擦，施力和拉繩長度各多少？</li><li>沿位移方向施力 8 N，移動 3 m，做功？<ul class="options"><li>(A) 5 J</li><li>(B) 11 J</li><li>(C) 24 J</li><li>(D) 64 J</li></ul></li><li>左側 20 N、力臂 30 cm；右側力臂 60 cm，平衡需多少力？<ul class="options"><li>(A) 5 N</li><li>(B) 10 N</li><li>(C) 20 N</li><li>(D) 40 N</li></ul></li><li>質量 2 kg 的金屬球自距地面 5 m 高的平台靜止釋放，先沿光滑無摩擦曲面軌道滑到距地面 1.8 m 高的水平平台，接著滑進長 4 m 的粗糙水平路段後恰好停下（g＝10 m/s²）。求金屬球剛抵達 1.8 m 平台時的速率，以及粗糙路段的平均動摩擦力大小？<ul class="options"><li>(A) 速率 8 m/s，平均摩擦力 16 N</li><li>(B) 速率 10 m/s，平均摩擦力 25 N</li><li>(C) 速率 8 m/s，平均摩擦力 25 N</li><li>(D) 速率 6 m/s，平均摩擦力 9 N</li></ul></li><li>用互動槓桿調整力與距離，找出三組平衡組合。<span class="quiet">（開放題，寫完請說明用了哪一條重點）</span></li></ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="sr-bar">
-      <span><strong>科學間隔複習追蹤（1 / 3 / 7 / 14 天）</strong> <small class="quiet screen-only" id="sr-status"></small></span>
-      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      <span>隔幾天再想一次，記得更久 <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="間隔複習紀錄">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> 第 1 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> 第 3 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> 第 7 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> 第 14 天</label>
       </div>
-      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ 第 1 天</span><span>□ 第 3 天</span><span>□ 第 7 天</span><span>□ 第 14 天</span></div>
     </div>
+    <details class="answer-panel">
+      <summary>參考解答</summary>
+      <ol class="answer-body"><li value="1">由兩段繩分擔，施力 50 N；繩要拉 4 公尺，兩邊的功都是 200 焦耳。</li><li value="2"><strong>(C)</strong>　W＝F×s＝8×3＝24 J。</li><li value="3"><strong>(B)</strong>　20×30＝F×60，所以 F＝10 N。</li><li value="4"><strong>(A)</strong>　先計算起點與 1.8 m 平台的重力位能（以地面為零位面）：U₁＝2×10×5＝100 J，U₂＝2×10×1.8＝36 J，落差減少的位能 ΔU＝100−36＝64 J。曲面光滑無摩擦，力學能守恆，減少的 64 J 全數轉成動能：K₂＝(1÷2)×2×v²＝64，解得 v²＝64，故通過平台時速率 v＝8 m/s。進入 1.8 m 高的水平粗糙路段後，高度不變代表重力位能不再變化，讓球停下來的能量變化來自摩擦力將 64 J 動能全部轉成熱能。由摩擦力做負功與動能歸零列出 f×4＝64，得平均動摩擦力 f＝64÷4＝16 N。核對選項，正確答案為 A。<br><span class="quiet">留意：凡遇「高低落差＋水平粗糙段」複合題，第一時間先鎖定「參考零位面」與「兩段高度差」。球停在 1.8 m 高處代表它還保留著位能，真正轉成動能再被摩擦力耗掉的永遠只是落差 Δh 對應的能量！</span></li></ol>
+    </details>
   </section>
 
-  <!-- Official 108 Curriculum Citations & Links -->
   <footer>
-    <p><strong>課綱依據</strong>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf" target="_blank" rel="noopener">十二年國教自然科學課程綱要</a>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=27" target="_blank" rel="noopener">Ba-IV-5（PDF 27 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=27" target="_blank" rel="noopener">Ba-IV-7（PDF 27 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=29" target="_blank" rel="noopener">Eb-IV-7（PDF 29 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=25" target="_blank" rel="noopener">tr-IV-1（PDF 25 頁）</a></p>
-
-    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/cooc" target="_blank" rel="noopener">均一｜酷課雲學科專區</a> · 知行學院學霸講義 A4 主版（A3 版等比放大 141%）</p>
-    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/physics-6">功、能量與簡單機械</a> ｜ <strong>相關課綱補強</strong>　<a href="./physics-torque-lever.html">力矩、力臂作圖、槓桿原理與靜力平衡</a>、<a href="./physics-circular-power.html">功率計算、圓周運動向心加速度與氣體壓體關係</a></p>
+    <p>課綱依據　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf" target="_blank" rel="noopener">十二年國教自然科學課程綱要</a>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=27" target="_blank" rel="noopener">Ba-IV-5（第 27 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=27" target="_blank" rel="noopener">Ba-IV-7（第 27 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=29" target="_blank" rel="noopener">Eb-IV-7（第 29 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=25" target="_blank" rel="noopener">tr-IV-1（第 25 頁）</a></p>
+    <p>延伸閱讀　<a href="https://www.junyiacademy.org/topics/cooc" target="_blank" rel="noopener">均一｜酷課雲學科專區</a></p>
+    <p class="note-links screen-only">互動課程　<a href="../../#/lesson/physics-6">功、能量與簡單機械</a><br>相關補強　<a href="./physics-torque-lever.html">力矩、力臂作圖、槓桿原理與靜力平衡</a>、<a href="./physics-circular-power.html">功率計算、圓周運動向心加速度與氣體壓體關係</a></p>
   </footer>
 </article>
   <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">

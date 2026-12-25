@@ -1,9 +1,10 @@
-// dist/labs.js - Zhixing Academy Interactive Conceptual Simulations (14 Interactive Labs across 8 Subjects)
+// dist/labs.js - Zhixing Academy Interactive Conceptual Simulations (17 Interactive Labs across 9 Subjects)
 const $ = s => document.querySelector(s);
 
 export const LAB_CATALOG = [
   { id: 'lab-quadratic', title: '二次函數拋物線與極值', subject: 'math', icon: '📈', units: ['math-18'], desc: '調整 a、h、k，親眼看見頂點平移與最大利潤／投籃拋物線！' },
   { id: 'lab-linear', title: '一次函數與生活資費決策', subject: 'math', icon: '💰', units: ['math-4', 'math-5', 'math-6', 'math-7', 'math-8', 'math-13'], desc: '比較兩種月租／計程車方案，找黃金交叉點做出最省錢決策！' },
+  { id: 'lab-pythagoras', title: '畢氏定理面積拼接與直角三角驗證', subject: 'math', icon: '📐', units: ['math-10', 'math-14', 'math-16', 'math-17'], desc: '拉動兩股 a、b，即時看見正方形面積 a²＋b²＝c² 與斜邊梯子實務計算！' },
   { id: 'lab-prob', title: '機率、期望值與大數法則', subject: 'math', icon: '🎲', units: ['math-19', 'math-27'], desc: '一鍵實測 10～1,000 次抽卡與擲骰，親眼驗證頻率收斂並破除賭徒謬誤！' },
   { id: 'lab-vt', title: 'v-t 速度時間圖與安全煞車距離', subject: 'physics', icon: '🚗', units: ['physics-5', 'physics-10', 'physics-15'], desc: '用 v-t 圖面積即時算出反應距離＋煞車距離，看懂為何超速風險是平方倍暴增！' },
   { id: 'lab-circuit', title: '歐姆定律與家電電路功率', subject: 'physics', icon: '⚡', units: ['physics-7', 'physics-11', 'physics-12', 'physics-13'], desc: '調整電壓 V 與電阻 R，觀察電流 I 與電功率 P 變化！' },
@@ -13,6 +14,8 @@ export const LAB_CATALOG = [
   { id: 'lab-titration', title: '酸鹼中和滴定與 pH 變色曲線', subject: 'chemistry', icon: '🧪', units: ['chemistry-4', 'chemistry-5', 'chemistry-9', 'chemistry-10'], desc: '逐毫升滴入 NaOH 觀察 pH 當量點突躍與指示劑色彩漸層！' },
   { id: 'lab-punnett', title: '孟德爾遺傳與棋盤方格機率', subject: 'biology', icon: '🧬', units: ['biology-5', 'biology-10', 'biology-11'], desc: '自由組合雙親基因型，即時呈現子代基因型與表現型比例！' },
   { id: 'lab-moon', title: '日地月相對位置與月相盈虧', subject: 'earth', icon: '🌙', units: ['earth-4', 'earth-10', 'earth-12'], desc: '滑動農曆天數 0–29.5 天，同步看懂太空俯視與地球觀測月相！' },
+  { id: 'lab-plate', title: '臺灣板塊邊界剖面與 P/S 地震波測距', subject: 'earth', icon: '🌋', units: ['earth-7', 'earth-8', 'earth-11'], desc: '切換聚合、張裂與錯動板塊剖面，拉動 P/S 波到時差即時估算震央距離！' },
+  { id: 'lab-rhetoric', title: '國文修辭結構與數據圖表誤導診所', subject: 'chinese', icon: '✒️', units: ['chinese-1', 'chinese-4', 'chinese-5', 'chinese-8', 'chinese-14'], desc: '互動對比六大修辭核心結構，並拉動圖表縱軸截斷刻度親眼看懂視覺誇大陷阱！' },
   { id: 'lab-tense', title: '英語四大時態與主詞動詞呼應', subject: 'english', icon: '🗣️', units: ['english-1', 'english-2', 'english-3', 'english-5', 'english-8', 'english-9', 'english-11'], desc: '切換主詞與時間維度，即時聽原音朗讀與語法解析！' },
   { id: 'lab-supply', title: '市場供需曲線、價格均衡與限價衝擊', subject: 'civics', icon: '📊', units: ['civics-5', 'civics-9', 'civics-12'], desc: '移動需求／供給曲線與政府限價，親眼看見短缺排隊與過剩滯銷如何形成！' },
   { id: 'lab-search', title: '線性搜尋 vs 二分搜尋演算法視覺化', subject: 'computing', icon: '💻', units: ['computing-1', 'computing-2', 'computing-3'], desc: '挑選目標數字，同步對比逐格查找與折半搜尋的步驟效率差距！' }
@@ -33,7 +36,7 @@ export function renderLabs(main, speak) {
   main.innerHTML = `
     <div class="eyebrow">PREDICT · EXPLORE · EXPLAIN · APPLY</div>
     <h1>先猜一猜，再動手驗證與應用。</h1>
-    <p class="muted">全站 14 座互動概念實驗室（跨 8 科）：改變變因、觀察即時回饋，把抽象公式轉化為真實生活決策直覺。</p>
+    <p class="muted">全站 17 座互動概念實驗室（跨 9 科）：改變變因、觀察即時回饋，把抽象公式與文本判斷轉化為真實生活決策直覺。</p>
     <div class="filters" style="margin:12px 0 18px;" aria-label="快速跳轉互動實驗室">
       ${LAB_CATALOG.map(l => `<button type="button" class="chip lab-jump-chip" data-lab-jump="${l.id}">${l.icon} ${l.title.split('與')[0]}</button>`).join('')}
     </div>
@@ -82,7 +85,7 @@ export function renderLabs(main, speak) {
       </div>
       <div class="table-wrap">
         <table class="teaching-table">
-          <caption>互動實驗室 · 14 大跨科模擬模組之操縱變因與應變變因精選對照表</caption>
+          <caption>互動實驗室 · 17 大跨科模擬模組之操縱變因與應變變因精選對照表</caption>
           <thead>
             <tr>
               <th scope="col">實驗模擬主題</th>
@@ -334,6 +337,66 @@ export function renderLabs(main, speak) {
         <div class="lab-output" id="search-output" aria-live="polite"></div>
         <a class="source-link" href="#/lesson/computing-1">回到演算法與問題拆解課程 →</a>
       </section>
+
+      <!-- 15. Math Pythagoras Area & Ladder Visualizer -->
+      <section class="panel" id="lab-pythagoras">
+        <span class="tag accent">數學 · 畢氏定理幾何面積實證</span>
+        <h2 style="margin-top:15px">眼見為憑：兩股正方形面積相加＝斜邊正方形</h2>
+        <p class="muted">調整直角三角形兩股長 a、b，即時觀察面積 a²＋b²＝c²、是否為整數畢氏數，以及靠牆梯子的實際長度換算！</p>
+        <div class="actions" style="margin:8px 0 4px;">
+          <button type="button" class="button small ghost" data-pyth-preset="3,4">3-4-5</button>
+          <button type="button" class="button small ghost" data-pyth-preset="5,12">5-12-13</button>
+          <button type="button" class="button small ghost" data-pyth-preset="6,8">6-8-10</button>
+          <button type="button" class="button small ghost" data-pyth-preset="8,15">8-15-17</button>
+        </div>
+        ${range('pyth-a', '底股長 a（公尺）', 1, 16, 3, 1)}
+        ${range('pyth-b', '高股長 b（公尺）', 1, 16, 4, 1)}
+        <div id="pyth-plot"></div>
+        <div class="lab-output" id="pyth-output" aria-live="polite"></div>
+        <a class="source-link" href="#/lesson/math-10">回到平方根與畢氏定理課程 →</a>
+      </section>
+
+      <!-- 16. Earth Science Plate Tectonics & P/S Wave Distance -->
+      <section class="panel" id="lab-plate">
+        <span class="tag accent">地科 · 板塊邊界與地震波測距</span>
+        <h2 style="margin-top:15px">臺灣為何多高山與地震？P/S 波時差測震央</h2>
+        <p class="muted">切換三大板塊邊界看懂地殼變形與臺灣花東造山帶，並拉動測站 P 波與 S 波到達時間差 Δt 估算震央距離！</p>
+        <div class="form-row">
+          <label for="plate-type">板塊邊界類型</label>
+          <select id="plate-type">
+            <option value="convergent" selected>聚合性邊界（菲律賓海板塊 × 歐亞板塊・臺灣造山）</option>
+            <option value="divergent">張裂性邊界（中洋脊岩漿湧出・玄武岩新地殼）</option>
+            <option value="transform">錯動性邊界（轉形斷層水平錯移・聖安德烈斯）</option>
+          </select>
+        </div>
+        ${range('quake-dt', '測站 P 波與 S 波到時差 Δt（秒）', 1, 25, 8, 1)}
+        <div id="plate-plot"></div>
+        <div class="lab-output" id="plate-output" aria-live="polite"></div>
+        <a class="source-link" href="#/lesson/earth-11">回到地震波與震央定位課程 →</a>
+      </section>
+
+      <!-- 17. Chinese Rhetoric & Truncated Chart Literacy Clinic -->
+      <section class="panel" id="lab-rhetoric">
+        <span class="tag accent">國語文 · 修辭辨析與圖表誤導診所</span>
+        <h2 style="margin-top:15px">看穿廣告與考題：截斷縱軸怎麼放大差距？</h2>
+        <p class="muted">甲校滿意度 82%、乙校 86%（實際僅差 4%）。拉動「縱軸起始刻度」，親眼看見不從 0 起算如何製造視覺暴增假象，同時練習六大修辭結構！</p>
+        ${range('chart-base', '圖表縱軸起始刻度（0%＝忠實呈現，80%＝嚴重截斷）', 0, 80, 75, 5)}
+        <div id="rhetoric-plot"></div>
+        <div class="lab-output" id="rhetoric-output" aria-live="polite"></div>
+        <div class="form-row" style="margin-top:12px;">
+          <label for="rhetoric-kind">快速檢視六大修辭核心結構</label>
+          <select id="rhetoric-kind">
+            <option value="metaphor" selected>譬喻（明喻／隱喻／略喻／借喻）</option>
+            <option value="personification">轉化・擬人（賦予非人以人的情感與動作）</option>
+            <option value="parallel">排比（三句以上結構相似、語氣遞進）</option>
+            <option value="contrast">映襯（兩種相反特質並列放大張力）</option>
+            <option value="hyperbole">誇飾（超越客觀事實以強化印象）</option>
+            <option value="pun">雙關（字音或字義一語兩關）</option>
+          </select>
+        </div>
+        <p id="rhetoric-note" class="callout" style="margin-top:10px;"></p>
+        <a class="source-link" href="#/lesson/chinese-4">回到說明文、圖表與資訊整合課程 →</a>
+      </section>
     </div>
 
     <!-- Virtual Labs Principles and Formulas Reference Matrix -->
@@ -435,6 +498,24 @@ export function renderLabs(main, speak) {
               <td>線性搜尋 O(n) 逐格查 vs 二分搜尋 O(log₂n) 折半查</td>
               <td>查字典、資料庫索引與大數據檢索效率差距直覺化</td>
             </tr>
+            <tr>
+              <th scope="row">畢氏定理面積拼接驗證</th>
+              <td>直角三角形兩股長 a、b</td>
+              <td>a² ＋ b² ＝ c²（斜邊必在直角對面）</td>
+              <td>坐標兩點距離、梯子靠牆滑落與空間對角線計算</td>
+            </tr>
+            <tr>
+              <th scope="row">板塊邊界與地震波測距</th>
+              <td>板塊邊界類型、P/S 波到時差 Δt（秒）</td>
+              <td>d ≈ Δt ÷ (1/v_S − 1/v_P) ≈ 8 × Δt（公里）</td>
+              <td>臺灣造山帶地形、斷層地震成因與三測站交圓定震央</td>
+            </tr>
+            <tr>
+              <th scope="row">修辭辨析與圖表截斷診所</th>
+              <td>縱軸起始刻度 base（0%～80%）、修辭類型</td>
+              <td>視覺柱高比 ＝ (y₂−base) ÷ (y₁−base) vs 實際差值</td>
+              <td>國文圖表資訊整合批判閱讀、媒體識讀與會考修辭題眼</td>
+            </tr>
           </tbody>
         </table>
       </div>
@@ -453,6 +534,16 @@ export function renderLabs(main, speak) {
   $('#tense-time').onchange = update;
   if ($('#punnett-p1')) $('#punnett-p1').onchange = update;
   if ($('#punnett-p2')) $('#punnett-p2').onchange = update;
+  if ($('#plate-type')) $('#plate-type').onchange = update;
+  if ($('#rhetoric-kind')) $('#rhetoric-kind').onchange = update;
+  main.querySelectorAll('[data-pyth-preset]').forEach(btn => {
+    btn.onclick = () => {
+      const [pa, pb] = btn.dataset.pythPreset.split(',');
+      if ($('#pyth-a')) { $('#pyth-a').value = pa; const d = document.querySelector('[data-value="pyth-a"]'); if (d) d.textContent = pa; }
+      if ($('#pyth-b')) { $('#pyth-b').value = pb; const d = document.querySelector('[data-value="pyth-b"]'); if (d) d.textContent = pb; }
+      update();
+    };
+  });
   $('#tense-audio').onclick = () => speak($('#tense-output').textContent);
 
   // Quick-jump chips & #/labs?lab=<id> deep-link highlight
@@ -1015,6 +1106,121 @@ function update() {
         ${drawRow('線性搜尋 O(n)', linPath, 6, '#dd6b20')}
         ${drawRow('二分搜尋 O(log₂n)', binPath, 68, '#2b6cb0')}
       </svg>`;
+    }
+  }
+
+  // 15. Math Pythagoras Area & Ladder Visualizer
+  if ($('#pyth-a')) {
+    const a = num('pyth-a'), b = num('pyth-b');
+    const c2 = a * a + b * b;
+    const c = Math.sqrt(c2);
+    const isInt = Number.isInteger(c);
+    const scale = 95 / Math.max(a, b, 10);
+    const w = a * scale, h = b * scale;
+    const x0 = 145, y0 = 135;
+    if ($('#pyth-output')) {
+      $('#pyth-output').textContent = `a²(${a * a}) ＋ b²(${b * b}) ＝ c²(${c2}) ➔ 斜邊 c ＝ ${isInt ? c + '（整數畢氏數！）' : '√' + c2 + ' ≈ ' + c.toFixed(2)} 公尺（直角三角形面積＝${(a * b / 2).toFixed(1)} m²）`;
+    }
+    if ($('#pyth-plot')) {
+      $('#pyth-plot').innerHTML = `<svg class="lab-svg" viewBox="0 0 400 195" role="img" aria-label="畢氏定理直角三角形與面積關係圖">
+        <rect x="6" y="6" width="388" height="183" rx="10" fill="#fbfcfb" stroke="#d6dfd9"/>
+        <rect x="${(x0 - h * 0.55).toFixed(1)}" y="${(y0 - h).toFixed(1)}" width="${(h * 0.55).toFixed(1)}" height="${h.toFixed(1)}" fill="rgba(43,108,176,0.16)" stroke="#2b6cb0" stroke-width="1.6"/>
+        <rect x="${x0}" y="${y0}" width="${w.toFixed(1)}" height="${Math.min(48, w * 0.5).toFixed(1)}" fill="rgba(47,133,90,0.16)" stroke="#2f855a" stroke-width="1.6"/>
+        <polygon points="${x0},${y0} ${(x0 + w).toFixed(1)},${y0} ${x0},${(y0 - h).toFixed(1)}" fill="rgba(214,158,46,0.22)" stroke="#1e3c30" stroke-width="2.4"/>
+        <rect x="${x0}" y="${y0 - 11}" width="11" height="11" fill="none" stroke="#1e3c30" stroke-width="1.4"/>
+        <text x="${(x0 - h * 0.275).toFixed(1)}" y="${(y0 - h / 2 + 4).toFixed(1)}" font-size="10" font-weight="800" fill="#2b6cb0" text-anchor="middle">b²=${b * b}</text>
+        <text x="${(x0 + w / 2).toFixed(1)}" y="${(y0 + 18).toFixed(1)}" font-size="10" font-weight="800" fill="#2f855a" text-anchor="middle">a²=${a * a}</text>
+        <text x="${(x0 + w / 2 + 16).toFixed(1)}" y="${(y0 - h / 2 - 4).toFixed(1)}" font-size="10.5" font-weight="800" fill="#b84735">c=${isInt ? c : '√' + c2}</text>
+        <g transform="translate(262, 24)">
+          <rect width="122" height="145" rx="8" fill="#ffffff" stroke="#d6dfd9"/>
+          <text x="61" y="22" font-size="10" font-weight="800" fill="#1e3c30" text-anchor="middle">面積守恆等式</text>
+          <text x="12" y="46" font-size="10" fill="#2f855a" font-weight="700">股 a ＝ ${a}（a²＝${a * a}）</text>
+          <text x="12" y="68" font-size="10" fill="#2b6cb0" font-weight="700">股 b ＝ ${b}（b²＝${b * b}）</text>
+          <line x1="12" y1="80" x2="110" y2="80" stroke="#d6dfd9"/>
+          <text x="12" y="100" font-size="10.5" fill="#b84735" font-weight="800">c² ＝ ${c2}</text>
+          <text x="12" y="122" font-size="10" fill="#223832">斜邊 c ≈ ${c.toFixed(2)}</text>
+          <text x="12" y="138" font-size="9" fill="#5a6d64">${isInt ? '★ 經典整數畢氏數' : '無理數最簡根式'}</text>
+        </g>
+      </svg>`;
+    }
+  }
+
+  // 16. Earth Science Plate Tectonics & P/S Wave Distance
+  if ($('#plate-type')) {
+    const pType = $('#plate-type').value;
+    const dt = num('quake-dt');
+    // Standard crustal speeds: vP ≈ 6.0 km/s, vS ≈ 3.5 km/s => 1/(1/3.5 - 1/6.0) ≈ 8.4 km/s
+    const distKm = Math.round(dt * 8.4);
+    const infoMap = {
+      convergent: { label: '聚合性板塊邊界（擠壓隱沒・逆斷層）', feature: '海溝・島弧・褶皺山脈（臺灣中央山脈）', color: '#c53030', arrows: 'M 70 84 H 135 M 290 84 H 225' },
+      divergent: { label: '張裂性板塊邊界（拉張分離・正斷層）', feature: '中洋脊・裂谷・新玄武岩海洋地殼（大西洋）', color: '#dd6b20', arrows: 'M 140 84 H 75 M 220 84 H 285' },
+      transform: { label: '錯動性板塊邊界（水平錯移・平移斷層）', feature: '淺源強震・無顯著火山與海溝（聖安德烈斯斷層）', color: '#2b6cb0', arrows: 'M 90 72 H 155 M 270 96 H 205' }
+    };
+    const info = infoMap[pType] || infoMap.convergent;
+    if ($('#plate-output')) {
+      $('#plate-output').textContent = `${info.label}｜代表地形：${info.feature}｜P/S 波到時差 ${dt} 秒 ➔ 估算震央距離 ≈ ${distKm} 公里（需 3 座測站畫圓交會才可鎖定唯一震央）`;
+    }
+    if ($('#plate-plot')) {
+      const pX = 35 + Math.min(280, dt * 10);
+      $('#plate-plot').innerHTML = `<svg class="lab-svg" viewBox="0 0 400 180" role="img" aria-label="板塊邊界與地震波時差示意圖">
+        <rect x="6" y="6" width="388" height="168" rx="10" fill="#fbfcfb" stroke="#d6dfd9"/>
+        <rect x="18" y="54" width="160" height="44" rx="5" fill="#e6f0f9" stroke="#2b6cb0" stroke-width="1.6"/>
+        <rect x="186" y="${pType === 'convergent' ? 46 : 54}" width="196" height="44" rx="5" fill="#fdecea" stroke="${info.color}" stroke-width="1.6"/>
+        <text x="98" y="72" font-size="10" font-weight="800" fill="#2b6cb0" text-anchor="middle">左板塊</text>
+        <text x="284" y="${pType === 'convergent' ? 66 : 72}" font-size="10" font-weight="800" fill="${info.color}" text-anchor="middle">右板塊（${pType === 'convergent' ? '抬升造山' : pType === 'divergent' ? '岩漿湧升' : '側向錯動'}）</text>
+        <path d="${info.arrows}" stroke="#1e3c30" stroke-width="2.6" stroke-linecap="round"/>
+        <text x="200" y="28" font-size="11" font-weight="800" fill="${info.color}" text-anchor="middle">${info.label}</text>
+        <g transform="translate(18, 114)">
+          <rect width="364" height="48" rx="8" fill="#ffffff" stroke="#d6dfd9"/>
+          <text x="12" y="18" font-size="9.5" font-weight="800" fill="#1e3c30">地震波測站紀錄（vP≈6 km/s，vS≈3.5 km/s）</text>
+          <line x1="14" y1="34" x2="350" y2="34" stroke="#cbd5e1" stroke-width="1.5"/>
+          <circle cx="35" cy="34" r="5" fill="#2f855a"/>
+          <text x="35" y="45" font-size="8.5" font-weight="700" fill="#2f855a" text-anchor="middle">P波先到</text>
+          <circle cx="${pX}" cy="34" r="5" fill="#c53030"/>
+          <text x="${pX}" y="45" font-size="8.5" font-weight="700" fill="#c53030" text-anchor="middle">S波後到 (+${dt}s)</text>
+          <line x1="40" y1="34" x2="${pX - 5}" y2="34" stroke="#d69e2e" stroke-width="3"/>
+          <text x="348" y="20" font-size="10" font-weight="800" fill="#b84735" text-anchor="end">距震央 ≈ ${distKm} km</text>
+        </g>
+      </svg>`;
+    }
+  }
+
+  // 17. Chinese Rhetoric & Truncated Chart Literacy Clinic
+  if ($('#chart-base')) {
+    const base = num('chart-base');
+    const vA = 82, vB = 86;
+    const visA = Math.max(1, vA - base);
+    const visB = Math.max(1, vB - base);
+    const visualRatio = (visB / visA).toFixed(2);
+    const realRatio = (vB / vA).toFixed(2);
+    const maxSpan = 100 - base;
+    const hA = (visA / maxSpan) * 110;
+    const hB = (visB / maxSpan) * 110;
+    if ($('#rhetoric-output')) {
+      $('#rhetoric-output').textContent = `縱軸從 ${base}% 起算：實際差距僅 4%（86% vs 82%，倍率 ${realRatio}×），但圖表視覺柱高比變成 ${visualRatio}×！${base > 0 ? '⚠️ 屬於「截斷縱軸」視覺誇大，解讀圖表必先查縱軸起點！' : '✅ 從 0% 起算，真實呈現兩組微小差距。'}`;
+    }
+    if ($('#rhetoric-plot')) {
+      $('#rhetoric-plot').innerHTML = `<svg class="lab-svg" viewBox="0 0 400 175" role="img" aria-label="截斷縱軸視覺誤導對比圖">
+        <rect x="46" y="18" width="332" height="122" fill="#fbfcfb" stroke="#d6dfd9"/>
+        <text x="40" y="26" font-size="9" fill="#5a6d64" text-anchor="end">100%</text>
+        <text x="40" y="140" font-size="9" font-weight="800" fill="${base > 0 ? '#c53030' : '#2f855a'}" text-anchor="end">${base}%</text>
+        <rect x="108" y="${(140 - hA).toFixed(1)}" width="58" height="${hA.toFixed(1)}" rx="5" fill="#4879a5"/>
+        <rect x="242" y="${(140 - hB).toFixed(1)}" width="58" height="${hB.toFixed(1)}" rx="5" fill="${base >= 50 ? '#c53030' : '#2f855a'}"/>
+        <text x="137" y="${(134 - hA).toFixed(1)}" font-size="10.5" font-weight="800" fill="#1e3c30" text-anchor="middle">甲校 82%</text>
+        <text x="271" y="${(134 - hB).toFixed(1)}" font-size="10.5" font-weight="800" fill="#1e3c30" text-anchor="middle">乙校 86%</text>
+        <text x="212" y="162" font-size="9.5" font-weight="700" fill="${base > 0 ? '#c53030' : '#2f855a'}" text-anchor="middle">視覺高度比＝${visualRatio} 倍（實際僅差 4 個百分點）</text>
+      </svg>`;
+    }
+    const rNotes = {
+      metaphor: '【譬喻】由「本體＋喻詞＋喻體」構成，須具「不同類事物之間的相似性」。小心防呆：「他像爸爸一樣高」屬於同類實際比較，不是譬喻！',
+      personification: '【轉化・擬人】把物當成人寫，賦予人類動作或心境（如「暮色把街燈叫醒」）；另有擬物（把人或抽象概念當成具體物來寫，如「把煩惱摺成紙船」）。',
+      parallel: '【排比】用三個以上結構相似、字數相近的句子並列（如「富貴不能淫，貧賤不能移，威武不能屈」），重點在層層推進語勢；只有兩句多屬對偶而非排比。',
+      contrast: '【映襯】把兩種相反或相對的事物並置突顯張力（如「朱門酒肉臭，路有凍死骨」），考題常問作者如何藉強烈反差揭露社會問題或人物內心衝突。',
+      hyperbole: '【誇飾】為了強調印象刻意超越客觀現實（如「白髮三千丈」「氣得七竅生煙」），切勿誤判為寫實敘述或譬喻。',
+      pun: '【雙關】藉同音（諧音雙關，如「東邊日出西邊雨，道是無晴卻有晴」）或一詞多義（詞義雙關）同時表達表層與深層兩層意思。'
+    };
+    if ($('#rhetoric-note') && $('#rhetoric-kind')) {
+      $('#rhetoric-note').textContent = rNotes[$('#rhetoric-kind').value] || '';
     }
   }
 }

@@ -1,0 +1,1701 @@
+{
+  "capturedAt": "2026-12-24",
+  "commit": "f89d801",
+  "method": "Sentence-level de-templated non-whitespace character count across all prior authored unit modules, prep-mastery-2026 packs, and short-answers. Sentences appearing in >= 4 units are excluded as templates.",
+  "totalCharacters": 7503669,
+  "target20PercentAdded": 1500734,
+  "units": [
+    {
+      "id": "math-1",
+      "subject": "math",
+      "grade": 7,
+      "term": 1,
+      "title": "正負數與絕對值",
+      "chars": 30718,
+      "target20": 6144
+    },
+    {
+      "id": "math-2",
+      "subject": "math",
+      "grade": 7,
+      "term": 1,
+      "title": "因數、倍數與質因數分解",
+      "chars": 32307,
+      "target20": 6462
+    },
+    {
+      "id": "math-3",
+      "subject": "math",
+      "grade": 7,
+      "term": 1,
+      "title": "分數運算與科學記號",
+      "chars": 32416,
+      "target20": 6484
+    },
+    {
+      "id": "math-4",
+      "subject": "math",
+      "grade": 7,
+      "term": 1,
+      "title": "一元一次方程式",
+      "chars": 31908,
+      "target20": 6382
+    },
+    {
+      "id": "math-5",
+      "subject": "math",
+      "grade": 7,
+      "term": 2,
+      "title": "二元一次聯立方程式",
+      "chars": 32112,
+      "target20": 6423
+    },
+    {
+      "id": "math-6",
+      "subject": "math",
+      "grade": 7,
+      "term": 2,
+      "title": "比例、正比與反比",
+      "chars": 30689,
+      "target20": 6138
+    },
+    {
+      "id": "math-7",
+      "subject": "math",
+      "grade": 7,
+      "term": 2,
+      "title": "一元一次不等式",
+      "chars": 29931,
+      "target20": 5987
+    },
+    {
+      "id": "math-8",
+      "subject": "math",
+      "grade": 7,
+      "term": 2,
+      "title": "坐標與資料圖表",
+      "chars": 31613,
+      "target20": 6323
+    },
+    {
+      "id": "math-9",
+      "subject": "math",
+      "grade": 8,
+      "term": 1,
+      "title": "乘法公式與多項式",
+      "chars": 33114,
+      "target20": 6623
+    },
+    {
+      "id": "math-10",
+      "subject": "math",
+      "grade": 8,
+      "term": 1,
+      "title": "平方根與畢氏定理",
+      "chars": 31338,
+      "target20": 6268
+    },
+    {
+      "id": "math-11",
+      "subject": "math",
+      "grade": 8,
+      "term": 1,
+      "title": "因式分解",
+      "chars": 32756,
+      "target20": 6552
+    },
+    {
+      "id": "math-12",
+      "subject": "math",
+      "grade": 8,
+      "term": 1,
+      "title": "一元二次方程式",
+      "chars": 33058,
+      "target20": 6612
+    },
+    {
+      "id": "math-13",
+      "subject": "math",
+      "grade": 8,
+      "term": 2,
+      "title": "等差數列與一次函數",
+      "chars": 32799,
+      "target20": 6560
+    },
+    {
+      "id": "math-14",
+      "subject": "math",
+      "grade": 8,
+      "term": 2,
+      "title": "三角形全等與幾何推理",
+      "chars": 35050,
+      "target20": 7010
+    },
+    {
+      "id": "math-15",
+      "subject": "math",
+      "grade": 8,
+      "term": 2,
+      "title": "平行線、四邊形與尺規",
+      "chars": 34300,
+      "target20": 6860
+    },
+    {
+      "id": "math-16",
+      "subject": "math",
+      "grade": 9,
+      "term": 1,
+      "title": "相似形與比例推理",
+      "chars": 34006,
+      "target20": 6802
+    },
+    {
+      "id": "math-17",
+      "subject": "math",
+      "grade": 9,
+      "term": 1,
+      "title": "圓、切線與圓周角",
+      "chars": 32513,
+      "target20": 6503
+    },
+    {
+      "id": "math-18",
+      "subject": "math",
+      "grade": 9,
+      "term": 2,
+      "title": "二次函數與極值",
+      "chars": 33883,
+      "target20": 6777
+    },
+    {
+      "id": "math-19",
+      "subject": "math",
+      "grade": 9,
+      "term": 2,
+      "title": "統計、機率與空間圖形",
+      "chars": 34100,
+      "target20": 6820
+    },
+    {
+      "id": "chinese-1",
+      "subject": "chinese",
+      "grade": 7,
+      "term": 1,
+      "title": "字詞、語境與修辭",
+      "chars": 36641,
+      "target20": 7329
+    },
+    {
+      "id": "chinese-2",
+      "subject": "chinese",
+      "grade": 7,
+      "term": 2,
+      "title": "敘事閱讀與人物推論",
+      "chars": 34904,
+      "target20": 6981
+    },
+    {
+      "id": "chinese-3",
+      "subject": "chinese",
+      "grade": 8,
+      "term": 1,
+      "title": "文言文的省略與虛字",
+      "chars": 35633,
+      "target20": 7127
+    },
+    {
+      "id": "chinese-4",
+      "subject": "chinese",
+      "grade": 8,
+      "term": 2,
+      "title": "說明文、圖表與資訊整合",
+      "chars": 38560,
+      "target20": 7712
+    },
+    {
+      "id": "chinese-5",
+      "subject": "chinese",
+      "grade": 9,
+      "term": 1,
+      "title": "議論、論據與批判閱讀",
+      "chars": 36874,
+      "target20": 7375
+    },
+    {
+      "id": "chinese-6",
+      "subject": "chinese",
+      "grade": 9,
+      "term": 2,
+      "title": "詩歌賞析與寫作組織",
+      "chars": 37762,
+      "target20": 7553
+    },
+    {
+      "id": "english-1",
+      "subject": "english",
+      "grade": 7,
+      "term": 1,
+      "title": "句子骨架與現在式",
+      "chars": 42597,
+      "target20": 8520
+    },
+    {
+      "id": "english-2",
+      "subject": "english",
+      "grade": 7,
+      "term": 2,
+      "title": "現在進行式與時間表達",
+      "chars": 42347,
+      "target20": 8470
+    },
+    {
+      "id": "english-3",
+      "subject": "english",
+      "grade": 8,
+      "term": 1,
+      "title": "過去式、未來與敘事順序",
+      "chars": 45250,
+      "target20": 9050
+    },
+    {
+      "id": "english-4",
+      "subject": "english",
+      "grade": 8,
+      "term": 2,
+      "title": "比較級、不定詞與動名詞",
+      "chars": 47229,
+      "target20": 9446
+    },
+    {
+      "id": "english-5",
+      "subject": "english",
+      "grade": 9,
+      "term": 1,
+      "title": "完成式、被動與關係子句",
+      "chars": 44720,
+      "target20": 8944
+    },
+    {
+      "id": "english-6",
+      "subject": "english",
+      "grade": 9,
+      "term": 2,
+      "title": "閱讀策略與情境溝通",
+      "chars": 48748,
+      "target20": 9750
+    },
+    {
+      "id": "math-20",
+      "subject": "math",
+      "grade": 9,
+      "term": 1,
+      "title": "三角形的外心、內心與重心",
+      "chars": 34284,
+      "target20": 6857
+    },
+    {
+      "id": "chinese-7",
+      "subject": "chinese",
+      "grade": 7,
+      "term": 1,
+      "title": "六書原則與漢字形義流變",
+      "chars": 37176,
+      "target20": 7436
+    },
+    {
+      "id": "chinese-8",
+      "subject": "chinese",
+      "grade": 7,
+      "term": 2,
+      "title": "標點符號、句型結構與語法邏輯",
+      "chars": 39600,
+      "target20": 7920
+    },
+    {
+      "id": "chinese-9",
+      "subject": "chinese",
+      "grade": 8,
+      "term": 1,
+      "title": "古典近體詩：絕句與律詩格律賞析",
+      "chars": 38320,
+      "target20": 7664
+    },
+    {
+      "id": "chinese-10",
+      "subject": "chinese",
+      "grade": 8,
+      "term": 2,
+      "title": "詞曲賞析與古代生活文化",
+      "chars": 37524,
+      "target20": 7505
+    },
+    {
+      "id": "chinese-11",
+      "subject": "chinese",
+      "grade": 9,
+      "term": 1,
+      "title": "古典小說選讀與人性刻畫",
+      "chars": 37209,
+      "target20": 7442
+    },
+    {
+      "id": "chinese-12",
+      "subject": "chinese",
+      "grade": 9,
+      "term": 2,
+      "title": "應用文全覽：書信、題辭、對聯與柬帖規範",
+      "chars": 37549,
+      "target20": 7510
+    },
+    {
+      "id": "english-7",
+      "subject": "english",
+      "grade": 7,
+      "term": 1,
+      "title": "名詞單複數、指示代名詞與祈使句",
+      "chars": 52960,
+      "target20": 10592
+    },
+    {
+      "id": "english-8",
+      "subject": "english",
+      "grade": 7,
+      "term": 2,
+      "title": "頻率副詞、情態助動詞 can 與存在句",
+      "chars": 55720,
+      "target20": 11144
+    },
+    {
+      "id": "english-9",
+      "subject": "english",
+      "grade": 8,
+      "term": 1,
+      "title": "過去進行式、時間連接詞與數量詞",
+      "chars": 49764,
+      "target20": 9953
+    },
+    {
+      "id": "english-10",
+      "subject": "english",
+      "grade": 8,
+      "term": 2,
+      "title": "連綴動詞、感官動詞與最高級比較",
+      "chars": 52501,
+      "target20": 10501
+    },
+    {
+      "id": "english-11",
+      "subject": "english",
+      "grade": 9,
+      "term": 1,
+      "title": "授予動詞、使役動詞與現在完成式進階",
+      "chars": 51856,
+      "target20": 10372
+    },
+    {
+      "id": "english-12",
+      "subject": "english",
+      "grade": 9,
+      "term": 2,
+      "title": "附加問句、名詞子句與間接問句",
+      "chars": 49456,
+      "target20": 9892
+    },
+    {
+      "id": "math-21",
+      "subject": "math",
+      "grade": 7,
+      "term": 2,
+      "title": "連比與比例式的應用",
+      "chars": 34264,
+      "target20": 6853
+    },
+    {
+      "id": "math-22",
+      "subject": "math",
+      "grade": 8,
+      "term": 2,
+      "title": "等差級數與求和公式",
+      "chars": 33829,
+      "target20": 6766
+    },
+    {
+      "id": "math-23",
+      "subject": "math",
+      "grade": 8,
+      "term": 2,
+      "title": "多邊形的內角和與外角和",
+      "chars": 33944,
+      "target20": 6789
+    },
+    {
+      "id": "math-24",
+      "subject": "math",
+      "grade": 8,
+      "term": 2,
+      "title": "特殊四邊形與對角線幾何性質",
+      "chars": 34971,
+      "target20": 6995
+    },
+    {
+      "id": "math-25",
+      "subject": "math",
+      "grade": 9,
+      "term": 1,
+      "title": "弦切角、圓內角與圓外角定理",
+      "chars": 36197,
+      "target20": 7240
+    },
+    {
+      "id": "math-26",
+      "subject": "math",
+      "grade": 9,
+      "term": 2,
+      "title": "立體圖形、三視圖與表面積體積",
+      "chars": 34447,
+      "target20": 6890
+    },
+    {
+      "id": "math-27",
+      "subject": "math",
+      "grade": 9,
+      "term": 2,
+      "title": "盒狀圖、四分位距與累積次數分配",
+      "chars": 38611,
+      "target20": 7723
+    },
+    {
+      "id": "chinese-13",
+      "subject": "chinese",
+      "grade": 8,
+      "term": 1,
+      "title": "先秦諸子寓言與哲理散文",
+      "chars": 37111,
+      "target20": 7423
+    },
+    {
+      "id": "chinese-14",
+      "subject": "chinese",
+      "grade": 8,
+      "term": 2,
+      "title": "現代記敘抒情散文與意象營造",
+      "chars": 37352,
+      "target20": 7471
+    },
+    {
+      "id": "chinese-15",
+      "subject": "chinese",
+      "grade": 9,
+      "term": 1,
+      "title": "臺灣自然生態、海洋與在地文學",
+      "chars": 37018,
+      "target20": 7404
+    },
+    {
+      "id": "chinese-16",
+      "subject": "chinese",
+      "grade": 9,
+      "term": 2,
+      "title": "會考寫作審題、立意與層次開展",
+      "chars": 36665,
+      "target20": 7333
+    },
+    {
+      "id": "english-13",
+      "subject": "english",
+      "grade": 7,
+      "term": 2,
+      "title": "介系詞與時空方位精準表達",
+      "chars": 49971,
+      "target20": 9995
+    },
+    {
+      "id": "english-14",
+      "subject": "english",
+      "grade": 8,
+      "term": 1,
+      "title": "條件副詞子句與情態假設語氣",
+      "chars": 48968,
+      "target20": 9794
+    },
+    {
+      "id": "english-15",
+      "subject": "english",
+      "grade": 9,
+      "term": 1,
+      "title": "關係代名詞受格省略與介系詞搭配",
+      "chars": 50605,
+      "target20": 10121
+    },
+    {
+      "id": "english-16",
+      "subject": "english",
+      "grade": 9,
+      "term": 2,
+      "title": "跨文本圖表閱讀與素養克漏字",
+      "chars": 57866,
+      "target20": 11574
+    },
+    {
+      "id": "biology-1",
+      "subject": "biology",
+      "grade": 7,
+      "term": 1,
+      "title": "細胞與顯微鏡",
+      "chars": 35596,
+      "target20": 7120
+    },
+    {
+      "id": "biology-2",
+      "subject": "biology",
+      "grade": 7,
+      "term": 1,
+      "title": "養分、光合作用與呼吸作用",
+      "chars": 36171,
+      "target20": 7235
+    },
+    {
+      "id": "biology-3",
+      "subject": "biology",
+      "grade": 7,
+      "term": 1,
+      "title": "運輸、消化與恆定",
+      "chars": 34882,
+      "target20": 6977
+    },
+    {
+      "id": "biology-4",
+      "subject": "biology",
+      "grade": 7,
+      "term": 2,
+      "title": "神經、內分泌與反應",
+      "chars": 37714,
+      "target20": 7543
+    },
+    {
+      "id": "biology-5",
+      "subject": "biology",
+      "grade": 7,
+      "term": 2,
+      "title": "生殖、遺傳與演化",
+      "chars": 36382,
+      "target20": 7277
+    },
+    {
+      "id": "biology-6",
+      "subject": "biology",
+      "grade": 7,
+      "term": 2,
+      "title": "分類、生態系與能量流動",
+      "chars": 38377,
+      "target20": 7676
+    },
+    {
+      "id": "physics-1",
+      "subject": "physics",
+      "grade": 8,
+      "term": 1,
+      "title": "測量、密度與實驗變因",
+      "chars": 35390,
+      "target20": 7078
+    },
+    {
+      "id": "physics-2",
+      "subject": "physics",
+      "grade": 8,
+      "term": 1,
+      "title": "聲音與波動",
+      "chars": 33385,
+      "target20": 6677
+    },
+    {
+      "id": "physics-3",
+      "subject": "physics",
+      "grade": 8,
+      "term": 1,
+      "title": "光的反射、折射與成像",
+      "chars": 36824,
+      "target20": 7365
+    },
+    {
+      "id": "physics-4",
+      "subject": "physics",
+      "grade": 8,
+      "term": 2,
+      "title": "溫度、熱量與熱傳播",
+      "chars": 35356,
+      "target20": 7072
+    },
+    {
+      "id": "physics-5",
+      "subject": "physics",
+      "grade": 9,
+      "term": 1,
+      "title": "運動、力與牛頓定律",
+      "chars": 37487,
+      "target20": 7498
+    },
+    {
+      "id": "physics-6",
+      "subject": "physics",
+      "grade": 9,
+      "term": 1,
+      "title": "功、能量與簡單機械",
+      "chars": 35906,
+      "target20": 7182
+    },
+    {
+      "id": "physics-7",
+      "subject": "physics",
+      "grade": 9,
+      "term": 2,
+      "title": "電路、電功率與磁作用",
+      "chars": 34211,
+      "target20": 6843
+    },
+    {
+      "id": "chemistry-1",
+      "subject": "chemistry",
+      "grade": 8,
+      "term": 1,
+      "title": "物質分類與粒子模型",
+      "chars": 38015,
+      "target20": 7603
+    },
+    {
+      "id": "chemistry-2",
+      "subject": "chemistry",
+      "grade": 8,
+      "term": 1,
+      "title": "原子結構與週期表",
+      "chars": 35815,
+      "target20": 7163
+    },
+    {
+      "id": "chemistry-3",
+      "subject": "chemistry",
+      "grade": 8,
+      "term": 2,
+      "title": "反應式與質量守恆",
+      "chars": 38261,
+      "target20": 7653
+    },
+    {
+      "id": "chemistry-4",
+      "subject": "chemistry",
+      "grade": 8,
+      "term": 2,
+      "title": "溶液、濃度與溶解度",
+      "chars": 38642,
+      "target20": 7729
+    },
+    {
+      "id": "chemistry-5",
+      "subject": "chemistry",
+      "grade": 8,
+      "term": 2,
+      "title": "酸鹼、鹽類與中和",
+      "chars": 38039,
+      "target20": 7608
+    },
+    {
+      "id": "chemistry-6",
+      "subject": "chemistry",
+      "grade": 9,
+      "term": 2,
+      "title": "氧化還原、有機物與材料",
+      "chars": 40804,
+      "target20": 8161
+    },
+    {
+      "id": "earth-1",
+      "subject": "earth",
+      "grade": 9,
+      "term": 1,
+      "title": "岩石、板塊與地震",
+      "chars": 37571,
+      "target20": 7515
+    },
+    {
+      "id": "earth-2",
+      "subject": "earth",
+      "grade": 9,
+      "term": 1,
+      "title": "水循環、海洋與地形",
+      "chars": 39686,
+      "target20": 7938
+    },
+    {
+      "id": "earth-3",
+      "subject": "earth",
+      "grade": 9,
+      "term": 1,
+      "title": "天氣、鋒面與臺灣季風",
+      "chars": 40592,
+      "target20": 8119
+    },
+    {
+      "id": "earth-4",
+      "subject": "earth",
+      "grade": 9,
+      "term": 2,
+      "title": "地球運動、四季與月相",
+      "chars": 39301,
+      "target20": 7861
+    },
+    {
+      "id": "earth-5",
+      "subject": "earth",
+      "grade": 9,
+      "term": 2,
+      "title": "太陽系、星空與尺度",
+      "chars": 38649,
+      "target20": 7730
+    },
+    {
+      "id": "earth-6",
+      "subject": "earth",
+      "grade": 9,
+      "term": 2,
+      "title": "氣候變遷與永續探究",
+      "chars": 43133,
+      "target20": 8627
+    },
+    {
+      "id": "biology-7",
+      "subject": "biology",
+      "grade": 7,
+      "term": 1,
+      "title": "物質進出細胞與酵素催化作用",
+      "chars": 40711,
+      "target20": 8143
+    },
+    {
+      "id": "biology-8",
+      "subject": "biology",
+      "grade": 7,
+      "term": 1,
+      "title": "植物的體內運輸與水分恆定",
+      "chars": 37213,
+      "target20": 7443
+    },
+    {
+      "id": "biology-9",
+      "subject": "biology",
+      "grade": 7,
+      "term": 2,
+      "title": "動物呼吸系統與排泄泌尿作用",
+      "chars": 38850,
+      "target20": 7770
+    },
+    {
+      "id": "biology-10",
+      "subject": "biology",
+      "grade": 7,
+      "term": 2,
+      "title": "細胞分裂、減數分裂與生殖",
+      "chars": 40445,
+      "target20": 8089
+    },
+    {
+      "id": "biology-11",
+      "subject": "biology",
+      "grade": 7,
+      "term": 2,
+      "title": "孟德爾遺傳法則與性別性聯遺傳",
+      "chars": 39360,
+      "target20": 7872
+    },
+    {
+      "id": "biology-12",
+      "subject": "biology",
+      "grade": 7,
+      "term": 2,
+      "title": "生物多樣性、保育與環境永續",
+      "chars": 39052,
+      "target20": 7811
+    },
+    {
+      "id": "physics-8",
+      "subject": "physics",
+      "grade": 8,
+      "term": 1,
+      "title": "浮力與阿基米德原理",
+      "chars": 38685,
+      "target20": 7737
+    },
+    {
+      "id": "physics-9",
+      "subject": "physics",
+      "grade": 8,
+      "term": 1,
+      "title": "液體壓力與大氣壓力",
+      "chars": 40634,
+      "target20": 8127
+    },
+    {
+      "id": "physics-10",
+      "subject": "physics",
+      "grade": 8,
+      "term": 2,
+      "title": "摩擦力、正向力與牛頓第一運動定律深化",
+      "chars": 40438,
+      "target20": 8088
+    },
+    {
+      "id": "physics-11",
+      "subject": "physics",
+      "grade": 9,
+      "term": 2,
+      "title": "靜電現象與庫侖定律",
+      "chars": 39140,
+      "target20": 7828
+    },
+    {
+      "id": "physics-12",
+      "subject": "physics",
+      "grade": 9,
+      "term": 2,
+      "title": "電流的磁效應與電磁鐵",
+      "chars": 36851,
+      "target20": 7371
+    },
+    {
+      "id": "physics-13",
+      "subject": "physics",
+      "grade": 9,
+      "term": 2,
+      "title": "電磁感應與發電機",
+      "chars": 37627,
+      "target20": 7526
+    },
+    {
+      "id": "chemistry-7",
+      "subject": "chemistry",
+      "grade": 8,
+      "term": 2,
+      "title": "反應速率與影響因素",
+      "chars": 41508,
+      "target20": 8302
+    },
+    {
+      "id": "chemistry-8",
+      "subject": "chemistry",
+      "grade": 8,
+      "term": 2,
+      "title": "化學平衡與勒沙特列原理",
+      "chars": 40199,
+      "target20": 8040
+    },
+    {
+      "id": "chemistry-9",
+      "subject": "chemistry",
+      "grade": 8,
+      "term": 2,
+      "title": "電解質與阿瑞尼斯解離說",
+      "chars": 39522,
+      "target20": 7905
+    },
+    {
+      "id": "chemistry-10",
+      "subject": "chemistry",
+      "grade": 8,
+      "term": 2,
+      "title": "酸鹼滴定與常見生活鹽類",
+      "chars": 40173,
+      "target20": 8035
+    },
+    {
+      "id": "chemistry-11",
+      "subject": "chemistry",
+      "grade": 9,
+      "term": 2,
+      "title": "常見有機化合物與石化燃料",
+      "chars": 39943,
+      "target20": 7989
+    },
+    {
+      "id": "chemistry-12",
+      "subject": "chemistry",
+      "grade": 9,
+      "term": 2,
+      "title": "聚合物與生活材料安全",
+      "chars": 38916,
+      "target20": 7784
+    },
+    {
+      "id": "earth-7",
+      "subject": "earth",
+      "grade": 9,
+      "term": 1,
+      "title": "地層順序與地質歷史判讀",
+      "chars": 40775,
+      "target20": 8155
+    },
+    {
+      "id": "earth-8",
+      "subject": "earth",
+      "grade": 9,
+      "term": 1,
+      "title": "板塊構造學說與臺灣造山運動",
+      "chars": 41318,
+      "target20": 8264
+    },
+    {
+      "id": "earth-9",
+      "subject": "earth",
+      "grade": 9,
+      "term": 1,
+      "title": "大氣氣團、鋒面系統與天氣災害",
+      "chars": 42047,
+      "target20": 8410
+    },
+    {
+      "id": "earth-10",
+      "subject": "earth",
+      "grade": 9,
+      "term": 2,
+      "title": "天體引力、潮汐現象與月相變化",
+      "chars": 42216,
+      "target20": 8444
+    },
+    {
+      "id": "biology-13",
+      "subject": "biology",
+      "grade": 7,
+      "term": 2,
+      "title": "人體神經系統與腦部構造分工",
+      "chars": 38505,
+      "target20": 7701
+    },
+    {
+      "id": "biology-14",
+      "subject": "biology",
+      "grade": 7,
+      "term": 1,
+      "title": "人體消化器官與各類消化酵素專一性作用",
+      "chars": 39398,
+      "target20": 7880
+    },
+    {
+      "id": "physics-14",
+      "subject": "physics",
+      "grade": 8,
+      "term": 1,
+      "title": "光的折射定律與透鏡成像規律",
+      "chars": 40810,
+      "target20": 8162
+    },
+    {
+      "id": "physics-15",
+      "subject": "physics",
+      "grade": 9,
+      "term": 1,
+      "title": "動能、重力位能與力學能守恆定律",
+      "chars": 41837,
+      "target20": 8368
+    },
+    {
+      "id": "chemistry-13",
+      "subject": "chemistry",
+      "grade": 8,
+      "term": 1,
+      "title": "空氣成分與常見氣體實驗室製備",
+      "chars": 37660,
+      "target20": 7532
+    },
+    {
+      "id": "chemistry-14",
+      "subject": "chemistry",
+      "grade": 8,
+      "term": 2,
+      "title": "莫耳數概念與化學反應計量",
+      "chars": 38051,
+      "target20": 7611
+    },
+    {
+      "id": "earth-11",
+      "subject": "earth",
+      "grade": 9,
+      "term": 1,
+      "title": "地震波傳播特性與臺灣活動斷層防震防災",
+      "chars": 42649,
+      "target20": 8530
+    },
+    {
+      "id": "earth-12",
+      "subject": "earth",
+      "grade": 9,
+      "term": 2,
+      "title": "日食、月食天象成因與太陽系天體探索",
+      "chars": 43853,
+      "target20": 8771
+    },
+    {
+      "id": "history-1",
+      "subject": "history",
+      "grade": 7,
+      "term": 1,
+      "title": "史料判讀與早期臺灣",
+      "chars": 35117,
+      "target20": 7024
+    },
+    {
+      "id": "history-2",
+      "subject": "history",
+      "grade": 7,
+      "term": 1,
+      "title": "海洋交流、荷西與鄭氏",
+      "chars": 35633,
+      "target20": 7127
+    },
+    {
+      "id": "history-3",
+      "subject": "history",
+      "grade": 7,
+      "term": 2,
+      "title": "清領與日治時期的變遷",
+      "chars": 37708,
+      "target20": 7542
+    },
+    {
+      "id": "history-4",
+      "subject": "history",
+      "grade": 7,
+      "term": 2,
+      "title": "戰後臺灣與民主化",
+      "chars": 38129,
+      "target20": 7626
+    },
+    {
+      "id": "history-5",
+      "subject": "history",
+      "grade": 8,
+      "term": 1,
+      "title": "中國與東亞：制度及文化交流",
+      "chars": 36128,
+      "target20": 7226
+    },
+    {
+      "id": "history-6",
+      "subject": "history",
+      "grade": 8,
+      "term": 2,
+      "title": "近代東亞與帝國主義",
+      "chars": 37161,
+      "target20": 7433
+    },
+    {
+      "id": "history-7",
+      "subject": "history",
+      "grade": 9,
+      "term": 1,
+      "title": "古代文明到近代歐洲",
+      "chars": 37486,
+      "target20": 7498
+    },
+    {
+      "id": "history-8",
+      "subject": "history",
+      "grade": 9,
+      "term": 2,
+      "title": "工業革命、世界大戰與全球化",
+      "chars": 38475,
+      "target20": 7695
+    },
+    {
+      "id": "geography-1",
+      "subject": "geography",
+      "grade": 7,
+      "term": 1,
+      "title": "地圖、比例尺與經緯度",
+      "chars": 39851,
+      "target20": 7971
+    },
+    {
+      "id": "geography-2",
+      "subject": "geography",
+      "grade": 7,
+      "term": 1,
+      "title": "臺灣地形、氣候與災害",
+      "chars": 41715,
+      "target20": 8343
+    },
+    {
+      "id": "geography-3",
+      "subject": "geography",
+      "grade": 7,
+      "term": 2,
+      "title": "臺灣人口、產業與都市",
+      "chars": 41519,
+      "target20": 8304
+    },
+    {
+      "id": "geography-4",
+      "subject": "geography",
+      "grade": 8,
+      "term": 1,
+      "title": "東亞與區域差異",
+      "chars": 40822,
+      "target20": 8165
+    },
+    {
+      "id": "geography-5",
+      "subject": "geography",
+      "grade": 8,
+      "term": 2,
+      "title": "亞洲、非洲與文化地景",
+      "chars": 47230,
+      "target20": 9446
+    },
+    {
+      "id": "geography-6",
+      "subject": "geography",
+      "grade": 9,
+      "term": 1,
+      "title": "歐洲、美洲與大洋洲",
+      "chars": 48759,
+      "target20": 9752
+    },
+    {
+      "id": "geography-7",
+      "subject": "geography",
+      "grade": 9,
+      "term": 2,
+      "title": "全球連結與環境議題",
+      "chars": 46308,
+      "target20": 9262
+    },
+    {
+      "id": "civics-1",
+      "subject": "civics",
+      "grade": 7,
+      "term": 1,
+      "title": "自我、群體與多元文化",
+      "chars": 46383,
+      "target20": 9277
+    },
+    {
+      "id": "civics-2",
+      "subject": "civics",
+      "grade": 7,
+      "term": 2,
+      "title": "家庭、學校與公共參與",
+      "chars": 48525,
+      "target20": 9705
+    },
+    {
+      "id": "civics-3",
+      "subject": "civics",
+      "grade": 8,
+      "term": 1,
+      "title": "民主政治與權力分立",
+      "chars": 49355,
+      "target20": 9871
+    },
+    {
+      "id": "civics-4",
+      "subject": "civics",
+      "grade": 8,
+      "term": 2,
+      "title": "人權、法治與正當程序",
+      "chars": 49040,
+      "target20": 9808
+    },
+    {
+      "id": "civics-5",
+      "subject": "civics",
+      "grade": 9,
+      "term": 1,
+      "title": "選擇、機會成本與市場",
+      "chars": 41305,
+      "target20": 8261
+    },
+    {
+      "id": "civics-6",
+      "subject": "civics",
+      "grade": 9,
+      "term": 2,
+      "title": "媒體素養、全球化與永續消費",
+      "chars": 45070,
+      "target20": 9014
+    },
+    {
+      "id": "history-9",
+      "subject": "history",
+      "grade": 7,
+      "term": 1,
+      "title": "臺灣南島語族與多元原住民族文化",
+      "chars": 39667,
+      "target20": 7934
+    },
+    {
+      "id": "history-10",
+      "subject": "history",
+      "grade": 8,
+      "term": 1,
+      "title": "中國古代國家形成與封建帝制",
+      "chars": 38346,
+      "target20": 7670
+    },
+    {
+      "id": "history-11",
+      "subject": "history",
+      "grade": 8,
+      "term": 2,
+      "title": "明清社會變遷與西力東漸",
+      "chars": 39336,
+      "target20": 7868
+    },
+    {
+      "id": "history-12",
+      "subject": "history",
+      "grade": 9,
+      "term": 1,
+      "title": "古希臘羅馬古典文明與民主法律",
+      "chars": 39283,
+      "target20": 7857
+    },
+    {
+      "id": "geography-8",
+      "subject": "geography",
+      "grade": 7,
+      "term": 1,
+      "title": "等高線地形圖判讀與臺灣水文環境",
+      "chars": 48132,
+      "target20": 9627
+    },
+    {
+      "id": "geography-9",
+      "subject": "geography",
+      "grade": 8,
+      "term": 1,
+      "title": "季風亞洲與世界文明搖籃",
+      "chars": 48365,
+      "target20": 9673
+    },
+    {
+      "id": "geography-10",
+      "subject": "geography",
+      "grade": 9,
+      "term": 1,
+      "title": "美國與北美洲區域發展特色",
+      "chars": 44966,
+      "target20": 8994
+    },
+    {
+      "id": "civics-7",
+      "subject": "civics",
+      "grade": 7,
+      "term": 1,
+      "title": "少年法律保護與權益維護",
+      "chars": 48261,
+      "target20": 9653
+    },
+    {
+      "id": "civics-8",
+      "subject": "civics",
+      "grade": 8,
+      "term": 2,
+      "title": "現代法治體系：民法、刑法與行政法",
+      "chars": 49698,
+      "target20": 9940
+    },
+    {
+      "id": "civics-9",
+      "subject": "civics",
+      "grade": 9,
+      "term": 1,
+      "title": "市場競爭、外部效果與政府管制",
+      "chars": 45582,
+      "target20": 9117
+    },
+    {
+      "id": "history-13",
+      "subject": "history",
+      "grade": 7,
+      "term": 2,
+      "title": "清領開港通商與臺灣近代化建設",
+      "chars": 40803,
+      "target20": 8161
+    },
+    {
+      "id": "history-14",
+      "subject": "history",
+      "grade": 8,
+      "term": 2,
+      "title": "辛亥革命與中華民國建立到對日抗戰",
+      "chars": 42413,
+      "target20": 8483
+    },
+    {
+      "id": "history-15",
+      "subject": "history",
+      "grade": 9,
+      "term": 2,
+      "title": "二次大戰後冷戰對峙與全球解殖潮",
+      "chars": 42423,
+      "target20": 8485
+    },
+    {
+      "id": "geography-11",
+      "subject": "geography",
+      "grade": 7,
+      "term": 2,
+      "title": "臺灣交通網絡與城鄉區域均衡發展",
+      "chars": 45272,
+      "target20": 9055
+    },
+    {
+      "id": "geography-12",
+      "subject": "geography",
+      "grade": 8,
+      "term": 2,
+      "title": "西亞中亞乾燥氣候、伊斯蘭文化與石油地緣政治",
+      "chars": 44959,
+      "target20": 8992
+    },
+    {
+      "id": "geography-13",
+      "subject": "geography",
+      "grade": 9,
+      "term": 1,
+      "title": "澳洲、紐西蘭與大洋洲島嶼地理環境",
+      "chars": 48565,
+      "target20": 9713
+    },
+    {
+      "id": "civics-10",
+      "subject": "civics",
+      "grade": 7,
+      "term": 2,
+      "title": "地方自治、社區參與與地方創生",
+      "chars": 46383,
+      "target20": 9277
+    },
+    {
+      "id": "civics-11",
+      "subject": "civics",
+      "grade": 8,
+      "term": 1,
+      "title": "中央政府體制與五院職權分工制衡",
+      "chars": 48355,
+      "target20": 9671
+    },
+    {
+      "id": "civics-12",
+      "subject": "civics",
+      "grade": 9,
+      "term": 1,
+      "title": "國際貿易、比較利益法則與全球分工",
+      "chars": 48407,
+      "target20": 9682
+    },
+    {
+      "id": "visual-1",
+      "subject": "visual",
+      "grade": 7,
+      "term": 1,
+      "title": "色彩、構圖與視覺重點",
+      "chars": 38781,
+      "target20": 7757
+    },
+    {
+      "id": "visual-2",
+      "subject": "visual",
+      "grade": 8,
+      "term": 1,
+      "title": "透視、媒材與創作過程",
+      "chars": 41778,
+      "target20": 8356
+    },
+    {
+      "id": "visual-3",
+      "subject": "visual",
+      "grade": 9,
+      "term": 2,
+      "title": "藝術賞析、文化與策展",
+      "chars": 43262,
+      "target20": 8653
+    },
+    {
+      "id": "music-1",
+      "subject": "music",
+      "grade": 7,
+      "term": 1,
+      "title": "節奏、拍號與旋律",
+      "chars": 38784,
+      "target20": 7757
+    },
+    {
+      "id": "music-2",
+      "subject": "music",
+      "grade": 8,
+      "term": 1,
+      "title": "音色、合奏與聆聽",
+      "chars": 41492,
+      "target20": 8299
+    },
+    {
+      "id": "music-3",
+      "subject": "music",
+      "grade": 9,
+      "term": 2,
+      "title": "音樂文化與創作",
+      "chars": 42008,
+      "target20": 8402
+    },
+    {
+      "id": "performing-1",
+      "subject": "performing",
+      "grade": 7,
+      "term": 1,
+      "title": "身體、聲音與舞臺空間",
+      "chars": 37243,
+      "target20": 7449
+    },
+    {
+      "id": "performing-2",
+      "subject": "performing",
+      "grade": 8,
+      "term": 1,
+      "title": "角色、衝突與即興",
+      "chars": 38224,
+      "target20": 7645
+    },
+    {
+      "id": "performing-3",
+      "subject": "performing",
+      "grade": 9,
+      "term": 2,
+      "title": "展演製作與回饋",
+      "chars": 36043,
+      "target20": 7209
+    },
+    {
+      "id": "computing-1",
+      "subject": "computing",
+      "grade": 7,
+      "term": 1,
+      "title": "演算法與問題拆解",
+      "chars": 38192,
+      "target20": 7639
+    },
+    {
+      "id": "computing-2",
+      "subject": "computing",
+      "grade": 8,
+      "term": 1,
+      "title": "變數、條件與迴圈",
+      "chars": 38451,
+      "target20": 7691
+    },
+    {
+      "id": "computing-3",
+      "subject": "computing",
+      "grade": 9,
+      "term": 2,
+      "title": "資料、網路與資訊安全",
+      "chars": 40061,
+      "target20": 8013
+    },
+    {
+      "id": "technology-1",
+      "subject": "technology",
+      "grade": 7,
+      "term": 1,
+      "title": "設計需求與工程流程",
+      "chars": 39095,
+      "target20": 7819
+    },
+    {
+      "id": "technology-2",
+      "subject": "technology",
+      "grade": 8,
+      "term": 1,
+      "title": "結構、機構與材料",
+      "chars": 38277,
+      "target20": 7656
+    },
+    {
+      "id": "technology-3",
+      "subject": "technology",
+      "grade": 9,
+      "term": 2,
+      "title": "能源、製造與永續產品",
+      "chars": 39094,
+      "target20": 7819
+    },
+    {
+      "id": "health-1",
+      "subject": "health",
+      "grade": 7,
+      "term": 1,
+      "title": "青春期、自我認識與身體界線",
+      "chars": 42555,
+      "target20": 8511
+    },
+    {
+      "id": "health-2",
+      "subject": "health",
+      "grade": 8,
+      "term": 1,
+      "title": "飲食資訊與健康選擇",
+      "chars": 41362,
+      "target20": 8273
+    },
+    {
+      "id": "health-3",
+      "subject": "health",
+      "grade": 9,
+      "term": 2,
+      "title": "健康資訊、風險與求助",
+      "chars": 44146,
+      "target20": 8830
+    },
+    {
+      "id": "pe-1",
+      "subject": "pe",
+      "grade": 7,
+      "term": 1,
+      "title": "動作學習與自我監測",
+      "chars": 42409,
+      "target20": 8482
+    },
+    {
+      "id": "pe-2",
+      "subject": "pe",
+      "grade": 8,
+      "term": 1,
+      "title": "球類策略與團隊合作",
+      "chars": 42450,
+      "target20": 8490
+    },
+    {
+      "id": "pe-3",
+      "subject": "pe",
+      "grade": 9,
+      "term": 2,
+      "title": "運動計畫與公平競賽",
+      "chars": 43171,
+      "target20": 8635
+    },
+    {
+      "id": "home-1",
+      "subject": "home",
+      "grade": 7,
+      "term": 1,
+      "title": "家庭合作與生活管理",
+      "chars": 37326,
+      "target20": 7466
+    },
+    {
+      "id": "home-2",
+      "subject": "home",
+      "grade": 8,
+      "term": 1,
+      "title": "飲食製備與衣物照護",
+      "chars": 38371,
+      "target20": 7675
+    },
+    {
+      "id": "home-3",
+      "subject": "home",
+      "grade": 9,
+      "term": 2,
+      "title": "消費規劃與資源管理",
+      "chars": 38660,
+      "target20": 7732
+    },
+    {
+      "id": "scout-1",
+      "subject": "scout",
+      "grade": 7,
+      "term": 1,
+      "title": "團隊分工與戶外準備",
+      "chars": 39351,
+      "target20": 7871
+    },
+    {
+      "id": "scout-2",
+      "subject": "scout",
+      "grade": 8,
+      "term": 1,
+      "title": "定向、地圖與環境觀察",
+      "chars": 38910,
+      "target20": 7782
+    },
+    {
+      "id": "scout-3",
+      "subject": "scout",
+      "grade": 9,
+      "term": 2,
+      "title": "環境倫理與服務行動",
+      "chars": 38808,
+      "target20": 7762
+    },
+    {
+      "id": "guidance-1",
+      "subject": "guidance",
+      "grade": 7,
+      "term": 1,
+      "title": "認識自我與情緒表達",
+      "chars": 39651,
+      "target20": 7931
+    },
+    {
+      "id": "guidance-2",
+      "subject": "guidance",
+      "grade": 8,
+      "term": 1,
+      "title": "學習策略與時間規劃",
+      "chars": 40779,
+      "target20": 8156
+    },
+    {
+      "id": "guidance-3",
+      "subject": "guidance",
+      "grade": 9,
+      "term": 2,
+      "title": "生涯探索與決策",
+      "chars": 42203,
+      "target20": 8441
+    },
+    {
+      "id": "local-1",
+      "subject": "local",
+      "grade": 7,
+      "term": 1,
+      "title": "語別選擇與聆聽觀察",
+      "chars": 39931,
+      "target20": 7987
+    },
+    {
+      "id": "local-2",
+      "subject": "local",
+      "grade": 7,
+      "term": 2,
+      "title": "生活對話與在地文化",
+      "chars": 36523,
+      "target20": 7305
+    },
+    {
+      "id": "local-3",
+      "subject": "local",
+      "grade": 8,
+      "term": 1,
+      "title": "臺灣手語與視覺溝通",
+      "chars": 37715,
+      "target20": 7543
+    },
+    {
+      "id": "local-4",
+      "subject": "local",
+      "grade": 8,
+      "term": 2,
+      "title": "語言記錄與文化行動",
+      "chars": 37439,
+      "target20": 7488
+    }
+  ]
+}

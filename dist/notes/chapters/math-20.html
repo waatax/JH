@@ -3,35 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="知行學院國中 108 課綱學霸重點講義（教科書級大字排版 × 雙視覺圖解 × 完整課綱與考題攻略），提供網頁版、A4 主版與 A3 等比放大版 PDF。">
-  <title>三角形的外心、內心與重心（A4 學霸重點講義）｜知行學院重點筆記</title>
+  <meta name="description" content="知行學院國中講義：每章一張主圖、逐步讀圖、附理由的例題與自測解答，提供網頁、A4 與 A3 放大版 PDF。">
+  <title>三角形的外心、內心與重心講義｜知行學院重點筆記</title>
   <link rel="stylesheet" href="../notes.css">
   <script src="../notes.js" defer></script>
 </head>
 <body>
 <a class="skip screen-only" href="#main">跳到主要內容</a>
 <header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
-  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 講義</span></a>
   <a href="../index.html#catalog">章節目錄</a>
   <a href="../index.html#downloads">A4 / A3 整冊下載</a>
   <a href="../cap.html">會考題型總覽</a>
-  <a href="../index.html#sources">均一與課綱依據</a>
+  <a href="../index.html#sources">參考資料</a>
   <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
 </nav></header>
 <main id="main" class="shell note-shell">
   <div class="note-toolbar screen-only">
     <div class="actions">
-      <a class="button" download href="../pdf/math-20.pdf">⬇ 下載 A4 重點講義 PDF</a>
-      <a class="button outline" href="../a3/math-20.html">🔍 切換 A3 放大版（141%）</a>
-      <a class="button outline" download href="../pdf-a3/math-20.pdf">⬇ 下載 A3 放大版 PDF</a>
-      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
-      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+      <a class="button" download href="../pdf/math-20.pdf">下載 A4 PDF</a>
+      <a class="button outline" href="../a3/math-20.html">看 A3 放大版</a>
+      <a class="button outline" download href="../pdf-a3/math-20.pdf">下載 A3 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>遮住重點</button>
+      <button class="button outline" type="button" id="print-note" hidden>列印</button>
     </div>
     <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
   </div>
   <article class="note" data-note-id="math-20" data-domain="數學">
-  <!-- Editorial Header -->
   <header class="note-head">
+    <div class="note-head-text">
+      <p class="metadata">數學　國三上學期　近七年會考 8 題</p>
+      <h1>三角形的外心、內心與重心</h1>
+      <p class="core">外心是三邊中垂線交點，到三頂點等距，為外接圓圓心；內心是三內角平分線交點，到三邊等距，為內切圓圓心；重心是三中線交點，將中線分為 2:1，三條中線將三角形分成六個等面積小三角形。</p>
+    </div>
     <div class="note-head-icon"><svg class="subject-vector-icon" width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
     <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
 
@@ -42,313 +46,76 @@
         <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
 
   </svg></div>
-    <div class="note-head-text">
-      <div class="note-head-meta">
-        <span class="metadata">數學領域 · 數學 · 國三上學期</span>
-        <span class="pill">核心章節講義</span>
-        <span class="pill">108 課綱 S-9-8 · S-9-9 · S-9-10 · s-IV-11</span>
-        <span class="pill cap-hot">🔥 會考近七年 8 題</span>
-      </div>
-      <h1>三角形的外心、內心與重心</h1>
-      <p class="core"><strong class="core-tag">核心直覺｜</strong>外心是三邊中垂線交點，到三頂點等距，為外接圓圓心；內心是三內角平分線交點，到三邊等距，為內切圓圓心；重心是三中線交點，將中線分為 2:1，三條中線將三角形分成六個等面積小三角形。</p>
-    </div>
   </header>
 
-  <!-- Learning Outpost: Symmetric 2-Column Cue & Mnemonic Strip -->
-  <div class="prep-strip" aria-label="康乃爾提取線索與記憶口訣">
-    <div class="prep-box">
-      <div class="prep-box-label">▸ 康乃爾提取線索・考場題眼</div>
-      <p>題幹出現「到三頂點等距離（外心 O）vs 到三邊等距離（內心 I）」、「三中線交點分 2：1 且面積六等分（重心 G）」或「直角三角形外心在斜邊中點、內切圓半徑 r＝(兩股和−斜邊)/2」。</p>
-    </div>
-    <div class="prep-box mnemonic-box">
-      <div class="prep-box-label">★ 學霸記憶口訣錨點</div>
-      <p><span class="recall-target">① 抓基準：外心看仔細（三邊中垂線交點，到三頂點等距） ② 分左右：到頂點等距對照到邊等距，關鍵就在「內心」 ③ 避陷阱：小心「外心不一定在三角形內部（鈍角三角形外心在外部）；」別中計 ④ 穩驗算：最後代回「「六個等面積小三角形」須畫出三條完整中線；只連三」拿滿分！</span></p>
-    </div>
-  </div>
-
-  <!-- FIGURE 1: Concept Structure Visual Diagram -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">01</span>視覺結構圖解（圖 1：建立核心直覺）</h2>
-
-    <div class="diagram-box">
-      <div class="diagram-header">
-        <span class="diagram-icon">📐</span>
-        <div class="diagram-title-group">
-          <strong>三角形外心、內心與重心幾何本質對照</strong>
-          <span class="subtle">外心（中垂線/等距頂點）、內心（角平分線/等距三邊）、重心（中線/2:1）</span>
-        </div>
-      </div>
-      <div class="diagram-svg-wrap">
-        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="三角形三心對照" xmlns="http://www.w3.org/2000/svg">
-    <rect width="540" height="210" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/>
-
-      <!-- Circumcenter -->
-      <g transform="translate(30, 40)">
-        <polygon points="10,95 130,95 70,25" fill="var(--svg-tint-blue, #e8f3fa)" stroke="var(--svg-blue, #3b789e)" stroke-width="1.5"/>
-        <circle cx="70" cy="72" r="4" fill="var(--svg-red, #b84735)"/>
-        <text x="70" y="120" font-size="11" font-weight="800" fill="var(--svg-blue, #3b789e)" text-anchor="middle">外心 (O)</text>
-        <text x="70" y="138" font-size="9" fill="var(--svg-muted, #687b74)" text-anchor="middle">三邊中垂線 · 等距三頂點</text>
-      </g>
-      <!-- Incenter -->
-      <g transform="translate(195, 40)">
-        <polygon points="10,95 130,95 70,25" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-green, #45825b)" stroke-width="1.5"/>
-        <circle cx="70" cy="65" r="28" fill="none" stroke="var(--svg-green, #45825b)" stroke-dasharray="2,2"/>
-        <circle cx="70" cy="65" r="4" fill="var(--svg-red, #b84735)"/>
-        <text x="70" y="120" font-size="11" font-weight="800" fill="var(--svg-green, #45825b)" text-anchor="middle">內心 (I)</text>
-        <text x="70" y="138" font-size="9" fill="var(--svg-muted, #687b74)" text-anchor="middle">三內角平分線 · 等距三邊</text>
-      </g>
-      <!-- Centroid -->
-      <g transform="translate(360, 40)">
-        <polygon points="10,95 130,95 70,25" fill="var(--svg-tint-amber, #fdf4e3)" stroke="var(--svg-amber, #c4821a)" stroke-width="1.5"/>
-        <line x1="70" y1="25" x2="70" y2="95" stroke="var(--svg-amber, #c4821a)" stroke-width="1.2"/>
-        <circle cx="70" cy="72" r="4" fill="var(--svg-red, #b84735)"/>
-        <text x="70" y="120" font-size="11" font-weight="800" fill="var(--svg-amber, #c4821a)" text-anchor="middle">重心 (G)</text>
-        <text x="70" y="138" font-size="9" fill="var(--svg-muted, #687b74)" text-anchor="middle">三中線交點 · 頂點到重心 2:1</text>
-      </g>
-
-  </svg>
-      </div>
-      <p class="diagram-caption">三心是會考高頻考點：直角三角形外心必在斜邊中點；重心將各中線分成 2：1；內心必在三角形內部。</p>
-    </div>
-
+  <section class="hn-figure">
+    <h2><span class="hn-sec">一</span>三角形的三顆心<small>先看圖，再照編號讀</small></h2>
+    <p class="hn-intro">一座三角形的公園，水井應該挖在哪裡？若要三個入口走來一樣遠，要找外心；若要離三條路一樣近，要找內心；若要用一根手指頂起整塊紙板，就找重心。三個「中心」不是同一個點，因為它們回答的是三個不同的問題。</p>
+    <figure class="hn-plate"><svg class="concept-svg" viewBox="0 0 540 246" width="100%" style="height:auto" role="img" aria-label="三角形的三顆心" xmlns="http://www.w3.org/2000/svg"><rect x=".6" y=".6" width="538.8" height="244.8" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/><rect x="16" y="14" width="158" height="200" rx="7" fill="var(--svg-card, #ffffff)" stroke="var(--svg-border, #b9c7c0)" stroke-width="1.6"/><polygon points="74,44 34,150 156,150" fill="var(--svg-tint-blue, #e8f3fa)" stroke="var(--svg-blue, #2f6c93)" stroke-width="2.2" stroke-linejoin="round"/><ellipse cx="95" cy="104.9" rx="75.86178220948939" ry="75.86178220948939" fill="none" stroke="var(--svg-blue, #2f6c93)" stroke-width="1.3" stroke-dasharray="5,4"/><line x1="95" y1="104.9" x2="74" y2="44" stroke="var(--svg-red, #b03f2e)" stroke-width="1.8"/><line x1="95" y1="104.9" x2="34" y2="150" stroke="var(--svg-red, #b03f2e)" stroke-width="1.8"/><line x1="95" y1="104.9" x2="156" y2="150" stroke="var(--svg-red, #b03f2e)" stroke-width="1.8"/><circle cx="95" cy="104.9" r="5" fill="var(--svg-red, #b03f2e)"/><text x="95" y="176" font-size="14" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">外心 O</text><text x="95" y="198" font-size="12" fill="var(--svg-ink, #1e3831)" text-anchor="middle">到三個頂點一樣遠</text><rect x="192" y="14" width="158" height="200" rx="7" fill="var(--svg-card, #ffffff)" stroke="var(--svg-border, #b9c7c0)" stroke-width="1.6"/><polygon points="250,44 210,150 332,150" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-teal, #2d5c48)" stroke-width="2.2" stroke-linejoin="round"/><ellipse cx="260.6" cy="115" rx="35" ry="35" fill="var(--svg-card, #ffffff)" stroke="var(--svg-red, #b03f2e)" stroke-width="1.6"/><line x1="260.6" y1="115" x2="260.6" y2="150" stroke="var(--svg-red, #b03f2e)" stroke-width="2"/><circle cx="260.6" cy="115" r="5" fill="var(--svg-red, #b03f2e)"/><text x="271" y="176" font-size="14" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">內心 I</text><text x="271" y="198" font-size="12" fill="var(--svg-ink, #1e3831)" text-anchor="middle">到三條邊一樣遠</text><rect x="368" y="14" width="158" height="200" rx="7" fill="var(--svg-card, #ffffff)" stroke="var(--svg-border, #b9c7c0)" stroke-width="1.6"/><polygon points="426,44 386,150 508,150" fill="var(--svg-tint-amber, #fdf4e3)" stroke="var(--svg-amber, #a8690c)" stroke-width="2.2" stroke-linejoin="round"/><line x1="426" y1="44" x2="447" y2="150" stroke="var(--svg-red, #b03f2e)" stroke-width="1.8"/><line x1="386" y1="150" x2="467" y2="97" stroke="var(--svg-red, #b03f2e)" stroke-width="1.8"/><line x1="508" y1="150" x2="406" y2="97" stroke="var(--svg-red, #b03f2e)" stroke-width="1.8"/><circle cx="440" cy="114.7" r="5" fill="var(--svg-red, #b03f2e)"/><text x="447" y="176" font-size="14" font-weight="700" fill="var(--svg-amber, #a8690c)" text-anchor="middle">重心 G</text><text x="447" y="198" font-size="12" fill="var(--svg-ink, #1e3831)" text-anchor="middle">平衡點，分成 2：1</text><text x="270" y="234" font-size="13" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">外心找頂點　·　內心找邊　·　重心找中點</text><circle cx="34" cy="28" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="34" y="32.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">1</text><circle cx="210" cy="28" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="210" y="32.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">2</text><circle cx="386" cy="28" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="386" y="32.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">3</text><circle cx="470" cy="88" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="470" y="92.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">4</text></svg></figure>
+    <ol class="hn-guide" aria-label="照著編號讀圖"><li><span class="hn-no" aria-hidden="true">1</span><p><strong>外心：連到頂點的線等長</strong>　<span class="recall-target">三條紅線都是外接圓的半徑。外心是三邊垂直平分線的交點；銳角三角形的外心在內部，直角三角形在斜邊中點，鈍角三角形則在外面。</span></p></li><li><span class="hn-no" aria-hidden="true">2</span><p><strong>內心：垂直量到邊</strong>　<span class="recall-target">點到邊的距離必須畫垂線，三段都等於內切圓的半徑。內心是角平分線的交點，永遠在三角形裡面。面積＝半徑×周長÷2。</span></p></li><li><span class="hn-no" aria-hidden="true">3</span><p><strong>重心：連到對邊中點</strong>　<span class="recall-target">三條中線交於重心，紙板在這裡能保持平衡。三條中線把三角形分成六塊，形狀可能不同，但面積全部相等。</span></p></li><li><span class="hn-no" aria-hidden="true">4</span><p><strong>頂點這一段比較長</strong>　<span class="recall-target">重心把中線分成 2 比 1，靠近頂點的一段是中線的三分之二。題目給整條中線 12，頂點到重心就是 8，不是 6。</span></p></li></ol>
+    <p class="hn-misread"><b>容易看成</b>以為外心、內心、重心一定都在三角形裡。</p><p class="hn-misread is-right"><b>其實是</b>內心和重心一定在裡面；鈍角三角形的外心會跑到外面，直角三角形的外心則落在斜邊中點。</p>
   </section>
 
-  <!-- Core Knowledge Comparison Table + Concept Contrasts -->
-  <section class="note-section">
-    <h2><span class="sec-num">02</span>章節核心重點完整比較表<span class="sec-subtitle">108 課綱關鍵定義 × 課本實例</span></h2>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:21%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:34%;">課本實例與應用</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">外心</th><td><span class="recall-target">三邊中垂線交點，到三頂點等距</span></td><td><span class="recall-target">直角三角形在斜邊中點；鈍角三角形在外部</span></td></tr><tr><th scope="row">內心</th><td><span class="recall-target">三內角平分線交點，到三邊等距</span></td><td><span class="recall-target">內切圓圓心，永遠在三角形內</span></td></tr><tr><th scope="row">重心</th><td><span class="recall-target">三中線交點，分中線為 2：1</span></td><td><span class="recall-target">頂點到重心是整條中線的 2/3</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="contrast-block">
-      <div class="contrast-title">▲ 易混觀念紅綠燈辨析（考場最常搞混的成對概念）</div>
-      <div class="note-table-wrap">
-        <table class="note-table contrast-table">
-          <thead><tr><th style="width:23%;">易混成對概念</th><th style="width:45%;">關鍵分界與辨析</th><th style="width:32%;">經典對照實例</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">外心位置隨形狀移動 vs. 內心／重心永遠在內部</th><td><span class="recall-target">銳角三角形外心在內部、直角三角形外心剛好在「斜邊中點」、鈍角三角形外心跑出三角形「外部」；而內心與重心不論什麼三角形永遠落在內部！</span></td><td><span class="recall-target">看到直角三角形求外接圓半徑 R，零秒反射：R ＝ 斜邊的一半！</span></td></tr><tr><th scope="row">外心角 ∠BOC vs. 內心角 ∠BIC</th><td><span class="recall-target">外心 O（銳角時）：圓心角 ∠BOC＝2∠A（鈍角時 ∠BOC＝360°−2∠A）；內心 I：兩角平分線夾角永遠等於 ∠BIC＝90°＋(1/2)∠A！</span></td><td><span class="recall-target">若 ∠A＝60°（銳角），外心角 ∠BOC＝120°，內心角 ∠BIC＝90°＋30°＝120°（剛好同為 120°）；但若 ∠A＝80°，外心角 160° ≠ 內心角 130°！</span></td></tr><tr><th scope="row">內心「面積切邊長比」vs. 重心「面積六等分」</th><td><span class="recall-target">內心 I 連三頂點切出的三個三角形高皆為內切圓半徑 r，故面積比＝三邊長比 a：b：c，且總面積＝(1/2)×周長×r；重心 G 連三中線則把面積「完全六等分」，且頂點到重心：重心到對邊中點＝2：1！</span></td><td><span class="recall-target">直角三角形 6-8-10 中：外接圓半徑 R＝10/2＝5，內切圓半徑 r＝(6＋8−10)/2＝2，斜邊中線長＝5，重心到直角頂點距離＝5×(2/3)＝10/3！</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+  <section class="hn-worked">
+    <h2><span class="hn-sec">二</span>看著圖，解一題</h2>
+    <p class="hn-problem">三角形三邊長為 5、12、13，內切圓半徑是多少？</p>
+    <ol class="steps"><li><span class="recall-target">5²＋12²＝13²，所以是直角三角形，面積是 5×12÷2＝30。</span></li><li><span class="recall-target">從內心連到三個頂點，切成三個小三角形，它們的高都是半徑 r。</span></li><li><span class="recall-target">三塊面積相加是 (5＋12＋13)×r÷2＝15r，令它等於 30，r＝2。</span></li></ol>
+    <p class="hn-check"><b>回頭檢查</b>用直角三角形的捷徑 (5＋12−13)÷2 檢查，也得到 2。</p>
   </section>
 
-  <!-- 3-Publisher Comparison Horizontal Matrix -->
-  <section class="note-section pub-section">
-    <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材焦點對照</h2>
-    <div class="note-table-wrap">
-      <table class="note-table pub-table">
-        <thead><tr><th style="width:28%;">版本與編排焦點</th><th style="width:72%;">課本切入重點與學習提醒</th></tr></thead>
-        <tbody>
-          <tr><td><span class="pub-badge knsh">康軒</span><span class="pub-tag">9年級上：3-2三角形的外心、內心與重心；9年級上：3-2三角形的外心。</span></td><td>外心：三邊中垂線交點，到三頂點等距。</td></tr><tr><td><span class="pub-badge hl">翰林</span><span class="pub-tag">比較判準</span></td><td>三內角平分線交點，到三邊等距｜實例與界線：內切圓圓心，永遠在三角形內</td></tr><tr><td><span class="pub-badge nani">南一</span><span class="pub-tag">動手推理</span></td><td>解題三步思維鏈：重心到頂點占整條中線 2/3，所以 AG＝15×2/3＝10 公分。 ➔ GD＝15×1/3＝5 公分。</td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section>
+    <h2><span class="hn-sec">三</span>重點整理<small>規則、意思與例子</small></h2>
+    <table class="note-table">
+      <thead><tr><th style="width:20%">項目</th><th style="width:44%">規則與意思</th><th>例子</th></tr></thead>
+      <tbody><tr><th scope="row">外心</th><td><span class="recall-target">三邊中垂線交點，到三頂點等距</span></td><td>直角三角形在斜邊中點；鈍角三角形在外部</td></tr><tr><th scope="row">內心</th><td><span class="recall-target">三內角平分線交點，到三邊等距</span></td><td>內切圓圓心，永遠在三角形內</td></tr><tr><th scope="row">重心</th><td><span class="recall-target">三中線交點，分中線為 2：1</span></td><td>頂點到重心是整條中線的 2/3</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- Deep Supplement & Boundary Verification Table (Core Units) -->
-  <section class="full-section">
-    <h2><span class="sec-num">04</span>深度補充與邊界檢核：三角形三心（外心、內心、重心）黃金公式與直角三角形三心共線</h2>
-    <ul class="deep-points">
-      <li>三心作圖與等距本質（S-9-8～S-9-10）：外心 O 是三邊中垂線交點，到「三頂點」等距（外接圓半徑 R），鈍角三角形外心在外部、直角三角形外心必在「斜邊中點」（R＝斜邊/2）；內心 I 是三內角平分線交點，到「三邊」垂直距離相等（內切圓半徑 r）。</li><li>內心與面積、角度兩大必背定理：① 任意三角形面積 Δ ＝ (1/2) × r × 周長（直角三角形兩股 a, b、斜邊 c 更滿足 r ＝ (a＋b−c)/2）；② 頂角為 ∠A 時，內心夾角 ∠BIC ＝ 90° ＋ (1/2)∠A，而銳角三角形外心夾角 ∠BOC ＝ 2∠A（鈍角為 360°−2∠A）。</li><li>重心 G 是三條中線交點，永遠在三角形內部，滿足兩大比例性質：① 重心將每條中線分為「頂點到重心：重心到對邊中點 ＝ 2：1」；② 三條中線將三角形分割為 6 個面積完全相等的小三角形（每塊各佔 1/6 Δ，且 △GAB＝△GBC＝△GCA＝1/3 Δ）。</li>
-    </ul>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">直角三角形外心位置</th><td><span class="recall-target">∠C＝90°，斜邊 AB 中點 M 即為外心 O</span></td><td><span class="recall-target">OA＝OB＝OC＝AB/2，斜邊中線長恰等於斜邊的一半</span></td></tr><tr><th scope="row">內切圓半徑雙公式</th><td><span class="recall-target">一般 △：Δ＝(1/2)r(a＋b＋c)；直角 △：r＝(a＋b−c)/2</span></td><td><span class="recall-target">例如 6-8-10 直角三角形：R＝5，r＝(6＋8−10)/2＝2</span></td></tr><tr><th scope="row">重心 2：1 與六等分面積</th><td><span class="recall-target">中線 CM 上 CG：GM ＝ 2：1，故 GM＝(1/3)CM</span></td><td><span class="recall-target">直角三角形中，外心 O＝斜邊中點 M，故外心到重心距離 OG＝斜邊/6</span></td></tr><tr><th scope="row">正三角形三心合一</th><td><span class="recall-target">邊長 a 的正 △，外心、內心、重心完全重合於一點</span></td><td><span class="recall-target">高 h＝(√3/2)a，R＝(2/3)h＝(√3/3)a，r＝(1/3)h＝(√3/6)a，R：r＝2：1</span></td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section>
+    <h2><span class="hn-sec">四</span>示範與推理<small>左邊寫步驟，右邊說理由</small></h2>
+    <p class="hn-problem">已知等腰 △ABC 中，AB＝AC＝13，底邊 BC＝10，點 M 為底邊 BC 的中點。令 O 為外心、I 為內心、G 為重心。請依序求出：(1) 底邊高 AM；(2) 外接圓半徑 R；(3) 內切圓半徑 r；(4) 重心到頂角 A 的距離 AG，並算出三心兩兩之間的距離 IG、GO 與 OI。</p>
+    <table class="note-table hn-steps">
+      <thead><tr><th style="width:52%">步驟</th><th>為什麼可以這樣做</th></tr></thead>
+      <tbody><tr><td><b class="hn-step-no">1</b>先建立對稱軸與三角形基本量：因 AB＝AC，M 為 BC 中點，由等腰三線合一知 AM 同時是高、中垂線、∠A 平分線與中線，故 O、I、G 三心必定全數共線落在 AM 上。由畢氏定理得 AM＝√(13²−5²)＝√144＝12；面積＝(1/2)×10×12＝60；周長＝13＋13＋10＝36。</td><td><span class="recall-target">動筆前先辨識「對稱軸」，把二維平面難題降維成「一條數線上的位置比較」，後續就能直接用加減法算出三心距離而無須再套距離公式。</span></td></tr><tr><td><b class="hn-step-no">2</b>求 (2) 外接圓半徑 R 與 OM 位置：先判別銳鈍，兩邊平方和 13²＋10²＝269＞169＝13² 且 13²＋13²＝338＞100＝10²，屬銳角三角形，故 O 在線段 AM 內部，OM＝12−R。在直角 △OBM 中列式 R²＝5²＋(12−R)²，展開得 R²＝25＋144−24R＋R²，解出 24R＝169，即 R＝169/24（約 7.04），OM＝12−169/24＝119/24（約 4.96）。</td><td><span class="recall-target">求等腰三角形外心一定要先檢驗銳鈍，決定 OM 是寫成「高−R」還是「R−高」；雖然平方後代數同解，先寫對幾何圖才能正確確認 O 在三角形內。</span></td></tr><tr><td><b class="hn-step-no">3</b>求 (3) 內切圓半徑 r 與 IM：因本三角形非直角，必須使用通用面積法 △＝(1/2)r×周長。代入 60＝(1/2)×r×36＝18r，解得 r＝60/18＝10/3（約 3.33），所以 I 距離底邊 M 點為 IM＝10/3。</td><td><span class="recall-target">在這裡如果誤用 (13＋13−10)÷2 會錯得 8（竟然超過外接圓半徑，明顯荒謬！），用面積法既正確又可藉 r＜R 快速自我檢核。</span></td></tr><tr><td><b class="hn-step-no">4</b>求 (4) 重心 G 的位置：AM 即中線，故重心把 AM 依 AG:GM＝2:1 劃分，算得 AG＝12×(2/3)＝8，距離底邊 M 點為 GM＝12×(1/3)＝4。</td><td><span class="recall-target">重心永遠只看中線全長，不需知道邊長比例也不用管角度，算出 GM 後再對比 IM 與 OM，是三心中最快鎖定的座標錨點。</span></td></tr><tr><td><b class="hn-step-no">5</b>以底邊中點 M 為零點排列三心並求互距：IM＝10/3≈3.33、GM＝4、OM＝119/24≈4.96，由底邊往上依序為 I → G → O！因此 IG＝4−10/3＝2/3，GO＝119/24−4＝23/24，OI＝IG＋GO＝16/24＋23/24＝39/24＝13/8（約 1.625）。</td><td><span class="recall-target">透過通分或小數化排序，確保不會把 G 誤放在 O 的上方，也驗證 OI 恰等於 IG＋GO，且任何一點皆滿足 0＜IM＜GM＜OM＜AM＝12。</span></td></tr></tbody>
+    </table>
+    <p class="hn-check"><b>帶走一句</b>等腰三角形的對稱高同時彙集了外心、內心與重心；遇銳角等腰形狀時三心沿高線共線，利用「面積法求 r、畢氏列式求 R、三分法求 G」，就能有條理地一次算出所有互距。</p>
   </section>
 
-  <!-- FIGURE 2: Exam-Solving Decision & Strategy Flowchart SVG -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">05</span>考場破題心智路線圖（圖 2：題型分流與解題決策）</h2>
-    <div class="diagram-box">
-    <div class="diagram-header">
-      <div class="diagram-title-group">
-        <strong>三角形的外心、內心與重心 · 考場解題四步心智路線圖</strong>
-        <span class="subtle">考場反射路徑：抓題眼 ➔ 分流題型 ➔ 套用破題策略 ➔ 避坑驗算</span>
-      </div>
-    </div>
-    <div class="diagram-svg-wrap">
-      <svg class="exam-flow-svg" viewBox="0 0 640 326" width="100%" style="height:auto" role="img" aria-label="三角形的外心、內心與重心 考場解題四步心智路線圖" xmlns="http://www.w3.org/2000/svg">
-        <rect x="1" y="1" width="638" height="324" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
-
-    <g transform="translate(14, 14)">
-      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#184e77" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e7f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e7f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#184e77"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">01</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#184e77">審題抓題眼（題幹關鍵訊號）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">題幹出現「到三頂點等距離（外心 O）</tspan><tspan x="11" dy="18">vs 到三邊等距離（內心 I）」、「三中</tspan><tspan x="11" dy="18">線交點分 2：1 且面積六等分（重心 G）</tspan><tspan x="11" dy="18">」或「直角三角形外心在斜邊…</tspan>
-      </text>
-    </g><path d="M 308 92 L 327 92" stroke="#184e77" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,92 325,87 325,97" fill="#184e77"/>
-    <g transform="translate(336, 14)">
-      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#1d588a" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e8f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1d588a"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">02</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#16466f">鎖定必考題型（段考 × 會考）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">1. 銳角／直角／鈍角外心位置與外心張</tspan><tspan x="11" dy="18">角 ∠BOC vs 內心張角 ∠BI…</tspan><tspan x="11" dy="18">2. 直角三角形三心合體：外接圓半徑 R、</tspan><tspan x="11" dy="18">內切圓半徑 r 與外心重心距離…</tspan><tspan x="11" dy="18">3. 重心三中線分割六塊等面積與平行四</tspan><tspan x="11" dy="18">邊形對角線雙重心模型</tspan>
-      </text>
-    </g><path d="M 481 171.2 L 481 181.2 L 159 181.2 L 159 185.2" fill="none" stroke="#1d588a" stroke-width="2" stroke-linejoin="round"/><polygon points="159,191.2 154,183.2 164,183.2" fill="#1d588a"/>
-    <g transform="translate(14, 193.2)">
-      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#1c6b48" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f6ef"/>
-      <rect y="22" width="290" height="10" fill="#e8f6ef"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1c6b48"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">03</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#155237">核心破題路徑（出手 SOP）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">三心破題先對號入座：① 看到「直角三</tspan><tspan x="11" dy="18">角形外心 O」第一秒標在「斜邊中點」，</tspan><tspan x="11" dy="18">外接圓半徑 R ＝ 斜邊 / 2，且重心 G</tspan><tspan x="11" dy="18">必在斜邊中線 CO 上。</tspan>
-      </text>
-    </g><path d="M 308 252.2 L 327 252.2" stroke="#c97b1e" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,252.2 325,247.2 325,257.2" fill="#c97b1e"/>
-    <g transform="translate(336, 193.2)">
-      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#c97b1e" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#fdf3e2"/>
-      <rect y="22" width="290" height="10" fill="#fdf3e2"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#9a5208"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">04</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#7d4105">紅燈避坑防線（必檢驗算）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">外心不一定在三角形內部（鈍角三角形外</tspan><tspan x="11" dy="18">心在外部）；重心到頂點的距離是到對邊</tspan><tspan x="11" dy="18">中點距離的 2 倍，不是相反。</tspan>
-      </text>
-    </g>
-      </svg>
-    </div>
-  </div>
+  <section class="hn-myths">
+    <h2><span class="hn-sec">五</span>常見的想法，哪裡不對</h2>
+    <div class="hn-myth"><h3>只要 O 是 △ABC 的外心，角度公式固定為 ∠BOC＝2∠A，所以 ∠A＝110° 時，∠BOC 就是 220°。</h3><p>取頂角 ∠A＝110°、底角 ∠B＝∠C＝35° 的等腰鈍角三角形。此時外心 O 在 BC 外側，與 A 分處兩側。半徑 OA＝OB＝OC 且對稱，OA 平分 ∠A 得 ∠OAB＝∠OAC＝55°；等腰 △OAB 中 ∠OBA＝55°，故 ∠AOB＝180°−110°＝70°。同理 ∠AOC＝70°。於是外心夾角 ∠BOC＝70°＋70°＝140°，絕非 220°！</p><p class="hn-why"><b>原因</b>圓心角度數等於所對弧度、圓周角等於所對弧度的一半，這條原理永遠正確；差異在於點 O 落入三角形「內」或「外」。銳角時 O 在內，∠A 面對劣弧 BC，所夾劣角 ∠BOC 確實等於 2∠A；鈍角時 O 在外，點 A 位處劣弧 BC 上，∠A 面對的是大於 180° 的優弧 BC（度數 2∠A＝220°），而三角形幾何所指的夾角 ∠BOC 定義為不超過 180° 的劣角，故必等於 360°−2∠A＝140°。</p></div><div class="hn-myth"><h3>三角形三條中線會把它分割成六個完全全等的小三角形，且重心到各邊中點的距離會比重心到各頂點的距離還要長。</h3><p>取直角三角形 A(0,0)、B(6,0)、C(0,8)，斜邊中點 D(3,4)，中線 AD＝5。重心 G 為坐標平均 (2, 8/3)。驗算距離：AG＝√(4＋64/9)＝10/3，GD＝√(1＋16/9)＝5/3，明顯 AG 是 GD 的兩倍長。再看 △GBD 與 △GCD：面積雖皆等於 4，但 GB²＝208/9、GC²＝292/9，兩邊不等長，絕不全等！</p><p class="hn-why"><b>原因</b>由中位線性質與 AA 相似定理可證 △GDE～△GBC 且相似比為 1:2，因此重心將每條中線必切為「頂點到重心 2 份、重心到對邊中點 1 份」，永遠靠底邊較近。至於六塊面積，每一塊都能透過等底同高（或邊長比對應底高）推得各占總面積 1/6；然而只有在三邊完全相等的正三角形中，六塊小三角形才同時具備邊角對應相等的全等性，一般三角形僅有面積相等而形狀各異。</p></div><div class="hn-myth"><h3>只要已知三角形三邊長，就可以直接用內切圓半徑公式 r＝(a＋b−c)/2 算出內心到各邊的距離，比面積法更快又通用。</h3><p>拿一個非直角的等腰三角形檢驗：腰長 5、底邊 6（底邊高＝√(5²−3²)＝4，面積＝(1/2)×6×4＝12，周長＝16）。用通用面積法 r＝2×面積÷周長＝24÷16＝1.5。但若硬套 r＝(a＋b−c)/2（兩短邊和減最長邊除以 2），會算出 (5＋5−6)÷2＝2，平白高估了 0.5！換成腰長 10、底邊 12（面積 48、周長 32），真實 r＝96÷32＝3，誤套公式則錯得 4。</p><p class="hn-why"><b>原因</b>面積關係 △ABC＝(1/2)r(a＋b＋c) 來自將原三角形拆為三個皆以 r 為高的小三角形，完全不需要直角條件，對天下所有三角形皆無例外成立。然而 r＝(a＋b−c)/2 的推導仰賴「直角頂點搭配兩組圓弧垂直切線，恰構成邊長 r 的正方形」，使兩股切線餘長滿足 (a−r)＋(b−r)＝c。在非直角三角形中，該四邊形內角不是 90°，這條等式立刻崩解。</p></div>
+    <p class="hn-reminder"><b>本章提醒</b>外心不一定在三角形內部（鈍角三角形外心在外部）；重心到頂點的距離是到對邊中點距離的 2 倍，不是相反。</p>
   </section>
 
-  <!-- School Midterm & CAP Exam Archetypes (Full-Width Stacked Cards) -->
-  <section class="full-section" id="cap-prep">
-    <h2><span class="sec-num">06</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
-    <div class="exam-radar-bar">
-      <p><strong>【命題定位】</strong>近七年會考（109～115）考查 7 次 · 九上第三次段考幾何壓軸大魔王與會考頂標關鍵題（國三上 · 第三次段考）</p>
-      <p><strong>【會考實況】</strong>依 109–115 年會考題目與單元對應整理，本單元「三角形的外心、內心與重心」七年累計出題 9 題（111–115 年官方統計平均通過率約 41%），年度分布為 109年1題、110年1題、111年1題、112年1題、113年2題、114年1題、115年2題。</p>
-      <p><strong>【核心破題心法】</strong><span class="recall-target">三心破題先對號入座：① 看到「直角三角形外心 O」第一秒標在「斜邊中點」，外接圓半徑 <code class="supp-code">R ＝ 斜邊 / 2</code>，且重心 G 必在斜邊中線 CO 上，<code class="supp-code">OG ＝ (1/3)R ＝ 斜邊 / 6</code>！② 看到「內心 I」第一秒想兩個面積武器：<code class="supp-code">△ABC ＝ ½ · r · (a＋b＋c)</code>（直角三角形更可秒用 <code class="supp-code">r ＝ (a ＋ b − c) / 2</code>）以及 <code class="supp-code">△IAB：△IBC：△ICA ＝ AB：BC：CA</code>！③ 看到「重心 G」緊盯「頂點到重心：重心到中點 ＝ 2：1」與「六小塊等面積」！</span></p>
-    </div>
-    <div class="archetype-stack">
-      <div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 I</span>
-          <strong class="arch-title">銳角／直角／鈍角外心位置與外心張角 ∠BOC vs 內心張角 ∠BIC 公式對比</strong>
-          <span class="arch-timing">九上第三次段考必考基礎與角度題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：① 內心 I 永遠在三角形內部，且恆滿足 <code class="supp-code">∠BIC ＝ 90° ＋ ½∠A</code>；② 外心 O 位置隨最大角改變：當 ∠A ＜ 90°（銳角在內部）時，圓心角 <code class="supp-code">∠BOC ＝ 2∠A</code>；當 ∠A ＝ 90° 時 O 在斜邊 BC 中點（∠BOC＝180°）；當 ∠A ＞ 90°（鈍角在外部）時，反轉優弧得 <code class="supp-code">∠BOC ＝ 360° − 2∠A</code>！</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步先看問的是「內心 I（一律套 <code class="supp-code">90° ＋ ½∠A</code>）」還是「外心 O」 ➔ 第 2 步外心必先檢查 <code class="supp-code">∠A</code> 是小於 90°（乘 2）還是大於 90°（360° 減 2 倍） ➔ 第 3 步切忌把鈍角 <code class="supp-code">110° × 2 ＝ 220°</code> 當成幾何內角（三角形張角必 ＜ 180°）！</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 II</span>
-          <strong class="arch-title">直角三角形三心合體：外接圓半徑 R、內切圓半徑 r 與外心重心距離 OG</strong>
-          <span class="arch-timing">九上第三次段考與會考黃金必考題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：設直角三角形兩股 a, b、斜邊 c：① 外心 O 為斜邊中點，<code class="supp-code">R ＝ c / 2</code>；② 內切圓半徑（切線正方形法）<code class="supp-code">r ＝ (a ＋ b − c) / 2</code>（一般三角形則用 <code class="supp-code">面積 ＝ ½·r·周長</code>）；③ 斜邊中線 <code class="supp-code">CO ＝ R ＝ c / 2</code>，重心 G 分 CO 為 <code class="supp-code">CG：GO ＝ 2：1</code>，故 <code class="supp-code">OG ＝ (1/3)CO ＝ c / 6</code>！</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步由畢氏定理求斜邊 c ➔ 第 2 步秒寫 <code class="supp-code">R ＝ c/2</code>、<code class="supp-code">OG ＝ c/6</code>、<code class="supp-code">r ＝ (a＋b−c)/2</code> ➔ 第 3 步若需算內心與外心距離 OI，將直角頂點 C 設為坐標原點 <code class="supp-code">(0, 0)</code>，則內心 <code class="supp-code">I(r, r)</code>、外心 <code class="supp-code">O(a/2, b/2)</code>，代兩點距離公式 10 秒破關！</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 III</span>
-          <strong class="arch-title">重心三中線分割六塊等面積與平行四邊形對角線雙重心模型</strong>
-          <span class="arch-timing">九上第三次段考核心面積題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：連接平行四邊形另一對角線 AC 交 BD 於中點 O，在 △ABC 中 BO 與 AE 皆為中線，故交點 P 為 △ABC 重心！由此推得 <code class="supp-code">BP ＝ (2/3)BO ＝ (1/3)BD</code>，同理 <code class="supp-code">QD ＝ (1/3)BD</code>，故 P、Q 將對角線 BD 精準「三等分」，且 △ABC 六小塊每塊各佔全平行四邊形面積的 <code class="supp-code">1/12</code>！</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步認出三角形中兩條中線的交點即為重心 ➔ 第 2 步將整個三角形面積設為 <code class="supp-code">6k</code>（平行四邊形設為 <code class="supp-code">12k</code>），每一小格填 <code class="supp-code">1k</code> ➔ 第 3 步直接數目標多邊形包含幾格 <code class="supp-code">k</code>！</span></p>
-      </div>
-    </div>
+  <section>
+    <h2><span class="hn-sec">六</span>遇到題目，怎麼選方法<small>從題目的線索開始</small></h2>
+    <table class="note-table hn-choose">
+      <thead><tr><th style="width:27%">題目這樣說</th><th style="width:43%">可以這樣做</th><th>別和什麼弄混</th></tr></thead>
+      <tbody><tr><th scope="row">題幹出現「中垂線」「外接圓」「到三頂點等距」「∠BOC」或要求找出能同時等距覆蓋三個站點的圓心位置。</th><td><strong>外心三態位置定位</strong><br>第一步圈出關鍵詞「三頂點等距」鎖定外心 O。第二步立即以最大邊平方比較另外兩邊平方和，判別屬於銳角、直角或鈍角：若 a²＋b²＞c² 則 O 在內部且 ∠BOC＝2∠A；若 a²＋b²＝c² 則 O 在斜邊中點、R＝c/2 且 ∠BOC＝180°；若 a²＋b²＜c² 則 O 在最長邊外側、劣角 ∠BOC＝360°−2∠A。第三步在等腰題中於對稱軸設未知數 R，搭配畢氏定理列方程式；在坐標直角題中直接取斜邊兩端點中點坐標。</td><td>常與內心混淆的兩處：一是「等距對象」不同（外心看三頂點連線、內心看三邊垂直距離）；二是「位置限制」不同（外心可能跑出三角形圍籬外部，甚至恰壓在斜邊中點上；內心卻無論任何銳直鈍形狀都永遠安全落在三角形內部）。</td></tr><tr><th scope="row">題幹出現「角平分線」「內切圓」「到三邊等距」「∠BIC」「三個小三角形面積比」或詢問在邊界圍籬內最大圓形設施半徑。</th><td>第一步確認關鍵詞「到三邊垂直距離相等」鎖定內心 I，並標記 I 恆在內部。第二步檢查該三角形是否「確定為直角」（以畢氏逆定理複驗）：若是直角則直接代入 r＝(a＋b−c)/2 快速解出半徑；若為一般或等腰三角形，必須退回通用面積公式 △ABC＝(1/2)r(a＋b＋c) 反推 r。第三步若問面積分割，依「同高 r 比底邊」寫出 △IAB:△IBC:△ICA＝AB:BC:CA。第四步若求內心夾角，一律套用 ∠BIC＝90°＋(1/2)∠A，完全不必區分銳鈍。</td><td>與重心面積分割最容易混淆：內心拆出的三塊三角形高相等（皆為 r）而底邊各異，故面積比等於三邊長比 a:b:c；重心拆出的三塊三角形則是面積完全等分（皆占總面積三分之一），與三條邊長短比例毫無任何關係。</td></tr><tr><th scope="row">題幹出現「中線交點」「厚紙板平衡支點」「2:1 分割」「六塊等面積區域」或給定三頂點坐標求平衡點。</th><td>第一步看到「中線」與「質心平衡」即鎖定重心 G，並確認 G 永遠位於三角形內部。第二步標註三條中線被 G 分割的比例：頂點至 G 占 2 份、G 至對邊中點占 1 份，整條中線長＝3×(G 到邊中點距離)＝(3/2)×(頂點到 G 距離)。第三步遇面積問題時，整條中線平分原面積為 1/2，連齊三中線則平分為六塊各占 1/6 的等面積小三角形。第四步若給三頂點坐標，直接取平均 G＝((x₁＋x₂＋x₃)/3, (y₁＋y₂＋y₃)/3)；若同時為直角三角形，立刻連用 CG＝(2/3)R 與 OG＝(1/3)R。</td><td>注意「重心到對邊中點的距離」並不等於「重心到對邊的垂直距離」：一般斜三角形的中線並非高線，唯有落在等腰三角形底邊對稱軸上的那條中線，其距離才會同時等於垂直高；另六小塊雖必定等面積，卻不保證彼此形狀全等。</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- Worked Reasoning + Pitfall Defense Radar (Balanced 2-Column Strip) -->
-  <div class="dual-strip">
-    <section class="work-card">
-      <h2><span class="sec-num">07</span>示範與推理</h2>
-      <p class="ex-prompt">三角形中線 AD 長 15 公分，G 為重心，若三角形面積 48 平方公分，求 AG、GD 及 △ABG 面積。</p>
-      <ol class="steps"><li><span class="recall-target">重心到頂點占整條中線 2/3，所以 AG＝15×2/3＝10 公分。</span></li><li><span class="recall-target">GD＝15×1/3＝5 公分。</span></li><li><span class="recall-target">重心連至三頂點分成三個等面積三角形，△ABG 面積＝48÷3＝16。</span></li></ol>
-    </section>
-    <section class="pitfall-card">
-      <h2><span class="sec-num">08</span>易錯避坑雷達</h2>
-      <p>外心不一定在三角形內部（鈍角三角形外心在外部）；重心到頂點的距離是到對邊中點距離的 2 倍，不是相反。</p>
-      <p class="supp-tip"><strong>【防呆驗算檢核】</strong>「六個等面積小三角形」須畫出三條完整中線；只連三個頂點得到三塊。</p>
-      <div class="clinic-box">
-        <strong class="clinic-hd">【考場抓錯診所】G 是 △ABC 的重心，中線 AD＝12，求 AG。</strong>
-        <p><strong>常見錯步：</strong>AG：GD＝1：2，所以 AG＝12×1/3。</p>
-        <p><strong>診斷與正解：</strong>AG：GD＝2：1，AG＝12×2/3＝8，GD＝4。記法：頂點只有一個點、離重心較遠；底邊比較「重」，重心靠近底邊。</p>
-      </div>
-    </section>
-  </div>
-
-  <!-- Authentic 5-Step Exam Practice (Core Units) OR CAP Pattern Variation (Supplements) -->
-  <section class="full-section">
-    <h2><span class="sec-num">09</span>實戰典範例題與五步階梯詳解</h2>
-    <div class="exam-worked-box">
-      <p class="exam-worked-stem">【111 會考數學精選改編】直角三角形外心與重心共線距離及內切圓半徑計算：已知直角三角形 ABC 中，∠C ＝ 90°，兩股長分別為 AC ＝ 6、BC ＝ 8。若 O 為 △ABC 的外心，G 為 △ABC 的重心，I 為 △ABC 的內心，請問「線段 OG 的長度」與「△ABC 內切圓半徑 r」分別為何？</p>
-      <ul class="exam-worked-opts"><li><strong>(A)</strong> OG ＝ 5/6，r ＝ 2</li><li><strong>(B)</strong> OG ＝ 5/3，r ＝ 2</li><li><strong>(C)</strong> OG ＝ 5/3，r ＝ 3</li><li><strong>(D)</strong> OG ＝ 10/3，r ＝ 2</li></ul>
-      <details class="answer-panel">
-        <summary>✓ 正確答案（B）· 展開五步階梯詳解</summary>
-        <div class="answer-body">
-          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】給定直角 △ABC（∠C＝90°），兩股 <code class="supp-code">a ＝ 8, b ＝ 6</code>，由畢氏定理立得斜邊 <code class="supp-code">AB ＝ √(6²＋8²) ＝ 10</code>。需同時求出外心 O 與重心 G 的距離 <code class="supp-code">OG</code>，以及內心 I 的內切圓半徑 <code class="supp-code">r</code>。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱三角形三心性質（S-9-8、S-9-9、S-9-10）：
-1. 直角三角形外心 O 恰為「斜邊 AB 的中點」，故斜邊中線 <code class="supp-code">CO ＝ AB / 2</code>。
-2. 重心 G 必落在斜邊中線 CO 上，且 <code class="supp-code">CG：GO ＝ 2：1</code>，故 <code class="supp-code">OG ＝ (1/3) × CO</code>。
-3. 直角三角形內切圓半徑公式：<code class="supp-code">r ＝ (兩股和 − 斜邊) ÷ 2</code>（亦可由 <code class="supp-code">面積 24 ＝ ½ × r × 周長 24</code> 求得）。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
-1. 求斜邊中線長 CO：因 O 為斜邊 AB 中點，<code class="supp-code">CO ＝ OA ＝ OB ＝ 10 ÷ 2 ＝ 5</code>。
-2. 求外心與重心距離 OG：<code class="supp-code">OG ＝ (1/3) × CO ＝ (1/3) × 5 ＝ 5/3</code>。
-3. 求內切圓半徑 r：<code class="supp-code">r ＝ (6 ＋ 8 − 10) ÷ 2 ＝ 4 ÷ 2 ＝ 2</code>（面積驗算：<code class="supp-code">½ × 2 × (6＋8＋10) ＝ 24 ＝ ½ × 6 × 8</code> 完全吻合！），故選 (B)！</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
-• 選項 (A) 錯誤：誤將 CO＝5 再除以 6 算成 5/6（應是『斜邊 10』除以 6 等於 5/3！）。
-• 選項 (C) 錯誤：內切圓半徑公式忘記除以 2 或誤取短股一半 <code class="supp-code">6÷2＝3</code>。
-• 選項 (D) 錯誤：把「頂點到重心距離 <code class="supp-code">CG ＝ (2/3)×5 ＝ 10/3</code>」誤當成題目所問的 <code class="supp-code">OG</code>！</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】若考卷再追問最難的「外心 O 與內心 I 距離 OI」怎麼辦？把 C 放原點 <code class="supp-code">(0,0)</code>、A<code class="supp-code">(6,0)</code>、B<code class="supp-code">(0,8)</code>，則內心 <code class="supp-code">I(2, 2)</code>、外心 <code class="supp-code">O(3, 4)</code>，畢氏秒算 <code class="supp-code">OI ＝ √[(3−2)²＋(4−2)²] ＝ √5</code>，連輔助線都不用畫！</li></ol>
-        </div>
-      </details>
-    </div>
-  </section>
-
-  <!-- Active Recall Self-Test + Myth Buster + Handwriting Lines + 1/3/7/14 Spaced Repetition -->
-  <section class="recall-section">
-    <h2><span class="sec-num">10</span>闔上筆記，試著回想（主動提取自測）</h2>
-    <ol class="questions">
-      <li>直角三角形兩股長為 6 與 8，其外接圓半徑為？<ul class="options"><li>A．3</li><li>B．4</li><li>C．5</li><li>D．10</li></ul></li><li>三角形 ABC 重心為 G，若中線 AD 長度為 12，則線段 AG 的長度為？<ul class="options"><li>A．4</li><li>B．6</li><li>C．8</li><li>D．9</li></ul></li>
-      <li><strong>費曼遷移任務：</strong>畫一個直角三角形，標出斜邊中點（外心），並驗證它到三個頂點的距離是否相等。</li>
-    </ol>
-    <div class="quick-myth-box">
-      <strong>⚡ 一句破迷思快問快答：</strong>三角公園內要設一盞離三條邊所在直線等距的燈，怎麼定位？<br>
-      <span class="quiet">思考提示：比較角平分線與中垂線各保證什麼。</span>
-    </div>
-    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
-    <details class="answer-panel">
-      <summary>參考解答與自評</summary>
-      <div class="answer-body">
-        <p><strong>第 1 題：</strong>C（5）。斜邊長＝√(6²＋8²)＝10，外心為斜邊中點，外接圓半徑＝10÷2＝5。</p><p><strong>第 2 題：</strong>C（8）。重心將中線分為 2:1，AG 占中線的 2/3，12×(2/3)＝8。</p>
-        <p><strong>一句破迷思解答：</strong>作兩個內角的角平分線，交點為內心。從此點向三邊作垂線可驗證等距。外心保證到頂點等距。</p>
-        <p><strong>進階自測參考：</strong>直角 △ABC 中，∠C ＝ 90°，斜邊 AB 中點為 M，已知兩股 AC ＝ 10、BC ＝ 24。求 △ABC 的外接圓半徑 R、內切圓半徑 r，以及外心與重心之間的距離。 ➔ ① 由畢氏定理得斜邊 AB ＝ √(10²＋24²) ＝ √676 ＝ 26（5-12-13 的 2 倍）；② 直角三角形外心在斜邊中點 M，故外接圓半徑 R ＝ 26÷2 ＝ 13；③ 內切圓半徑 r ＝ (10＋24−26)÷2 ＝ 4（驗算面積：(1/2)×4×(10＋24＋26)＝120＝10×24÷2）；④ 斜邊中線 CM ＝ R ＝ 13，重心 G 在 CM 上且 GM ＝ (1/3)CM，故外心 M 與重心 G 的距離為 13/3。</p>
-        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
-      </div>
-    </details>
+  <section class="recall-section" id="cap-prep">
+    <h2><span class="hn-sec">七</span>闔上筆記，試著回想<small>先寫，再看解答</small></h2>
+    <ol class="questions"><li>直角三角形兩股 6 與 8，外心到直角頂點的距離是多少？</li><li>直角三角形兩股長為 6 與 8，其外接圓半徑為？<ul class="options"><li>(A) 3</li><li>(B) 4</li><li>(C) 5</li><li>(D) 10</li></ul></li><li>三角形 ABC 重心為 G，若中線 AD 長度為 12，則線段 AG 的長度為？<ul class="options"><li>(A) 4</li><li>(B) 6</li><li>(C) 8</li><li>(D) 9</li></ul></li><li>已知直角 △ABC 中，∠C＝90°，AC＝8，BC＝15，點 O 為外心，點 I 為內心，點 G 為重心。連接線段 IA、IB、IC 將原三角形切成三個小三角形，請問「△IAB 的面積」與「外心 O 到重心 G 的線段長 OG」分別是多少？<ul class="options"><li>(A) △IAB 面積為 20，OG 長為 17/6</li><li>(B) △IAB 面積為 25.5，OG 長為 17/6</li><li>(C) △IAB 面積為 25.5，OG 長為 17/3</li><li>(D) △IAB 面積為 20，OG 長為 17/3</li></ul></li><li>畫一個直角三角形，標出斜邊中點（外心），並驗證它到三個頂點的距離是否相等。<span class="quiet">（開放題，寫完請說明用了哪一條重點）</span></li></ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="sr-bar">
-      <span><strong>科學間隔複習追蹤（1 / 3 / 7 / 14 天）</strong> <small class="quiet screen-only" id="sr-status"></small></span>
-      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      <span>隔幾天再想一次，記得更久 <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="間隔複習紀錄">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> 第 1 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> 第 3 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> 第 7 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> 第 14 天</label>
       </div>
-      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ 第 1 天</span><span>□ 第 3 天</span><span>□ 第 7 天</span><span>□ 第 14 天</span></div>
     </div>
+    <details class="answer-panel">
+      <summary>參考解答</summary>
+      <ol class="answer-body"><li value="1">斜邊是 10，外心在斜邊中點，到三個頂點都等於半徑，所以是 5。</li><li value="2"><strong>(C)</strong>　斜邊長＝√(6²＋8²)＝10，外心為斜邊中點，外接圓半徑＝10÷2＝5。</li><li value="3"><strong>(C)</strong>　重心將中線分為 2:1，AG 占中線的 2/3，12×(2/3)＝8。</li><li value="4"><strong>(B)</strong>　由畢氏定理求斜邊與原面積：AB＝√(8²＋15²)＝√(64＋225)＝√289＝17；原三角形面積＝(1/2)×8×15＝60。求直角三角形內切圓半徑與 △IAB 面積：因 ∠C＝90°，可用 r＝(8＋15−17)÷2＝6÷2＝3。內心 I 到斜邊 AB 的垂直距離即 r＝3，故 △IAB 面積＝(1/2)×17×3＝25.5（亦可驗證三塊面積比為 8:15:17，60×17/40＝25.5）。定位外心 O 並求斜邊中線 CO：直角三角形外心 O 落在斜邊 AB 的中點，外接圓半徑 R＝17÷2＝17/2，故中線 CO 的全長即為 17/2。由重心 2:1 比例求 OG 並對應選項：重心 G 必落在斜邊中線 CO 上，且頂點 C 到 G：G 到斜邊中點 O＝2:1，因此 OG＝(1/3)×CO＝(1/3)×(17/2)＝17/6。對照得知 △IAB＝25.5、OG＝17/6，選 B。<br><span class="quiet">留意：直角三角形壓軸題最愛「混裝三心」：先記住面積比「內心看邊長 a:b:c、重心看等量 1:1:1」；再確認中線段「C 到 G 占 2/3、G 到 O 占 1/3」。只要混錯任一條，四個誘答選項裡必有對應陷阱。</span></li></ol>
+    </details>
   </section>
 
-  <!-- Official 108 Curriculum Citations & Links -->
   <footer>
-    <p><strong>課綱依據</strong>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=44" target="_blank" rel="noopener">S-9-8（PDF 44 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=45" target="_blank" rel="noopener">S-9-9（PDF 45 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=45" target="_blank" rel="noopener">S-9-10（PDF 45 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=13" target="_blank" rel="noopener">s-IV-11（PDF 13 頁）</a></p>
-
-    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/math-9" target="_blank" rel="noopener">均一｜9 年級數學</a> · 知行學院學霸講義 A4 主版（A3 版等比放大 141%）</p>
-    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/math-20">三角形的外心、內心與重心</a> ｜ <strong>相關課綱補強</strong>　<a href="./math-proof-space.html">證明的理由與空間的線面關係</a></p>
+    <p>課綱依據　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=44" target="_blank" rel="noopener">S-9-8（第 44 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=45" target="_blank" rel="noopener">S-9-9（第 45 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=45" target="_blank" rel="noopener">S-9-10（第 45 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=13" target="_blank" rel="noopener">s-IV-11（第 13 頁）</a></p>
+    <p>延伸閱讀　<a href="https://www.junyiacademy.org/topics/math-9" target="_blank" rel="noopener">均一｜9 年級數學</a></p>
+    <p class="note-links screen-only">互動課程　<a href="../../#/lesson/math-20">三角形的外心、內心與重心</a><br>相關補強　<a href="./math-proof-space.html">證明的理由與空間的線面關係</a></p>
   </footer>
 </article>
   <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">

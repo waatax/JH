@@ -1,0 +1,514 @@
+{
+ "english-8": {
+  "dialogue": [
+   {
+    "student": "老師，我寫「她總是很準時」變成 She always is on time. 卻被扣分。中文不是都說「總是」放在動詞前面嗎？為什麼 plays 前面可以放 always，但 is 前面卻不行呢？",
+    "teacher": "關鍵不在中文翻譯，而在英文句子裡動詞的「強度階級」。英文把動詞分成兩派：第一派是 be 動詞（am、is、are）與助動詞（can、do、does 等），它們本身負責表達時態與句型變化，位置極強勢，必須站在主詞後面第一位，所以頻率副詞要讓位到它們「後面」，寫成 She is always on time.。第二派是一般動作動詞（play、eat、go），它們需要頻率副詞站在「前面」修飾，像 He often plays baseball.。別忘了，就算副詞卡在主詞與動作動詞中間，第三人稱單數 he 的 -s 還是要掛在 plays 字尾，不可遺漏。",
+    "insight": "記住四字口訣「be 助後，動前」：頻率副詞緊貼強勢的 be 動詞與助動詞之後，站在一般動作動詞之前，且不影響動詞三單變化。"
+   },
+   {
+    "student": "考題問 Do you always walk to school? 我簡答寫 Yes, I do always. 卻被改錯。還有，寫 He doesn't never eat beef. 應該更強調否定吧？",
+    "teacher": "這兩題都是段考最愛挖的坑。先看簡答句：Yes, I always do. 之所以不把 always 放最後，是因為簡答省略了句尾的 walk to school，真正的語序原本是 I always do walk to school，頻率副詞必須夾在主詞與助動詞 do 或 be 動詞之間，絕對不能光禿禿掛在句尾。再看第二句，never 本身就帶「0% 否定」語意，如果前面再加 doesn't 就成了負負得正的雙重否定，英文標準句只能二選一：寫 He never eats beef.（注意 eats 保留 -s！）或 He doesn't ever eat beef.。從 100% 的 always 降到 0% 的 never，千萬別疊加否定。",
+    "insight": "簡答句省略後段動作，頻率副詞須夾在主詞與 be 動詞或助動詞中間；never 自帶否定，絕不與 don't 或 doesn't 並用。"
+   },
+   {
+    "student": "老師，我寫「她會彈鋼琴而且常常練習」變成 She cans plays the piano and often can practice. 老師畫了三個紅叉，說 can 不是一般動詞，為什麼呢？",
+    "teacher": "因為情態助動詞 can 是一個「自帶光環的老闆」，它一出場就要接管三件事：第一，它自己沒有人稱變化，不管主詞是 I、he 或 she，永遠寫 can，絕不加 -s，所以 cans 是錯的。第二，跟在老闆後面的動作動詞必須交出原形，不可加 -s、-ed 或 -ing，也不加 to，因此要寫 She can play the piano.。第三，它跟頻率副詞並用時，遵循「助動詞之後」的規矩，所以是 can often practice，而非 often can practice。若要表達「不會游泳也不會潛水」，否定並列連接詞還要記得用 or 取代 and，寫成 can't swim or dive.。",
+    "insight": "情態助動詞 can 三鐵律：本身不加 -s、後接原形動詞、否定直接改 can't；與頻率副詞併用時，副詞必放 can 之後。"
+   },
+   {
+    "student": "中文說「院子裡有一隻貓和三隻狗」，我直譯寫 There has a cat and three dogs.，同學說應該改用 are，因為總共有四隻動物。到底是 has、is 還是 are 才對呢？",
+    "teacher": "這句同時踩中兩個經典陷阱。第一個陷阱是中文的「有」在英文有兩種完全不同的句型：表達「某人擁有某物」用 have 或 has，主詞是擁有者，例如 She has a cat.；但表達「某個地方存在著某物」則必須用 There is 或 There are，英文根本沒有 There has 這種寫法！第二個陷阱叫做「就近原則」，There be 句型的單複數，不是把後面所有東西加起來算總數，而是只看「緊貼在動詞後面的第一個名詞」。本句緊貼動詞的是單數名詞 a cat，所以必須寫 There is a cat and three dogs.；如果對調順序，才變成 There are three dogs and a cat.。",
+    "insight": "表「存在」絕不寫 There has；並列名詞用「就近原則」，動詞 is 或 are 只看緊接在後的第一個名詞單複數。"
+   },
+   {
+    "student": "題目問 Is there any milk in the fridge? 我答 Yes, it is. 被扣分。另外 There are two bikes. 跟 They are my bikes. 意思到底差在哪裡？",
+    "teacher": "問句的開頭線索就藏著簡答的秘密。英文問句用 Is there 開頭，主詞位置借放的是虛詞 there，所以簡答必須原封不動沿用 there，回答 Yes, there is. 或 No, there isn't.，不能隨便換成代名詞 it；同理，Are there 問句就答 Yes, there are. 或 No, there aren't.。至於 There are 與 They are 的差別在於「首次介紹存在」對比「回指特定對象」：走進公園看到兩台腳踏車，說 There are two bikes under the tree.（那裡有兩台）；接著補充說明它們屬於誰，才改用代名詞 they，說 They are my bikes.（它們是）。",
+    "insight": "Is there 或 Are there 問句簡答須保留 there，不可換成 it 或 they；先用 There be 引入存在，再用代名詞回指。"
+   }
+  ],
+  "refutations": [
+   {
+    "myth": "頻率副詞只要表示次數多寡，放在動詞前面一律沒錯，簡答句也可以放在句子最後面。",
+    "verdict": "部分成立但缺關鍵條件",
+    "counterexample": "拿兩個句子實測就立刻破功：第一句 He always is happy. 聽起來明顯拗口且不符合文法，正確說法是 He is always happy.；第二句在對話中回答 Do you often drink tea? 時，如果寫 Yes, I do often. 也是標準錯句，必須寫 Yes, I often do.。唯獨 sometimes 位置最彈性，放句首 Sometimes I walk. 或句尾 I walk sometimes. 都成立，但 always、usually、never 不能照抄。",
+    "mechanism": "英文頻率副詞依照「動詞核心強度」排隊：be 動詞與情態／一般助動詞（can、do、does）屬於句法樞紐，負責承載否定與疑問倒裝，副詞必須緊貼在它們後面。只有在句中不含上述樞紐且接續一般實義動詞時，副詞才站在實義動詞之前。簡答句則是省略了後方的實義動詞片語（如 drink tea），副詞依然要守在「主詞與助動詞／be 動詞之間」，絕不滑落到句尾。",
+    "quickCheck": {
+     "q": "要表達「她上學從不遲到，但有時搭公車」，請選出正確語序並說明關鍵差異。",
+     "a": "寫成 She is never late for school, and she sometimes takes the bus.；never 跟在 be 動詞 is 後面，而 sometimes 放在一般動詞 takes 前面，takes 維持三單變化。"
+    }
+   },
+   {
+    "myth": "情態助動詞 can 的意思等於「能夠」，所以跟 be able to 一樣，未來式可以寫成 will can。",
+    "verdict": "迷思破解",
+    "counterexample": "試著把「我明天就能去派對了」翻成英文，如果寫 I will can go to the party tomorrow. 會被母語者直接標示文法錯誤；把「他喜歡能游泳」寫成 He can to swim. 或「她會跳舞」寫成 She cans dance. 也全都違規。正確表達「明天就能去」必須切換成 I will be able to go to the party tomorrow.，而「他會游泳」則是 He can swim.。",
+    "mechanism": "情態助動詞（can、will、may、must、should 等）在英文句法中共享同一個「單一槽位」，一句動詞片語裡絕對不能同時擠進兩個情態助動詞，因此 will can 就像兩個司機搶同一張方向盤。此外，can 沒有不定詞 to can，也沒有分詞與第三人稱單數變化，後面永遠強制接原形動詞。若需要搭配未來式或不定詞結構，必須改用具有一般動詞性質的 be able to 補位。",
+    "quickCheck": {
+     "q": "「他弟弟不能去公園，也不會騎腳踏車」的英文句子，為什麼連接詞要用 or 而非 and？",
+     "a": "寫成 His brother can't go to the park or ride a bike.；因為 can't 為否定語意，並列兩項被否定的能力或許可動作時，英文必須用 or 表示「也不」，用 and 會造成語意衝突。"
+    }
+   },
+   {
+    "myth": "There is / There are 後面如果有兩個以上的人或物，加起來超過一個就一定要用 There are。",
+    "verdict": "迷思破解",
+    "counterexample": "觀察兩句常見的書桌描寫：There is a notebook and five pens on the desk. 與 There are five pens and a notebook on the desk.。兩句桌上擁有的總數量都是「六件文具」，但第一句文法上必須填 is，第二句才填 are。另外，若桌上的是不可數名詞，例如 There is a lot of water on the floor.，即使水量再多，也不能因為感覺「很多」就誤填成 There are。",
+    "mechanism": "There be 屬於「倒裝存在句」，真正的邏輯主詞躲在動詞之後，大腦與母語者在即時組句時採取「就近原則」（proximity rule），動詞單複數只對齊緊接在後面的第一個名詞片語。只要第一個名詞是單數可數（a cat）或不可數（some juice、a lot of water），就配 is；只要第一個名詞是複數可數（two pencils、three students），才配 are。這跟把所有物件加總計算總數無關。",
+    "quickCheck": {
+     "q": "句子「桌上沒有任何麵包和兩顆蘋果」中，若以 no bread 開頭，動詞該用 is 還是 are？",
+     "a": "應寫 There is no bread and two apples on the table.；緊接在動詞後的第一個名詞 bread 為不可數名詞，依就近原則必須用單數動詞 is。"
+    }
+   }
+  ],
+  "fadedLadder": {
+   "fullExample": {
+    "title": "綜合改寫實戰：班級週表、社團才藝與教室清單",
+    "problem": "請將下列三條中文提示改寫成文法完全正確的英文句子，並檢查頻率副詞位置、情態助動詞 can 規則與 There be 存在句主謂一致：（1）敏華放學後通常不會遲到，而且她常在圖書館看書。（2）宇軒會彈吉他，但不會唱歌或跳舞。（3）講桌上有一個鉛筆盒、兩杯水和三支麥克筆。",
+    "steps": [
+     {
+      "step": "拆解第（1）句的動詞類型：前半句「遲到」是形容詞 late，需搭配 be 動詞 is；後半句「看書」是一般動作動詞 read。",
+      "why": "判斷頻率副詞位置的唯一標準是緊鄰的動詞類型，先分清 be 動詞與一般動詞，才能套用「be 助後、動前」口訣而不放錯位置。"
+     },
+     {
+      "step": "安排第（1）句語序與三單變化：前半句寫 Minhua is usually not late after school.（或 isn't usually late），後半句寫 and she often reads books in the library.。",
+      "why": "is usually not（或 isn't usually）確保頻率副詞不擋在 be 動詞前面；主詞 she 為三單，故 read 須加 -s 變成 reads，不受 often 阻隔。"
+     },
+     {
+      "step": "組裝第（2）句情態助動詞結構：Yuxuan can play the guitar, but he can't sing or dance.。",
+      "why": "can 不加 -s，後面 play、sing、dance 全用原形動詞；否定句直接寫 can't，且「不會唱歌也不會跳舞」為否定並列，必須選用連接詞 or。"
+     },
+     {
+      "step": "檢驗第（3）句存在句與就近原則：先排除錯誤寫法 There has，再辨識緊跟動詞的第一個名詞是單數可數 a pencil case。",
+      "why": "表達「某處有某物」必須用 There be 句型；雖然講桌上物件總共超過一件，但依就近原則只對齊第一位名詞 a pencil case，故選單數 is。"
+     },
+     {
+      "step": "完成第（3）句並核對不可數名詞搭配：There is a pencil case, two cups of water, and three markers on the teacher's desk.。",
+      "why": "逐項確認冠詞與量詞：a pencil case 單數、two cups of water 中不可數名詞 water 不加 -s（改由 cups 加 -s）、three markers 複數，整體完全精確。"
+     }
+    ],
+    "takeaway": "動筆造句前先跑三道安檢：先看「動詞派系」定副詞位置；再看「有無 can」鎖定原形與 or；最後遇見「某處有」改用 There be，並拿尺量出第一個名詞單複數。"
+   },
+   "completion": {
+    "title": "半完成填空：社團簡答與存在句銜接",
+    "problem": "以下是兩位同學在校園走廊的對話紀錄。請依據上下文語法與頻率副詞位置規則，選出最適合填入空白處的選項，使對話自然且文法完全正確。",
+    "givenBefore": "Kevin: How often does your brother practice basketball after school?\nMia: He plays almost every afternoon. He ______ in the gym at five.\nKevin: Really? Is there a coach with him?\nMia: Yes, ______, and they can always ask the coach for tips.",
+    "blankPrompt": "請選出依序填入兩個空白處（先頻率副詞＋動詞，後簡答句）的最佳組合：",
+    "options": [
+     "always is ; there is",
+     "is always ; it is",
+     "is always ; there is",
+     "always is ; there are"
+    ],
+    "answer": 2,
+    "explain": "第一個空白處描述「五點總是在體育館」，句中動詞為 be 動詞 is，依「be 助後，動前」鐵則，頻率副詞 always 必須緊貼在 is 之後，故為 is always（排除 always is）。第二個空白處回應 Is there a coach with him? 存在問句，主詞位置為虛詞 there、名詞 a coach 為單數，故簡答須原樣沿用 there 與單數 is，寫成 Yes, there is.（不可改寫成 it is 或 there are）。綜合兩格判定，唯一完全正確的選項為 C（is always ; there is）。"
+   },
+   "challenge": {
+    "title": "段考高難度綜合判斷：文法挑錯與語意精修",
+    "stem": "以下四位同學針對「每週作息、游泳能力與教室環境」各寫了一個英文句子。請仔細檢查每一句的頻率副詞位置、can 用法、否定詞與 There be 存在句結構，選出完全沒有任何文法錯誤的選項。",
+    "options": [
+     "My sister doesn't never drink coffee at night, because she can't sleep well.",
+     "There is a dictionary and two comic books on the sofa, and they are my cousin's.",
+     "Does Tom usually goes to the art club on Fridays? Yes, he does usually.",
+     "There are some milk and a few cookies on the plate, so you can eat them."
+    ],
+    "answer": 1,
+    "steps": [
+     "第 1 步檢查選項 A：前半句出現 doesn't 與 never 並用，屬於雙重否定錯誤；應改為 My sister never drinks coffee at night... 或 doesn't ever drink。",
+     "第 2 步檢查選項 B：存在句緊接的第一個名詞是單數 a dictionary，依就近原則使用 There is；後半句回指先前出現的三本書，改用代名詞 they 與複數 be 動詞 are，完全合乎文法。",
+     "第 3 步檢查選項 C：前面已有助動詞 Does，後方一般動詞卻誤寫為三單 goes（應改原形 go）；且簡答句將 usually 放在句尾 does usually（應改 Yes, he usually does.），共有兩處錯誤。",
+     "第 4 步檢查選項 D：緊接存在句動詞後的第一個名詞是不可數名詞 some milk，依就近原則必須用 There is 而非 There are；故正確選項為 B。"
+    ],
+    "diagnostics": [
+     "錯誤：doesn't 與 never 疊加形成雙重否定，且若保留 never 還需把 drink 改成三單 drinks；正確寫法應二選一，刪除其中一個否定機制。",
+     "正確：前半句 There is 對齊緊接的單數名詞 a dictionary，符合就近原則；後半句以 they are 回指該批特定書籍，前後語意與主謂一致皆精準無誤。",
+     "錯誤：犯了助動詞後動詞忘記還原（Does... goes 應為 go）以及簡答句頻率副詞置於句尾（does usually 應為 usually does）兩項典型錯誤。",
+     "錯誤：誤將後方複數名詞 cookies 當作判斷基準，忽略了緊接動詞後方的第一個名詞 milk 屬於不可數名詞，開頭應寫 There is 才符合就近原則。"
+    ],
+    "trapAlert": "高分陷阱常把「兩件看似單獨都對的觀念」混寫在同一句裡，例如對調 milk 與 cookies 位置誤導視覺，或在長句裡偷藏 doesn't never 與簡答句尾副詞。檢查時請逐個子句圈出動詞核心再比對。"
+   }
+  },
+  "decisionTree": [
+   {
+    "trigger": "題幹或改寫題要求將 always、usually、often、sometimes、never 等詞放進句子，或句子含簡答與助動詞時。",
+    "model": "動詞派系定位法：be 動詞與助動詞後，一般實義動詞前；簡答句夾中間。",
+    "steps": "第一步先圈出句中第一個具有時態功能的動詞，判斷它是 be 動詞（am、is、are）、情態／一般助動詞（can、do、does），還是一般實義動詞。第二步若為 be 動詞或助動詞，把頻率副詞放在它正後方；若為一般動詞，則放在它正前方，同時核對主詞為三單時動詞仍須保留 -s。第三步若是簡答句（Yes, S + be/do.），副詞必夾在主詞與句尾動詞之間。第四步檢查若出現 never，確認句內無 don't、doesn't 或 isn't。",
+    "distinguish": "與「時間頻率片語」（如 every day、twice a week、once a month）嚴格區隔：頻率「副詞單字」走句中「be 助後，動前」軌道；頻率「片語」則固定放在句尾（例如 He swims twice a week.），絕不能塞在主詞與 swims 中間。",
+    "verify5s": "五秒掃描：有 be/can → 副詞往後推；只有一般動詞 → 副詞往前放；簡答句尾若是副詞 → 立刻往前移一格。"
+   },
+   {
+    "trigger": "題目表達能力「會／不會」或請求許可「可以嗎」，選項混合 cans、can to、doesn't can、and/or 時。",
+    "model": "情態助動詞 can 鎖定法：主詞不影響 can，後接原形動詞，否定直接改 can't。",
+    "steps": "第一步確認句子是否表能力或許可，若是則選用 can，絕不搭配 do/does 助動詞來造否定或疑問句。第二步檢查 can 本身是否被加上 -s，不論主詞是誰皆保持原貌 can。第三步檢查緊跟 can 之後的實義動詞是否已還原為原形（去 -s、去 -ing、去 to）。第四步遇到否定句並列兩個以上動作（不會唱歌也不會跳舞），立刻把 and 切換為 or，並確認與未來式搭配時改用 will be able to。",
+    "distinguish": "區分 can（單一情態助動詞）與 be able to（含 be 動詞的能力片語）：兩者語意相近，但 can 不能跟 will、must 連用，而 be able to 可以變化時態（如 will be able to、was able to），且後接原形動詞之前必有 to。",
+    "verify5s": "五秒掃描：can 沒加 s？後面接原形且沒加 to？否定寫 can't 且沒寫 doesn't can？否定並列用 or？"
+   },
+   {
+    "trigger": "題目翻譯「某地有某物」、含 there、have/has 選項混雜，或句後列舉多項名詞與不可數名詞時。",
+    "model": "存在句雙軌與就近對齊法：表存在用 There be，動詞只看第一個名詞。",
+    "steps": "第一步先辨識語意是「某人擁有」（如我有兩本書 → I have two books.）還是「某地存在」（如桌上有兩本書 → There are two books on the desk.），排除 There has。第二步針對 There be 結構，遮住後段所有並列項目，只看緊接在動詞後方的「第一個名詞」。第三步判斷該名詞為單數可數／不可數 → 填 is，複數可數 → 填 are。第四步核對問句簡答必須保留 there，並確認否定與疑問常配 any，表「完全沒有」可寫 not any 或 no。",
+    "distinguish": "嚴格區分「There are ＋ 名詞（引入某處存在新事物）」與「They are ＋ 名詞或形容詞（代名詞回指已知的特定複數對象）」；同時留意「How many ＋ 複數名詞 ＋ are there...?」問數量時，動詞同樣跟隨複數名詞使用 are。",
+    "verify5s": "五秒掃描：把 There has 直接畫叉；遮住 and 後面的字，只看第一個名詞決定 is 還是 are；簡答絕不用 it。"
+   }
+  ],
+  "inquiryLab": {
+   "title": "校園社團週報：英文話劇社的練習習慣與排練室盤點",
+   "context": "彰化某國中的英文話劇社在期初舉辦迎新說明會，指導老師張貼了一張「幹部每週練習統計表」與一段社團招募公告。新社員必須讀懂頻率詞彙與真實天數的對應關係，同時檢核排練室現有設備與同學才藝需求。",
+   "passage": "【英文話劇社幹部每週參與統計（滿週 7 天）】\n| 幹部姓名 | 到社排練天數 | 背誦台詞頻率 | 遲到天數 | 具備才藝（can / can't） |\n| :--- | :--- | :--- | :--- | :--- |\n| Eric | 7 days/week | always (7/7) | 0 days/week | can act and sing; can't dance |\n| Chloe | 5 days/week | usually (5/7) | 0 days/week | can dance and draw; can't play the piano |\n| Leo | 4 days/week | often (4/7) | 2 days/week | can play the guitar; can't act |\n| Nina | 2 days/week | sometimes (2/7) | 0 days/week | can sew costumes; can't sing or dance |\n\n【排練室招募公告節錄】\nWelcome to the English Drama Club! Our practice room is on the third floor. There is a big stage and twelve wooden chairs in the room. There is also some hot tea on the back table for members, but there isn't any coffee. Can you join us after school on Wednesdays? Yes, you can! You can always ask Eric for a script. Remember: never be late for a dress rehearsal, and keep the room clean!",
+   "questions": [
+    {
+     "stem": "根據表格數據與公告內容，下列哪一個英文句子完全符合事實且文法正確？",
+     "options": [
+      "Eric always is late for practice, and he can act, sing, and dance.",
+      "Chloe never is late for practice, and she usually studies her lines.",
+      "Leo often practices four times a week, and he can't act or sing.",
+      "Nina sometimes studies her lines, and she can't sing or dance."
+     ],
+     "answer": 3,
+     "steps": [
+      "第 1 步查核選項 A：Eric 遲到天數為 0 天且不會跳舞，事實全錯；而且 always is 位置也違反「be 助後」原則。",
+      "第 2 步查核選項 B：Chloe 遲到 0 天與 usually (5/7) 符合事實，但 never is 副詞放在 be 動詞 is 前面，文法錯誤。",
+      "第 3 步查核選項 C：表格中 Leo 的欄位只載明 can play the guitar; can't act，並未提到他會不會唱歌，屬無中生有且 often 與 four times a week 語意冗餘。",
+      "第 4 步查核選項 D：表格顯示 Nina 背誦台詞為 sometimes (2/7)，才藝為 can't sing or dance；副詞 sometimes 置於一般動詞 studies 之前且否定並列用 or，事實與文法全對，故選 D。"
+     ],
+     "diagnostics": [
+      "錯誤：事實與文法雙重出錯，Eric 遲到 0 天並非總是遲到，且 always 應放在 is 後面；他也明確標示不會跳舞。",
+      "錯誤：數據判讀正確，但忽略了頻率副詞位置鐵則，be 動詞句必須寫 Chloe is never late 才合乎文法。",
+      "錯誤：推論過度，表格未說明 Leo 能否唱歌，不能自行推測為 can't sing；此外 often 搭配 four times a week 屬於語意重複。",
+      "正確：Nina 每週兩天背台詞對應 sometimes，放在一般動詞 studies 前面位置正確；否定並列 can't sing or dance 用詞完全精準。"
+     ]
+    },
+    {
+     "stem": "針對排練室公告的設備與規定，下列問答配對何者完全正確？",
+     "options": [
+      "Q: Is there any coffee in the room?  A: No, there isn't.",
+      "Q: Are there a big stage and twelve chairs?  A: Yes, they are.",
+      "Q: How often does Chloe late?  A: She is never late.",
+      "Q: Can members ask Eric for a script?  A: No, they don't."
+     ],
+     "answer": 0,
+     "steps": [
+      "第 1 步核對選項 A：公告明文寫著 there isn't any coffee；問句用 Is there 搭配不可數名詞 coffee 與 any，否定簡答保留 there 寫 No, there isn't.，完全正確。",
+      "第 2 步核對選項 B：緊接動詞的第一個名詞為單數 a big stage，依就近原則問句應為 Is there；簡答也必須用 there，而非 they are。",
+      "第 3 步核對選項 C：late 是形容詞不是一般動詞，不可用助動詞 does 造問句，應改寫為 How often is Chloe late?。",
+      "第 4 步核對選項 D：公告寫著 You can always ask Eric for a script.，故事實應為肯定且情態助動詞 Can 問句須用 Yes, they can. 回答；因此正確選項為 A。"
+     ],
+     "diagnostics": [
+      "正確：公告證實沒有咖啡，且 Is there 存在問句搭配不可數名詞 coffee 的疑問詞 any，簡答精準保留 there 並採否定縮寫 isn't。",
+      "錯誤：就近原則與簡答主詞雙重失誤，第一個名詞為單數 a big stage 故應改 Is there，簡答不可用代名詞 they 替換虛詞 there。",
+      "錯誤：誤把形容詞 late 當成一般動詞而加上助動詞 does，正確問句應以 be 動詞造句：How often is Chloe late?。",
+      "錯誤：與公告授權事實相反，且用 Can 開頭的問句不可借用助動詞 don't 簡答，正確應答為 Yes, they can.。"
+     ]
+    }
+   ],
+   "openTask": {
+    "prompt": "請假設你是英文話劇社的新社長，寫一段約 40 到 55 字的英文社團自我介紹與招募短文：須包含（1）至少 2 個不同位置的頻率副詞（一處配 be 動詞、一處配一般動詞）；（2）1 個含 can 與 can't 的能力句（否定並列請用 or）；（3）1 個同時列舉單數與複數物品的 There is / There are 存在句。",
+    "sampleResponse": "Hi, everyone! I am the new club leader. I am always on time for meetings, and I usually bring snacks for our team. I can write short stories, but I can't sing or dance well. In our club room, there is a big whiteboard and twenty chairs. Come join us!\n\n【檢核解析】全文共 50 個英文字：I am always 置於 be 動詞後，I usually bring 置於一般動詞前；I can write... but I can't sing or dance 含原形動詞與否定並列 or；there is a big whiteboard and twenty chairs 正確遵守就近原則。",
+    "rubric": [
+     "頻率副詞位置準確（1/3）：至少兩處不同頻率副詞，分別正確落於 be 動詞之後與一般動作動詞之前，且第三人稱單數變化無誤。",
+     "情態助動詞結構完整（1/3）：can 與 can't 後皆接原形動詞，無誤加 -s 或 to，且否定並列兩項能力時正確使用連接詞 or。",
+     "存在句與就近原則正確（1/3）：未使用錯誤句型 There has，動詞單複數精確對齊緊接其後的第一個名詞，整體語意連貫且字數達標。"
+    ]
+   }
+  },
+  "prepStudio": {
+   "clinic": {
+    "problem": "小宇把「媽媽總是很快樂，她桌上有一台電腦和三支筆」翻譯並檢查如下，請抓出出錯步驟。",
+    "work": [
+     "步驟 1：前半句「總是很快樂」用 be 動詞，頻率副詞放後面，寫成 Mom is always happy.",
+     "步驟 2：連接後半句「桌上有一台電腦和三支筆」，先寫介系詞片語 on her desk。",
+     "步驟 3：認為電腦加筆共四件物品屬於複數，加上中文有「有」，寫成 There has a computer and three pens on her desk."
+    ],
+    "errorAt": 3,
+    "why": "步驟 3 同時犯下兩個高頻錯誤：第一，把中文「有」直譯成 There has，英文表達「某處存在某物」必須使用 There be 結構，has 只能表達「某人擁有」；第二，就算正確換成 There be，小宇也誤把所有並列物品加總判斷複數，忽略了緊跟在動詞後方的第一個名詞是單數 a computer，違反就近原則。",
+    "fix": "將步驟 3 整句修正為 There is a computer and three pens on her desk.。修正後做雙重檢核：確認句首不存在 There has 或 There have，接著遮住 and 以後的文字，只看緊接動詞的名詞 a computer（單數），確認使用 is 無誤。"
+   },
+   "written": {
+    "stem": "請依情境完成英文句子重組與改寫：情境為「傑克每週日都會打籃球，他幾乎不看電視，而且這間體育館裡有兩張長椅和一台飲水機。」請分步驟寫出正確句型並完成文法總檢核。",
+    "solution": [
+     "第一步拆分兩個主要語意：傑克的習慣與能力（打籃球／不看電視）以及體育館內的物品存在狀態。",
+     "第二步處理習慣句的頻率副詞：Jack usually plays basketball on Sundays, and he seldom watches TV.（或用 never 寫 he never watches TV.），副詞皆放一般動詞前且保留三單 -s／-es。",
+     "第三步避免雙重否定檢查：若選用 seldom 或 never，前面絕不可加 doesn't；若想寫否定助動詞句，需改寫為 doesn't watch TV。",
+     "第四步處理存在句與就近原則：先排除 There have，緊接的第一個名詞為複數 two benches，故選用 are，寫成 There are two benches and a water fountain in the gym.。",
+     "第五步總檢查拼寫與標點：確認 basketball、benches（字尾 ch 加 -es）、water fountain 拼寫正確，且兩句皆以大寫開頭與句點結尾。"
+    ],
+    "checks": [
+     "是否確認一般動詞 plays、watches 在頻率副詞後仍維持第三人稱單數變化？",
+     "是否確認 seldom 或 never 句子內沒有誤加助動詞 doesn't 造成雙重否定？",
+     "是否確認存在句採用 There are 對齊緊接的複數名詞 two benches，而非誤用 There have？"
+    ]
+   },
+   "drills": [
+    {
+     "q": "改錯題：Does Jenny always is friendly to her classmates?",
+     "a": "Is Jenny always friendly to her classmates?",
+     "why": "friendly 是形容詞，句中應使用 be 動詞 is 而非助動詞 Does；疑問句將 Is 移至句首，頻率副詞 always 緊接在主詞 Jenny 之後、形容詞之前。"
+    },
+    {
+     "q": "填入適當動詞與連接詞：There ______ (be) some juice in the bottle, but he can't drink coffee ______ tea.",
+     "a": "is ; or",
+     "why": "juice 為不可數名詞，存在句用單數動詞 is；後半句 can't 為否定能力／許可表達，並列兩個被否定的飲品時必須用連接詞 or 取代 and。"
+    },
+    {
+     "q": "問答配對：Are there any erasers in your pencil case? 請寫出肯定與否定簡答各一句。",
+     "a": "Yes, there are. / No, there aren't.",
+     "why": "存在句疑問句以 Are there 開頭，簡答必須原樣保留虛詞 there 並對齊複數 be 動詞 are 或 aren't，絕不可改寫成 Yes, they are. 或 No, they aren't.。"
+    }
+   ]
+  }
+ },
+ "english-9": {
+  "dialogue": [
+   {
+    "student": "老師，說「我昨晚八點正在寫功課」，如果我寫 I did my homework at 8 p.m. yesterday. 有什麼不對？中文聽起來好像都對呀！",
+    "teacher": "這就是一般過去式和過去進行式的「鏡頭差異」。一般過去式 I did my homework yesterday. 像把整段影片快轉看完，只陳述「昨晚有做完功課」這件事實，如果再硬加精準時間點 at 8 p.m.，母語者會困惑你是不是八點整「瞬間開始或完成」。當你想把鏡頭定格在「過去某個特定時刻」，呈現動作「正在半路上、還沒結束」，就要啟動過去進行式「was / were ＋ V-ing」，寫成 I was doing my homework at 8 p.m. yesterday.。還有別忘了主詞一致性：you、we、they 與複數主詞一律用 were，絕不能偷懶全部寫成 was。",
+    "insight": "過去某「特定時間點」動作仍在進行，必須用 was / were ＋ V-ing 定格畫面；主詞為 you、we、they 或複數時必配 were。"
+   },
+   {
+    "student": "老師，考題有時候填 when、有時候填 while，我一直以為這兩個字都是「當…的時候」，可以隨便互換！到底要怎麼秒分呢？",
+    "teacher": "用「背景長片 vs 突然插播」就能秒懂。while 最喜歡當背景攝影機，後面幾乎只接「能持續一段時間」的進行式動作，像 While Mom was reading, Dad was cooking.（兩件長動作同時進行），或者 While I was walking home, I met Leo.（走路這條長背景被遇見這件短事件插播）。至於 when 就百搭多了，最經典的考法是接在「短暫打斷事件」前面，動詞搭配一般過去式，例如 I was taking a shower when the phone rang.。千萬別寫 While the phone rang, I dropped my soap.，瞬間動作不能硬塞進強調持續的 while 後面！",
+    "insight": "while 引導持續進行的長背景動作（常配過去進行式）；when 常引導短暫打斷的瞬間事件（常配一般過去式）。"
+   },
+   {
+    "student": "我把 when 句子倒過來說的時候，常常忘記加逗號，還有我會寫成 When the bell rang, then I was running.，這樣會扣分嗎？",
+    "teacher": "會被扣兩處重傷！第一個規則是「句首有連接詞，兩句之間要逗號；連接詞放中間，逗號就不用」。所以寫成 When the bell rang, I was running. 必須加逗號，改寫成 I was running when the bell rang. 就直接省略逗號。第二個規則是「一個英文句子不能出現多餘的轉折副詞 then」，就像中文習慣說「當…的時候，然後我…」，但英文已經用了連接詞 When 交代兩句的先後或同步關係，絕不可再硬插 then，也不可在沒有連接詞的狀況下直接用逗號把兩句黏在一起。一句一組關係詞，乾淨俐落才是標準句。",
+    "insight": "時間副詞子句放句首必加逗號，放句尾免逗號；有 when 或 while 就絕不再加 then，避免連接結構重複或逗號拼接。"
+   },
+   {
+    "student": "老師，翻譯題說「他有幾個朋友，所以並不孤單」和「瓶子裡幾乎沒水了」，我分別寫 few friends 和 a little water，結果意思剛好相反！",
+    "teacher": "你記反了最關鍵的「一個字母 a」魔法！把 few / little 拆成兩組來看：第一組看名詞能不能數，可數複數名詞用 few / a few（如 friends、apples），不可數名詞用 little / a little（如 water、free time、money）。第二組看「有沒有那個 a」決定正負態度：有 a 的詞彙（a few、a little）代表「雖然不多，但還有一些」，語氣是正向夠用的，所以「有幾個朋友不孤單」要寫 a few friends；沒有 a 的詞彙（few、little）則代表「少到幾乎沒有」，語氣負向缺貨，所以「幾乎沒水了」要寫 little water！",
+    "insight": "可數用 few / a few，不可數用 little / a little；口訣「有 a 還有一點（正向），沒 a 幾乎沒了（負向）」。"
+   },
+   {
+    "student": "老師，既然水不可數，我想說「兩杯水」寫 two waters 或 two cups of waters 可以嗎？還有問「有多少罐牛奶」要用 How much 還是 How many？",
+    "teacher": "不可數名詞像一攤沒有邊界的水，不能直接數或加 -s，必須借用「容器或單位量詞」把它裝起來才能算數！裝好之後，要加複數 -s 的對象是「量詞本身」，名詞本體永遠維持單數原形，所以兩杯水正確寫法是 two cups of water，絕不能寫成 waters！最妙的是問句：如果問液體總量，直接問 How much water do we need?；但如果你把焦點放在「數罐子這個可數容器」，問「有幾罐牛奶」，疑問詞就要跟著複數可數名詞 bottles 切換成 How many，寫成 How many bottles of milk are there?！",
+    "insight": "不可數名詞靠量詞計數：複數 -s 永遠加在量詞上（two cups of water）；問份量用 How much，問幾個容器用 How many。"
+   }
+  ],
+  "refutations": [
+   {
+    "myth": "只要動詞表達「過去正在做某件事」，英文裡的所有動詞都可以套進 was / were ＋ V-ing。",
+    "verdict": "迷思破解",
+    "counterexample": "試著翻譯「我昨晚遇見他的時候，我知道他的名字」與「小時候我一直很喜歡狗」。如果硬套過去進行式寫成 I was knowing his name. 或 I was liking dogs.，母語者會覺得非常怪異甚至判定文法錯誤。正確表達必須退回一般過去式：I knew his name. 與 I liked dogs.。唯獨像 have 這類雙面動詞，表「吃飯／聚會」可用 was having dinner，表「擁有」則不可寫 was having a bike。",
+    "mechanism": "英文動詞分為「動作動詞」（action verbs，如 run、read、cook，具備明顯起點、耗時與終點）與「狀態動詞」（stative verbs，如 know、like、love、hate、want、need、remember、believe、own）。狀態動詞描述心理認知、情緒或持有關係，本身已經是持續恆常的狀態，不具「動作進行中」的畫面感，因此通常不採進行式。考場寫作前務必先辨別該動詞是在「拍動態影片」還是在「貼靜態標籤」。",
+    "quickCheck": {
+     "q": "為什麼 I was having lunch when Tina called. 合法，但 I was having a new watch. 卻不對？",
+     "a": "因為前句的 have 意為「吃午餐」，屬可進行的動作動詞；後句的 have 意為「擁有」，屬靜態狀態動詞，必須改寫為 I had a new watch.。"
+    }
+   },
+   {
+    "myth": "much 跟 many 意思一樣，所以肯定句寫 I have much homework. 和 I have many books. 一樣自然。",
+    "verdict": "部分成立但缺關鍵條件",
+    "counterexample": "在日常英文口說與書寫裡，問句 How much homework do you have? 和否定句 I don't have much time. 都非常道地自然；但在簡短肯定句裡，很少人會說 I have much water. 或 She has much homework.，聽起來生硬古老。母語者通常改用通吃可數與不可數的 a lot of 或 lots of，說 She has a lot of homework.，唯有加上 too、so、very 修飾時才常用 much（如 too much sugar）。",
+    "mechanism": "量詞的使用不僅受「可數與不可數」限制，也受「句型極性」（肯定、否定、疑問）影響。many 在肯定、否定與疑問句皆十分自在；much 則帶有明顯的非肯定傾向，核心舞台落在疑問句、否定句以及程度副詞結構（too much、so much、as much as）。這跟 some 多用於肯定句、any 多用於否定與疑問句的分布規律如出一轍，因此掌握句型與搭配詞才能寫出自然英文。",
+    "quickCheck": {
+     "q": "要把「冰箱裡有很多牛奶」翻成最自然的肯定英文句，應該用 much milk 還是 a lot of milk？",
+     "a": "應寫 There is a lot of milk in the fridge.；肯定句一般避免單獨使用 much 修飾不可數名詞，改用 a lot of 最符合自然語感，且動詞維持單數 is。"
+    }
+   },
+   {
+    "myth": "看到 time、paper、chicken 這幾個字，因為背過不可數，所以永遠不能加 a 或複數 -s。",
+    "verdict": "迷思破解",
+    "counterexample": "在真實語料裡常看到這些完全正確的句子：I called you three times yesterday.（我昨天打了三次電話）、My dad reads a paper every morning.（我爸每天早上看一份報紙）、There are five chickens on the farm.（農場裡有五隻雞）。如果硬把這些詞鎖死成不可數，就會把「時間 vs 次數」、「紙張 vs 報紙／報告」、「雞肉 vs 活雞」的意思完全混淆，讀錯文章關鍵細節。",
+    "mechanism": "英文名詞的可數性取決於「當下語意代表物質集合還是獨立個體」。當焦點放在無固定形體的原料、肉類或抽象概念時不可數：time（時間）、paper（紙張材料）、chicken（盤中雞肉）、glass（玻璃材質）；但一旦被劃分為可一一個別數算的單位或生物體時，就會轉為可數名詞：times（次數）、papers（報紙或考卷）、chickens（農場活雞）、glasses（玻璃杯或眼鏡）。",
+    "quickCheck": {
+     "q": "比較 I don't have much time. 與 I brushed my teeth three times.，兩處 time 屬性有何不同？",
+     "a": "前句 time 指抽象的「時間」，不可數故配 much；後句 times 指「次數」，屬可數名詞複數，故可直接加數字與 -s。"
+    }
+   }
+  ],
+  "fadedLadder": {
+   "fullExample": {
+    "title": "綜合改寫實戰：颱風夜停電時間軸與緊急物資盤點",
+    "problem": "請依據下列兩段情境完成正確英文敘述，兼顧過去進行式拼寫、時間連接詞位置、可數／不可數數量詞與量詞片語：（1）昨晚七點半停電時，我和弟弟正在客廳讀書，而媽媽正在廚房煮湯。（2）我們手邊只剩下幾根蠟燭（夠用）和兩瓶水，但幾乎沒有麵包了。",
+    "steps": [
+     {
+      "step": "辨識第（1）句的時間背景與動詞變化：停電（the power went out）為瞬間短事件，用一般過去式配 when；讀書（study）與煮湯（cook）為同時進行的長動作。",
+      "why": "短事件適合放在 when 子句當時間座標，兩個同時發生的長動作則放入過去進行式，並以 while 展現同步持續的畫面。"
+     },
+     {
+      "step": "檢查主詞單複數與 V-ing 拼寫：My brother and I 是複數主詞（等於 we），配 were；Mom 是單數配 was；study 保留 y 加 -ing 為 studying。",
+      "why": "國中考場極常把兩人並列主詞誤寫成 was，且誤將 study 改成 studing；事實上加 -ing 時字尾子音＋y 絕不改 i，直接接 -ing。"
+     },
+     {
+      "step": "組裝第（1）句並檢核標點：When the power went out at 7:30 last night, my brother and I were studying in the living room while Mom was cooking soup in the kitchen.。",
+      "why": "句首的 When 時間子句後方必須加上逗號；後方連接平行進行動作的 while 子句放在句中，不加多餘逗號，也不用 then。"
+     },
+     {
+      "step": "判斷第（2）句名詞可數性與正負態度：「蠟燭 candles」可數且夠用 → a few candles；「水 water」不可數須用量詞裝載 → two bottles of water；「麵包 bread」不可數且幾乎沒了 → little bread。",
+      "why": "同時檢驗三個重點：有 a 表正面「還有一些」，無 a 表負面「幾乎沒有」；量詞 bottles 加 -s，不可數本體 water 與 bread 絕不加 -s。"
+     },
+     {
+      "step": "完成第（2）句並做主謂核對：We only had a few candles and two bottles of water left, and there was little bread.。",
+      "why": "過去情境統一採過去式 had 與 was；存在句緊接不可數名詞 little bread，故精確搭配單數過去式動詞 there was。"
+     }
+    ],
+    "takeaway": "整合長句把握兩條軸線：時間軸分清「長背景（while ＋ was/were V-ing）」與「短插播（when ＋ 過去式）」；物資軸分清「可數 vs 不可數」、「有 a 正向 vs 沒 a 負向」與「複數加在量詞」。"
+   },
+   "completion": {
+    "title": "半完成填空：運動會現場的突發狀況與補給物資",
+    "problem": "以下是八年級導師在班級日誌記錄的大隊接力賽後片段。請根據時間連接詞用法與量詞正負語氣，選出最適合填入兩個空白處的選項。",
+    "givenBefore": "Yesterday afternoon, our class was celebrating the victory ______ it suddenly started to rain. We ran back to the tent right away. Luckily, we still had ______ bottles of water and a few towels, so nobody got sick.",
+    "blankPrompt": "請選出依序填入兩個空白處（時間連接詞 ； 修飾複數量詞 bottles 的正向數量詞）的最佳組合：",
+    "options": [
+     "while ; a little",
+     "when ; a few",
+     "when ; few",
+     "while ; a few"
+    ],
+    "answer": 1,
+    "explain": "第一個空白處後方接 it suddenly started to rain（突然開始下雨），屬於打斷慶祝動作的短暫瞬間事件，採一般過去式 started，故連接詞應選 when，而非強調持續背景動作的 while。第二個空白處緊接著 Luckily（幸好），語氣明確為正向「還有幾瓶」，且修飾對象是可數複數量詞 bottles（不是不可數的 water 本體！），因此必須選用正向且配可數複數名詞的 a few，不能選不可數用的 a little 或否定語氣的 few。綜合判定正確選項為 B（when ; a few）。"
+   },
+   "challenge": {
+    "title": "段考高難度綜合判斷：時態拼寫、連接詞與量詞排雷",
+    "stem": "下列四個英文句子皆描述昨天的生活事件與餐點準備情形。請仔細檢查 was / were 搭配、V-ing 拼寫、when / while 連接邏輯、標點逗號以及數量詞／量詞片語用法，選出完全正確無誤的一句。",
+    "options": [
+     "While Kevin was runing in the park yesterday morning, he dropped his keys.",
+     "Were you and your sister sleeping at ten last night? Yes, I was.",
+     "There were two pieces of advices on the desk, and they were very useful.",
+     "Dad was slicing a few tomatoes while Mom was making two bowls of soup."
+    ],
+    "answer": 3,
+    "steps": [
+     "第 1 步檢查選項 A：run 屬於單音節短母音加單子音結構，現在分詞必須重複字尾 n 寫成 running，題目寫成 runing 拼寫錯誤。",
+     "第 2 步檢查選項 B：問句主詞是 you and your sister 兩個人（複數「你們」），簡答必須回答 Yes, we were.，不能只回答 Yes, I was.。",
+     "第 3 步檢查選項 C：advice（建議）是經典不可數名詞，絕不能在字尾加 -s 變成 advices，正確寫法應為 two pieces of advice。",
+     "第 4 步檢查選項 D：slice（切片）去 e 加 -ing 寫作 slicing，make 去 e 加 -ing 寫作 making；兩個持續動作以 while 放句中並聯且不加多餘逗號；tomatoes 可數複數配正向 a few，soup 不可數配量詞 two bowls of soup，全部無誤，故選 D。"
+    ],
+    "diagnostics": [
+     "錯誤：V-ing 拼寫失誤，run 為子母子重讀單音節動詞，加 -ing 時須重複字尾子音寫成 running，不可寫 runing。",
+     "錯誤：簡答主詞與動詞不一致，問句對象為 you and your sister 共兩人，必須用複數代名詞 we 與過去式 were 回答 Yes, we were.。",
+     "錯誤：誤把不可數名詞 advice 加上複數 -s，使用量詞 two pieces of 時，複數標記只能加在量詞 pieces 上，本體維持原形 advice。",
+     "正確：雙主詞過去進行式與 while 句中不加逗號皆完全合規；slicing 與 making 去 e 加 -ing 正確，且 a few tomatoes 與 two bowls of soup 數量與量詞精確無誤。"
+    ],
+    "trapAlert": "考題特別愛藏「量詞＋不可數名詞雙重加 -s」（如 two pieces of advices）與「雙人主詞問句搭配單數簡答」（Were you and Amy... → Yes, we were.）。審題時請把主詞代名詞與不可數名詞字尾圈出來覆核。"
+   }
+  },
+  "decisionTree": [
+   {
+    "trigger": "題幹出現特定過去時刻（at 7 p.m. yesterday、at that time、this time last week）或兩個動作交叉發生時。",
+    "model": "時間軸雙軌判定法：先定焦點時刻，再切「長背景 vs 短打斷」與單複數。",
+    "steps": "第一步檢查句中是否定格在過去某一點，若是則鎖定過去進行式「was / were ＋ V-ing」；若為陳述已完成事件或狀態動詞（know、like、want），退回一般過去式。第二步圈出主詞確認 I/he/she/it 配 was，you/we/they 與並列複數主詞配 were。第三步核對 V-ing 拼寫（去不發音 e、短母音單子音重複字尾、ie 改 y）。第四步確認 while 後面必為持續動作，短暫打斷事件配 when ＋ 一般過去式。",
+    "distinguish": "與現在進行式（am/is/are ＋ V-ing）以及一般過去式（V-ed）區分：句尾出現 at this time yesterday 等過去定點，絕不能用現在進行式；同時若動作在過去一瞬即完成（arrive、drop、ring），不可強塞進過去進行式當背景。",
+    "verify5s": "五秒掃描：過去特定點？主詞複數有沒有用 were？字尾 -ing 有沒有重複或去 e？狀態動詞有沒有誤加 -ing？"
+   },
+   {
+    "trigger": "長句同時包含兩個過去子句，選項在 when、while、then 與有無逗號之間反覆變化時。",
+    "model": "連接詞與標點雙檢法：一對子句配一連接詞；句首加逗號，句中免逗號。",
+    "steps": "第一步先看兩個子句的動詞長短：兩者皆為進行式（was/were V-ing）優先配 while；一長一短時，短動作子句前配 when，長背景子句前可配 while 或 when。第二步嚴查是否誤把瞬間動詞（如 rang、arrived、broke）放進 while ＋ 進行式框架。第三步檢查逗號位置：連接詞開頭 → 兩子句中間必加逗號；連接詞夾中間 → 不加逗號。第四步掃描全句是否誤插多餘的 then 或少了連接詞變成逗號拼接句。",
+    "distinguish": "區分 while 當「時間連接詞（當…時，進行同步）」與「對比連接詞（然而）」：兩種用法在八年級語料都可能出現，但在時間題型裡，若後接短事件一般過去式，標準首選仍是 when，避免將兩者當作百分之百無差別替換。",
+    "verify5s": "五秒掃描：連接詞只出現一次？沒偷塞 then？放句首有逗號、放句尾沒逗號？while 後面是持續動作？"
+   },
+   {
+    "trigger": "選項出現 many / much、a few / few / a little / little、a lot of、How many / How much 或量詞片語時。",
+    "model": "數量詞三關篩選法：一判可數不可數，二判正負有無 a，三判量詞單複數。",
+    "steps": "第一步看緊跟在量詞或數量詞後面的核心名詞：若是複數可數名詞（或複數量詞如 bottles、pieces），走可數軌道（many、a few、few、How many）；若是不可數名詞（water、news、homework、time），走不可數軌道（much、a little、little、How much）。第二步依前後文線索（luckily / happy → 正面有 a；sadly / almost empty → 負面沒 a）精選 a few/few 或 a little/little。第三步確認肯定句優先用 a lot of 而非單獨用 much，且量詞片語的 -s 只加在量詞上。",
+    "distinguish": "嚴格分辨「名詞本體」與「容器量詞」：問「水」總量用 How much water，但問「幾瓶水」因為焦點變成瓶子，須用 How many bottles of water；且搭配 There be 時動詞看量詞（There are two bottles of water.）。",
+    "verify5s": "五秒掃描：先看緊貼名詞可不可數；有 a 正向、沒 a 負向；不可數名詞字尾沒加 -s；How many 後接複數名詞？"
+   }
+  ],
+  "inquiryLab": {
+   "title": "社區颱風防災夜紀錄：家庭行動時間軸與物資清點報告",
+   "context": "臺南某社區在八月颱風夜遭遇短暫停電，社區巡守隊請住戶陳家在隔天填寫「停電應變紀錄表」，內容包含晚上 19:00 到 19:40 的家人活動時間軸，以及家中當時剩餘的防災飲水與食物數量。請依紀錄回答英語閱讀素養題。",
+   "passage": "【陳家颱風夜行動時間軸（停電發生時刻：19:20）】\n| 成員 | 19:00–19:20 | 19:20（停電瞬間） | 19:20–19:40 |\n| :--- | :--- | :--- | :--- |\n| Dad | cooking dinner in the kitchen | turned off the gas stove | checking the flashlights |\n| Mom | reading the typhoon news online | stood up quickly | putting candles on the table |\n| Amber & Ben | doing their math homework | looked for their phones | sitting near the window |\n\n【19:20 停電當下客廳防災物資清點表】\n- Drinking water: 5 bottles of water (enough for one night)\n- Bread: 1 small slice (almost gone — not enough for breakfast!)\n- Juice: 2 glasses of orange juice (almost empty? No, half a carton left for two kids)\n- Batteries: 4 fresh AA batteries (enough for two flashlights)\n- News updates: very small amount of signal, almost no information on the phone\n\n【巡守隊備註】Remember: during a storm, keep your phone ready and prepare plenty of safe food and water before the rain starts.",
+   "questions": [
+    {
+     "stem": "根據時間軸表格，下列哪一個英文句子最正確地描述陳家人在 19:20 停電當下的活動？",
+     "options": [
+      "While the lights went out at 19:20, Dad cooked dinner in the kitchen.",
+      "Mom read the news when Dad was turning off the gas stove at 19:20.",
+      "Amber and Ben were doing their math homework when the power went out.",
+      "When Amber and Ben looked for their phones, Mom put candles at 19:15."
+     ],
+     "answer": 2,
+     "steps": [
+      "第 1 步查核選項 A：the lights went out 是瞬間短事件，不適合放入 while 結構；且停電前爸爸是「正在煮晚餐」，應使用 was cooking。",
+      "第 2 步查核選項 B：表格顯示 19:00–19:20 媽媽「正在看新聞」，停電當下爸爸動作是瞬間事件「關瓦斯爐」（turned off），時態配對剛好顛倒。",
+      "第 3 步查核選項 C：19:00–19:20 之間 Amber and Ben 兩人（複數主詞）正持續做數學作業，故用 were doing；19:20 停電為短事件，配 when the power went out，文法與時間完全一致。",
+      "第 4 步查核選項 D：表格中媽媽擺放蠟燭的時間是停電後的 19:20–19:40，不是 19:15；故正確選項為 C。"
+     ],
+     "diagnostics": [
+      "錯誤：while 不宜接瞬間停電事件 went out，且爸爸在停電前的持續背景動作應改寫成過去進行式 was cooking。",
+      "錯誤：把長背景與短打斷的時態配對顛倒了，正確說法應為 Mom was reading the news when Dad turned off the gas stove.",
+      "正確：雙人並列主詞 Amber and Ben 正確搭配複數過去進行式 were doing，後接 when 引導的過去式瞬間事件，時序與文法完全精準。",
+      "錯誤：時間事實錯置，表格明確記載擺放蠟燭發生在停電之後的 19:20–19:40，並非 19:15。"
+     ]
+    },
+    {
+     "stem": "根據物資清點表數據與數量詞語意，下列哪一項英文敘述正確？",
+     "options": [
+      "There are a little bread and five bottles of waters on the table.",
+      "They had a few batteries, but very little bread and little information.",
+      "They had few bottles of water and a few information from the phone.",
+      "There was five bottles of water and much fresh AA batteries."
+     ],
+     "answer": 1,
+     "steps": [
+      "第 1 步核對選項 A：bread 為不可數名詞，就近原則須用 is；不可數名詞 water 本體不可加 -s（waters 錯），且 bread 幾乎吃完了，應用否定語氣 little 而非 a little。",
+      "第 2 步核對選項 B：電池有 4 顆夠用，可數正向用 a few batteries；麵包只剩 1 小片幾乎沒了，不可數負向用 very little bread；手機幾乎沒有資訊，不可數負向用 little information，完全正確。",
+      "第 3 步核對選項 C：瓶裝水有 5 瓶且註記夠用一晚，不該用負向 few；information 是不可數名詞，不能用可數數量詞 a few 修飾。",
+      "第 4 步核對選項 D：five bottles 為複數量詞，過去存在句須寫 There were；batteries 是可數複數名詞，不能用不可數的 much 修飾；故正確選項為 B。"
+     ],
+     "diagnostics": [
+      "錯誤：有三處硬傷——bread 不可數須改 There is、bread 幾乎耗盡應改 little，且不可數名詞 water 不可加 -s 變成 waters。",
+      "正確：完整精確對應表格的數量與正負態度，a few batteries（夠用可數）、very little bread（短缺不可數）、little information（幾乎無資訊不可數）全數正確。",
+      "錯誤：曲解表格並誤用可數詞，水有 5 瓶足夠應改 a few bottles，而 information 為不可數名詞，不可搭配 a few。",
+      "錯誤：主謂一致與可數性雙重失誤，five bottles 應搭配複數過去式 There were，且複數名詞 batteries 須搭配 many 或 a few 而非 much。"
+     ]
+    }
+   ],
+   "openTask": {
+    "prompt": "請你模仿陳家的紀錄，用英文寫一段約 45 到 60 字的「昨天晚上七點家庭實況與零食櫃清點」短文：必須包含（1）至少 1 句含 while 的雙人過去進行式句；（2）1 句含 when 的打斷事件句；（3）同時正確使用 a few / few 或 a little / little 與 1 個量詞片語。",
+    "sampleResponse": "At 7 p.m. yesterday, my dad was cooking noodles while my mom was folding clothes. I was playing the guitar when our dog ran into my room. After dinner, we checked the fridge. There were two bottles of milk and a few apples, but very little bread was left for breakfast.\n\n【檢核解析】全文共 51 個英文字：while 連接 dad was cooking 與 mom was folding 兩個進行動作；when 連接 I was playing 與 dog ran 這個打斷動作；量詞片語 two bottles of milk 配複數 There were，a few apples（可數正向）對比 very little bread（不可數負向），結構零失誤。",
+    "rubric": [
+     "過去進行式與連接詞正確（1/3）：while 正確連接兩個同步進行的過去進行式動作，when 引導短暫過去式打斷事件，且逗號與主詞單複數（was / were）皆正確。",
+     "數量詞語意與名詞對應（1/3）：至少正確運用一組 a few / few 或 a little / little，名詞可數性與正負態度上下文邏輯完全相符。",
+     "量詞片語與存在句一致（1/3）：量詞片語複數 -s 僅加於量詞本身（不可數本體維持原形），若搭配 There was / were 則正確對齊量詞單複數，且符合字數。"
+    ]
+   }
+  },
+  "prepStudio": {
+   "clinic": {
+    "problem": "阿哲描述「昨天晚上八點他們正在看電視時，電話響了；冰箱裡還有兩杯果汁和一點牛奶」，請找出錯誤步驟。",
+    "work": [
+     "步驟 1：先寫電視與電話的時間關係：They were watching TV when the phone rang.",
+     "步驟 2：接著判斷「兩杯果汁」的英文量詞，將複數加在量詞上寫出 two glasses of juice。",
+     "步驟 3：為了把存在句補齊，加上牛奶寫成 There is two glasses of juice and few milk in the fridge."
+    ],
+    "errorAt": 3,
+    "why": "步驟 3 同時踩中兩個八上高頻地雷：第一，緊跟在存在句動詞後面的是複數量詞 two glasses，動詞單複數必須跟著量詞走，寫成 There are 才正確（不能誤看 juice 而填 is）；第二，milk 是不可數名詞且情境為「還有一點」（正面語意），必須改用 a little milk，而非配可數名詞且表幾乎沒有的 few milk。",
+    "fix": "將步驟 3 修正為 There are two glasses of juice and a little milk in the fridge.。檢核要點：確認 There are 對齊複數量詞 glasses、不可數名詞 juice 與 milk 皆未加 -s，且「還有一點」選用帶 a 的正向不可數量詞 a little。"
+   },
+   "written": {
+    "stem": "請完成以下綜合改寫題：情境為「當我在公園跑步時，我遇到了林老師；我背包裡幾乎沒有水了，但還有幾個蘋果。」請逐步寫出正確英文句子並完成自我檢核。",
+    "solution": [
+     "第一步拆分兩個情境：前半為「長背景動作被短事件打斷」，後半為「水（不可數負向）與蘋果（可數正向）的物資盤點」。",
+     "第二步檢查動詞拼寫與連接詞：run 為短母音加單子音，重複字尾寫成 running；遇見（meet → met）為短暫過去式。若將 while 放句首，記得在子句後加逗號。",
+     "第三步寫出前半句：While I was running in the park, I met Mr. Lin.（或改寫為 I met Mr. Lin when I was running in the park.，此時連接詞置於句中，省略逗號）。",
+     "第四步判別數量詞正負態度：水不可數且幾乎沒了 → little water；蘋果可數複數且還有幾個 → a few apples。",
+     "第五步完成後半句並總檢查：There was little water left in my backpack, but I still had a few apples.（全句統一為過去式，確認無多餘的 then 與拼字錯誤）。"
+    ],
+    "checks": [
+     "是否確認 running 有重複字尾 n、過去式動詞 met 拼寫正確且無多餘的 then？",
+     "若 While 放句首，是否在兩子句之間加上逗號；若放句中，是否省略逗號？",
+     "是否確認「幾乎沒水」用 little water（不可數無 a），「還有幾個蘋果」用 a few apples（可數有 a）？"
+    ]
+   },
+   "drills": [
+    {
+     "q": "改錯題：When my parents was sleeping, I dropped a bowl of rices.",
+     "a": "While my parents were sleeping, I dropped a bowl of rice.",
+     "why": "parents 為複數主詞須用 were（非 was）；sleeping 為持續進行的背景長動作，建議用 While（亦可留 When）；不可數名詞 rice 絕不可加 -s 變成 rices。"
+    },
+    {
+     "q": "疑問詞填空：______ loaves of bread are there? / ______ bread do we need?",
+     "a": "How many ; How much",
+     "why": "第一句焦點在可數複數量詞 loaves，故用 How many；第二句直接詢問不可數名詞 bread 的總份量，故用 How much。"
+    },
+    {
+     "q": "語意辨析：請翻譯「這間教室裡幾乎沒有學生」與「只有幾個學生留下來」。",
+     "a": "There are few students in the classroom. / Only a few students stayed.",
+     "why": "students 為可數複數名詞；「幾乎沒有」強調負向空蕩感用 few（不加 a），「還有幾個」搭配 only 表正向仍有少數用 a few（加 a）。"
+    }
+   ]
+  }
+ }
+}

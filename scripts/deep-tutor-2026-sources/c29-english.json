@@ -1,0 +1,514 @@
+{
+ "english-14": {
+  "dialogue": [
+   {
+    "student": "老師，明天還沒到，講明天的天氣當然要用未來式啊！為什麼我寫 If it will rain tomorrow, we will stay home. 會被畫紅叉呢？",
+    "teacher": "這個直覺非常自然，因為中文說「如果明天會下雨」，裡頭真的有「會」字。可是英語把表達「條件」的副詞子句，當成「我們先假設那件事已經成立、是一個既定前提」，再用主句去推演接下來的結果。你看兩句對照：第一句 If it rains tomorrow, we will stay home. 把 it rains 當作條件框框，主句 will stay 才是還沒發生、取決於前提的結果；第二句 If you heat ice to 0°C, it melts. 更是用現在式講一般規律。把 will 塞進 if 條件子句，等於在一個前提裡面重複宣布一次未來，英語文法不允許這種重複標記。先用現在式把條件釘好，後面的主句再交給 will、can 或 may 發揮。",
+    "insight": "條件副詞子句把未來事件當成「已設定的前提」，因此只用現在式標示條件，真正的未來推演統一交給主句的情態助動詞。"
+   },
+   {
+    "student": "那換成 unless 的時候呢？老師說它代表「除非、如果不」，所以我寫 Unless you don't run, you will be late. 這樣不是強調沒跑嗎？",
+    "teacher": "我們把這句直接翻譯拆解，你立刻就會發現笑話在哪裡！因為 unless 本身已經裝著一個「如果不」，也就是 if ... not 的意思。你寫 Unless you don't run，還原之後就變成 If you do not do not run——兩個否定撞在一起，負負得正，整句的意思竟然變成「如果你不『不跑』，也就是如果你真的跑了，你反而會遲到！」這跟你想表達的完全相反。記住這組等式：Unless you leave now, you will miss the morning train. 等於 If you do not leave now, you will miss the morning train. 檢驗時只要把 unless 圈起來、改成 if ... not 念一遍，只要發現子句裡同時出現兩個否定詞，就代表邏輯打結了。",
+    "insight": "unless 內部早已內建否定意義「if ... not」，再加 don't 會形成負負得正的邏輯反轉，改寫後務必朗讀還原檢核。"
+   },
+   {
+    "student": "糟糕，那我剛才考卷看到 I don't know if Kevin ____ to Hualien next week. 就把 will come 刪掉選 comes，結果又錯了！",
+    "teacher": "你踩到的正是八年級段考與會考最愛設計的雙胞胎陷阱！關鍵在於兩個字：「先辨意思」。不是看到單字 if 就無條件禁止 will，而是要確認它帶出來的是哪一種子句。在 If Kevin comes next week, I will pick him up. 裡，if 翻成「如果」，帶領的是條件副詞子句，移到句尾也成立，此時禁用 will；但你在考卷看到的那句 I don't know if Kevin will come next week.，if 翻成「是否」，等於 whether，整串放在動詞 know 後面當受詞，它其實是名詞子句！既然是在問「他下週會不會來」的未來事實，當然必須寫 will come，而且絕不能省略 will。",
+    "insight": "看到 if 先別反射動作刪掉 will，先翻譯判斷是「如果（副詞條件句，用現在式）」還是「是否（名詞子句，依時間用未來式）」。"
+   },
+   {
+    "student": "可是課本說條件句主句要有 will，那為什麼理化教室寫著 If you touch acid, your skin burns. 還有 If the bell rings, leave the room.？",
+    "teacher": "這就是我們必須區分「一般規律」跟「單次可能發生」的原因。先看 If you touch acid, your skin burns.，這在講只要條件達成就百分之百出現的科學原理與自然規律，並不限於明天這一次，英語叫零條件句（Zero Conditional），前後都用現在簡單式即可，就像 If water reaches 100°C, it boils.。至於 If the bell rings, leave the room.，主句用祈使句省略主詞 you，是直接下達防災指令；有時主句也會換成情態助動詞 can、may、should 或 must，表示許可、可能或義務。未來式 will 只是「預測可能結果」的選項之一，不是所有條件句主句的唯一模板。",
+    "insight": "條件句主句會隨語氣切換：科學規律用現在式、單次預測用 will、規則叮嚀用情態動詞或祈使句，先辨語意再選動詞。"
+   },
+   {
+    "student": "最後一個延伸問題！我在英文小說看到 If I were a bird, I could fly to Kenting.，明明講現在的事，為什麼要寫 were 跟 could 呢？",
+    "teacher": "這正是本課範圍備註標示為「延伸」的假設語氣——與現在事實相反（Second Conditional）。先確認基礎：像 If I have time tonight, I will visit the night market. 是今晚真的有可能發生，所以用現在式配 will。但「我現在是一隻鳥」顯然違反當下現實，英語就利用動詞往過去退一格的手法，製造一種「跟現實拉開距離」的畫面感！注意兩個固定配備：條件子句裡不管主詞是 I、he 還是 she，be 動詞在標準文法裡統一寫 were；主句則把 can、will 退一格變成 could、would 或 might。它不是在講昨天以前，而是在想像一個與此刻現實相反的平行世界。",
+    "insight": "延伸的假設語氣用過去式與 were 拉開和現實的距離，搭配主句 would、could 或 might，表達與「現在事實」相反的想像。"
+   }
+  ],
+  "refutations": [
+   {
+    "myth": "只要英文句子裡出現連接詞 if，它所引導的子句裡就絕對不可能填入 will 或 will not。",
+    "verdict": "部分成立但缺關鍵條件",
+    "counterexample": "觀察這兩句就能當場反證：Ask the coach if the baseball game will start on time tomorrow.（去問教練明天棒球賽是否會準時開打。）以及 Tell me if it will snow on Hehuanshan this weekend.（告訴我這個週末合歡山是否會下雪。）這兩句都是完全道地的標準英語，if 後面都堂堂正正放了 will，因為它們根本不是在設定條件，而是在轉述一個不確定的未來疑問。",
+    "mechanism": "「if 子句禁用 will」只適用於表「如果」的條件副詞子句，或是表「當／直到」的時間副詞子句（例如 when、before、after）。一旦 if 在及物動詞（如 know、wonder、ask、be not sure）後面擔任「是否（whether）」的意思，整組子句就變成名詞子句當受詞。名詞子句的動詞時態完全照真實發生時間走，談未來事件就必須正常寫出 will 或 be going to。",
+    "quickCheck": {
+     "q": "I wonder if our bus ____ (arrive) before noon. 空格該填 arrives 還是 will arrive？",
+     "a": "應填 will arrive。把 if 翻成「是否」放進 wonder 後面語意完全通順，屬於名詞子句詢問未來結果，因此必須保留未來式 will，不能套用條件句規則。"
+    }
+   },
+   {
+    "myth": "unless 是比 if 更強調的寫法，所以把 If you don't hurry 改成 Unless you don't hurry 語氣更兇。",
+    "verdict": "迷思破解",
+    "counterexample": "試著比較兩條捷運站宣導標語：第一條 Unless you tap your EasyCard, the gate will not open.（除非你刷悠遊卡，否則閘門不會開。）第二條卻寫 Unless you do not tap your EasyCard, the gate will not open.，還原成 if ... not 後居然變成「如果你沒有不刷卡，也就是你乖乖刷了卡，閘門反而不會開！」整台驗票機立刻邏輯崩壞，乘客只會卡在閘門前不知所措。",
+    "mechanism": "unless 是否定型條件連接詞，內部已經把 if 與 not 壓縮成一個單字。因此轉換公式是「Unless ＋ 肯定直述子句 ＝ If ＋ 否定子句」。一旦在 unless 子句內再次放入 don't、doesn't、won't 或 not，就會構成雙重否定，把原本要警告的對象徹底顛倒。不過要注意：主句本身依然可以有否定詞（如 will not open 或 cannot enter），雙重否定地雷只在 unless 所帶的那一個子句裡。",
+    "quickCheck": {
+     "q": "將 If Mia doesn't wear a helmet, she can't ride the scooter. 改成 Unless 開頭的句子。",
+     "a": "正確寫法是 Unless Mia wears a helmet, she can't ride the scooter.，去掉 doesn't 後務必記得把第三人稱單數動詞 wear 加上 -s 變成 wears。"
+    }
+   },
+   {
+    "myth": "If I were rich, I would travel around Europe. 裡面出現 were 和 would，所以這句是在回憶我過去曾經有錢。",
+    "verdict": "迷思破解",
+    "counterexample": "把時間副詞 right now 加進句尾就一目了然：If I were rich right now, I would donate ten bicycles to our school.，中文意思是「如果我現在很有錢，我就會捐十輛腳踏車給學校」，發生的時間點是「當下」而不是去年！再看另一句：If I had wings today, I could fly over Jade Mountain.，講的同樣是此刻無法達成的幻想，和過去的真實歷史毫無關係。",
+    "mechanism": "這屬於延伸學習的「與現在事實相反假設語氣」。英語動詞的過去式除了表達「時間過去」，還有一層重要功能叫做「表達非真實的心理距離」。把現在狀態退一格成過去式動詞（be 動詞統一採用 were），並把主句的 will、can 退成 would、could，就是告訴聽者：「我知道目前事實並非如此，我只是在作假設。」這和真正敘述過去可能發生的陳述句截然不同，閱讀時要先辨別語氣而非死認過去式外形。",
+    "quickCheck": {
+     "q": "若說話者其實有錢買票，只是不確定行程，該寫 If I have... 還是 If I had...？",
+     "a": "應寫 If I have... 配主句 will...，因為這是未來「可能發生」的真實條件。唯有說話者當下明知沒有錢、與現在事實相反時，才延伸使用 If I had... 配 would...。"
+    }
+   }
+  ],
+  "fadedLadder": {
+   "fullExample": {
+    "title": "臺中科展預賽與雨天交通雙句改寫示範",
+    "problem": "請閱讀兩組課堂常見條件判斷，依語意正確改寫並填入動詞形式：(1) If you don't label the test tubes, the judges ____ (not / know) what is inside. (2) 請將第(1)題改寫為 Unless 開頭且句意不變。(3) Our teacher isn't sure if the rain ____ (stop) before our outdoor rocket launch at 3 p.m.",
+    "steps": [
+     {
+      "step": "先辨識第(1)題的 if 意思：翻譯成「如果你沒有幫試管貼標籤，評審就不會知道裡面是什麼」，屬於未來可能發生的真實條件副詞子句，主句需預測結果。",
+      "why": "確認是副詞條件句後，才能套用「條件子句現在式、主句 will＋原形動詞」的結構；這裡條件子句已是 don't label，符合現在簡單式要求。"
+     },
+     {
+      "step": "完成第(1)題空格：主句描述尚未出現的後果，因此填入 will not know（或 won't know），得到完整句子 If you don't label the test tubes, the judges will not know what is inside.",
+      "why": "如果誤用現在式 know，容易和百分之百必發生的科學規律混淆；此處強調評審屆時的反應，使用 will not know 最精準表達可能發生的結果。"
+     },
+     {
+      "step": "把第(1)題改寫為 Unless 開頭：將 If you don't label 替換成 Unless you label，主句維持原樣不變，完成後為 Unless you label the test tubes, the judges will not know what is inside.",
+      "why": "unless 本身已含 not，拿掉 don't 後主詞是 you，原形動詞維持 label 即可。主句裡的 will not know 屬於另一子句，不受影響，切勿誤刪主句否定詞。"
+     },
+     {
+      "step": "檢查第(3)題的 if 結構：isn't sure 後接的 if 翻成「是否（whether）」，整段 if the rain ____ stop... 是名詞子句當形容詞 sure 的補語，詢問下午三點的未來事實。",
+      "why": "名詞子句不受條件句「禁用 will」的限制，時間提示為 before our outdoor rocket launch at 3 p.m.，指尚未發生的未來時刻，所以必須保留未來標記。"
+     },
+     {
+      "step": "完成第(3)題並做總檢查：第(3)題填入 will stop；回頭檢查前兩句句首副詞子句後是否有逗點、第三句名詞子句前是否無逗點，確認三句時態與邏輯零衝突。",
+      "why": "透過逗點與中譯「如果／是否」雙重復核，可以一次抓出雙重否定、漏掉逗點以及誤刪名詞子句 will 這三大段考高頻失分點。"
+     }
+    ],
+    "takeaway": "解條件句題型固定走三關：先辨意思（如果／是否／一般規律／非真實延伸），再核對 unless 內部不得重複否定，最後確認主句動詞與逗點位置。"
+   },
+   "completion": {
+    "title": "桃園運動會接駁車提醒句填空",
+    "problem": "班長在 LINE 群組提醒同學明天早上集合參加運動會，請依前後語意選出唯一正確的動詞形式，填入空白處完成這則條件提醒句。",
+    "givenBefore": "原句概念：If Mom doesn't wake you up at seven tomorrow morning, you will miss the free shuttle bus to Taoyuan Stadium.（若媽媽明早七點沒叫醒你，你會錯過接駁車。）",
+    "blankPrompt": "改寫句：Unless Mom ____ you up at seven tomorrow morning, you will miss the free shuttle bus to Taoyuan Stadium.",
+    "options": [
+     "wakes",
+     "doesn't wake",
+     "will wake",
+     "woke"
+    ],
+    "answer": 0,
+    "explain": "本題改寫把 if ... not 替換為 unless，所以空白處必須改回肯定直述形式，排除含有否定的 doesn't wake。接著檢視時態，雖然句中有 tomorrow morning，但 unless 引導的是未來條件副詞子句，不可填入未來式 will wake，也不屬於與現在事實相反的延伸假設，故排除過去式 woke。最後核對主詞 Mom 為第三人稱單數，現在簡單式動詞必須加上 -s，因此正確填入 wakes。帶回整句翻譯「除非媽媽明早七點叫醒你，否則你會錯過免費接駁車」，與原句語意完全等價。"
+   },
+   "challenge": {
+    "title": "臺南四草綠色隧道潮汐與航線綜合判斷",
+    "stem": "閱讀導覽員出發前的三句聯動說明，選出能讓整段英語完全符合文法與邏輯的選項：\nOur guide is not sure if the tide ____ high enough at 9 a.m. If the water level ____ too low, the boat will not enter the tunnel unless the captain ____ another route.",
+    "options": [
+     "is / is / chooses",
+     "will be / will be / chooses",
+     "will be / is / chooses",
+     "will be / is / doesn't choose"
+    ],
+    "answer": 2,
+    "steps": [
+     "第一步剖析第一句：is not sure if ... 裡的 if 表示「是否（whether）」，引導名詞子句詢問上午九點的未來潮位，因此第一格必須填入未來式 will be。",
+     "第二步剖析第二句：If the water level ____ too low 放在句首且接逗點，翻成「如果水位太低」，屬於表未來條件的副詞子句，禁用 will，且主詞 water level 視為單數，應填入 is。",
+     "第三步剖析第三句：unless the captain ____ another route 表示「除非船長選擇另一條航線」，unless 已內含否定且為條件副詞子句，不可再放 doesn't 或 will；主詞 captain 為單數，故填入 chooses。",
+     "第四步串聯三格答案：依序得到 will be / is / chooses，與選項 C 完全吻合，整段語意清晰表達「不確定是否漲潮、若太低則不進入、除非另選航線」。"
+    ],
+    "diagnostics": [
+     "錯誤：第一格的 if 是「是否」而非條件，漏寫 will be 會把詢問未來潮位誤變成一般習慣，無法對應 at 9 a.m.。",
+     "錯誤：第二格位於表「如果」的條件副詞子句內，受未來條件句規則限制不可填入 will be，必須退回現在簡單式 is。",
+     "本項三格全對：第一格名詞子句正確保留 will be，第二格條件子句使用單數現在式 is，第三格 unless 子句避免雙重否定並正確使用 chooses。",
+     "錯誤：第三格 unless 本身已等同 if ... not，再接 doesn't choose 會變成「除非船長不改道，否則不進入」，邏輯完全顛倒。"
+    ],
+    "trapAlert": "這題一口氣把「名詞子句 if」「條件句禁用 will」「unless 雙重否定」「三單動詞加 -s」四個陷阱塞在兩句話裡！作答時務必把每個 if 和 unless 各自圈起來翻譯，千萬別整段套用同一個時態習慣。"
+   }
+  },
+  "decisionTree": [
+   {
+    "trigger": "考題句中出現單字 if，空格剛好位於 if 後面的子句，選項同時出現現在式與 will＋原形動詞。",
+    "model": "「中譯檢驗法」：先判 if 是「如果（副詞條件句）」還是「是否（名詞子句）」。",
+    "steps": "首先把 if 所在子句整串圈出，試著用中文翻譯：若翻成「是否」且前面站著 know、ask、wonder、tell、be not sure 等詞，它是名詞子句，請依句中時間詞（如 tomorrow、next week）選用 will＋原形動詞。若翻成「如果」且前面沒有受詞空缺，它就是條件副詞子句，立刻劃掉 will 選項，改從現在簡單式（並檢查三單加 -s）著手；若整句是客觀科學法則，主句也選現在式。",
+    "distinguish": "考題常故意將兩個句型並排混淆，例如第一句問 If she studies...，第二句立刻問 I wonder if she will study...。另外要注意「語意上是否與當下現實相反」：唯有出現 were、would、could 等明確假設線索時，才啟動延伸的過去式規則；否則一律優先檢查現在式與未來式組合，別過度套用假設語氣。",
+    "verify5s": "拿筆遮住 if 子句看剩下部分：若主句完整成句（如 we will leave），就是副詞條件句禁用 will；若缺了受詞（如 I don't know ___），就是名詞子句可保留 will。"
+   },
+   {
+    "trigger": "題幹要求將 If ... not 改寫為 Unless，或在單選題看見 unless 連接主句與從屬子句。",
+    "model": "「負號抵銷等式」：Unless ＋ 肯定句 ＝ If ＋ 否定句（僅限從屬子句本身）。",
+    "steps": "第一步圈出 unless 所帶領的那一個子句，在心裡把 unless 拆解成「如果不」，立刻檢查後方動詞群有沒有偷渡 don't、doesn't、didn't、isn't、aren't 或 not，有的話通常就是雙重否定陷阱。第二步若把 if ... doesn't 改成 unless，記得拿掉 doesn't 的同時，必須把 -s 或 -es 還給後方的主要動詞（例如 doesn't rain → rains）。第三步檢查主句：主句常保有否定字詞（如 will miss、cannot enter），切記絕對不要誤刪主句的 not。",
+    "distinguish": "同學最容易和「句意替換題」混淆：例如 Unless it rains, we will hike. 代表「沒下雨就去爬山」，若選項給 If it rains, we will hike. 意思完全相反；若給 If it doesn't rain, we will not hike. 也錯在主句反了。一定要把條件真偽代入「下雨／沒下雨」兩種情境各推演一次，結果相同才算等價。",
+    "verify5s": "把答案的 unless 劃掉改寫成 if not，再快速默念一次整句中文；只要嘴裡出現「如果不『不』……」，五秒內就能抓出雙重否定。"
+   },
+   {
+    "trigger": "條件句裡冒出 were、過去式一般動詞，同時主句配著 would、could 或 might。",
+    "model": "「現實距離檢驗」：先區分「未來可能發生」與「與現在事實相反（延伸）」。",
+    "steps": "先找題幹裡有沒有揭露當下現實的提示句，例如 But I am busy right now.、I don't have her phone number. 或 She isn't tall enough.。只要確認條件與眼前事實完全相反，就啟動延伸架構：if 子句動詞退成過去式（be 動詞無論 I/he/she/we 均優先選 were），主句選擇 would/could/might＋原形動詞。反之，若語氣指向真的有機會達成的計畫（如天氣預報、比賽準備、考試努力），即使句子在討論假設，仍應回到現在式配 will/can/may。",
+    "distinguish": "本課常把一般過去式敘述句拿來混充假設語氣。分辨關鍵在主句動詞：真正講昨天歷史的句子，會配 yesterday 或 last year，主句是一般過去式（如 If I was tired yesterday, I went to bed early.）；而與現在事實相反的延伸句，主句必有 would、could 或 might，且常含 now、today 或沒有過去時間詞。",
+    "verify5s": "快速檢查「前後是否成對」：現在式只配 will／can／may（或現在式規律），過去式／were 只配 would／could／might；一旦出現 If I were... I will... 這種混血配對，立刻淘汰。"
+   }
+  ],
+  "inquiryLab": {
+   "title": "新竹國中理化實驗室安全守則與香山濕地觀察通知",
+   "context": "新竹市某國中八年級自然科陳老師，為準備校內實驗課與下週前往香山濕地的戶外生態踏查，同時張貼了兩份雙語提醒文件。學生必須閱讀這兩份文本裡不同類型的條件句與假設句，協助班級完成安全檢核與英文通知翻譯。",
+   "passage": "【Text A：Science Lab Safety Rules（理化實驗室安全守則）】\n1. If you heat water to 100°C, it boils and turns into steam. Be careful around hot glass!\n2. Unless you wear safety goggles and closed shoes, you cannot enter the lab.\n3. If any chemical touches your skin, wash the area with clean water for 15 minutes right away and tell the teacher.\n4. You will lose 10 lab points if you eat snacks or drink bubble tea near the worktables.\n\n【Text B：Xiangshan Wetland Field Trip Notice（香山濕地校外踏查雨天備案）】\n日期：下週六上午 08:30–12:00（集合地點：校門口穿堂）\n| 降雨機率／風速條件 | 戶外踏查方案 | 備註說明 |\n| 降雨機率 < 40% 且陣風 < 5 級 | 照常前往香山濕地觀察招潮蟹 | 請自備防曬與飲水 |\n| 降雨機率 ≥ 40% 或發布雷雨特報 | 改至校內自然專科教室做水質檢測 | 取消戶外搭乘遊覽車 |\n\n陳老師補充英文公告：\n\"I am not sure if it will rain heavily next Saturday. If the weather is bad, we will stay inside the school and test water samples. Unless we send a message before 7:00 a.m., the trip will go on as planned. As a fun thought question: If I were a fiddler crab living in Xiangshan, I would hide in my mud hole whenever big clouds arrived!\"",
+   "questions": [
+    {
+     "stem": "根據 Text A 的四條實驗室守則與 Text B 的表格對照，下列哪一項英文轉述與原文的文法結構及真實意義完全一致？",
+     "options": [
+      "Unless you heat water to 100°C, it boils and turns into steam.",
+      "If you do not wear safety goggles and closed shoes, you cannot enter the lab.",
+      "If you will eat snacks near the worktables, you lose 10 lab points.",
+      "If the rain probability is 60%, the trip will go on as planned unless we cancel it."
+     ],
+     "answer": 1,
+     "steps": [
+      "第一步檢查選項 A：原文第 1 條是「水加熱到 100 度就會沸騰」，選項改用 Unless 卻沒改主句，變成「除非加熱到 100 度，否則就會沸騰」，邏輯徹底相反。",
+      "第二步檢查選項 B：原文第 2 條是 Unless you wear...，將 unless 還原為 if ... not 得到 If you do not wear safety goggles and closed shoes, you cannot enter the lab.，主句與條件完全吻合。",
+      "第三步檢查選項 C：在表「如果」的條件副詞子句內放入 will eat 違反第一條件句規則，且主句應為預測性的 will lose。",
+      "第四步檢查選項 D：根據 Text B 表格，降雨機率 60% 大於 40%，必須改至室內做檢測，而非照常出發，選項 D 的事實與語意皆錯誤。綜合驗證，只有選項 B 完全正確。"
+     ],
+     "diagnostics": [
+      "錯誤：把 If 隨意換成 Unless 卻保留肯定語意，造成「不加熱反而會沸騰」的科學荒謬錯誤。",
+      "此句將 Unless you wear 精準還原為 If you do not wear，否定關係、情態動詞 cannot 及語意皆與原文第 2 條一致。",
+      "錯誤：eat snacks 所在的副詞子句禁用未來式 will，且此處屬單次違規處分預測，應維持原文 if you eat... 搭配 will lose。",
+      "錯誤：Text B 明確規定降雨機率達 40% 以上就改至校內檢測，選項 D 與表格數據及陳老師公告互相矛盾。"
+     ]
+    },
+    {
+     "stem": "陳老師在 Text B 補充公告裡同時寫了 \"I am not sure if it will rain...\" 與 \"If I were a fiddler crab..., I would hide...\"，下列關於這兩句文法作用的說明哪一項最準確？",
+     "options": [
+      "兩句都違反條件句禁用 will 的規則，應該分別改寫成 if it rains 與 If I am。",
+      "第一句的 if 翻成「如果」談未來可能天氣；第二句的 were 表示這件事發生在去年夏天。",
+      "第一句的 if 表示「是否」，所以必須用 will rain；第二句是真實可能發生的未來規律。",
+      "第一句的 if 帶領名詞子句詢問未來；第二句屬延伸假設，表達與現在事實相反的想像。"
+     ],
+     "answer": 3,
+     "steps": [
+      "第一步拆解第一句：I am not sure if it will rain heavily next Saturday. 裡，if 位於 not sure 後方且翻成「是否」，整串是名詞子句，必須照未來時間詞 next Saturday 使用 will rain。",
+      "第二步拆解第二句：If I were a fiddler crab living in Xiangshan, I would hide... 中，老師顯然不可能變成招潮蟹，因此使用延伸的與現在事實相反假設句（were ＋ would 原形）。",
+      "第三步逐一排除錯項：選項 A 誤判名詞子句與非真實假設；選項 B 把「是否」誤譯成「如果」且誤解 were 為過去時間；選項 C 把「不可能變成螃蟹」誤判成未來規律。",
+      "第四步確認答案：只有選項 D 同時正確說明第一句的名詞子句功能，以及第二句的延伸非真實假設性質，因此本題應選 D。"
+     ],
+     "diagnostics": [
+      "錯誤：忽略了名詞子句「是否」需要保留 will，若將老師變成螃蟹改為 If I am 會語意失真，變成真的可能變成螃蟹。",
+      "錯誤：第一句無法翻成「我不確定如果會下大雨」；第二句的 were 是非真實距離標記，並非去年發生的真實事件。",
+      "錯誤：前半段判斷正確，但後半段把「與現在事實相反的想像」錯寫成真實未來規律，混淆了延伸語氣。",
+      "判斷精準：明確區分名詞子句（if＝是否，可放 will）與延伸的第二條件句（were 配 would，表達當下不可能的假設）。"
+     ]
+    }
+   ],
+   "openTask": {
+    "prompt": "請呼應本課任務，為你自己學校的理化實驗室各寫 1 條以 \"If you...\" 與 1 條以 \"Unless you...\" 開頭的英文安全規則，並分別說明你選擇該動詞時態的原因；最後加寫 1 句以 \"If I were...\" 開頭的延伸假設句，反省實驗安全的重要性。",
+    "sampleResponse": "1. If you spill any liquid on the table, clean it up right away and tell the teacher.（條件副詞子句用現在式 spill 表示一般安全情境，主句用祈使句 clean... and tell... 直接下達緊急處理指令，逗點置於子句後。）\n2. Unless you tie back your long hair, you cannot use the Bunsen burner.（unless 等於 if ... not，所以子句內部用肯定現在式 tie back，不再重複加 don't；主句用情態助動詞 cannot 表達禁止與規則限制，語氣明確。）\n3. 延伸假設句：If I were the lab monitor today, I would check every group's goggles before turning on the fire.（說話者目前並不是值日生，屬與現在事實相反的延伸假設，因此條件子句用 were，主句搭配 would check。）",
+    "rubric": [
+     "兩條實驗室規則正確區分 If you... 與 Unless you...，句首副詞子句後加上逗點，且 unless 子句內沒有雙重否定或誤加 will。",
+     "清楚說明一般規律／指令／可能結果的動詞時態選擇理由，以及情態助動詞（如 cannot、should、will）或祈使句所對應的語氣。",
+     "延伸句正確使用 If I were... 配主句 would／could／might＋原形動詞，並明確呼應「與現在事實相反」的假設邏輯與實驗室情境。"
+    ]
+   }
+  },
+  "prepStudio": {
+   "clinic": {
+    "problem": "小宇想把「如果你沒有戴護目鏡，就不能開始加熱實驗」改寫成 unless 開頭的英文守則，以下是他的三個思考步驟，請找出錯誤所在並矯正。",
+    "work": [
+     "先確認本句語意與結構：這是實驗室安全規定，「沒戴護目鏡」是條件，「不能開始加熱」是結果。",
+     "先寫出對應的 if 句子：If you do not wear safety goggles, you cannot start heating.",
+     "把 if 替換成 unless 完成改寫：Unless you don't wear safety goggles, you cannot start heating."
+    ],
+    "errorAt": 3,
+    "why": "最後一行把 if 換成 unless 時，卻忘了把原本的否定助動詞 don't 一併刪除，寫出了 Unless you don't wear safety goggles。由於 unless 本身已經含有 if ... not 的否定語意，加上 don't 之後形成雙重否定，整句意思反而變成「如果你不『不戴』護目鏡（也就是戴了護目鏡），你就不能開始加熱」，跟實驗室安全規定完全背道而馳，這也是考試最常見的失分雷區。",
+    "fix": "正確改寫應刪去 don't，改成：Unless you wear safety goggles, you cannot start heating.。此外檢核兩件事：第一，主詞為 you 時，動詞維持原形 wear（若主詞改成 he 或 Lisa，刪掉 doesn't 後要還原 -s 變成 wears）；第二，主句中的 cannot 屬於結果子句，保留否定語意即可，千萬不要連主句的 not 一起刪掉。"
+   },
+   "written": {
+    "stem": "請根據這組情境句子完成改寫與比較任務：(A) If it does not rain tomorrow afternoon, our class will practice basketball outdoors. (B) 我不確定明天下雨是否會影響比賽，請寫出含 if 的英文。 (C) 延伸思考：寫出一句「如果我現在有雨衣，我就能借給你」的英文，並說明三句 if 的差別。",
+    "solution": [
+     "將 (A) 句改寫為 Unless 開頭：刪掉 does not 後，別忘了把 rain 補上第三人稱單數 -s，寫成 Unless it rains tomorrow afternoon, our class will practice basketball outdoors.",
+     "檢查 (A) 句時態與標點：句首條件子句使用現在式 rains（禁用 will rain），逗點緊接 afternoon 後面，主句維持未來式 will practice，表可能發生的未來結果。",
+     "完成 (B) 句翻譯：I am not sure if the rain will affect the game tomorrow.（此處 if 意為「是否」，帶出受詞位置的名詞子句，因此必須保留未來式 will affect，句中不加逗點。）",
+     "完成 (C) 句延伸假設：If I had a raincoat right now, I could lend it to you.（說話者此刻其實沒有雨衣，與現在事實相反，故條件子句用過去式 had，主句用 could lend。）",
+     "整合三句核心判準：先分辨「如果（真實條件）」「是否（名詞子句）」「與現在事實相反（延伸）」，再決定是否保留 will 或改用過去式與情態助動詞。"
+    ],
+    "checks": [
+     "確認 (A) 句改寫成 Unless it rains... 後，有把第三人稱單數 -s 還原給動詞 rain，且沒有誤留 does not。",
+     "確認 (B) 句的名詞子句保留了未來式 will affect，而且沒有在 if 前面誤加多餘的逗點。",
+     "確認 (C) 句表達「與現在事實相反」，動詞組確實使用 had 搭配 could（或 would）＋原形動詞。"
+    ]
+   },
+   "drills": [
+    {
+     "q": "比較填空：If tomorrow ____ sunny, we will go to Tamsui. / Tell me if tomorrow ____ sunny. 兩格各填什麼？",
+     "a": "第一格填 is；第二格填 will be。",
+     "why": "第一句的 if 表「如果」，帶領條件副詞子句，未來條件必須用現在簡單式 is 表示。第二句的 if 位於 Tell me 後方，意為「是否」，屬名詞子句談明天的未來狀態，因此必須寫出未來式 will be。"
+    },
+    {
+     "q": "請將 If Andy doesn't water the plants every day, they will die. 改成 Unless 開頭且句意不變的句子。",
+     "a": "Unless Andy waters the plants every day, they will die.",
+     "why": "unless 已等同於 if ... not，改寫時刪去否定助動詞 doesn't，同時必須把原本被 doesn't 吸走的第三人稱單數詞尾 -s 還給 water 變成 waters，後面的主句 they will die 照常保留。"
+    },
+    {
+     "q": "延伸改錯：同學寫 If I am you right now, I will take the High Speed Rail to Kaohsiung.，該如何修正？",
+     "a": "改為 If I were you right now, I would take the High Speed Rail to Kaohsiung.",
+     "why": "「我現在是你」顯然與現在事實相反，在延伸的假設語氣中，條件子句的 be 動詞無論主詞為何都要統一寫作 were，主句的未來助動詞 will 也要退一格變成 would，呈現非真實想像。"
+    }
+   ]
+  }
+ },
+ "english-15": {
+  "dialogue": [
+   {
+    "student": "老師，課本說關代有時候可以省略，所以我把兩句裡的 which 都劃掉了：The novel I borrowed is exciting. 還行，為什麼 The novel won the prize is exciting. 卻不通？",
+    "teacher": "你做的其實就是本課最關鍵的「還原檢查」！把兩個子句拆回獨立的兩句話看看：第一句還原成 I borrowed the novel from the library.，裡面的 the novel 站在動詞 borrowed 後面，扮演「受格」，既然原本就有主詞 I 撐著子句，拿掉 which 之後讀者依然看得懂 I borrowed 是另一個子句，因此受格可以省略。但第二句還原成 The novel won the prize.，the novel 是負責「贏得大獎」的「主格」！你把主格關代劃掉後，句子變成 The novel won the prize is exciting.，兩個動詞 won 跟 is 撞在一起搶同一個主詞，讀者立刻當機，所以主格關代絕對不能省略。",
+    "insight": "關係代名詞能不能省略，先做「還原檢查」：在原句當受格（且前方無介系詞）可省略，當主格就必須留下來撐住動詞。"
+   },
+   {
+    "student": "好，我懂受格可以省了！那我保留 that 寫成 The bike that my uncle fixed it yesterday runs smoothly. 為什麼又被圈起來？",
+    "teacher": "你把位子給了兩個人坐！來，看看原本的兩句：The bike runs smoothly. 跟 My uncle fixed it yesterday.。當我們決定用關係代名詞 that 來連接兩句時，that 的工作就是「變身取代第二句裡重複的代名詞 it」，並搬到子句最前面。結果你在句尾又把 it 留著，等於同一台腳踏車同時出現在 that 跟 it 兩個位子上，多了一個影子受詞！只要寫 The bike (that) my uncle fixed yesterday runs smoothly. 就乾乾淨淨。養成習慣：合併句子時先拿筆把重複的 it、him、her、them 劃掉，再確認剩下的句子有沒有缺受格。",
+    "insight": "關係代名詞本身已經取代了原句重複的名詞或代名詞，因此關代子句內絕不能再留下多餘的 it、him、her 或 them。"
+   },
+   {
+    "student": "那像簡報那題：This is the company. 加上 My mother works for it.，我可以寫成 This is the company for that my mother works. 嗎？",
+    "teacher": "差一點點就全對了，可是你踩到國中會考最愛考的鐵律：介系詞後面絕對禁止直接接 that，也不能接 who！這句有兩種標準合法寫法。第一種是口語常見的「介系詞留在句尾」：This is the company (which/that) my mother works for.，此時介系詞沒跑來前面擋路，關代可以用 which、that，甚至直接省略。第二種是正式寫作常用的「介系詞提前」：This is the company for which my mother works.，一旦 for 搬到前面，後面就只能放 which（指物）或 whom（指人），而且絕對不可以省略 which！更不能在前面放了 for、句尾又留一個 for。",
+    "insight": "介系詞一旦移到關代正前方，後面只能接 whom（人）或 which（物），禁用 that 與 who，且關代絕不可省略。"
+   },
+   {
+    "student": "我還常常搞混 where 跟 which！為什麼寫 This is the quiet town where I visited. 錯了，而 in which she was born 卻可以改成 where？",
+    "teacher": "祕訣還是同一招：「還原檢查動詞到底有沒有帶介系詞」！把兩句各自還原：第一句 She was born in the quiet town.，動詞片語 be born 需要介系詞 in 才能接地點，所以合併成 in which she was born，整組「in which」剛好就能打包縮寫成關係副詞 where；但注意不能多寫一個 in 變成 in where！第二句則是 I visited the quiet town.，visit 是及物動詞，後面直接接城市，根本沒有介系詞存在！既然沒有「介系詞＋which」這組零件，就不能變身成 where，必須乖乖寫 This is the quiet town (which/that) I visited.，而且因為當受格，還可以省略。",
+    "insight": "先還原檢查動詞是否需要介系詞：有介系詞才能寫「介系詞＋which」或換成 where；及物動詞（如 visit）無介系詞，不可用 where。"
+   },
+   {
+    "student": "最後還有兩個讓我頭痛的句子：look after 可以改成 after whom 嗎？還有 The man who I think is honest 裡面 who 後面明明是 I think，能省嗎？",
+    "teacher": "問得太好了，這兩題根本是資優檢核題！先看 look after（照顧），它跟 look for 或 take care of 裡的部分固定片語一樣，動詞和後面的副詞或介系詞緊緊黏在一起表達完整語意，平常會把 after 留在句尾，寫 the child (who/whom/that) my aunt looks after，不會硬拆成 after whom my aunt looks。再看 The man who I think is honest.，表面上 who 後面站著主詞 I 和動詞 think，好像是受格；可是還原一下：I think [he] is honest.，who 其實是子句裡 is honest 的真正主詞！I think 只是插進來的「我認為」評論語，既然 who 本質還是主格，就絕對不能省略。",
+    "insight": "判斷不可只看表面順序：固定片語動詞（如 look after）通常不拆介系詞，插入語（如 I think）後的主格關代仍不可省略。"
+   }
+  ],
+  "refutations": [
+   {
+    "myth": "只要看到關係代名詞後面緊跟著主詞加上動詞，這個關係代名詞就一定是受格，可以放心全部省略。",
+    "verdict": "部分成立但缺關鍵條件",
+    "counterexample": "給你兩個立刻翻車的反例：第一個是 The chair on which I sat was broken.（我坐的那張椅子壞了。）which 後面確實是 I sat，但因為正前方卡著介系詞 on，你若把 which 省掉變成 on I sat 就完全不合文法！第二個反例是 The student who I believe won first prize is from Miaoli.，who 後面雖是 I believe，但還原為 I believe the student won first prize，who 其實是 won 的主格，省掉後句子會斷裂。",
+    "mechanism": "「關代＋S＋V」確實能涵蓋多數基礎受格題型，但要合法省略必須同時滿足兩個附加條件：第一，關係代名詞前面不能站著介系詞（介系詞提前時只能用 whom 或 which 且強制保留）；第二，關代後方的 S＋V 必須真正缺一個受詞給先行詞回填，不能是 I think、I believe、we know 這類插入評語。回歸「還原檢查」把先行詞塞回原位，就能百發百中。",
+    "quickCheck": {
+     "q": "The wooden bench on ____ my grandpa rested needs paint. 這裡可以省略關代嗎？",
+     "a": "不能省略，且唯一應填 which。因為介系詞 on 已移至關代正前方，前方有介系詞時必須保留 which，絕不可省略也不能填入 that。"
+    }
+   },
+   {
+    "myth": "that 是關係代名詞裡的萬用牌，不管先行詞是人還是物、前面有沒有介系詞，都可以直接用 that 替換。",
+    "verdict": "迷思破解",
+    "counterexample": "比較兩組對照句：口語說 This is the apartment that we stayed in last night. 完全沒問題，因為介系詞 in 安分地待在句尾；可是一旦你追求正式寫作把 in 搬到前面，寫出 This is the apartment in that we stayed last night. 就立刻變成文法錯誤！同理，The teacher to that I sent an email 與 The teacher to who I sent an email 也通通不合標準，正確說法只有 to whom。",
+    "mechanism": "在標準英語的限定用法關係子句中，that 確實能在許多位置取代 who 或 which，但它有兩條嚴格禁區：第一，絕不能緊跟在介系詞之後（只能寫「介系詞＋whom」指人、「介系詞＋which」指物）；第二，也不可放在非限定逗點後方（此為後續延伸觀念）。因此遇見介系詞提前的正式句型時，第一時間就先把 that 和 who 兩個選項劃掉，就能立刻鎖定正確答案。",
+    "quickCheck": {
+     "q": "請修正錯句：She is the kind nurse with who my grandmother often talks.",
+     "a": "修正為 She is the kind nurse with whom my grandmother often talks.（或改為介系詞置尾的 who/whom/that 或省略形式 my grandmother often talks with）。"
+    }
+   },
+   {
+    "myth": "只要先行詞是 town、park、library、museum 這類地點名詞，後面關係詞就一定要選 where 或 in which。",
+    "verdict": "迷思破解",
+    "counterexample": "看看這組超經典的雙胞胎句子：This is the museum in which (= where) we saw the dinosaur bones.（我們在裡面看到恐龍化石的博物館。）這句需要介系詞 in 表示「在博物館裡」；但下一句 This is the museum (which/that) we visited in Taichung.（我們在臺中參觀的那座博物館。）如果填上 where 變成 where we visited 就大錯特錯，因為動作是直接「參觀博物館」，不是「在博物館裡參觀」。",
+    "mechanism": "選擇 which／that 還是 where／介系詞＋which，決定權不在先行詞是不是地點名詞，而在「子句裡的動詞需不需要介系詞才能接那個地點」。還原句子時，若出現 stay at、live in、study at、work in 等需要介系詞補位的結構，合併後就必須保留介系詞或改用 where；若出現 visit、build、design、love、paint 這類直接接受詞的及物動詞，地點本身就是受格，必須使用 which、that 或省略。",
+    "quickCheck": {
+     "q": "判斷填空：That is the park ____ my sister enjoys jogging every morning. 該選 which 還是 in which？",
+     "a": "應選 in which（亦可換成 where）。還原為 my sister enjoys jogging in the park every morning，動詞 jog 需要介系詞 in 標示場所，不能單獨填 which。"
+    }
+   }
+  ],
+  "fadedLadder": {
+   "fullExample": {
+    "title": "高雄駁二倉庫雙句合併：正式與口語雙軌實作",
+    "problem": "請將以下兩組獨立句子各合併為一句，並同時展示「介系詞在句尾（口語、標示可省略部分）」與「介系詞提前（正式）」兩種版本：(1) This is the old warehouse.＋(2) The artists work in it. 接著檢核是否誤留代名詞或介系詞。",
+    "steps": [
+     {
+      "step": "找出重複出現的核心名詞與它在第二句的功能：兩句共同談論 the old warehouse，在第二句裡它被代名詞 it 取代，緊跟在介系詞 in 後方，擔任介系詞的受格。",
+      "why": "透過還原分析確認 it 是「物」而且是「介系詞受格」，就能確定關代選用 which（或句尾版可用 that），而非指人的 who 或 whom。"
+     },
+     {
+      "step": "先組裝口語版（介系詞留在句尾）：將第二句改成關係子句並劃掉多餘的 it，把 which 或 that 搬到句首，緊接在 warehouse 後面，得到 This is the old warehouse (which/that) the artists work in.",
+      "why": "介系詞 in 仍留在句尾原位，因此關代屬於一般受格位置，除了 which 與 that 之外，在非正式英語裡也可以加上括號表示直接省略。"
+     },
+     {
+      "step": "再轉換為正式版（介系詞提前）：把留在句尾的介系詞 in 整顆搬到關係代名詞正前方，寫成 This is the old warehouse in which the artists work.",
+      "why": "介系詞提前後啟動兩條鐵律：第一，後面只能寫 which，禁用 that；第二，不可省略 which。另外可延伸等價寫法 This is the old warehouse where the artists work."
+     },
+     {
+      "step": "執行「雙重重複」掃描檢查：逐字核對句尾有沒有不小心留下 it，以及正式版句尾有沒有多寫一次 in，確認絕沒寫出 in which the artists work in it。",
+      "why": "台灣學生最常在手寫翻譯題裡同時把介系詞提前又忘了刪句尾原字，養成「搬走就擦掉」的動作，能直接消滅 80% 的合併失誤。"
+     },
+     {
+      "step": "檢查動詞單複數與整體語意：確認主句 is 對應單數 This，子句複數動詞 work 對應複數主詞 the artists，兩版朗讀起來意義完全等價。",
+      "why": "合併句最容易只顧關代而忘記核對時態與主謂一致；雙句分別念順後，才算完成一份可交卷的高分標準答案。"
+     }
+    ],
+    "takeaway": "介系詞關代合併口訣：先找重複詞刪 it/him → 留尾版可省略或用 that → 提前版只准「介系詞＋whom/which」且必留 → 擦掉句尾殘留字。"
+   },
+   "completion": {
+    "title": "臺北科技展工程師訪談介系詞填空",
+    "problem": "校刊記者撰寫一篇關於臺北科技展的正式報導，需要將原句 \"My brother learned basic coding from the senior engineer yesterday.\" 嵌入主句，請選出最精準的空格答案。",
+    "givenBefore": "完整原句拆解：The senior engineer is speaking at the Taipei tech fair. ＋ My brother learned basic coding from him yesterday.",
+    "blankPrompt": "正式合併句：The senior engineer ____ my brother learned basic coding yesterday is speaking at the Taipei tech fair.",
+    "options": [
+     "from who",
+     "from whom",
+     "from that",
+     "whom"
+    ],
+    "answer": 1,
+    "explain": "先執行還原檢查：我們學程式設計是「向某人學習」，英文搭配動詞片語 learn A from B，因此句尾原本應該有介系詞 from；既然句尾沒有留下 from，表示它已經提前到空格位置，立刻排除缺少介系詞的 whom。接著看先行詞 the senior engineer 指的是「人」，在介系詞正前方移入的正式結構中，人稱關係代名詞必須使用受格 whom，絕對禁用主格 who 與禁止跟在介系詞後的 that。因此只有 from whom 完全合乎標準英語語法。"
+   },
+   "challenge": {
+    "title": "嘉義阿里山森鐵木造車站雙重語法判斷",
+    "stem": "導覽志工在介紹阿里山舊車站時連續說了兩句話，請依據動詞是否需要介系詞以及關代使用鐵律，選出唯一兩格皆正確的選項：\nLook at the old wooden station ____ we waited for the train for twenty minutes. Is that the same station ____ we visited last autumn?",
+    "options": [
+     "which / at which",
+     "at that / that",
+     "at which / where",
+     "at which / that"
+    ],
+    "answer": 3,
+    "steps": [
+     "第一步還原第一句：把 the old wooden station 放回 we waited for the train for twenty minutes，英文表達「在車站等火車」必須加上介系詞 at，完整句子為 We waited for the train for twenty minutes at the old wooden station.，因此第一格需要 at which（或 where）。",
+     "第二步還原第二句：把 the same station 放回 we visited last autumn，visited 為及物動詞，直接接受詞車站本身，不需要任何介系詞，完整句子為 We visited the same station last autumn.，因此第二格只能填 which、that 或省略，不可填 where 或 at which。",
+     "第三步排除所有違法選項：選項 A 把需要 at 的與不需 at 的放反；選項 B 在介系詞 at 後方違法接上 that；選項 C 第二格誤把地點名詞直接套用 where。",
+     "第四步核對最終組合：第一格填入 at which、第二格填入受格 that，兩格完全正確，對應選項 D。"
+    ],
+    "diagnostics": [
+     "錯誤：兩格剛好顛倒！第一句 wait for the train 缺乏表地點的 at，第二句及物動詞 visited 卻多塞了不合法的 at which。",
+     "錯誤：第一格違反「介系詞後絕對不可接 that」的文法鐵律，就算第二格 that 正確，整組選項仍須淘汰。",
+     "錯誤：第二格踩中地點名詞迷思，誤以為 station 後一定能接 where，其實 visited 直接接受詞，不需要介系詞也不適用 where。",
+     "兩格皆精準：at which 正確補回 wait ... at the station 所需的介系詞，that 則正確擔任及物動詞 visited 的受格關係代名詞。"
+    ],
+    "trapAlert": "這題特別利用連續兩次出現同一個地點名詞 station 來誘導「反射填一樣」的錯誤！每次見到空格，務必個別還原後面的動詞，別被前面同一個先行詞騙過去。"
+   }
+  },
+  "decisionTree": [
+   {
+    "trigger": "題幹要你判斷關係代名詞能否省略，或者空格後直接出現主詞與動詞的組合。",
+    "model": "「還原塞回法」：確認先行詞在子句的真實職位，外加兩個禁省例外。",
+    "steps": "第一步先找出先行詞，並將它放回關係子句內部讀順：若它坐進主詞位置（例如 [the girl] won the contest），表示它是主格，不管如何都絕不能省略；若它坐進動詞或介系詞的受詞位置（例如 I met [the girl]），初步判定為受格。第二步立刻掃描兩大禁區：一、關代正前方有沒有站著 in、on、for、to、with 等介系詞？若有，即使它是受格也強制保留（且須寫 whom 或 which）；二、後方主詞動詞是否只是 I think、we know 這類插入評論，使關代實際仍當主格？排除兩大禁區後，才可安心省略。",
+    "distinguish": "不少同學習慣背誦「關代＋V 不可省、關代＋S＋V 可省」的口訣，這在基礎句能拿八成分數，卻會在介系詞提前句（the box in which I put it）與插入語句（the chef who I think makes best soup）瞬間翻車。唯有真正做一次還原檢查，才能分辨表面受格與真正主格。",
+    "verify5s": "假設把關代直接塗白：若後面立刻出現單獨一個沒主詞的動詞，或前面直接貼著一個孤零零的介系詞（如 in _ I live），五秒內就知道絕對不能省略。"
+   },
+   {
+    "trigger": "關代子句裡出現 to、for、with、about、from、on 等介系詞，且選項包含 whom、who、which、that。",
+    "model": "「介系詞雙軌定位法」：鎖定介系詞站的位置，切斷非法組合與重複殘留。",
+    "steps": "先觀察介系詞「已經提前在空格前」還是「依然留在子句句尾」。如果介系詞已經站上空格正前方，立刻執行黑名單刪除法：劃掉 that、劃掉 who、劃掉省略選項，接著只看先行詞是人（選 whom）還是物（選 which）；同時檢查句尾有沒有多寫一次相同的介系詞。如果介系詞還在句尾，則 who、whom、which、that 或是省略通常都能依人／物條件成立，且提醒自己若為 look after、take care of 這類固定不可拆片語，多半保留在句尾不提前。",
+    "distinguish": "本課常考「雙重介系詞」陷阱，例如寫出 the problem about which we talked about，或漏掉句尾原本需要的介系詞變成 the coach I depend（正確應補上 on）。做題時在題卷上用箭頭標出介系詞的「起點」與「終點」，一個動詞搭配只需要剛好一個介系詞。",
+    "verify5s": "瞄準空格左邊一個字：只要看到任何介系詞（for、to、in、on、with 等），立刻默念「只留 whom 與 which」，兩秒排除所有 that 與 who。"
+   },
+   {
+    "trigger": "先行詞是地點名詞（city、town、school、park）或特定建築，選項同時混放 which、that、where、in which、at which。",
+    "model": "「動詞及物與否測驗」：用還原句決定需要的是「單純受格」還是「介系詞＋受格」。",
+    "steps": "不要被前面的地點名詞催眠，直接把目光移到關係子句的核心動詞上！把先行詞塞到那個動詞後面念看看：如果是 visited the town、built the school、photographed the park，完全不必加介系詞就能直接接名詞，代表關代只是受格，立刻選 which、that 或省略。如果還原必須補上介系詞才能成句（如 lived in the town、arrived at the station、played in the park），那麼只要句尾沒留該介系詞，就必須選對應的「介系詞＋which」（如 in which、at which）或是縮寫成 where。",
+    "distinguish": "要特別小心「搭配錯誤」的誘答：例如 in where（重複了介系詞）或是句尾已經留有 in 卻又在前面選 in which 或 where（變成 This is the town where she grew up in.）。記住等式：where ＝ 介系詞＋which，一旦出現 where，句子裡面就不能再留下那個地點介系詞。",
+    "verify5s": "用英文默念動詞後面：能直接接名詞（visit it）→ which/that；需要小字連接（live in it / wait at it）→ in/at which 或 where，絕對不可混用。"
+   }
+  ],
+  "inquiryLab": {
+   "title": "臺南安平老街英語導覽社團手冊校對任務",
+   "context": "臺南安平某國中九年級的英語導覽志工隊「安平小嚮導」，準備向外籍旅客印製老街雙語介紹手冊。指導老師林老師在最後校稿時，於表格中標示了五句初稿與對應的口語／正式修正建議，請協助隊員排查語法地雷並完成改寫。",
+   "passage": "【安平老街英語導覽手冊初稿與校對表】\n| 編號 | 景點介紹主題 | 社團初稿（含潛在誤區） | 還原檢查線索（原句拆解） |\n| (1) | 劍獅古厝 | This is the old house in that a sword lion hangs above the door. | A sword lion hangs above the door in the old house. |\n| (2) | 蜜餞老舖 | The shop owner whom I spoke to yesterday gave us free samples. | I spoke to the shop owner yesterday. |\n| (3) | 夕陽步道 | The wooden bridge which we crossed it at sunset looks golden. | We crossed the wooden bridge at sunset. |\n| (4) | 安平樹屋 | This is the famous tree house we visited last Sunday. | We visited the famous tree house last Sunday. |\n| (5) | 百年榕樹 | Look at the giant banyan tree under ___ visitors rest in summer. | Visitors rest under the giant banyan tree in summer. |\n\n社團備註：\n隊長阿凱提醒：「校稿時記得區分『口語摺頁（句子短、可省略受格關代、介系詞放句尾）』與『官方碑牌（語氣正式、採用介系詞＋whom/which）』兩種版本，才不會在外國旅客面前鬧笑話！」",
+   "questions": [
+    {
+     "stem": "根據表格內的初稿與還原檢查線索，下列關於編號 (1) 至 (4) 句的批改結論哪一項完全正確？",
+     "options": [
+      "編號 (2) 與 (4) 兩句皆符合英語語法；其中 (4) 因受格省略而正確，(2) 亦可改為 to whom I spoke。",
+      "編號 (1) 寫 in that 非常正式道地；而編號 (3) 的 it 必須保留，否則句子會缺少受格。",
+      "編號 (2) 的 spoke to 應把 to 提前寫成 to who；編號 (4) 因先行詞是地點，必須改寫成 where we visited。",
+      "編號 (4) 省略 which 是錯的，必須補回主格關代；編號 (1) 只要刪掉 in 就能保持原意。"
+     ],
+     "answer": 0,
+     "steps": [
+      "第一步檢核 (1) 與 (3)：(1) 的 in that 違反介系詞後禁用 that 的鐵律，應改為 in which 或 where；(3) 的 it 與 which 重複指向 bridge，必須刪除多餘的 it。",
+      "第二步檢核 (2)：初稿 The shop owner whom I spoke to yesterday... 中，to 留在句尾，受格用 whom 完全合法；若要改成正式碑牌版，將 to 提前即為 to whom I spoke yesterday。",
+      "第三步檢核 (4)：還原為 We visited the famous tree house last Sunday.，tree house 是及物動詞 visited 的受格，且無提前的介系詞，因此省略 which 或 that 完全正確，亦不可改用 where。",
+      "第四步比對選項：只有選項 A 對 (2) 與 (4) 的批改結論完全符合文法規範，故本題答案為 A。"
+     ],
+     "diagnostics": [
+      "精準判讀：(2) 句尾保留 to 配 whom 合法且正式版可寫 to whom；(4) 還原為 visited 的受格故省略完全合規。",
+      "錯誤：介系詞 in 後方絕對禁止出現 that；且關係代名詞 which 已取代 bridge，保留 it 會形成重複受詞錯誤。",
+      "錯誤：介系詞 to 後方只能接 whom 不能接 who；visited 為及物動詞無需介系詞，不可把先行詞換用 where。",
+      "錯誤：(4) 的關代是受格而非主格，完全允許省略；(1) 若直接刪掉 in 會變成「房子懸掛著劍獅」，語意與原句不合。"
+     ]
+    },
+    {
+     "stem": "如果要將表格編號 (5) 完成為「正式官方碑牌版」，並另外補寫一句描述安平志工阿姨（照顧迷路小孩的志工），下列哪一組寫法完全符合本課原則？",
+     "options": [
+      "(5) under that visitors rest；志工句：the aunt after whom the lost child is looked",
+      "(5) under who visitors rest；志工句：the aunt who looks after the lost child",
+      "(5) under which visitors rest；志工句：the lost child whom the aunt looks after",
+      "(5) under visitors rest；志工句：the lost child which the aunt looks after"
+     ],
+     "answer": 2,
+     "steps": [
+      "第一步處理編號 (5)：還原為 Visitors rest under the giant banyan tree in summer.，先行詞是樹（物），且介系詞 under 已放在空格正前方，依鐵律只能填入 which 且不得省略。",
+      "第二步檢視志工句中 look after 的結構：look after（照顧）屬於固定片語動詞，不可隨意拆開把 after 提前寫成 after whom；且這裡要描述被照顧的對象是小孩（人），應選 whom（或 who／that／省略）。",
+      "第三步檢驗四個選項：(5) 選項 A 用了違法的 under that，選項 B 把樹當成對象用了 under who，選項 D 直接非法省略了介系詞後的關代。",
+      "第四步確認選項 C：under which 符合介系詞＋物體原則，而 the lost child whom the aunt looks after 妥善保留片語動詞在句尾並正確選用人稱受格 whom，因此答案選 C。"
+     ],
+     "diagnostics": [
+      "錯誤：under that 違反介系詞禁用 that 規則；且固定片語動詞 look after 在英文習慣上不拆開移至 whom 前方。",
+      "錯誤：先行詞 banyan tree 是植物而非人類，介系詞後絕不能接 who；雖後半句語法正確，但整體組合仍屬錯誤。",
+      "完全正確：under which 符合正式介系詞＋which 規範，後半句也正確保留片語動詞 looks after 於句尾並使用人稱受格 whom。",
+      "錯誤：介系詞 under 提前後絕不允許省略 which；且指稱迷路小孩（人）不能選用專指事物的關代 which。"
+     ]
+    }
+   ],
+   "openTask": {
+    "prompt": "請呼應本課任務，將兩組句子合併並同時寫出「口語版（介系詞置尾，標明可省略處）」與「正式版（介系詞提前）」：第一組為 \"This is the company.\" ＋ \"My mother works for it.\"；第二組請自行套用臺灣日常生活場景（例如：買鳳梨酥的餅店），並附一段 50 字以上之還原檢查與禁用提醒。",
+    "sampleResponse": "第一組合併：\n・口語版：This is the company (which/that) my mother works for.（因介系詞 for 留在句尾，受格關代可用 which、that，亦可直接省略。）\n・正式版：This is the company for which my mother works.（for 移到前面後，禁用 that，且不可省略 which，句尾也不得再留 for。）\n\n第二組生活場景（原句：This is the bakery. ＋ I bought pineapple cakes from it.）：\n・口語版：This is the bakery (which/that) I bought pineapple cakes from.\n・正式版：This is the bakery from which I bought pineapple cakes.\n\n還原檢查提醒：先將先行詞塞回第二句（works for the company / bought pineapple cakes from the bakery），確認兩者皆作介系詞受格且不可殘留代名詞 it，並避開 for that 與 from that 兩種常見禁區。",
+    "rubric": [
+     "精準完成 This is the company... 與自擬臺灣生活場景兩組雙版本合併，清楚標明口語版可省略部分與正式版位置。",
+     "正式版嚴格遵守「介系詞＋which／whom」規則，未誤寫 for that、from that，未省略關代，且未重複留下句尾介系詞。",
+     "還原檢查說明具體指出重複名詞在第二句擔任介系詞受格，並明確提醒刪除多餘代名詞 it（或 him／her）。"
+    ]
+   }
+  },
+  "prepStudio": {
+   "clinic": {
+    "problem": "小晴想把 \"The woman is our principal.\" 與 \"I spoke to her yesterday.\" 合併成正式書信句型，以下是她的三個步驟，請找出錯誤並說明正確修正法。",
+    "work": [
+     "先執行還原檢查：兩句重複提到 the woman，第二句裡的 her 跟在介系詞 to 後方擔任受格。",
+     "先排出介系詞留句尾的口語版：The woman (who/whom/that) I spoke to yesterday is our principal.",
+     "把介系詞提前改成正式書信版：The woman to who I spoke yesterday is our principal."
+    ],
+    "errorAt": 3,
+    "why": "最後一步將介系詞 to 移到關係代名詞正前方時，卻仍然沿用主格形式的 who，寫出了錯誤結構 to who。英語正式語法嚴格要求：介系詞正後方只能擺放受格形式 whom（指人）或 which（指物）；主格 who 與關係代名詞 that 一律禁止緊跟在介系詞之後，即使口語裡常常把誰講成 who，一旦前置介系詞就必須切換成受格 whom。",
+    "fix": "應將該正式版修改為：The woman to whom I spoke yesterday is our principal.。完成後記得做三重檢核：第一，確認 to 後面確實是受格 whom 且未省略；第二，確認原句句尾 spoke 後面的 to 已經移走，沒有變成 to whom I spoke to；第三，確認 her 已被取代，沒有殘留在句子裡。"
+   },
+   "written": {
+    "stem": "請把下列兩組句子依指示合併為關係子句，並寫出還原與檢核步驟：(1) This is the company. ＋ My mother works for it.（寫出口語版與正式版）(2) The quiet town is Lukang. ＋ My grandparents grew up in it.（寫出含介系詞之正式版與關係副詞替換版，並說明可否省略）。",
+    "solution": [
+     "分析第(1)組重複詞與詞性：兩句共同指涉 the company（物），第二句的 it 位於介系詞 for 後面當受格，合併時必須刪去 it。",
+     "寫出第(1)組雙版本：口語版為 This is the company (which/that) my mother works for.（which/that 可省略）；正式版為 This is the company for which my mother works.（for 提前後只准寫 which 且必留）。",
+     "分析第(2)組重複詞與詞性：兩句重複指涉 the quiet town（地點物體），第二句 grow up in it 需要介系詞 in 標示成長地點，合併時刪去 it。",
+     "寫出第(2)組正式與副詞替換版：正式版為 The quiet town in which my grandparents grew up is Lukang.（in which 不可省略，也禁用 in that）；替換版可寫 The quiet town where my grandparents grew up is Lukang.",
+     "執行殘留字終檢：確認第(1)組正式版句尾沒多寫 for 或 it，第(2)組替換版沒有誤寫成 in where 或在句尾多留 in，並核對動詞 is 搭配單數主詞。"
+    ],
+    "checks": [
+     "第(1)組已正確寫出留尾口語版與前置正式版，正式版確實使用 for which 而非 for that，且無重複的 for。",
+     "第(2)組清楚呈現 in which 不可省略，並正確等價替換為關係副詞 where（未誤寫成 in where 或保留句尾 in）。",
+     "兩組皆完成刪除原句重複代名詞 it 的檢核，且關代子句精準緊貼在對應先行詞 company 與 town 正後方。"
+    ]
+   },
+   "drills": [
+    {
+     "q": "判斷括號內的 which 能否省略：(A) The song [which] plays on the radio reminds me of Kenting. (B) The song [which] we sang at graduation is online.",
+     "a": "(A) 不可省略；(B) 可以省略。",
+     "why": "還原檢查：(A) 為 The song plays on the radio，song 是動詞 plays 的主格，省略會造成雙動詞相撞；(B) 為 We sang the song at graduation，song 是 sang 的受格且前方無介系詞，故可省略。"
+    },
+    {
+     "q": "請用「介系詞提前的正式版」合併這兩句：Mr. Chen is the coach. ＋ Our team depends on him.",
+     "a": "Mr. Chen is the coach on whom our team depends.",
+     "why": "還原句中的 him 指教練（人）且為介系詞 on 的受格，將 on 搬到關代前面後，只能使用人稱受格 whom（不可用 on who、on that 或省略），同時刪去句尾重複的 on 與 him。"
+    },
+    {
+     "q": "挑錯並改正這句同時藏有兩處錯誤的英文：This is the library in where I studied the book that I needed it.",
+     "a": "This is the library where (或 in which) I studied the book (that) I needed.",
+     "why": "第一處錯誤是 in where，因為 where 本身已等同於 in which，重複加 in 屬疊床架屋；第二處錯誤是保留了多餘的代名詞 it，因為受格關代 that 已取代 the book，必須刪去句尾的 it。"
+    }
+   ]
+  }
+ }
+}

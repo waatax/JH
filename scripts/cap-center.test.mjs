@@ -40,7 +40,7 @@ test('2. 隨機練習題庫：題目都有答案、選項與題圖，題圖與�
 test('3. 課綱單元總表：188 單元皆有講義 PDF 與重點筆記', () => {
   assert.equal(DATA.units.length, 188);
   for (const u of DATA.units) {
-    assert.ok(u.h && has(`downloads/handouts/${u.id}.pdf`), `${u.id} 缺講義`);
+    assert.ok(u.nt && has(`notes/pdf/${u.id}.pdf`), `${u.id} 缺講義`);
     assert.ok(u.ch && has(`notes/chapters/${u.id}.html`), `${u.id} 缺重點筆記`);
   }
   for (const s of DATA.semesters) assert.ok(has(s.path));

@@ -120,7 +120,7 @@ function unitRow(u) {
         <a class="btn sm" href="../#/lesson/${u.id}">▶ 線上教學・${u.m} 分</a>
         ${u.cap > 0 ? `<a class="btn sm lime" href="../practice/?unit=${u.id}">🎯 練本單元會考題（${u.cap}）</a>` : u.id === 'chinese-16' ? `<a class="btn sm lime" href="../#/writing">✍️ 進入會考寫作演練</a>` : `<a class="btn sm ghost" href="../#/lesson/${u.id}#step-exam-drills">📝 段考／應用練習</a>`}
         ${u.ch ? `<a class="btn sm ghost" href="../notes/chapters/${u.id}.html">📖 重點筆記</a>` : ''}
-        ${u.nt ? `<a class="btn sm ghost" href="../notes/pdf/${u.id}.pdf" download="${esc(S[u.s].name)}-${esc(u.title)}-A4重點筆記.pdf">⬇ A4 筆記 PDF</a><a class="btn sm ghost" href="../notes/pdf-a3/${u.id}.pdf" download="${esc(S[u.s].name)}-${esc(u.title)}-A3放大筆記.pdf">🔍 A3 放大 PDF</a>` : u.h ? `<a class="btn sm ghost" href="../downloads/handouts/${u.id}.pdf" download="${esc(S[u.s].name)}-${esc(u.title)}-講義.pdf">⬇ 講義 PDF</a>` : ''}
+        ${u.nt ? `<a class="btn sm ghost" href="../notes/pdf/${u.id}.pdf" download="${esc(S[u.s].name)}-${esc(u.title)}-講義.pdf">講義 PDF</a><a class="btn sm ghost" href="../notes/pdf-a3/${u.id}.pdf" download="${esc(S[u.s].name)}-${esc(u.title)}-講義A3.pdf">A3 放大 PDF</a>` : ''}
       </div>
       <jh-short unit="${u.id}"></jh-short>
       ${(u.ex || u.pf) ? `<details class="preview-box"><summary>💡 課前預備／段考速覽（典範例題思路 × 易錯提醒）</summary>${u.ex ? `<p><b>典範例題：</b>${esc(u.ex)}</p>` : ''}${u.pf ? `<p><b>易錯避坑：</b>${esc(u.pf)}</p>` : ''}</details>` : ''}

@@ -2380,6 +2380,7 @@ summary {
   }
   .bottom-nav-item {
     display: flex;
+    white-space: nowrap;
     flex-direction: column;
     align-items: center;
     justify-content: center;

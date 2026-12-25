@@ -1,0 +1,513 @@
+{
+ "english-2": {
+  "dialogue": [
+   {
+    "student": "老師，我寫 They playing basketball outside，中文翻譯成「他們正在外面打籃球」很通順呀，為什麼考卷還是扣我整題分數？而且加上 are 之後，念起來好像多了一個沒有中文意思的字。",
+    "teacher": "中文說「他們正在打球」只要放「正在」兩個字就夠了，但英文的時態結構必須靠動詞組合作出完整分工。在 They are playing basketball 這句裡，are 是 be 動詞，負責承接主詞 They 的人稱與數量，並把時間鎖定在「現在」；playing 是現在分詞，負責表達「正在進行」的動作狀態。如果把 are 拿掉，playing 單獨站在主詞後面只是一塊沒有時態、沒有人稱的動作碎片，英文文法無法承認它是完整句子。試想你把句子改成否定或問句：沒有 are，你根本找不到可以放 not 的位置，也沒辦法把哪個字移到句首問 Are they playing?。把 be＋V-ing 當成一組雙引擎，缺任何一顆都飛不起來。",
+    "insight": "現在進行式是 be＋V-ing 的雙引擎結構：be 負責綁定主詞與現在時間，V-ing 負責展現進行狀態，少了任何一半都算句子斷裂，也無法做否定與疑問轉換。"
+   },
+   {
+    "student": "我已經背好口訣，只要題目裡出現 now、right now 或 Look! 就直接填 be＋V-ing。可是昨天寫到 She wants some water right now，我填 is wanting 卻錯了，這是課本出錯嗎？",
+    "teacher": "課本沒有錯，真正要修正的是「只抓關鍵字、不看動詞性質」的機械反射。英文有一群表達心理狀態、情感、理解或擁有的動詞，稱作狀態動詞，例如 want、like、love、know、remember、need。這些狀態往往是一瞬間就存在或持續不變的，不會像跑步或寫字那樣有「做到一半」的畫面感。所以即使句尾出現 right now，只要句子說的是「此刻需要、此刻想要、此刻知道」，我們仍然寫 She wants some water right now 或 I know the answer now。反過來看，have 表示「擁有」時不用進行式，但表示「正在吃飯或上課」時是具體動作，就能寫 He is having lunch。選時態前一定要先問：這個動作能被錄成一段正在執行的畫面嗎？",
+    "insight": "時間關鍵字只是線索而非判決書。先確認動詞是能拍攝畫面的動態動作，還是表示喜好、想法與擁有的狀態動詞，才能避免把 want、know 誤改成進行式。"
+   },
+   {
+    "student": "那如果同一句裡面既有 usually 又有 Look!，或是同一段先寫每天放學做的事，後面又寫今天正在做的事，我要聽哪一個時間副詞的話？我總覺得兩個提示字互相打架。",
+    "teacher": "時間副詞沒有打架，它們分別管轄各自的分句，描述的是兩種不同層次的事實。例如這句：They usually play basketball after school, but today they are studying in the library。逗號前面談的是「平日反覆發生的習慣」，所以用簡單現在式 play；逗號後面用 but today 切換成「今天這一次的暫時例外」，所以改成現在進行式 are studying。再舉一個進階例子：I am reading a great novel this week。說話當下我可能正搭公車、手裡根本沒拿書，但因為「讀完這本小說」是這週持續展開、還沒結束的暫時狀態，依然使用現在進行式。判題時先把句子切開，看每個分句是在談長期常態，還是當下與近期正在運作的片段。",
+    "insight": "複合句裡的每個分句各自對準自己的時間焦點。常態規律交給簡單現在式，暫時例外與進行中的片段交給現在進行式，讀懂前後語境對比比死背單字更可靠。"
+   },
+   {
+    "student": "我遇到主詞很長的時候很容易填錯 be 動詞，像 The boy with two dogs 和 My classmates and I，我都會直覺看離空格最近的名詞，結果把 The boy with two dogs 寫成 are。",
+    "teacher": "這是七年級最愛考的視覺陷阱，解法是學會找出「核心主詞」。在 The boy with two dogs is running in the park 這句裡，真正做出跑步動作、決定動詞單複數的核心主詞是 The boy（單數），後面的 with two dogs 只是補充說明「和兩隻狗一起」的介系詞片語，並不會把 boy 變成複數。檢驗方法是拿筆把 with、in、near、behind 帶出來的修飾片語暫時遮住，你只剩下 The boy ___ running，答案立刻浮現是 is。至於 My classmates and I 用對等連接詞 and 串在一起，指稱「同學們和我」這整個群體，核心主詞是複數，因此必須配 are。記住：決定 be 動詞的永遠是核心主詞，不是離空格最近的那個名詞。",
+    "insight": "挑選 am、is、are 前先畫掉介系詞片語，鎖定真正執行動作的核心主詞；用 and 連接的人稱組合看作整體，遇到 I 單獨為主詞則固定搭配 am。"
+   },
+   {
+    "student": "最後我對加 ing 的拼字規則一直很亂，像 study 我常去 y 變 studing，visit 又常雙寫成 visitting，每次寫手寫題都要猜好久。到底有沒有一套不會背錯的判斷順序？",
+    "teacher": "之所以搞混，是因為把簡單現在式第三人稱單數「去 y 加 ies」的規則，誤搬到進行式來了。現在分詞只有一條鐵律：加 ing 時永遠保留字尾的 y，所以 study→studying、play→playing、carry→carrying。接著照三個優先順序檢查：第一，字尾是不發音的 e，先去 e 再加 ing，像 make→making、write→writing、dance→dancing（例外是 see→seeing）；第二，如果是 ie 結尾，改為 ying，像 lie→lying、tie→tying；第三，單音節且結尾為「子音＋母音＋子音」，而且母音重讀，才雙寫字尾子音，像 run→running、swim→swimming、sit→sitting。像 visit 的重音在第一音節，play 的字尾 y 也不是可雙寫子音，因此直接加 ing 就對了。",
+    "insight": "進行式加 ing 時字尾 y 絕對不刪改。掌握「去不發音 e、ie 改 ying、重讀短母音 CVC 雙寫字尾」三關順序，就能穩定避開 studing 與 visitting 等拼寫失誤。"
+   }
+  ],
+  "refutations": [
+   {
+    "myth": "只要句尾寫了 now 或 right now，把原本的 be 動詞省略、單留 playing 或 eating 也算正確的現在進行式。",
+    "verdict": "迷思破解",
+    "counterexample": "在教室的黑板上寫下 They playing basketball now，如果請同學把它改成否定句或 Yes/No 疑問句，馬上會卡死。因為沒有 are，既不能寫 They playing not，也不能寫 Playing they basketball now。同樣地，單寫 She eating lunch right now 在文法檢測中缺少承接時間與單數主詞的引擎，會被判為片段句子，必須補回 is 成為 She is eating lunch right now 才算完整。",
+    "mechanism": "英文的限定句要求主詞後面必須有一個帶有時態與人稱一致變化的限定動詞。現在分詞 V-ing 是非限定動詞，單獨存在時無法標記「現在」也無法區分 I、she 或 they。be 動詞 am、is、are 在進行式裡扮演助動詞角色，負責承擔時態標記、主詞數量一致、否定詞 not 的掛載位置，以及形成疑問句時的句首倒裝。兩者共同組成完整動詞片語，缺一不可。",
+    "quickCheck": {
+     "q": "為什麼 I reading a comic now 不能直接加上 not 變成正確的否定句？",
+     "a": "因為句子少了限定 be 動詞 am，沒有能承載否定詞 not 的助動詞位置。必須補齊成 I am reading a comic now，再於 am 後加上 not，寫成 I am not reading a comic now 才是完整正確的句子。"
+    }
+   },
+   {
+    "myth": "英文文法題只要抓到 now、Look!、Listen! 這些訊號字，不用讀懂整句意思也能直接無腦選 be＋V-ing。",
+    "verdict": "部分成立但缺關鍵條件",
+    "counterexample": "請比較這三句真實考題：第一句是 Look! The boy is climbing the tree，這裡的確用進行式；第二句是 Listen! I hear a strange sound near the door，動詞 hear 是感官自然察覺而非刻意動作，通常不用 I am hearing；第三句是 She knows the right answer right now，know 屬於認知狀態，寫成 is knowing 會變成嚴重錯誤。若只盯著句首 Look! 或句尾 right now 而忽略動詞語意，這類題目幾乎必錯。",
+    "mechanism": "時間訊號字確實能大幅提高現在進行式出現的機率，因此「部分成立」；但還必須滿足兩項關鍵條件。第一是動詞語意必須屬於可觀察起點與終點、能暫時持續執行的動態行為；若是情感、認知或擁有類的狀態動詞（like、want、know、need、own），仍優先用簡單現在式。第二是確認該訊號字修飾的是哪個分句，例如 Look! That is the teacher who usually rides a bike to school，主句介紹眼前的人，從句描述平日習慣。",
+    "quickCheck": {
+     "q": "同樣出現 have 和 right now，哪一句可以用進行式，哪一句不行？",
+     "a": "We are having dinner right now 可以用進行式，因為 have 表示「正在吃」的動態動作；We have a new dog right now 不能寫成 are having，因為這裡的 have 表示「擁有」的穩定狀態。"
+    }
+   },
+   {
+    "myth": "把動詞改成 V-ing 時，跟第三人稱單數一樣遇到 y 就要去 y，而且只要結尾是「子音＋母音＋子音」都要雙寫字尾。",
+    "verdict": "迷思破解",
+    "counterexample": "依照這個錯誤規則，study 會變成 studing，enjoy 會變成 enjoing，open 會變成 openning，listen 會變成 listenning，fix 會變成 fixxing，全部都是拼寫錯誤。在國中會考與段考的非選題中，正確的寫法應分別是 studying、enjoying、opening、listening 與 fixing。真正需要雙寫的例子則是 run→running、swim→swimming、plan→planning、shop→shopping 等單音節且短母音重讀的字詞。",
+    "mechanism": "英文在加 -ing 時並不會與字尾 y 發生讀音衝突，因此無論 y 前面是母音或子音（play、study、cry、fly），全都直接加 -ing。至於雙寫規則背後其實是「發音保護機制」：在重讀閉音節中，若直接加 -ing，原本的短母音會因為後面接「單一子音＋母音 i」而在拼讀規則裡誤讀成長母音。雙寫子音可以把短母音「關住」，例如 hopping（單腳跳）才能跟 hoping（希望）清楚區分；非重讀音節的 visit 或字尾 w/x/y 本來就不雙寫。",
+    "quickCheck": {
+     "q": "寫出 shop、open、cry、write 四個動詞的現在分詞，並說明哪一個需要雙寫子音。",
+     "a": "分別為 shopping、opening、crying、writing。只有 shop 是單音節且母音重讀的「子音＋母音＋子音」結構，需要雙寫 p 以保持短母音讀音；open 重音在第一音節，不需雙寫。"
+    }
+   }
+  ],
+  "fadedLadder": {
+   "fullExample": {
+    "title": "校園午後窗景觀察筆記：雙時態判讀與 be 動詞搭配",
+    "problem": "放學後你站在一年三班窗邊寫校園雙語日記，表格記錄三個對象的資訊：① The tall boy with two backpacks（平日習慣：walk home；此刻畫面：run to the gate）。② Two girls near the basketball hoop（平日習慣：practice together；此刻畫面：sit on the bench and drink water）。③ I（平日習慣：stay in the classroom；此刻畫面：write a note）。請寫出此刻窗外這三組的現在進行式句子，並補寫一個對應平日習慣的對比句。",
+    "steps": [
+     {
+      "step": "先切分時間層次，確認哪欄用進行式、哪欄用簡單式。此刻窗外畫面是說話當下正在進行且可錄影的動態行為，全部採用 S＋am/is/are＋V-ing；平日習慣則反映長期重複規律，採用簡單現在式。",
+      "why": "避免看到題目有 everyday 與 now 混在一起時互相干擾；明確為每個子句建立獨立的時間標籤，才能確保動詞不會套錯時態。"
+     },
+     {
+      "step": "找出第一組的核心主詞與正確 be 動詞。The tall boy with two backpacks 中，介系詞片語 with two backpacks 只是修飾語，核心主詞是單數 The tall boy，因此搭配 is；run 為重讀單音節 CVC 結構，雙寫 n 得 running。",
+      "why": "考生極易受到離空格最近的複數 backpacks 誤導而填 are，先遮蔽介系詞片語再選動詞，並確認 run 雙寫規則，能一次擋下兩大扣分點。"
+     },
+     {
+      "step": "處理第二組的雙重併列動作與 be 動詞。核心主詞 Two girls 是複數，搭配 are；兩個動作 sit 與 drink 透過 and 並列，共享同一個 are。sit 雙寫 t 變 sitting，drink 結尾為兩個子音 nk，直接加 ing 變 drinking。",
+      "why": "並列動詞共享助動詞時可寫成 are sitting and drinking，不需重複寫兩個 are；但兩個動作都要同步維持 V-ing 形式，不可漏掉後面那個 ing。"
+     },
+     {
+      "step": "處理第一人稱單數 I 與去 e 拼字。主詞 I 固定搭配 am，動詞 write 字尾有不發音的 e，必須先去掉 e 再加 ing，寫成 I am writing a note by the window。",
+      "why": "write 是國中寫作超高頻動詞，常有學生忘記去 e 寫成 writeing，或受過去經驗影響誤將 I 配成 is；在步驟中獨立檢查能確保正確率。"
+     },
+     {
+      "step": "組合完整對比句並進行 5 秒朗讀驗證：They usually practice together after school, but now they are sitting on the bench and drinking water. 逐一檢查每個主詞與動詞一致、沒有缺少 be，也沒有誤把習慣句加上 ing。",
+      "why": "透過 but 連結長期規律與當下例外，能完整展現現在簡單式與現在進行式的功能差異，同時驗證句子的語意連貫與標點準確。"
+     }
+    ],
+    "takeaway": "解題時固定執行「切時間→遮修飾找核心主詞→配 be 動詞→查 V-ing 拼字」四步流程。只要把主詞數與進行式雙引擎都檢查到位，即使句子拉長、動作並列或雙時態並陳，也能寫出無懈可擊的英文句子。"
+   },
+   "completion": {
+    "title": "大安森林公園突發陣雨：半完成情境句填補",
+    "problem": "星期六下午大安森林公園突然下起大雨，廣播員正在現場口播連線，比較公園裡兩位遊客平日的習慣與當下正在做的動作。請閱讀已完成的步驟，選出能正確填補後半句的選項。",
+    "givenBefore": "前半句已完成：Mr. Lin usually jogs around the pond on Saturday afternoons,（林先生通常在星期六下午繞著池塘慢跑）。接著語氣用 but right now he 轉折，表達「但此刻他沒有慢跑，他正在亭子裡等雨停」。已知動詞提示為 not jog / wait。",
+    "blankPrompt": "請選出最符合文法結構、拼字規則與情境對比的後半句：",
+    "options": [
+     "isn't jogging, and he wait under the pavilion",
+     "doesn't jogging, and he is waiting under the pavilion",
+     "isn't jogging, and he is waiting under the pavilion",
+     "not jogging, and he is waiting under the pavilion"
+    ],
+    "answer": 2,
+    "explain": "題幹使用 but right now 明確將時間切換至「說話當下的暫時例外」，所以前後兩個動作都必須採用現在進行式。主詞 he 為第三人稱單數，be 動詞配 is，否定形寫成 is not jogging 或縮寫 isn't jogging，且 jog 屬於重讀短母音 CVC 單音節，必須雙寫 g。後半句 he is waiting 同樣要保留完整助動詞 is 與 V-ing 結構。選項 A 漏掉了 is 並錯用原形 wait；選項 B 混用了簡單式助動詞 doesn't 與進行式 jogging；選項 D 少了 be 動詞 is。只有選項 C 兩半句皆結構完整且拼字精確。"
+   },
+   "challenge": {
+    "title": "高雄校慶社團直播：複合語境與狀態動詞挑戰",
+    "stem": "Read the live message from Kaohsiung Junior High School's club fair:\n\"Look! Our guitar club members ______ a song on the main stage, and Amy ______ her new song so much that she ______ the melody right now.\"\n請依照前後語意、主詞單複數與動詞性質，選出依序最適合填入三個空格的選項。",
+    "options": [
+     "are playing / is loving / remembers",
+     "are playing / loves / remembers",
+     "is playing / loves / is remembering",
+     "are playing / is loving / is remembering"
+    ],
+    "answer": 1,
+    "steps": [
+     "鎖定第一個空格：句首有 Look! 提示現場正在進行的畫面，主詞 Our guitar club members 的核心名詞是複數 members，因此第一個空格必須填入複數進行式 are playing，先排除使用 is playing 的選項 C。",
+     "檢驗第二個空格的動詞性質：動詞 love 表達 Amy 內心對這首新歌的喜愛，屬於情感類狀態動詞，並不是一段拍得到起訖的暫時動作，因此即使身處現場直播文句裡，仍應採用第三人稱單數簡單現在式 loves。",
+     "檢驗第三個空格的陷阱關鍵字：句尾雖然出現 right now，但 remember（記得）是典型的認知心理狀態動詞，表示此刻腦中已擁有這段旋律的記憶，正常文法不使用 is remembering，因此應填入 remembers。",
+     "核對三個空格的組合依序為 are playing / loves / remembers，對應選項 (B)。其餘選項皆誤將情感或認知狀態動詞套用進行式，或錯判複數核心主詞 members。"
+    ],
+    "diagnostics": [
+     "誤選：第一空與第三空判讀正確，但忽略 love 為表達喜好的狀態動詞，受現場語氣影響誤填成 is loving。",
+     "正確：複數主詞 members 搭配 are playing 描述舞台畫面，情感動詞 love 與認知動詞 remember 則依狀態特性採用第三人稱單數簡單現在式。",
+     "錯誤：第一個空格誤將單數修飾語 guitar club 當成核心主詞而選 is playing，且第三空受 right now 誤導將 remember 誤改為進行式。",
+     "錯誤：只憑 Look! 與 right now 兩個訊號字就將整段動詞全部套用進行式，忽視狀態動詞 love 與 remember 通常不採 V-ing 的原則。"
+    ],
+    "trapAlert": "這題刻意把 Look! 與 right now 放在同一句中，專門篩選出只靠背誦關鍵字、不區分動態與狀態動詞的考生。記住：進行式測試的是「動作性質」，不只是句首句尾的提醒字。"
+   }
+  },
+  "decisionTree": [
+   {
+    "trigger": "題目空格需要決定填入 am、is 或 are，且主詞長度超過三個字，或出現 with、near、in、of、and 等連接與介系詞時。",
+    "model": "核心主詞剝離定位法（去修飾語→鎖核心名詞→配對 be 動詞）",
+    "steps": "第一步，掃描空格前方整段主詞，把介系詞片語（如 with two friends、in the red hat、next to the desks）用括號框起來暫時忽略。第二步，確認剩下來的真正核心主詞屬於單數、複數，還是第一人稱 I。第三步，檢查主詞是否由對等連接詞 and 串接兩個獨立對象；若是（如 Tom and his cousin），整體視為複數配 are。第四步，針對 There is / There are 倒裝結構，往後看第一個真正的主詞名詞再決定單複數。",
+    "distinguish": "它與「就近原則」最大的差異在於：with、together with、along with 引導的只是附屬修飾語，不改變主詞單複數（The teacher with students is here）；只有對等連接詞 and 才能把兩個主體相加成複數（The teacher and students are here）。",
+    "verify5s": "把括號裡的修飾語全部用手遮住，大聲讀出「核心主詞＋be＋V-ing」，例如 The boy is running，只要單複數聽起來完全合拍就代表無誤。"
+   },
+   {
+    "trigger": "選擇題或改寫題同時出現簡單現在式與現在進行式選項，或者句中同時擺放頻率副詞與 Look!、now、today 等時間字眼時。",
+    "model": "雙軸語境判準樹（時間範圍軸 × 動詞性質軸）",
+    "steps": "第一步，以逗號或連接詞（but、while、and）將長句切成獨立分句，分別標註每個分句說的是「平日重複規律」還是「當下或這週的暫時活動」。第二步，若屬於長期規律、個人興趣或科學事實（配 usually、often、every day），先指向簡單現在式。第三步，若屬於此刻或暫時進行（配 now、at the moment、today、this week），再加一道動詞性質關卡：確認該動詞是否為動態動作。第四步，若屬於 know、want、like、need 等狀態動詞，則退回簡單現在式。",
+    "distinguish": "切勿把 have 一律歸類為狀態動詞，也不可把 always 視為進行式禁區；have 表「擁有」用簡單式，表「吃飯、開會、玩得開心」屬於具體動作，可搭配進行式。若選項出現 do/does＋V-ing 則屬於混搭錯誤，直接優先刪除。",
+    "verify5s": "在腦中想像一支手機鏡頭：如果這個動詞能被你拿手機錄成五秒鐘「正在執行」的畫面，才符合進行式條件；拍不到過程的心理狀態就用簡單現在式。"
+   },
+   {
+    "trigger": "非選題、造句或克漏字要求將原形動詞轉成 V-ing，且字尾出現 e、y、ie 或單母音加單子音組合時。",
+    "model": "V-ing 四階拼寫決策樹（ie→e→重讀 CVC→直接加）",
+    "steps": "第一步，先檢查字尾是否為 ie（如 lie、die、tie）；若是，將 ie 改為 y 再加 ing，得 lying、dying、tying。第二步，檢查字尾是否為單一不發音的 e（如 make、ride、write、dance）；若是，刪去 e 再加 ing（例外 see→seeing、be→being）。第三步，檢查是否為「單音節或重讀在最後音節」的「子音＋短母音＋子音」，且字尾不是 w、x、y；符合才雙寫尾字再加 ing（如 run、swim、chat、begin）。第四步，其餘包括 y 結尾的全部動詞直接加 ing。",
+    "distinguish": "這套規則和簡單現在式第三人稱單數「子音＋y 去 y 加 ies」以及名詞複數規則完全不同。另外雙音節字必須看重音：begin 重音在第二音節所以雙寫成 beginning，而 visit、open、listen 重音都在第一音節，因此絕對不能雙寫。",
+    "verify5s": "念出你拼出來的單字：檢查字尾有沒有誤刪的 y（例如出現 studing），再檢查雙寫前的音節是不是短母音且重讀，這五秒就能救回所有拼字分。"
+   }
+  ],
+  "inquiryLab": {
+   "title": "板橋站前廣場週三下午即時雙時態田野觀察站",
+   "context": "板橋國中英文校刊社於週三下午 16:05 在車站前廣場進行雙語專題採訪，社員同時記錄四組受訪者的「週一至週五例行習慣」與「16:05 當下觀察畫面」，並附註一則現場突發通知。請仔細閱讀以下觀察紀錄表，回答兩個連貫單選題與一項寫作任務。",
+   "passage": "【Banqiao Station Plaza Field Report｜Wednesday, 16:05】\n受訪對象 A — Mr. Chen (街頭木吉他藝人)\n  • 平日習慣 (Mon–Fri)：plays guitar near Exit 2 from 17:00 to 19:00；earns about 600 元 per evening.\n  • 16:05 現場：He is sitting on a wooden box and checking the guitar strings; he is not singing yet because his throat needs a short rest.\n\n受訪對象 B — The Lee Sisters (兩位剛下課的高中志工)\n  • 平日習慣 (Mon–Fri)：take the MRT home at 16:30；never stay at the plaza on rainy days.\n  • 16:05 現場：They are handing out paper maps to tourists; the older sister with two blue bags is smiling and pointing at the bus stop.\n\n受訪對象 C — Kevin (候車國中生)\n  • 平日習慣 (Mon–Fri)：usually finishes homework at home before dinner；likes milk tea very much.\n  • 16:05 現場：Today he is waiting for his cousin at the plaza. He is holding a cup of milk tea and looking at his watch every minute.\n\n受訪對象 D — Ms. Wu (廣場旁咖啡車老闆)\n  • 平日習慣 (Mon–Fri)：sells 120 cups of coffee a day；closes the cart at 20:00.\n  • 16:05 現場：She is making three iced lattes right now. Right at this moment, she knows two regular customers are standing behind Kevin.\n\n【現場廣播註記】：It is 16:05 and the wind is getting stronger, so five students near the fountain are closing their umbrellas and walking into the station hall.",
+   "questions": [
+    {
+     "stem": "According to the field report at 16:05, which sentence is BOTH grammatically correct AND faithful to the recorded facts?",
+     "options": [
+      "The older sister with two blue bags are pointing at the bus stop, and Mr. Chen sings a song now.",
+      "Ms. Wu is making three iced lattes, and she is knowing two regular customers right now.",
+      "Five students near the fountain are closing their umbrellas, and Kevin usually finish his homework on weekdays.",
+      "Mr. Chen isn't singing at 16:05, and the Lee Sisters usually take the MRT home at 16:30."
+     ],
+     "answer": 3,
+     "steps": [
+      "先比對選項 A 的事實與文法：核心主詞 The older sister 為單數，不可用 are pointing；且資料明確寫 Mr. Chen 尚未開始唱歌（not singing yet），事實與文法皆錯。",
+      "再檢核選項 B：前半句 Ms. Wu is making three iced lattes 符合紀錄，但後半句將認知狀態動詞 know 錯改成進行式 is knowing，違反動詞性質原則。",
+      "接著檢查選項 C：前半句描述噴水池旁五名學生正在收傘，進行式正確；但後半句主詞 Kevin 為第三人稱單數，搭配頻率副詞 usually 描述平日習慣，動詞應加 es 寫成 finishes，選項卻誤用原形 finish。",
+      "最後確認選項 D：Mr. Chen isn't singing at 16:05 正確呈現當下否定進行式；and the Lee Sisters usually take the MRT home at 16:30 正確使用複數主詞簡單現在式表達平日習慣，事實與文法皆無懈可擊，故選 (D)。"
+     ],
+     "diagnostics": [
+      "錯誤：核心主詞 The older sister 是單數應配 is，且表格記載 Mr. Chen 此刻正在調整吉他弦、尚未開始唱歌。",
+      "錯誤：know 為認知狀態動詞，即使加上 right now 仍不可寫成 is knowing，正確寫法應為 she knows。",
+      "錯誤：後半句主詞 Kevin 為第三人稱單數，平日習慣句必須寫成 finishes，原形 finish 違反主詞與動詞一致規則。",
+      "正確：否定進行式 isn't singing 符合 16:05 現場紀錄，簡單現在式 take 亦準確描述姊妹平日 16:30 搭捷運的習慣。"
+     ]
+    },
+    {
+     "stem": "Which question and short answer correctly ask about and describe the scene in the field report?",
+     "options": [
+      "Is Kevin waiting for his cousin at the plaza? — Yes, he is.",
+      "Are the Lee Sisters taking the MRT right now? — Yes, they are.",
+      "Does Mr. Chen checking the guitar strings? — Yes, he does.",
+      "Do Ms. Wu making coffee right now? — No, she doesn't."
+     ],
+     "answer": 0,
+     "steps": [
+      "檢查選項 A 的問句結構與事實：Is 置於句首搭配單數主詞 Kevin 與 V-ing（waiting），完全符合進行式疑問句；對照資料確實寫著 Today he is waiting for his cousin，簡答 Yes, he is 亦與問句助動詞一致。",
+      "檢查選項 B 的事實：問句結構正確，但紀錄指出 16:05 時姊妹正在發送紙本地圖（handing out paper maps），並非正在搭捷運，16:30 搭捷運是平日習慣而非此刻畫面，故簡答錯誤。",
+      "檢查選項 C 的文法：Does 為簡單現在式助動詞，不可與進行式 checking 混用；若要問當下動作應改為 Is Mr. Chen checking the guitar strings?。",
+      "檢查選項 D 的雙重文法錯誤：第三人稱單數 Ms. Wu 不能配 Do，進行式 making 也不能配助動詞 Do；正確應寫成 Is Ms. Wu making coffee right now? — Yes, she is.，故選 (A)。"
+     ],
+     "diagnostics": [
+      "正確：進行式 Yes/No 問句以 Is 開頭並配 waiting，簡答保留同一個 be 動詞 Yes, he is，且完全符合 Kevin 在廣場等表弟的紀錄。",
+      "誤選：疑問句與簡答的文法雖成立，但混淆了平日習慣（16:30 搭捷運）與 16:05 當下動作（發放地圖），事實判讀相反。",
+      "錯誤：混搭簡單式助動詞 Does 與進行式 checking，違反兩種時態助動詞不可跨界拼裝的核心規範。",
+      "錯誤：主詞 Ms. Wu 為單數卻用 Do，且與進行式 making 衝突，語意上也與她正在製作三杯冰拿鐵的事實相反。"
+     ]
+    }
+   ],
+   "openTask": {
+    "prompt": "請依照本單元任務要求，寫一段 4 到 5 句的英文短文（約 45–65 字）：先描述你想像中「窗外此刻正在發生的兩個不同動作」（需包含一組單數主詞與一組複數主詞），接著用一句否定進行式說明某人此刻沒在做的事，最後補一句平日習慣作為時態對比；另外再用兩句繁體中文說明這兩個主詞如何決定 be 動詞，以及為何最後一句改用簡單現在式。",
+    "sampleResponse": "Look outside my window! A postman is riding a scooter along the street, and two dogs are running under the big tree. The old man next to the bakery isn't sitting on the bench right now. He usually reads the newspaper there after lunch, but today he is talking to a neighbor.\n中文說明：第一句主詞 A postman 是單數第三人稱，所以搭配 is 並將 ride 去 e 改為 riding；並列句主詞 two dogs 是複數，因此搭配 are 並將 run 雙寫 n 改為 running。最後一句前半有頻率副詞 usually，描述老先生平日午餐後的習慣，所以改回第三人稱單數簡單現在式 reads；but today 後方回到今天的暫時狀況，再次切換為 is talking。",
+    "rubric": [
+     "英文短文完整包含窗外兩個正在發生的動作（單數與複數主詞各一），且皆正確使用 be＋V-ing 與拼字規則（如去 e 或雙寫）。",
+     "正確寫出一句否定進行式（isn't/aren't＋V-ing）及一句平日習慣對比句（簡單現在式），時態切換自然且符合語境。",
+     "中文說明能明確指出核心主詞的單複數如何決定 is/are 的選擇，並清楚闡述簡單現在式與現在進行式各自表達的時間層次。"
+    ]
+   }
+  },
+  "prepStudio": {
+   "clinic": {
+    "problem": "改寫題：把「The boy with his two sisters usually plays badminton, but right now…」接寫成「但此刻他們沒在打羽球，那個男孩正跟他的兩個姊姊一起在慢跑」。學生交出的作答如下：",
+    "work": [
+     "第一步：識別時間詞 right now，判斷後半句要使用現在進行式（be＋V-ing）。",
+     "第二步：核心主詞寫成 The boy with his two sisters，保留原句修飾結構。",
+     "第三步：寫成 The boy with his two sisters are not playing badminton; they is jogging."
+    ],
+    "errorAt": 3,
+    "why": "學生在前兩步都抓對了時態與主詞群組，但第三步同時犯了兩個主詞一致的錯誤。前半句被離動詞最近的複數名詞 his two sisters 視覺牽引，誤把單數核心主詞 The boy 配上 are；後半句代名詞 they 明確代表男孩與兩位姊姊合計三人（複數），卻反過來錯配成單數 is。兩處都反映了「未與真正主詞即時核對」的盲點。",
+    "fix": "先把前半句的修飾語 with his two sisters 用括號遮住，確認真正核心主詞是單數 The boy，因此改用 is not（或 isn't）；後半句主詞是複數代名詞 they，必須改用 are，並檢查 jog 屬於重讀短母音 CVC 結構，雙寫 g 為 jogging。正確句為：The boy with his two sisters isn't playing badminton; they are jogging. 寫完後默念主幹 The boy isn't playing / they are jogging 即可即時除錯。"
+   },
+   "written": {
+    "stem": "請根據以下三張「圖書館中庭日常 vs. 週四午後實況」資訊卡，寫出 4 句正確英文（1 句肯定進行式、1 句否定進行式、1 句進行式 Yes/No 問句＋簡答、1 句雙時態對比句）：\n① Mia（平日：reads under the tree / 此刻：writing a card）\n② Two volunteers（平日：water the flowers / 此刻：not watering; carrying books）\n③ 確認問句：Mia 是否正在樹下睡覺？（答案：否）",
+    "solution": [
+     "步驟一｜肯定進行式（鎖定 Mia 單數與去 e）：Mia is writing a card in the library courtyard now.",
+     "步驟二｜否定進行式（鎖定複數 volunteers 與縮寫）：Two volunteers aren't watering the flowers at the moment.",
+     "步驟三｜進行式 Yes/No 疑問句與簡答（be 移句首且簡答對應）：Is Mia sleeping under the tree? — No, she isn't.",
+     "步驟四｜雙時態對比句（but 連接平日習慣與此刻例外）：Two volunteers usually water the flowers, but today they are carrying books."
+    ],
+    "checks": [
+     "檢查每一句現在進行式是否都同時具備正確的 am/is/are 與 V-ing，絕無漏掉 be 動詞或混入 do/does。",
+     "核對 write 去 e 成 writing、water 直接加 ing 成 watering、carry 保留 y 成 carrying，無任何拼寫誤刪或亂雙寫。",
+     "確認 Yes/No 問句與簡答使用同一個助動詞（Is… / No, she isn't.），且平日習慣分句維持原形或加 s 的簡單現在式。"
+    ]
+   },
+   "drills": [
+    {
+     "q": "依提示改寫成否定句：Ben is writing an e-mail to his uncle right now.（縮寫形式）",
+     "a": "Ben isn't writing an e-mail to his uncle right now.",
+     "why": "進行式改否定時，直接在 be 動詞 is 後加上 not，縮寫為 isn't；不可誤用 doesn't。同時檢查 write 須去掉字尾不發音的 e 再加 ing，維持正確拼寫 writing。"
+    },
+    {
+     "q": "把 You are studying for the English test 改成 Yes/No 問句，並用「是」作簡答。",
+     "a": "Are you studying for the English test? — Yes, I am.",
+     "why": "將 be 動詞 are 移至句首並大寫形成問句，同時 study 的 y 保留不變。回答時受話方 you 轉為第一人稱 I，因此 be 動詞必須同步切換成 am，且肯定簡答 I am 不可縮寫成 Yes, I'm。"
+    },
+    {
+     "q": "辨析填空：My brother ______ (have) a soccer ball, and he ______ (have) fun with it right now.",
+     "a": "has / is having",
+     "why": "第一格的 have 表示「擁有」一顆足球，屬於穩定狀態動詞，第三人稱單數用 has；第二格的 have fun 表示「玩得開心」的具體活動，加上 right now 後屬於動態進行中事件，因此填 is having。"
+    }
+   ]
+  }
+ },
+ "english-3": {
+  "dialogue": [
+   {
+    "student": "老師，我覺得我懂過去式了，不就是動作發生在昨天就把動詞變過去嗎？所以我寫 Did she went to Tainan yesterday? 和 She didn't ate lunch，結果兩句全錯，為什麼兩個地方標過去不行？",
+    "teacher": "中文說「她昨天去台南了嗎」不會同時在問句裡塞進兩次過去記號，英文其實更講究精簡分工：整組動詞片語只要出現「一次」過去標記就夠了。在 Did she go to Tainan yesterday? 這句裡，助動詞 Did 已經把整句的時間扛在肩上、宣告「這是一件過去的事」，後面主要動詞 go 就要卸下裝備，退回原本的面貌也就是原形。否定句 She didn't eat lunch 也完全一樣：didn't 已經是過去式，eat 就不能再變成 ate。想像你寄包裹已經在箱子外面蓋過一次「急件」印章，裡面每個零件不必再重複蓋章。如果寫成 Did she went，文法上叫重複標記過去時態，這是國中會考最愛抓的扣分陷阱。",
+    "insight": "過去簡單式遵循「一次標記原則」：肯定句由主要動詞變過去式，一旦請出助動詞 did 或 didn't 幫忙做疑問與否定，後面的主要動詞就必須立刻恢復原形。"
+   },
+   {
+    "student": "那如果題目沒有一般動詞，而是問「你昨晚在家嗎？」我可以套用剛剛的規則，寫成 Did you be at home last night 嗎？還有我常搞混 last night 跟 yesterday night 哪個才對。",
+    "teacher": "千萬別寫 Did you be at home，因為 be 動詞和一般動詞分屬兩條完全不同的軌道。過去式裡，be 動詞有自己專屬的過去形 was（配 I、he、she、it）和 were（配 you、we、they），它自己就夠強大，做疑問或否定時完全不需借用 did，直接把 Were 移到句首問 Were you at home last night?，否定就寫 I wasn't at home。至於時間副詞，英文習慣說 last night，絕不說 yesterday night，但早上、下午、傍晚卻要說 yesterday morning / afternoon / evening。只要先把「be 動詞軌道」與「一般動詞 did 軌道」分流，問句就不會互相踩線。",
+    "insight": "過去式問句分雙軌：遇見一般動詞才請 did 上場並配原形；遇見 be 動詞就直接移動 was/were。搭配時間片語時牢記 last night，其餘時段才用 yesterday。"
+   },
+   {
+    "student": "我覺得規則過去式加 ed 很容易，但不規則動詞好多，而且像 study、play、stop 的字尾也常常變錯，甚至 read 的過去式拼起來一模一樣，害我不知道它什麼時候算過去式。",
+    "teacher": "其實規則加 ed 只要守住三件事：第一，字尾已經有 e 直接加 d（lived、danced）；第二，「子音＋y」才去 y 改 ied（studied、carried），如果是「母音＋y」就直接加 ed（played、enjoyed、stayed），因為前面有母音保護；第三，重讀短母音的 CVC 單音節雙寫尾字（stopped、planned、shopped），像 visit、open 重音不在後面就不雙寫。至於不規則動詞，建議依變形家族打包記憶，例如同形組（put、cut、read）、換母音組（go→went、come→came、sing→sang、run→ran）、aught/ought 組（buy→bought、catch→caught、teach→taught）。其中 read 現在式念 /riːd/，過去式拼法不變卻改念 /rɛd/，判斷它是否為過去式的方法就是看主詞第三人稱有沒有加 s，以及句中有沒有 yesterday、last week 等時間標記。",
+    "insight": "字尾 y 看前面是不是母音決定去不去 y；不規則動詞靠家族分組記憶比逐個死背省力得多。遇到同形動詞 read 時，則靠主詞第三人稱單數 s 與時間標記判讀時態。"
+   },
+   {
+    "student": "講到未來式，課本同時教 will 和 be going to，同學說這兩個意思完全一樣可以隨便挑一個寫。可是有一次考題給了烏雲密布的圖片，老師卻說用 is going to rain 比 will rain 更適合，為什麼？",
+    "teacher": "兩者雖然都指向未來，但背後的說話心理和證據來源並不相同。be going to 強調「事前已經擬好的計畫」或「眼前有明確徵兆可預見即將發生的事」。例如你看到天空飄滿黑雲、吹起強風，這是有客觀跡象的預測，說 Look at those dark clouds! It is going to rain 最貼切；週五就買好車票，週末說 We are going to visit Tainan tomorrow 同樣適合。相對地，will 常用在「說話當下才臨時決定的行動、主動承諾或一般主觀預測」。例如電話響了，你立刻說 I will answer it，不能說成事前計畫好的 I am going to answer it。另外考場高頻陷阱是「將會有……」要寫 There will be 或 There is going to be，絕對不能受到中文「有」的影響寫出 There will have。",
+    "insight": "未來式靠情境選工具：眼前有徵兆或早已規劃的事優先用 be going to；當下臨時決定或承諾用 will。記住兩者後面都接動詞原形，且表達「將會有」固定用 there will be。"
+   },
+   {
+    "student": "寫上週末三件事的短文時，我用了 first、then、finally 把句子接起來。但老師紅筆圈出我後兩句，說我第一句用了過去式，到了 then 跟 finally 卻又變回原形，這會很嚴重嗎？",
+    "teacher": "這是敘事寫作最常見的「時態漂移」失誤。first、then、next、after that、finally 這些順序連接詞的作用，是幫讀者把一連串事件排成先後時間軸，它們本身並不代表現在或過去。只要你在故事開頭設定時間是 last weekend（上週末），整條時間軸上的每一個動作就都發生在過去，因此必須從頭到尾鎖定過去簡單式。示範給你聽：Last weekend, I had a busy Saturday. First, I visited my grandparents in the morning. Then, we ate lunch at a small restaurant. Finally, I rode my bike home and watched a movie. 注意最後一句用 and 連接兩個動作，兩個都要寫成過去式 rode 與 watched，不能只在第一個變形、後面偷懶寫回 watch。寫完記得圈出每個動詞統一驗收。",
+    "insight": "順序連接詞 first、then、finally 只負責排列先後，不會自動改寫時態。整段回憶過去的敘事必須全程鎖定過去簡單式，並列動詞也要同步完成過去變形。"
+   }
+  ],
+  "refutations": [
+   {
+    "myth": "過去式的疑問句和否定句既然都在談昨天發生的事，助動詞用 did 或 didn't，後面的動詞也應該維持過去式比較保險。",
+    "verdict": "迷思破解",
+    "counterexample": "若按照這種想法寫出 Did you saw the new movie yesterday? 或 She didn't bought the ticket last night，整句會出現兩個互相重複的過去時間訊號，在英文段考與會考皆屬零分級錯誤。同樣地，連規則動詞也不能寫成 He didn't played basketball。只要前面出現 did 或 didn't，正確答案必須退回原形，分別寫成 Did you see the new movie yesterday?、She didn't buy the ticket last night、He didn't play basketball。",
+    "mechanism": "助動詞 do 在英文裡原本就是專門用來承擔「時態、人稱變化、否定與倒裝」的工具字。進入過去簡單式時，did（以及 didn't）已經完整吸走了過去時態的文法標記，並將主要動詞的語意功能與時間功能徹底切開。因此後面的主要動詞固定保持不定詞原形，既不能加 -ed、也不能用不規則過去形，更不能再加第三人稱單數 s。這個規則跟現在簡單式裡 Does she play?（而非 plays）背後屬於同一套分工邏輯。",
+    "quickCheck": {
+     "q": "為什麼 When did you woke up this morning? 是錯的，應該怎麼修正？",
+     "a": "因為 did 已經標記了過去時間，後面的 woke 不得重複變形。正確寫法是把 woke 還原成原形 wake，改寫為 When did you wake up this morning?。"
+    }
+   },
+   {
+    "myth": "判斷是不是過去式只要看句尾有沒有 yesterday 就夠了，而且所有過去式問句都可以用 Did 開頭來造。",
+    "verdict": "部分成立但缺關鍵條件",
+    "counterexample": "請看兩組常見錯句：第一組是 Did you be happy at the party last Sunday?，這裡想問的是過去情緒狀態，應改用 Were you happy at the party last Sunday?。第二組是句尾並未出現 yesterday 的敘事句：My uncle came to Taiwan three years ago，或者 A moment ago, I heard someone at the door，或是只寫 this morning（當下已過中午）與 in 2024。若只認 yesterday 一個字，就會漏掉 ago、last、in＋過去年份等關鍵錨點。",
+    "mechanism": "說「部分成立」是因為 yesterday 的確是最顯眼的時間標記；但必須補齊兩項關鍵條件。第一，過去時間標記是一個完整家族，包含 last＋時段、一段時間＋ago、in＋過去年份、just now，以及已經結束的 this morning；甚至長故事裡只有在開頭交代一次時間，後面全靠脈絡維持過去式。第二，確認句子主力是「狀態 be 動詞」還是「一般動作動詞」：只有一般動詞借用 did，be 動詞則走 was/were 獨立軌道。",
+    "quickCheck": {
+     "q": "把兩天前寫成 before two days 對嗎？另外「你昨天累嗎？」怎麼用正確軌道造問句？",
+     "a": "不對，「兩天前」的正確寫法是 two days ago，ago 必須放在一段時間之後。「你昨天累嗎？」描述狀態，須走 be 動詞軌道寫成 Were you tired yesterday?。"
+    }
+   },
+   {
+    "myth": "will 和 be going to 兩者意思完全相同，所以能隨意混寫成 I will going to visit，且「明天將會有雨」可直接翻成 Tomorrow will have rain。",
+    "verdict": "迷思破解",
+    "counterexample": "寫出 I will going to visit Taipei next week 把兩組未來結構硬拼在一起，文法直接崩潰，只能二選一寫成 I will visit 或 I am going to visit。至於中文「明天將會有派對」，學生常直譯成 Tomorrow will have a party，但 tomorrow 是時間而非擁有派對的主詞，英文必須寫成 There will be a party tomorrow 或 There is going to be a party tomorrow，兩者差異十分鮮明。",
+    "mechanism": "will 是情態助動詞，後面直接接動詞原形（不可加 to 或 -ing）；be going to 則是半助動詞片語，前面需配合主詞變換 am/is/are，後面同樣接動詞原形。此外，英文存在句固定由虛主詞 There 搭配 be 動詞構成，表達「現在有」是 There is/are，推移到未來自然是把 be 動詞變成原形放在 will 或 going to 後方，成為 There will be／There is going to be，絕不會突然跳出代表「個人擁有」的動詞 have。",
+    "quickCheck": {
+     "q": "修正這句話：Next Sunday will have a music festival at the park, so I will going to join it.",
+     "a": "應修正為：There will be a music festival at the park next Sunday, so I am going to join it.（後半句亦可改為 I will join it，但不可同時並用 will 與 going to。）"
+    }
+   }
+  ],
+  "fadedLadder": {
+   "fullExample": {
+    "title": "淡水河岸單車一日遊：過去敘事與下週計畫整合示範",
+    "problem": "班級英語週記請你用 first、then、after that、finally 整理「上週六」淡水河岸腳踏車之旅，素材如下：① rent bikes near the MRT station ② ride along the river and take photos ③ didn't eat seafood / stop by a dessert shop and buy tofu pudding ④ return the bikes before dark。最後補一句「下週日」已經跟家人規劃好的新行程（visit Yilan）。",
+    "steps": [
+     {
+      "step": "先建立全段主時間軸。前面四個事件都發生在 last Saturday，先寫一句總起句 Last Saturday, my family and I had a wonderful trip in Tamsui. 把整篇的時態鎖定在過去簡單式，避免後句跳回現在。",
+      "why": "沒有時間錨點，讀者容易混淆行程到底是平日例行還是過去回憶；用 had 開場能立即定調整段動詞必須全面使用過去式。"
+     },
+     {
+      "step": "依序轉換規則與不規則動作。First, we rented bikes near the MRT station. (rent→rented) Then, we rode along the river and took many photos. (ride→rode、take→took) 每個並列動作皆同步變過去式。",
+      "why": "這裡刻意混合規則（rented）與不規則（rode、took）動詞，同時提醒學生 and 後面的第二個動詞不可偷懶退回原形 take。"
+     },
+     {
+      "step": "處理否定句、雙寫拼字與不規則購買。After that, we didn't eat seafood; instead, we stopped by a dessert shop and bought tofu pudding. 特別留意 didn't 後的 eat 保持原形，stop 雙寫 p 成 stopped，buy 變不規則 bought。",
+      "why": "同一句中同時包含「否定助動詞配原形」與「肯定過去式雙寫／不規則」，最能檢驗是否真正掌握一次標記原則與拼字細則。"
+     },
+     {
+      "step": "完成結尾事件並維持時態一致。Finally, we returned the bikes before dark and went home happily. (return→returned、go→went)，並核對四組順序連接詞位置與逗號皆正確。",
+      "why": "結尾事件常因句子變長而發生時態漂移，再次確認 returned 與 went 皆為過去形，整條敘事線才算完整閉合。"
+     },
+     {
+      "step": "切換至「下週日已擬定的計畫」，補寫未來句：Next Sunday, we are going to visit Yilan by train. 因為這是家人事先規劃好的安排，優先採用 be going to＋原形 visit，搭配時間片語 next Sunday 清楚區隔。",
+      "why": "在同一篇短文完成「過去敘事→未來計畫」的時態轉檔，檢驗學生能否區分計畫性未來（be going to）並確保沒有混寫 will going to。"
+     }
+    ],
+    "takeaway": "寫作或閱讀敘事短文時，先畫出「時間軸線」：過去段落用順序詞串起全程一致的過去式，遇 didn't 立刻恢復原形；換到未來計畫則改用 be going to 或 will＋原形，並確認存在句只寫 there will be。"
+   },
+   "completion": {
+    "title": "日月潭旅行聊天紀錄：過去問答與不規則動詞填補",
+    "problem": "兩位同學在通訊軟體討論昨天（yesterday）的日月潭小旅行，請閱讀對話前半段與已知分析，選出最適合填入空白處的回覆句子。",
+    "givenBefore": "Kevin 問道：Did you enjoy your trip to Sun Moon Lake yesterday? Where did you go first?（注意兩句皆用 did 提問，enjoy 與 go 保持原形）。Mia 想回答：「是的，我很享受！而且我們先搭了遊艇，但我哥哥昨天沒有跟我一起去，因為他生病待在家。」",
+    "blankPrompt": "請選出文法完全正確、無重複標記且正確區分 be 動詞軌道的回覆：",
+    "options": [
+     "Yes, I did! First, we took a boat, but my brother didn't go with me because he was sick at home.",
+     "Yes, I did! First, we take a boat, but my brother didn't went with me because he did sick at home.",
+     "Yes, I enjoyed! First, we took a boat, but my brother wasn't go with me because he was sick at home.",
+     "Yes, I was! First, we took a boat, but my brother didn't go with me because he were sick at home."
+    ],
+    "answer": 0,
+    "explain": "問句以 Did you 開頭，因此簡答必須呼應助動詞寫成 Yes, I did!，排除選項 C 與 D。接著談昨天發生的動作，「搭船」用不規則過去式 took；「沒有跟我去」屬於一般動詞過去否定，寫成 didn't go（go 必須保留原形，不可重複標記成 didn't went）；最後「生病」為形容詞狀態 sick，配合單數主詞 he 須走 be 動詞過去軌道，寫成 was sick。選項 B 有三處錯誤（take 沒變過去、didn't went 重複標記、did sick 混軌）；選項 C 誤用 wasn't 配原形 go；選項 D 誤將單數 he 配成 were。只有選項 A 每個分句皆精確。"
+   },
+   "challenge": {
+    "title": "台中週末氣象與行程整合：複合時態判準挑戰",
+    "stem": "Read this note from Taichung:\n\"Last Saturday, we ______ a night market in Taichung, and it ______ a lot of fun. Look at those black clouds right now! It ______ soon, so we ______ stay indoors tomorrow afternoon.\"\n根據時間標記、存在句結構與未來式情境證據，選出依序最適合填入四格的選項。",
+    "options": [
+     "visit / was / will raining / are going",
+     "visited / had / is going to rain / will going to",
+     "visited / did / rains / are going to",
+     "visited / was / is going to rain / are going to"
+    ],
+    "answer": 3,
+    "steps": [
+     "判讀第一與第二格的過去事件：句首 Last Saturday 將前兩個分句鎖定在過去式，visit 為規則動詞加 ed 得 visited；第二格後接名詞片語 a lot of fun 且表達「那件事很有趣」的狀態（it 為活動主詞），應填入過去式 be 動詞 was（若寫 had a lot of fun 主詞應為人，不配 it）。",
+     "判讀第三格的未來預測依據：前一句明確提供眼前可見的客觀徵兆 Look at those black clouds right now!，代表即將下雨是有明確證據的近期預測，使用 is going to rain 最貼切，同時排除錯寫為 will raining 的選項 A。",
+     "檢核第四格的文法結構：後面緊接動詞原形 stay indoors tomorrow afternoon，選項 B 的 will going to 屬於雙重未來式結構拼裝錯誤，直接刪除；選項 D 填入 are going to，完整構成 we are going to stay，表達據天氣預報所做出的應變計畫。",
+     "將四格依序核對為 visited / was / is going to rain / are going to，語意通順且全部符合時態規範，故正確答案為 (D)。"
+    ],
+    "diagnostics": [
+     "錯誤：Last Saturday 應配過去式 visited 而非原形 visit，且情態助動詞 will 後不可直接加 V-ing，第四格也漏掉了必要的 to。",
+     "錯誤：主詞 it 指稱逛夜市的經驗而非人，應寫 it was a lot of fun 而非 had；第四格 will going to 為嚴重的雙未來結構重複錯誤。",
+     "錯誤：第二格不可用 did 表達「那很有趣」，第三格 soon 指向即將發生，面對眼前黑雲應使用未來預測而非簡單現在式 rains。",
+     "正確：visited 與 was 精準對應上週六過去情境；面對烏雲徵兆選用 is going to rain，並以 are going to stay 完整表達室內應變計畫。"
+    ],
+    "trapAlert": "本題巧妙結合三組常見失分點：以 it 作主詞時要寫 it was fun（而非 had fun）、看見眼前烏雲證據要優先選 be going to、以及絕不混用 will 和 going to。"
+   }
+  },
+  "decisionTree": [
+   {
+    "trigger": "題目要求將肯定句改成過去式否定句或疑問句，或者需要在 was/were、did、原形動詞與過去形之間做選擇時。",
+    "model": "過去式雙軌分流樹（be 動詞軌道 vs. 一般動詞 did 軌道）",
+    "steps": "第一步，找出句子真正的動詞核心：若沒有一般動作、只有形容詞／名詞／介系詞地點（如 tired、at home、a teacher），走 be 動詞軌道，依主詞選 was 或 were。第二步，在 be 軌道中，否定直接加 not（wasn't/weren't），問句直接將 was/were 移到句首，絕不請出 did。第三步，若是 eat、go、study 等一般動作動詞，改走 did 軌道：肯定句變過去形；否定與疑問句借用 didn't 或 Did。第四步，凡借用 did/didn't，主要動詞一律還原為原形。",
+    "distinguish": "考生最常在兩個地方跨軌出錯：一是把形容詞句寫成 Did you tired?（應為 Were you tired?），二是把動作句寫成 I wasn't go.（應為 I didn't go.）。兩條軌道就像捷運兩條獨立線路，在同一子句裡絕不能混搭。",
+    "verify5s": "掃描整句問自己：「句裡有出現 did 嗎？」如果有，往右檢查後面的動詞有沒有不小心留著 -ed 或 went/ate/saw；如果有，立刻砍回原形。"
+   },
+   {
+    "trigger": "需要判定規則動詞加 -ed 的拼法，或區分 last、yesterday、ago、this morning、in＋年份等過去時間片語時。",
+    "model": "過去拼寫與時間錨點檢核樹（規則三關＋不規則家族＋時間位置）",
+    "steps": "第一步，先判斷是否為高頻不規則動詞（go→went、eat→ate、buy→bought、take→took、read→read）；若是，不可亂加 -ed（如 goed、eated）。第二步，規則動詞照三關檢查：字尾有 e 直接加 d；「子音＋y」改 ied、「母音＋y」直接加 ed；重讀短母音 CVC 雙寫尾字加 ed。第三步，核對時間詞語法：last 直接接時段（last night/week），一段時間接 ago（two days ago），in 接過去年份，絕不說 yesterday night 或 before two days。",
+    "distinguish": "特別留意「母音＋y」的 play→played 與 stay→stayed，常被誤改成 plaied；同時與進行式雙寫一致，雙音節重音在前的 visit、open、happen 直接加 ed（visited、opened、happened），無須雙寫尾字。",
+    "verify5s": "檢查時間片語的固定搭配（特別抓出有沒有誤寫 yesterday night），再確認規則動詞讀音：/t/、/d/ 或 /ɪd/（visited、wanted、needed）。"
+   },
+   {
+    "trigger": "文章或寫作題同時出現過去敘事順序（first、then、after that、finally）與未來行動（will、be going to、there will be）時。",
+    "model": "敘事時間軸與未來情境判準樹（鎖定過去區間→判別未來語意）",
+    "steps": "第一步，先用螢光筆標記句中時間切換點（例如 Last Sunday 與 Next week），切出「已發生的過去區」和「未發生的未來區」。第二步，在過去區中，不論經過多少個 first、then、finally 或 and，全部動詞同步鎖定過去簡單式。第三步，在未來區中判別動機：眼前有徵兆或早已安排好計畫，優先選 am/is/are going to＋原形；當下臨時決定或口頭承諾，優先選 will＋原形。第四步，若句意是「將會有某物」，一律套用 There will be／There is going to be。",
+    "distinguish": "不要以為 first 代表過去、finally 就換成現在，連接詞只負責排序而非決定時態。此外，未來結構內不可混用 will going to，也不可受到中文影響寫出 there will have 或 will＋to＋原形。",
+    "verify5s": "把每個句子裡的主要動詞獨立圈成一串，檢查過去段是否全部維持過去標記、未來段是否全接「原形動詞」而非 -ing 或過去形。"
+   }
+  ],
+  "inquiryLab": {
+   "title": "花蓮一日鐵道探究：實況變更紀錄與明日預報行程",
+   "context": "八年級戶外探究小隊剛結束「上週六」的花蓮一日鐵道考察，並正在整理「明天（週日）」的延續計畫與氣象報告。以下表格同時呈現了原訂計畫、週六實際發生與花費（新台幣元），以及週日氣象預報。請根據表格完成兩題單選與一篇敘事短文。",
+   "passage": "【Hualien Rail Inquiry Log｜Team 4】\n一、週六實際執行與花費紀錄 (Last Saturday — Completed)\n  • 08:30–10:30｜搭火車前往花蓮車站（Actual: took the 08:30 train; cost 440 元 per ticket.）\n  • 11:00–12:30｜原訂前往海濱公園野餐（Planned picnic）→ 因突然下雨取消（Actual: didn't go to the park; visited a railway museum instead. 門票 0 元.）\n  • 12:40–13:30｜午餐吃在地扁食與麵線（Actual: ate lunch near the station; each student spent 150 元.）\n  • 14:00–15:30｜手工紙工坊體驗（Actual: made two notebooks and bought one postcard for 45 元.）\n  • 16:00–18:00｜返回車站並搭車北上（Actual: returned to the station at 15:50 and caught the 16:05 train.）\n  注：小隊共 4 人，週六午餐總花費為 600 元（150 元 × 4 人）。\n\n二、明日氣象預報與後續安排 (Tomorrow — Forecast & Plan)\n  • 氣象快報：A sunny morning, but dark clouds and heavy rain are predicted after 15:00. There will be strong wind near the coast in the afternoon.\n  • 小隊既定計畫：We are going to organize all the photos tomorrow morning at the school library.\n  • 隊員即時留言：Leo says, \"Oh, I forgot to buy a souvenir for my mom yesterday. I will send her one online tonight!\"",
+   "questions": [
+    {
+     "stem": "According to Team 4's Saturday log, which sentence is BOTH grammatically accurate AND consistent with the actual events?",
+     "options": [
+      "First, the team went to the seaside park, and then they didn't visited the railway museum.",
+      "Each student spends 150 元 on lunch last Saturday, so four students paid 450 元 in total.",
+      "Because it rained last Saturday, they didn't go to the park; instead, they visited a railway museum and made two notebooks.",
+      "Did they caught the 16:05 train? Yes, they did, and they bought postcards for 150 元."
+     ],
+     "answer": 2,
+     "steps": [
+      "核對選項 A 的事實與文法：海濱公園野餐已因雨取消，小隊實際改去鐵道博物館；且 didn't visited 出現重複過去標記，雙重錯誤。",
+      "核對選項 B 的時態與數字驗算：last Saturday 必須用過去式 spent 而非 spends；且 4 位學生每人 150 元，150 × 4 ＝ 600 元，並非 450 元。",
+      "核對選項 C 的因果、時態與細節：rained（下雨）、didn't go（否定過去式用原形）、visited（規則加 ed）與 made（不規則過去式）皆完全正確，且事件與表格紀錄完全吻合。",
+      "核對選項 D 的問句結構與金額：Did they caught 重複標記過去式（應為 Did they catch），且明信片單價為 45 元而非 150 元，因此正確答案為 (C)。"
+     ],
+     "diagnostics": [
+      "錯誤：事實與紀錄完全相反（實際取消公園並前往博物館），且 didn't visited 違反一次標記原則，正確否定應為 didn't visit。",
+      "錯誤：過去時間 last Saturday 不可用現在式 spends，且午餐總額經計算為 150 × 4 ＝ 600 元，選項誤寫成 450 元。",
+      "正確：精確使用過去簡單式及否定 didn't＋原形，如實反映因雨改訪鐵道博物館並完成兩本筆記本的週六行程。",
+      "錯誤：問句出現 Did they caught 的重複過去標記，且將午餐單價 150 元誤植為明信片價格 45 元。"
+     ]
+    },
+    {
+     "stem": "Based on the weather forecast and the team's messages for tomorrow, which statement uses the future expressions properly?",
+     "options": [
+      "Tomorrow afternoon will have strong wind near the coast, and Leo is going to forgot the souvenir.",
+      "There will be strong wind near the coast tomorrow afternoon, and the team is going to organize the photos in the morning.",
+      "The team will going to visit the library tomorrow morning, and Leo will sends a souvenir tonight.",
+      "There is going to have heavy rain after 15:00, so Leo didn't buy it tomorrow."
+     ],
+     "answer": 1,
+     "steps": [
+      "檢視選項 A 的結構：英文「將會有強風」不得直譯為 will have strong wind，且 is going to 後須接動詞原形，不可接過去形 forgot。",
+      "檢視選項 B 的文法與事實：There will be strong wind 正確使用未來存在句結構；後句描述小隊早已安排在圖書館整理的行程，採用 is going to organize 完全符合計畫性未來且呼應紀錄。",
+      "檢視選項 C 的文法：will going to 混搭兩種未來結構，情態助動詞 will 後也不可接第三人稱單數 sends，須用原形 send。",
+      "檢視選項 D 的時態衝突：There is going to have 同樣誤用 have（應為 be），且未來時間 tomorrow 不可搭配過去否定助動詞 didn't，故正確選項為 (B)。"
+     ],
+     "diagnostics": [
+      "錯誤：誤用 will have 表達「將會有」且在 is going to 後接了過去式 forgot，違反動詞原形規則。",
+      "正確：There will be 正確表達氣象預測的存在句，is going to organize 精準呼應小隊既定的上午整理照片計畫。",
+      "錯誤：同時出現 will going to 的結構拼裝錯誤，且將情態助動詞後的動詞誤加上單數 s 寫成 sends。",
+      "錯誤：There is going to have 誤用存在動詞，並將過去否定 didn't 與未來時間 tomorrow 錯配在同一句中。"
+     ]
+    }
+   ],
+   "openTask": {
+    "prompt": "請依照本單元任務要求，寫一段 5 句左右的英文短文（約 55–80 字）：先用 Last weekend 開頭，使用 first、then、finally 依序連接你上週末完成的三件事（至少包含 1 個規則過去式、1 個不規則過去式與 1 句否定句），最後再補一句用 be going to 或 will 表達你下週末的計畫。",
+    "sampleResponse": "Last weekend was great, and I did three things. First, I cleaned my bedroom and organized my desk on Saturday morning. Then, I didn't stay home in the afternoon; I went to the bookstore with my sister and bought two comic books. Finally, we cooked noodles together and watched a movie on Sunday night. Next weekend, I am going to visit my grandparents in Taichung and show them my new comics!",
+    "rubric": [
+     "清楚運用 first、then、finally 串聯上週末三件事，整段過去區間皆維持一致的過去簡單式，無中途漂移回原形。",
+     "正確包含至少一個規則過去式（如 cleaned/cooked/watched）、一個不規則過去式（如 went/bought）及一句過去否定句（didn't＋原形）。",
+     "結尾正確切換至下週末未來計畫，並完整使用 be going to＋原形或 will＋原形，未出現 will going to 等結構拼裝錯誤。"
+    ]
+   }
+  },
+  "prepStudio": {
+   "clinic": {
+    "problem": "學生看到問句 Did Mia stop by the bookstore and buy a map yesterday? 後，想回答「不，她昨天沒有買地圖，她待在家裡。」以下為作答推導過程：",
+    "work": [
+     "第一步：確認問句時間為 yesterday，助動詞 Did 提示要用過去簡單式回應。",
+     "第二步：開頭寫出否定簡答 No, she didn't.，準備接著補充細節。",
+     "第三步：寫成 She didn't bought a map yesterday, and she was stay at home."
+    ],
+    "errorAt": 3,
+    "why": "學生在前兩步成功判斷出過去式與否定簡答，但在第三步一口氣踩中兩大核心地雷。第一，在 didn't 後方仍把 buy 變形為 bought，造成過去標記重複；第二，一般動詞 stay（待在）屬於動作軌道，卻錯誤借用了 be 動詞過去式 was 來湊過去感，形成 was stay 的嚴重跨軌錯誤。",
+    "fix": "寫出 didn't 後必須把主要動詞還原為原形 buy，得到 She didn't buy a map yesterday；第二句「她待在家裡」是一般動詞肯定句，直接去掉 was，把 stay 依母音＋y 規則加 ed（不改 i），寫成 she stayed at home。完整正確句為：No, she didn't. She didn't buy a map yesterday, and she stayed at home."
+   },
+   "written": {
+    "stem": "請把以下「上週日宜蘭小旅行＋下週計畫」筆記整合成一段 5 句的正確英文短文：\n• 開場：上週日天氣很冷，我們搭火車去宜蘭。\n• First：參觀一座舊工廠，學到很多歷史。\n• Then：沒有去海邊，因為風太強（用 didn't＋go）。\n• Finally：在夜市喝熱湯，覺得非常開心。\n• 未來計畫：下週六將會有晴天，我們打算再騎車去那裡。",
+    "solution": [
+     "步驟一｜開場與天氣狀態（was 軌道＋不規則 took）：Last Sunday was cold, so we took a train to Yilan.",
+     "步驟二｜First 事件（規則過去式 visited 與 learned）：First, we visited an old factory and learned a lot of history.",
+     "步驟三｜Then 否定轉折與原因（didn't＋原形＋was 軌道）：Then, we didn't go to the beach because the wind was too strong.",
+     "步驟四｜Finally 結尾（不規則 drank＋felt 維持過去式）：Finally, we drank hot soup at the night market and felt very happy.",
+     "步驟五｜未來切換（there will be＋be going to 計畫）：There will be sunny weather next Saturday, so we are going to ride bikes there again."
+    ],
+    "checks": [
+     "逐一圈出過去段每個動詞（was、took、visited、learned、didn't go、was、drank、felt），確認沒有重複標記也未漂移回原形。",
+     "確認狀態形容詞 cold、strong、happy 皆由 was 承接，一般動作 go、drink、ride 則正確區分肯定過去式與否定原形。",
+     "核對最後一句使用 There will be 而非 will have，且 are going to 後方正確接原形 ride，無混搭結構。"
+    ]
+   },
+   "drills": [
+    {
+     "q": "修正錯誤並說明關鍵原因：When did your parents bought that new sofa two months ago?",
+     "a": "When did your parents buy that new sofa?（並刪去 two months ago）",
+     "why": "核心文法錯誤是 did 與 bought 重複標記過去時態，應將 bought 改回原形 buy；另外 When 疑問句通常不需重複保留回答性的時間量詞 two months ago，移除後語意更自然精簡。"
+    },
+    {
+     "q": "依中文翻譯為正確英文問句：你昨晚在圖書館嗎？— 不，我不在。",
+     "a": "Were you at the library last night? — No, I wasn't.",
+     "why": "「在圖書館」沒有一般動作動詞，須走過去式 be 動詞軌道，主詞 you 配 Were 並移至句首，時間副詞固定說 last night 而非 yesterday night；簡答切換回主詞 I，必須改用單數否定 wasn't。"
+    },
+    {
+     "q": "選填 will 或 is going to 並說明依據：Look! That cup is at the edge of the table! It ______ fall!",
+     "a": "is going to",
+     "why": "杯子已經懸在桌邊，這是說話當下肉眼可見的明確徵兆，最適合用來表達客觀證據預測的結構是 be going to＋原形，配合單數主詞 It 填入 is going to fall。"
+    }
+   ]
+  }
+ }
+}

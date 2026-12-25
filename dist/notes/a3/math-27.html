@@ -3,38 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="知行學院國中 108 課綱學霸重點講義（教科書級大字排版 × 雙視覺圖解 × 完整課綱與考題攻略），提供網頁版、A4 主版與 A3 等比放大版 PDF。">
-  <title>盒狀圖、四分位距與累積次數分配（A3 等比放大版講義）｜知行學院重點筆記</title>
+  <meta name="description" content="知行學院國中講義：每章一張主圖、逐步讀圖、附理由的例題與自測解答，提供網頁、A4 與 A3 放大版 PDF。">
+  <title>盒狀圖、四分位距與累積次數分配講義（A3 放大版）｜知行學院重點筆記</title>
   <link rel="stylesheet" href="../notes-a3.css">
   <script src="../notes.js" defer></script>
 </head>
 <body>
 <a class="skip screen-only" href="#main">跳到主要內容</a>
 <header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
-  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 講義</span></a>
   <a href="../index.html#catalog">章節目錄</a>
   <a href="../index.html#downloads">A4 / A3 整冊下載</a>
   <a href="../cap.html">會考題型總覽</a>
-  <a href="../index.html#sources">均一與課綱依據</a>
+  <a href="../index.html#sources">參考資料</a>
   <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
 </nav></header>
 <main id="main" class="a3-shell">
   <div class="note-toolbar screen-only">
     <div class="actions">
-      <a class="button" download href="../pdf-a3/math-27.pdf">⬇ 下載 A3 放大版 PDF</a>
-      <a class="button outline" href="../chapters/math-27.html">📄 切換 A4 標準版</a>
-      <a class="button outline" download href="../pdf/math-27.pdf">⬇ 下載 A4 PDF</a>
-      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
-      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A3 放大版</button>
+      <a class="button" download href="../pdf-a3/math-27.pdf">下載 A3 PDF</a>
+      <a class="button outline" href="../chapters/math-27.html">看 A4 版</a>
+      <a class="button outline" download href="../pdf/math-27.pdf">下載 A4 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>遮住重點</button>
+      <button class="button outline" type="button" id="print-note" hidden>列印</button>
     </div>
     <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
   </div>
-  <div class="a3-scale-notice screen-only">
-    <span><strong>🔍 A3 等比放大版（297 × 420 mm）</strong>｜直接將 A4 完整講義無損放大 141.4%，分頁結構與圖表比例 100% 一致，字體更大、留白更寬敞，適合教室投影、大紙手寫筆記與護眼閱讀。</span>
-  </div>
   <article class="note" data-note-id="math-27" data-domain="數學">
-  <!-- Editorial Header -->
   <header class="note-head">
+    <div class="note-head-text">
+      <p class="metadata">數學　國三下學期　近七年會考 1 題</p>
+      <h1>盒狀圖、四分位距與累積次數分配</h1>
+      <p class="core">將數據由小到大排序後分成四等份，分割點為第一四分位數 Q₁（25%）、第二四分位數 Q₂（中位數，50%）與第三四分位數 Q₃（75%）。四分位距 IQR＝Q₃−Q₁，代表中間 50% 資料的分散程度，受極端值影響小。盒狀圖由五數綜合（最小值、Q₁、Q₂、Q₃、最大值）繪製而成。</p>
+    </div>
     <div class="note-head-icon"><svg class="subject-vector-icon" width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
     <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
 
@@ -45,334 +46,76 @@
         <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
 
   </svg></div>
-    <div class="note-head-text">
-      <div class="note-head-meta">
-        <span class="metadata">數學領域 · 數學 · 國三下學期</span>
-        <span class="pill">核心章節講義</span>
-        <span class="pill">108 課綱 D-9-1 · D-8-1 · d-IV-1</span>
-        <span class="pill cap-hot">🔥 會考近七年 1 題</span>
-      </div>
-      <h1>盒狀圖、四分位距與累積次數分配</h1>
-      <p class="core"><strong class="core-tag">核心直覺｜</strong>將數據由小到大排序後分成四等份，分割點為第一四分位數 Q₁（25%）、第二四分位數 Q₂（中位數，50%）與第三四分位數 Q₃（75%）。四分位距 IQR＝Q₃−Q₁，代表中間 50% 資料的分散程度，受極端值影響小。盒狀圖由五數綜合（最小值、Q₁、Q₂、Q₃、最大值）繪製而成。</p>
-    </div>
   </header>
 
-  <!-- Learning Outpost: Symmetric 2-Column Cue & Mnemonic Strip -->
-  <div class="prep-strip" aria-label="康乃爾提取線索與記憶口訣">
-    <div class="prep-box">
-      <div class="prep-box-label">▸ 康乃爾提取線索・考場題眼</div>
-      <p>題幹出現「累積次數／累積相對次數折線圖」、「五數綜合盒狀圖（Min, Q₁, Q₂, Q₃, Max）」、「兩班盒狀圖比較誰的盒子比較長＝人數比較多嗎？」或「加分／乘倍數後全距與 IQR 如何變化」。</p>
-    </div>
-    <div class="prep-box mnemonic-box">
-      <div class="prep-box-label">★ 學霸記憶口訣錨點</div>
-      <p><span class="recall-target">① 抓基準：百分位數定義看仔細（將 n 筆資料由小到大排序，第 p 百分位數記為 P） ② 分左右：盒子長度對照資料筆數，關鍵就在「四分位數」 ③ 避陷阱：小心「盒狀圖盒子較長的一側表示「資料較分散」，不代表該」別中計 ④ 穩驗算：最後代回「盒圖不呈現每一筆原始數據，不能直接由這五個數算出」拿滿分！</span></p>
-    </div>
-  </div>
-
-  <!-- FIGURE 1: Concept Structure Visual Diagram -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">01</span>視覺結構圖解（圖 1：建立核心直覺）</h2>
-
-    <div class="diagram-box">
-      <div class="diagram-header">
-        <span class="diagram-icon">📐</span>
-        <div class="diagram-title-group">
-          <strong>盒狀圖與五數綜合數據分佈</strong>
-          <span class="subtle">最小值、第 1 四分位數 (Q₁)、中位數 (Q₂)、第 3 四分位數 (Q₃)、最大值</span>
-        </div>
-      </div>
-      <div class="diagram-svg-wrap">
-        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="盒狀圖分佈" xmlns="http://www.w3.org/2000/svg">
-    <rect width="540" height="210" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/>
-
-      <!-- Axis -->
-      <line x1="60" y1="150" x2="480" y2="150" stroke="var(--svg-border, #d6dfd9)" stroke-width="2"/>
-
-        <line x1="80" y1="145" x2="80" y2="155" stroke="var(--svg-muted, #687b74)"/>
-        <text x="80" y="172" font-size="12" fill="var(--svg-muted, #687b74)" text-anchor="middle">40</text>
-
-        <line x1="135" y1="145" x2="135" y2="155" stroke="var(--svg-muted, #687b74)"/>
-        <text x="135" y="172" font-size="12" fill="var(--svg-muted, #687b74)" text-anchor="middle">50</text>
-
-        <line x1="190" y1="145" x2="190" y2="155" stroke="var(--svg-muted, #687b74)"/>
-        <text x="190" y="172" font-size="12" fill="var(--svg-muted, #687b74)" text-anchor="middle">60</text>
-
-        <line x1="245" y1="145" x2="245" y2="155" stroke="var(--svg-muted, #687b74)"/>
-        <text x="245" y="172" font-size="12" fill="var(--svg-muted, #687b74)" text-anchor="middle">70</text>
-
-        <line x1="300" y1="145" x2="300" y2="155" stroke="var(--svg-muted, #687b74)"/>
-        <text x="300" y="172" font-size="12" fill="var(--svg-muted, #687b74)" text-anchor="middle">80</text>
-
-        <line x1="355" y1="145" x2="355" y2="155" stroke="var(--svg-muted, #687b74)"/>
-        <text x="355" y="172" font-size="12" fill="var(--svg-muted, #687b74)" text-anchor="middle">90</text>
-
-        <line x1="410" y1="145" x2="410" y2="155" stroke="var(--svg-muted, #687b74)"/>
-        <text x="410" y="172" font-size="12" fill="var(--svg-muted, #687b74)" text-anchor="middle">100</text>
-
-      <!-- Whiskers -->
-      <line x1="120" y1="80" x2="190" y2="80" stroke="var(--svg-teal, #2d5c48)" stroke-width="2.5"/>
-      <line x1="370" y1="80" x2="445" y2="80" stroke="var(--svg-teal, #2d5c48)" stroke-width="2.5"/>
-      <!-- Whisker caps -->
-      <line x1="120" y1="65" x2="120" y2="95" stroke="var(--svg-teal, #2d5c48)" stroke-width="2.5"/>
-      <line x1="445" y1="65" x2="445" y2="95" stroke="var(--svg-teal, #2d5c48)" stroke-width="2.5"/>
-      <!-- Box -->
-      <rect x="190" y="55" width="180" height="50" rx="4" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-green, #45825b)" stroke-width="2.5"/>
-      <!-- Median line -->
-      <line x1="280" y1="55" x2="280" y2="105" stroke="var(--svg-red, #b84735)" stroke-width="3"/>
-      <!-- Labels -->
-      <text x="120" y="45" font-size="12" font-weight="700" fill="var(--svg-muted, #687b74)" text-anchor="middle">Min (48)</text>
-      <text x="190" y="45" font-size="12" font-weight="700" fill="var(--svg-green, #45825b)" text-anchor="middle">Q₁ (60)</text>
-      <text x="280" y="45" font-size="12" font-weight="700" fill="var(--svg-red, #b84735)" text-anchor="middle">中位數 Q₂ (76)</text>
-      <text x="370" y="45" font-size="12" font-weight="700" fill="var(--svg-green, #45825b)" text-anchor="middle">Q₃ (86)</text>
-      <text x="445" y="45" font-size="12" font-weight="700" fill="var(--svg-muted, #687b74)" text-anchor="middle">Max (98)</text>
-      <!-- IQR brace -->
-      <text x="280" y="125" font-size="12" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">四分位距 IQR ＝ Q₃ − Q₁ ＝ 26</text>
-
-  </svg>
-      </div>
-      <p class="diagram-caption">盒子涵蓋中央 50% 數據，四分位距 IQR＝Q₃−Q₁，盒長代表資料分散程度，不受極端值干擾。</p>
-    </div>
-
+  <section class="hn-figure">
+    <h2><span class="hn-sec">一</span>五個數，看見一整班<small>先看圖，再照編號讀</small></h2>
+    <p class="hn-intro">全班四十個分數擠在一張表裡，很難一眼看出什麼。盒狀圖只留下五個關鍵的數，便讓整班的樣子浮現出來：中間在哪裡、多數人相差多少、有沒有人離得很遠。累積曲線則換一個方式說，走到這個分數，已經有多少人在它以下。</p>
+    <figure class="hn-plate"><svg class="concept-svg" viewBox="0 0 540 250" width="100%" style="height:auto" role="img" aria-label="五個數，看見一整班" xmlns="http://www.w3.org/2000/svg"><rect x=".6" y=".6" width="538.8" height="248.8" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/><line x1="40" y1="70" x2="90" y2="70" stroke="var(--svg-ink, #1e3831)" stroke-width="2"/><polygon points="90,48 240,48 240,92 90,92" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-teal, #2d5c48)" stroke-width="2.2" stroke-linejoin="round"/><line x1="190" y1="48" x2="190" y2="92" stroke="var(--svg-red, #b03f2e)" stroke-width="3.4"/><line x1="240" y1="70" x2="300" y2="70" stroke="var(--svg-ink, #1e3831)" stroke-width="2"/><line x1="40" y1="58" x2="40" y2="82" stroke="var(--svg-ink, #1e3831)" stroke-width="2.2"/><line x1="300" y1="58" x2="300" y2="82" stroke="var(--svg-ink, #1e3831)" stroke-width="2.2"/><text x="40" y="112" font-size="13" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">48</text><text x="40" y="130" font-size="12" fill="var(--svg-muted, #586b64)" text-anchor="middle">最小</text><text x="90" y="112" font-size="13" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">58</text><text x="90" y="130" font-size="12" fill="var(--svg-muted, #586b64)" text-anchor="middle">Q₁</text><text x="190" y="112" font-size="13" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">78</text><text x="190" y="130" font-size="12" fill="var(--svg-muted, #586b64)" text-anchor="middle">Q₂</text><text x="240" y="112" font-size="13" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">88</text><text x="240" y="130" font-size="12" fill="var(--svg-muted, #586b64)" text-anchor="middle">Q₃</text><text x="300" y="112" font-size="13" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">100</text><text x="300" y="130" font-size="12" fill="var(--svg-muted, #586b64)" text-anchor="middle">最大</text><line x1="90" y1="38" x2="240" y2="38" stroke="var(--svg-amber, #a8690c)" stroke-width="1.8"/><polygon points="240,38 231.1,42.6 231.1,33.4" fill="var(--svg-amber, #a8690c)"/><polygon points="90,38 98.9,33.4 98.9,42.6" fill="var(--svg-amber, #a8690c)"/><text x="165" y="28" font-size="13" font-weight="700" fill="var(--svg-amber, #a8690c)" text-anchor="middle">四分位距 88−58＝30</text><text x="165" y="158" font-size="13" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">四段，每段約占全班的四分之一</text><line x1="350" y1="200" x2="520" y2="200" stroke="var(--svg-muted, #586b64)" stroke-width="1.6"/><polygon points="520,200 511.4,204.4 511.4,195.6" fill="var(--svg-muted, #586b64)"/><line x1="350" y1="200" x2="350" y2="50" stroke="var(--svg-muted, #586b64)" stroke-width="1.6"/><polygon points="350,50 354.4,58.6 345.6,58.6" fill="var(--svg-muted, #586b64)"/><text x="520" y="216" font-size="12" fill="var(--svg-muted, #586b64)" text-anchor="end">分數</text><text x="352" y="44" font-size="12" fill="var(--svg-muted, #586b64)" text-anchor="middle">累積人數</text><path d="M350 200 L380 190 L410 165 L440 125 L470 80 L500 64" fill="none" stroke="var(--svg-blue, #2f6c93)" stroke-width="2.8" stroke-linejoin="round"/><line x1="350" y1="132" x2="435" y2="132" stroke="var(--svg-red, #b03f2e)" stroke-width="1.6" stroke-dasharray="5,4"/><line x1="435" y1="132" x2="435" y2="200" stroke="var(--svg-red, #b03f2e)" stroke-width="1.6" stroke-dasharray="5,4"/><text x="342" y="136" font-size="12" font-weight="700" fill="var(--svg-red, #b03f2e)" text-anchor="end">20</text><text x="342" y="68" font-size="12" fill="var(--svg-ink, #1e3831)" text-anchor="end">40</text><line x1="350" y1="64" x2="500" y2="64" stroke="var(--svg-border, #b9c7c0)" stroke-width="1.2" stroke-dasharray="5,4"/><text x="435" y="216" font-size="12" font-weight="700" fill="var(--svg-red, #b03f2e)" text-anchor="middle">中位數</text><rect x="30" y="184" width="280" height="44" rx="7" fill="var(--svg-tint-purple, #f0ebf7)" stroke="var(--svg-purple, #6d528f)" stroke-width="1.6"/><text x="170" y="201.4" font-size="12.5" font-weight="700" fill="var(--svg-purple, #6d528f)" text-anchor="middle">40 人：Q₁ 在第 10、11 位的平均</text><text x="170" y="219.6" font-size="12.5" fill="var(--svg-ink, #1e3831)" text-anchor="middle">Q₂ 在第 20、21 位的平均</text><circle cx="72" cy="38" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="72" y="42.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">1</text><circle cx="204" cy="60" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="204" y="64.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">2</text><circle cx="484" cy="90" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="484" y="94.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">3</text><circle cx="18" cy="206" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="18" y="210.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">4</text></svg></figure>
+    <ol class="hn-guide" aria-label="照著編號讀圖"><li><span class="hn-no" aria-hidden="true">1</span><p><strong>盒子的長度是四分位距</strong>　<span class="recall-target">Q₃−Q₁＝30，表示中間一半的人相差 30 分。它不受一兩個極高、極低的分數影響，比全距更能看出多數人的情況。</span></p></li><li><span class="hn-no" aria-hidden="true">2</span><p><strong>中位數偏右說明什麼</strong>　<span class="recall-target">中位數 78 靠近 Q₃，表示 78 到 88 的這四分之一比較集中，58 到 78 的四分之一比較分散，並不是右邊的人比較少。</span></p></li><li><span class="hn-no" aria-hidden="true">3</span><p><strong>累積曲線只升不降</strong>　<span class="recall-target">高度是「這個分數以下的人數」。上升越陡的地方，人數越集中；要找中位數，就從 20 人的高度水平走到曲線，再垂直往下看。</span></p></li><li><span class="hn-no" aria-hidden="true">4</span><p><strong>先排隊再找位置</strong>　<span class="recall-target">四十個分數由小到大排好，中位數是第 20、21 位的平均。沒有排序就直接取中間的數，是最常見的錯誤。</span></p></li></ol>
+    <p class="hn-misread"><b>容易看成</b>累積曲線走平，就以為那一段的人成績都一樣。</p><p class="hn-misread is-right"><b>其實是</b>走平表示那個分數區間沒有新增的人；上升得最陡，才是許多人擠在一起的地方。</p>
   </section>
 
-  <!-- Core Knowledge Comparison Table + Concept Contrasts -->
-  <section class="note-section">
-    <h2><span class="sec-num">02</span>章節核心重點完整比較表<span class="sec-subtitle">108 課綱關鍵定義 × 課本實例</span></h2>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:21%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:34%;">課本實例與應用</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">百分位數定義</th><td><span class="recall-target">將 n 筆資料由小到大排序，第 p 百分位數記為 P_p</span></td><td><span class="recall-target">計算 n × p%：若為整數 k，取第 k 筆與第 k+1 筆平均；若非整數，無條件進位取該整數項</span></td></tr><tr><th scope="row">四分位數</th><td><span class="recall-target">Q1 = P25（第 25 百分位數）、Q2 = P50（中位數）、Q3 = P75（第 75 百分位數）</span></td><td><span class="recall-target">將整體資料由小到大等分為四個數量大致相等的區間（各約占 25% 筆數）</span></td></tr><tr><th scope="row">全距與四分位距 (IQR)</th><td><span class="recall-target">全距 = 最大值 - 最小值；四分位距 IQR = Q3 - Q1</span></td><td><span class="recall-target">全距易受極端值干擾；IQR 描述中間 50% 資料的分散程度，更具穩定性</span></td></tr><tr><th scope="row">盒狀圖讀圖原則</th><td><span class="recall-target">由最小值、Q1、Q2、Q3、最大值等五數綜合構成</span></td><td><span class="recall-target">盒子長度為 IQR，箱內線為中位數；盒子長不代表個數多，而是代表該區間資料分散程度大</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="contrast-block">
-      <div class="contrast-title">▲ 易混觀念紅綠燈辨析（考場最常搞混的成對概念）</div>
-      <div class="note-table-wrap">
-        <table class="note-table contrast-table">
-          <thead><tr><th style="width:23%;">易混成對概念</th><th style="width:45%;">關鍵分界與辨析</th><th style="width:32%;">經典對照實例</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">「全距 (Max−Min)」vs.「四分位距 (IQR＝Q3−Q1)」</th><td><span class="recall-target">全距涵蓋 100% 資料，只要班上多一個 0 分或 100 分就會劇烈膨脹；四分位距只量「中間 50% 資料的寬度」，對極端離群值免疫，更能真實反映多數人的離散程度！</span></td><td><span class="recall-target">兩班分數全距都是 60 分，但甲班 IQR＝10、乙班 IQR＝28，說明甲班中間半數同學成績明顯更集中穩定。</span></td></tr><tr><th scope="row">盒狀圖能看與「不能看」的資訊（會考頭號考點！）</th><td><span class="recall-target">盒狀圖「看得出」最小值、Q1、中位數 Q2、Q3、最大值、全距、IQR 與四個 25% 區間；但「看不出」算術平均數、眾數、總人數以及區間內各分數的均勻密度！</span></td><td><span class="recall-target">盒狀圖左半邊線段比右半邊長，只代表最低 25% 分數拉得較開，絕不代表左半邊「人數比較多」（每一段都占約 25% 人數！）。</span></td></tr><tr><th scope="row">全體資料平移 (+c) vs. 縮放 (×k) 對統計量的影響</th><td><span class="recall-target">若全班每人加 5 分：Min, Q1, Q2, Q3, Max 與平均數全部「＋5」，但「全距與四分位距 IQR 完全不變」；若全班成績乘以 1.2 倍，則所有位置量與全距、IQR 通通「×1.2」！</span></td><td><span class="recall-target">加分平移只是把整個盒狀圖原封不動向右搬家，盒子本身寬度不變！</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+  <section class="hn-worked">
+    <h2><span class="hn-sec">二</span>看著圖，解一題</h2>
+    <p class="hn-problem">十二個數由小到大為 3、5、6、8、9、11、12、14、15、18、20、26，畫盒狀圖需要哪五個數？</p>
+    <ol class="steps"><li><span class="recall-target">共有 12 個，中位數取第 6、7 個的平均，(11＋12)÷2＝11.5。</span></li><li><span class="recall-target">前六個的中間是第 3、4 個，Q₁＝7；後六個的中間是 15 與 18，Q₃＝16.5。</span></li><li><span class="recall-target">最小值是 3，最大值是 26，四分位距為 9.5。</span></li></ol>
+    <p class="hn-check"><b>回頭檢查</b>盒子兩側各有三個數，盒內左右也各三個，證明四段的人數真的相等。</p>
   </section>
 
-  <!-- 3-Publisher Comparison Horizontal Matrix -->
-  <section class="note-section pub-section">
-    <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材焦點對照</h2>
-    <div class="note-table-wrap">
-      <table class="note-table pub-table">
-        <thead><tr><th style="width:28%;">版本與編排焦點</th><th style="width:72%;">課本切入重點與學習提醒</th></tr></thead>
-        <tbody>
-          <tr><td><span class="pub-badge knsh">康軒</span><span class="pub-tag">從實例理解</span></td><td>百分位數定義：將 n 筆資料由小到大排序，第 p 百分位數記為 P_p。</td></tr><tr><td><span class="pub-badge hl">翰林</span><span class="pub-tag">比較判準</span></td><td>Q1 = P25（第 25 百分位數）、Q2 = P50（中位數）、Q3 = P75（第 75 百分位數）｜實例與界線：將整體資料由小到大等分為四個數量大致相等的區間（各約占 25% 筆數）</td></tr><tr><td><span class="pub-badge nani">南一</span><span class="pub-tag">8年級上：相對與累積次數</span></td><td>解題三步思維鏈：兩組中位數皆 65，不能因此說整體分布相同。 ➔ 甲全距 100−40＝60、四分位距 75−55＝20。</td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section>
+    <h2><span class="hn-sec">三</span>重點整理<small>規則、意思與例子</small></h2>
+    <table class="note-table">
+      <thead><tr><th style="width:20%">項目</th><th style="width:44%">規則與意思</th><th>例子</th></tr></thead>
+      <tbody><tr><th scope="row">百分位數定義</th><td><span class="recall-target">將 n 筆資料由小到大排序，第 p 百分位數記為 P<sub>p</sub></span></td><td>計算 n × p%：若為整數 k，取第 k 筆與第 k+1 筆平均；若非整數，無條件進位取該整數項</td></tr><tr><th scope="row">四分位數</th><td><span class="recall-target">Q1 = P25（第 25 百分位數）、Q2 = P50（中位數）、Q3 = P75（第 75 百分位數）</span></td><td>將整體資料由小到大等分為四個數量大致相等的區間（各約占 25% 筆數）</td></tr><tr><th scope="row">全距與四分位距 (IQR)</th><td><span class="recall-target">全距 = 最大值 - 最小值；四分位距 IQR = Q3 - Q1</span></td><td>全距易受極端值干擾；IQR 描述中間 50% 資料的分散程度，更具穩定性</td></tr><tr><th scope="row">盒狀圖讀圖原則</th><td><span class="recall-target">由最小值、Q1、Q2、Q3、最大值等五數綜合構成</span></td><td>盒子長度為 IQR，箱內線為中位數；盒子長不代表個數多，而是代表該區間資料分散程度大</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- Deep Supplement & Boundary Verification Table (Core Units) -->
-  <section class="full-section">
-    <h2><span class="sec-num">04</span>深度補充與邊界檢核：四分位數下標定位規則、四分位距抗極端值與盒狀圖人數迷思</h2>
-    <ul class="deep-points">
-      <li>求 N 筆已由小到大排序資料的第 k 四分位數 Qₖ（k＝1, 2, 3，對應 P₂₅、P₅₀、P₇₅，D-9-1）標準下標法：計算指標 i ＝ N × (k/4)；若 i 不是整數，無條件進位取「第 ⌈i⌉ 筆」資料；若 i 是整數，則取「第 i 筆與第 (i＋1) 筆資料的算術平均數」！</li><li>全距（Max − Min）只看頭尾兩極端值，只要出現一筆異常超高或超低數據就會劇烈膨脹；而四分位距 IQR ＝ Q₃ − Q₁ 衡量正中央 50% 資料的跨度，完全不受頭尾各 25% 極端值影響，是段考與會考比較兩群資料「中間穩定度」的首選指標。</li><li>盒狀圖（五數綜合：Min、Q₁、Q₂、Q₃、Max）頭號必考觀念：四個區間（Min～Q₁、Q₁～Q₂、Q₂～Q₃、Q₃～Max）各自包含的「資料筆數比例皆約為 25%（四分之一）」！某一段盒子或鬚線畫得比較長，只代表該區間「數值分散、跨度大」，絕不代表該區間人數比較多！</li>
-    </ul>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">四分位數整數 vs 小數指標</th><td><span class="recall-target">N＝10 求 Q₁：10×(1/4)＝2.5（非整數）⇒ 取第 3 筆</span></td><td><span class="recall-target">N＝12 求 Q₁：12×(1/4)＝3（整數）⇒ 取第 3 筆與第 4 筆之平均</span></td></tr><tr><th scope="row">全距 vs 四分位距 IQR</th><td><span class="recall-target">最高分由 92 誤植為 100：全距變大 8 分，但 IQR 完全不變</span></td><td><span class="recall-target">中位數 Q₂ 與四分位距 IQR 皆具抗極端值特性，算術平均數與全距則會改變</span></td></tr><tr><th scope="row">盒狀圖長短與密度意義</th><td><span class="recall-target">盒子左半段 (Q₁～Q₂) 比右半段 (Q₂～Q₃) 短</span></td><td><span class="recall-target">兩段人數一樣多（各約 25%），較短代表分數較集中（密度高），較長代表較分散</span></td></tr><tr><th scope="row">不同總人數跨班比較</th><td><span class="recall-target">甲班 40 人 Q₃＝80（約 10 人≥80），乙班 28 人 Q₃＝80（約 7 人≥80）</span></td><td><span class="recall-target">相同百分位佔比（25%）乘上不同班級總人數，實際人數就會不同！</span></td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section>
+    <h2><span class="hn-sec">四</span>示範與推理<small>左邊寫步驟，右邊說理由</small></h2>
+    <p class="hn-problem">環保社記錄 20 位社員本週回收寶特瓶的數量，整理為次數分配表：3 個有 2 人、5 個有 3 人、6 個有 4 人、8 個有 5 人、9 個有 3 人、12 個有 2 人、18 個有 1 人。請先寫出累積次數並確認筆數區間，再求這 20 筆資料的五數綜合、全距與四分位距 IQR，並說明 18 個這筆數值對圖形與統計量的影響。</p>
+    <table class="note-table hn-steps">
+      <thead><tr><th style="width:52%">步驟</th><th>為什麼可以這樣做</th></tr></thead>
+      <tbody><tr><td><b class="hn-step-no">1</b>建立累積次數：依序累加人數，得到 3 個→2 人、5 個→5 人、6 個→9 人、8 個→14 人、9 個→17 人、12 個→19 人、18 個→20 人，確認總筆數 n＝20。</td><td><span class="recall-target">累積次數能直接標示每個數值佔據第幾筆位置（如 6 個對應第 6～9 筆），省去把 20 個數字全部抄開的麻煩與漏數風險。</span></td></tr><tr><td><b class="hn-step-no">2</b>計算 Q₁、Q₂、Q₃ 指標：分別算 m₁＝20 × 25%＝5、m₂＝20 × 50%＝10、m₃＝20 × 75%＝15；三個結果皆為整數，均須取該筆與下一筆的平均數。</td><td><span class="recall-target">只要 n × k% 算出整數 m，依據臺灣 108 課綱百分位數規則，必須取第 m 筆與第 m＋1 筆平均，讓分割點剛好平分左右數量。</span></td></tr><tr><td><b class="hn-step-no">3</b>查表讀取對應數值：第 5 筆為 5、第 6 筆為 6，故 Q₁＝(5＋6) ÷ 2＝5.5；第 10、11 筆皆為 8，故 Q₂＝8；第 15、16 筆皆為 9，故 Q₃＝9。</td><td><span class="recall-target">最易出錯的臨界點是 Q₁：第 5 筆仍落在「5 個」，但第 6 筆跨進「6 個」，一定要查累積次數表確認跨組，不可兩筆都讀成 5。</span></td></tr><tr><td><b class="hn-step-no">4</b>整理五數與計算分散量數：最小值為 3、最大值為 18，故五數綜合為 (3, 5.5, 8, 9, 18)；全距＝18−3＝15 個，四分位距 IQR＝9−5.5＝3.5 個。</td><td><span class="recall-target">五數綜合把整張次數表壓縮成五個關鍵位置，搭配全距與 IQR 即可立刻看出整體跨度與核心區間寬度的差距，方便進行跨組比較。</span></td></tr><tr><td><b class="hn-step-no">5</b>判讀極端值影響：右側觸鬚長 18−9＝9 個，遠長於右半盒 9−8＝1 個與左半盒 8−5.5＝2.5 個；這表示 18 個這筆偏大值明顯拉長全距與右觸鬚，但對 IQR＝3.5 影響不大。</td><td><span class="recall-target">把四段長度並排比較，能立刻辨識資料是否受到單一極端值牽引；這是只報一個平均數或全距時極容易被掩蓋的重要分布細節。</span></td></tr></tbody>
+    </table>
+    <p class="hn-check"><b>帶走一句</b>由次數分配表求四分位數的三口訣：先累人、再算 m、跨組必查表。遇 m 為整數且剛好切在兩列邊界（如第 5 與第 6 筆）時，務必各取對應值再平均。</p>
   </section>
 
-  <!-- FIGURE 2: Exam-Solving Decision & Strategy Flowchart SVG -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">05</span>考場破題心智路線圖（圖 2：題型分流與解題決策）</h2>
-    <div class="diagram-box">
-    <div class="diagram-header">
-      <div class="diagram-title-group">
-        <strong>盒狀圖、四分位距與累積次數分配 · 考場解題四步心智路線圖</strong>
-        <span class="subtle">考場反射路徑：抓題眼 ➔ 分流題型 ➔ 套用破題策略 ➔ 避坑驗算</span>
-      </div>
-    </div>
-    <div class="diagram-svg-wrap">
-      <svg class="exam-flow-svg" viewBox="0 0 640 326" width="100%" style="height:auto" role="img" aria-label="盒狀圖、四分位距與累積次數分配 考場解題四步心智路線圖" xmlns="http://www.w3.org/2000/svg">
-        <rect x="1" y="1" width="638" height="324" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
-
-    <g transform="translate(14, 14)">
-      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#184e77" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e7f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e7f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#184e77"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">01</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#184e77">審題抓題眼（題幹關鍵訊號）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">題幹出現「累積次數／累積相對次數折線</tspan><tspan x="11" dy="18">圖」、「五數綜合盒狀圖（Min, Q₁, Q₂,</tspan><tspan x="11" dy="18">Q₃, Max）」。</tspan>
-      </text>
-    </g><path d="M 308 92 L 327 92" stroke="#184e77" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,92 325,87 325,97" fill="#184e77"/>
-    <g transform="translate(336, 14)">
-      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#1d588a" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e8f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1d588a"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">02</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#16466f">鎖定必考題型（段考 × 會考）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">1. 已分組次數表／未分組數據求 Q₁、Q</tspan><tspan x="11" dy="18">₂（中位數）。</tspan><tspan x="11" dy="18">2. 雙盒狀圖並排判讀：分散程度（盒長</tspan><tspan x="11" dy="18">IQR 與全距）vs 區間人數比例…</tspan><tspan x="11" dy="18">3. 數據平移伸縮（y ＝ ax ＋ b，a＞</tspan><tspan x="11" dy="18">0）對中位數。</tspan>
-      </text>
-    </g><path d="M 481 171.2 L 481 181.2 L 159 181.2 L 159 185.2" fill="none" stroke="#1d588a" stroke-width="2" stroke-linejoin="round"/><polygon points="159,191.2 154,183.2 164,183.2" fill="#1d588a"/>
-    <g transform="translate(14, 193.2)">
-      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#1c6b48" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f6ef"/>
-      <rect y="22" width="290" height="10" fill="#e8f6ef"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1c6b48"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">03</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#155237">核心破題路徑（出手 SOP）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">解盒狀圖題必背三條防騙鐵律：① 盒狀</tspan><tspan x="11" dy="18">圖的四個區間（Min～Q₁、Q₁～Q₂、Q₂～</tspan><tspan x="11" dy="18">Q₃。</tspan>
-      </text>
-    </g><path d="M 308 252.2 L 327 252.2" stroke="#c97b1e" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,252.2 325,247.2 325,257.2" fill="#c97b1e"/>
-    <g transform="translate(336, 193.2)">
-      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#c97b1e" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#fdf3e2"/>
-      <rect y="22" width="290" height="10" fill="#fdf3e2"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#9a5208"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">04</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#7d4105">紅燈避坑防線（必檢驗算）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">盒狀圖盒子較長的一側表示「資料較分散」</tspan><tspan x="11" dy="18">，不代表該區間內的「資料個數比較多」；</tspan><tspan x="11" dy="18">每一段區間包含的資料數量大約皆為總資</tspan><tspan x="11" dy="18">料數的四分之一（25%）。</tspan>
-      </text>
-    </g>
-      </svg>
-    </div>
-  </div>
+  <section class="hn-myths">
+    <h2><span class="hn-sec">五</span>常見的想法，哪裡不對</h2>
+    <div class="hn-myth"><h3>盒狀圖上哪一段線段或半盒比較長，就代表那一區間裝著的資料筆數比其他區間更多。</h3><p>某班 40 位學生小考五數綜合為 (42, 60, 62, 86, 94)，各段寬度分別為：左觸鬚 18 分、左半盒 2 分、右半盒 24 分、右觸鬚 8 分。在無重複同分下，四段各自只對應約 10 人（40 ÷ 4＝10）。右半盒寬度是左半盒的 12 倍，絕非人數多 12 倍，而是那 10 人分散在 62～86 分之間，密度比 60～62 分低許多。</p><p class="hn-why"><b>原因</b>盒狀圖的橫軸（或縱軸）刻度是「數值大小」，不是「人數累計」。繪製步驟是先將排序後的全部數據等分成四份（每份數量約占總數 25%），再把五個分割點標到數軸上連線。因此「數值跨距＝資料分散程度」：同數量的資料擠在狹窄分數內，圖形自然短而密；同樣人數拉開到很大分數範圍，圖形自然長而疏。兩者是面積密度概念的反比關係。</p></div><div class="hn-myth"><h3>任何一組資料排序後，盒狀圖切出的四個區間裡『恰好』都只裝著總資料數的 25%。</h3><p>觀察 16 名球員單場失誤次數：0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 3, 4, 6。計算得 Q₁＝(x₄＋x₅) ÷ 2＝1，Q₂＝(x₈＋x₉) ÷ 2＝1，Q₃＝(x₁₂＋x₁₃) ÷ 2＝2。此時「≤Q₁（≤1）」竟高達 10 筆（62.5%），遠超 25%！且 Q₁ 與 Q₂ 重合於 1，左半盒寬度縮成 0，嚴格介於兩者之間的筆數是 0。</p><p class="hn-why"><b>原因</b>「各段剛好 25%」成立的前提有二：總筆數 n 須是 4 的倍數，且分割位置不能遇到大量相同的數值。四分位數在課綱中的嚴格定義是「至少 25% 的資料 ≤ Q₁，且至少 75% 的資料 ≥ Q₁」，遇見大量重複值時累積比例會一次跨過 25% 門檻；而當 n 不是 4 的倍數（例如 n＝10），2.5 筆根本不存在，也只能說「大約 25%」。</p></div><div class="hn-myth"><h3>甲班成績的中位數與四分位距 IQR 都大於乙班，表示甲班整體成績較佳且最高分也一定比較高。</h3><p>假設甲、乙兩班各 24 人測驗的五數綜合分別為：甲班 (50, 74, 82, 92, 94)，乙班 (58, 70, 76, 80, 100)。驗算可知甲班 Q₂＝82＞76，IQR＝92−74＝18＞10（乙班 80−70＝10），兩個指標都比乙班大。可是打開頭尾兩端比較：最高分是乙班的 100 贏過甲班的 94，最低分也是乙班的 58 勝過甲班的 50；兩班根本不能僅憑 Q₂ 與 IQR 斷言最高分高低。</p><p class="hn-why"><b>原因</b>統計量各自只回答單一問題：中位數 Q₂ 反映「中心位置」（一般水準在哪裡）；四分位距 IQR 反映「中間 50% 的離散程度」，數字越大反而是差異越大、較不整齊，它本身沒有「好或壞」的價值方向；至於最大值與最小值，則是被 IQR 刻意排除在外的兩端點。把 IQR 高誤當成成績高，是混淆位置量數與分散量數的典型錯誤。</p></div>
+    <p class="hn-reminder"><b>本章提醒</b>盒狀圖盒子較長的一側表示「資料較分散」，不代表該區間內的「資料個數比較多」；每一段區間包含的資料數量大約皆為總資料數的四分之一（25%）。</p>
   </section>
 
-  <!-- School Midterm & CAP Exam Archetypes (Full-Width Stacked Cards) -->
-  <section class="full-section" id="cap-prep">
-    <h2><span class="sec-num">06</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
-    <div class="exam-radar-bar">
-      <p><strong>【命題定位】</strong>近七年會考（109～115）年年必考（7 年 7 考） · 九下統計段考與會考圖表送分兼防坑王牌（國三下 · 第二次段考）</p>
-      <p><strong>【會考實況】</strong>依 109–115 年會考題目與單元對應整理，本單元「盒狀圖、四分位距與累積次數分配」七年累計出題 1 題（111–115 年官方統計平均通過率約 77%），年度分布為 115年1題，代表真題包括：115 年數學第 6 題（官方通過率 77%，評量目標：評量學生是否能理解列聯表上的資訊）</p>
-      <p><strong>【核心破題心法】</strong><span class="recall-target">解盒狀圖題必背三條防騙鐵律：① 盒狀圖的四個區間（Min～Q₁、Q₁～Q₂、Q₂～Q₃、Q₃～Max）各自包含該群體約 <code class="supp-code">25%（四分之一）</code> 的資料筆數！<strong>線段或盒子比較長只代表「分數拉得很開（較分散）」，不代表「人數比較多」</strong>！② 要比較甲、乙兩班某區間的「實際人數」，必須先檢查題幹「兩班總人數是否已知且相等」（若沒給兩班總人數，只知百分比無法比人數！）；③ 全班同加 k 分時，平均數、中位數、Q₁、Q₃ 全加 k，但「全距與四分位距 IQR（相減抵消 k）完全不變」！</span></p>
-    </div>
-    <div class="archetype-stack">
-      <div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 I</span>
-          <strong class="arch-title">已分組次數表／未分組數據求 Q₁、Q₂（中位數）、Q₃ 與四分位距 IQR＝Q₃−Q₁</strong>
-          <span class="arch-timing">八下與九下統計段考必考計算題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：資料由小到大排好共 N 筆，計算指標 <code class="supp-code">k ＝ N × (p/100)</code>（四分位數即 p＝25, 50, 75）：① 若 <code class="supp-code">k</code> 為「非整數」（如 N＝25 時 <code class="supp-code">25×0.25 ＝ 6.25</code>），無條件進位取第 <code class="supp-code">7</code> 筆；② 若 <code class="supp-code">k</code> 為「整數」（如 N＝40 時 <code class="supp-code">40×0.25 ＝ 10</code>），必須取「第 <code class="supp-code">10</code> 筆與第 <code class="supp-code">11</code> 筆的平均數」！（特別注意第 10 筆與第 11 筆剛好跨組別時的平均！）。</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步先確認表格是否已由小到大排列，並在旁邊補上一欄「累積次數」 ➔ 第 2 步算 <code class="supp-code">N/4, N/2, 3N/4</code> 判斷整數（取 k 與 k+1 平均）或小數（進位取下一位） ➔ 第 3 步對照累積次數欄找出落在哪個數值組，最後算 <code class="supp-code">IQR ＝ Q₃ − Q₁</code>。</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 II</span>
-          <strong class="arch-title">雙盒狀圖並排判讀：分散程度（盒長 IQR 與全距）vs 區間人數比例迷思</strong>
-          <span class="arch-timing">九下段考與歷屆會考 100% 必考圖表題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：盒子的總長度就是 <code class="supp-code">IQR ＝ Q₃ − Q₁</code>，涵蓋正中間 50% 的資料，不受頭尾極端值（如 0 分或 100 分離群值）影響；全距 <code class="supp-code">＝ Max − Min</code> 則極易受單一極端值拉大；當甲班總人數 40 人、乙班總人數 28 人時，甲班高於 Q₃ 的人數（約 <code class="supp-code">40×25%＝10</code> 人）比乙班高於 Q₃ 的人數（約 <code class="supp-code">28×25%＝7</code> 人）多！</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步讀出各圖五數 <code class="supp-code">(Min, Q₁, Q₂, Q₃, Max)</code> 標在圖上 ➔ 第 2 步算 <code class="supp-code">全距＝Max−Min</code>、<code class="supp-code">IQR＝Q₃−Q₁</code> ➔ 第 3 步遇到比「人數」的選項，立刻檢查兩群體「總人數 N」並乘對應的四分位百分比！</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 III</span>
-          <strong class="arch-title">數據平移伸縮（y ＝ ax ＋ b，a＞0）對中位數、全距與四分位距 IQR 的影響</strong>
-          <span class="arch-timing">九下段考進階線性變換題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：對遞增線性轉換 <code class="supp-code">y ＝ ax ＋ b（a ＞ 0）</code>，所有資料大小順序不變：① 位置量數（Min, Q₁, Q₂, Q₃, Max, 平均數）跟著「既乘 a 又加 b」（新中位數 <code class="supp-code">＝ 0.8×58＋20</code>）；② 離散跨度量數（全距 <code class="supp-code">Max−Min</code>、四分位距 <code class="supp-code">Q₃−Q₁</code>）相減時常數 <code class="supp-code">+b</code> 互相抵消，<strong>只會乘以倍率 <code class="supp-code">a</code>，與 <code class="supp-code">+b</code> 無關</strong>（新 IQR <code class="supp-code">＝ 0.8 × 24 ＝ 19.2</code>）！</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步區分所求是「單點位置（中位數、平均數、Q₁、Q₃）」還是「兩點距離差（全距、IQR）」 ➔ 第 2 步位置量數代完整 <code class="supp-code">ax＋b</code>；距離量數只乘 <code class="supp-code">a</code> 不加 <code class="supp-code">b</code>！</span></p>
-      </div>
-    </div>
+  <section>
+    <h2><span class="hn-sec">六</span>遇到題目，怎麼選方法<small>從題目的線索開始</small></h2>
+    <table class="note-table hn-choose">
+      <thead><tr><th style="width:27%">題目這樣說</th><th style="width:43%">可以這樣做</th><th>別和什麼弄混</th></tr></thead>
+      <tbody><tr><th scope="row">題目給定一串未排序數據或未分組次數分配表，要求計算 Q₁、Q₂、Q₃ 與四分位距 IQR 時</th><td>第一步先檢查資料是否已由小到大排列，若為次數表則新增「累積次數」欄並核對末列總筆數 n 是否正確。第二步依序計算三個指標 m＝n × 25%、n × 50%、n × 75%。第三步做整數分支：m 若為整數，取第 m 筆與第 m＋1 筆的平均值；m 若含小數，無條件進位成 ⌈m⌉ 後直接取該筆數值。第四步若兩筆恰好跨進不同組列，各自查表讀值再平均。最後算出 IQR＝Q₃−Q₁ 並確認數值非負且 IQR≤全距。</td><td>它與「全距」的分工不同：全距只需頭尾相減，但若出現離群值就會劇烈跳動；此流程鎖定的是 25% 與 75% 兩個內部位置，另外也不可與「先把中位數剔除再對折求平均」的舊式算法混淆，尤其當 n 除以 4 餘 1 時，兩種結果會出現明顯差異。</td></tr><tr><th scope="row">題目直接呈現單張或並列的水平／垂直盒狀圖，要求比較兩組表現、區間人數或分散程度時</th><td><strong>五數還原判讀 → 位置量數</strong><br>第一步在圖上先標齊五個刻度（Min、Q₁、Q₂、Q₃、Max），千萬別憑眼睛估距離。第二步若問「誰表現一般較高」，先比 Q₂；若問「誰中間 50% 較集中穩定」，計算並比較 IQR＝Q₃−Q₁；若問「誰頭尾差距最大」，才看全距 Max−Min。第三步若問「某區間人數是否比較多」，立刻回扣每段約 25% 的原則，先看題幹有沒有給總人數，並警惕重複同分可能讓半盒長度為 0。</td><td>這類題最愛混入「盒狀圖能否算出平均數、眾數、或確切各分數人數」的誘答。盒狀圖已把原始數值壓縮為五個位置，因此它既算不出平均數，也看不出某單一分數有幾個人（除非觸鬚或半盒寬度縮為 0，才可確認該值至少佔總數一定比例）。</td></tr><tr><th scope="row">題目給出累積次數／累積相對次數分配表或折線圖，詢問單組人數、「以上」占比或四分位數組別時</th><td><strong>相鄰點相減還原次數 → 方向詞</strong><br>第一步先看縱軸或欄標題是「次數」還是「相對次數（%）」，以及「累積」方向是否為由小到大。第二步要求某一單組的人數，用該組上限累積值減去前組上限累積值；要求「某值以上」，用總人數或 100% 減去該刻度對應的累積值。第三步要求 Q₁、Q₂、Q₃ 所落組別，在縱軸 25%、50%、75% 處各畫一條水平線，找到第一個累積相對次數達到或超過該門檻的組別，並注意若恰落在組界（如正好 25%），代表分割點取前後兩組邊界數值之平均。</td><td>須與「一般次數分配折線圖」區分：一般折線圖會忽高忽低，最高峰代表人數最多的一組；累積折線圖只會維持水平或往右上爬升，絕不會下降。因此線段「最陡峭」的那一段才代表單組人數最多（眾數組），而非折線的最高終點。</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- Worked Reasoning + Pitfall Defense Radar (Balanced 2-Column Strip) -->
-  <div class="dual-strip">
-    <section class="work-card">
-      <h2><span class="sec-num">07</span>示範與推理</h2>
-      <p class="ex-prompt">甲組五數摘要為 40、55、65、75、100；乙組為 45、60、65、70、95。比較兩組中位數、全距與四分位距。</p>
-      <ol class="steps"><li><span class="recall-target">兩組中位數皆 65，不能因此說整體分布相同。</span></li><li><span class="recall-target">甲全距 100−40＝60、四分位距 75−55＝20。</span></li><li><span class="recall-target">乙全距 95−45＝50、四分位距 70−60＝10，因此本例兩種尺度都是甲較分散。</span></li></ol>
-    </section>
-    <section class="pitfall-card">
-      <h2><span class="sec-num">08</span>易錯避坑雷達</h2>
-      <p>盒狀圖盒子較長的一側表示「資料較分散」，不代表該區間內的「資料個數比較多」；每一段區間包含的資料數量大約皆為總資料數的四分之一（25%）。</p>
-      <p class="supp-tip"><strong>【防呆驗算檢核】</strong>盒圖不呈現每一筆原始數據，不能直接由這五個數算出真正的平均數。</p>
-      <div class="clinic-box">
-        <strong class="clinic-hd">【考場抓錯診所】求資料 8、3、12、5、9、7 的中位數。</strong>
-        <p><strong>常見錯步：</strong>共有 6 個數，找中間兩個：第 3、第 4 個是 12 和 5。</p>
-        <p><strong>診斷與正解：</strong>排序：3、5、7、8、9、12，中間兩個是 7 和 8，中位數＝7.5。檢查：比 7.5 小的有 3 個、比它大的也有 3 個，左右各半。</p>
-      </div>
-    </section>
-  </div>
-
-  <!-- Authentic 5-Step Exam Practice (Core Units) OR CAP Pattern Variation (Supplements) -->
-  <section class="full-section">
-    <h2><span class="sec-num">09</span>實戰典範例題與五步階梯詳解</h2>
-    <div class="exam-worked-box">
-      <p class="exam-worked-stem">【111 會考數學精選改編】兩班成績盒狀圖之五數綜合、全距與四分位距判讀：九年甲班與九年乙班（已知兩班學生人數皆為 40 人）參加同一次數學模擬考，成績整理成五數綜合數據如下（單位：分）：
-• 甲班五數：(最小值 30, Q₁＝50, Q₂＝65, Q₃＝80, 最大值 95)
-• 乙班五數：(最小值 40, Q₁＝55, Q₂＝65, Q₃＝75, 最大值 90)
-根據上述盒狀圖數據，下列關於兩班成績分布的敘述何者「正確」？</p>
-      <ul class="exam-worked-opts"><li><strong>(A)</strong> 甲班及格（60 分以上）的人數「一定」比乙班多</li><li><strong>(B)</strong> 兩班成績的中位數相同，且甲班的四分位距（IQR）大於乙班的四分位距</li><li><strong>(C)</strong> 乙班成績的全距大於甲班成績的全距</li><li><strong>(D)</strong> 甲班考 65～80 分這一段盒子長度（15 分）比乙班 65～75 分（10 分）更長，代表甲班在 Q₂～Q₃ 區間的人數比乙班多</li></ul>
-      <details class="answer-panel">
-        <summary>✓ 正確答案（B）· 展開五步階梯詳解</summary>
-        <div class="answer-body">
-          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】兩班人數相同皆為 <code class="supp-code">N ＝ 40</code> 人。甲班五數 <code class="supp-code">(30, 50, 65, 80, 95)</code>，乙班五數 <code class="supp-code">(40, 55, 65, 75, 90)</code>。需逐項檢驗中位數、全距、四分位距 IQR 及區間人數推論。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱盒狀圖與離散量數定義（D-9-1）：
-1. 中位數 ＝ <code class="supp-code">Q₂</code>；全距 ＝ <code class="supp-code">Max − Min</code>；四分位距 <code class="supp-code">IQR ＝ Q₃ − Q₁</code>。
-2. 盒狀圖每一個四分位區間各佔全班人數約 <code class="supp-code">25%</code>（40×25%＝10 人），無法得知單一區間內部細部分數的確切分布位置。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
-1. 比較中位數：甲班 <code class="supp-code">Q₂ ＝ 65</code> 分，乙班 <code class="supp-code">Q₂ ＝ 65</code> 分，兩班中位數相同！
-2. 比較全距：甲班全距 <code class="supp-code">＝ 95 − 30 ＝ 65</code> 分；乙班全距 <code class="supp-code">＝ 90 − 40 ＝ 50</code> 分（甲 ＞ 乙）。
-3. 比較四分位距 IQR：甲班 <code class="supp-code">IQR ＝ 80 − 50 ＝ 30</code> 分；乙班 <code class="supp-code">IQR ＝ 75 − 55 ＝ 20</code> 分。甲班 IQR（30）＞ 乙班 IQR（20），代表甲班中間 50% 學生成績較分散、乙班較集中，故選項 (B) 完全正確！</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
-• 選項 (A) 錯誤：60 分落在兩班的 <code class="supp-code">Q₁</code> 與 <code class="supp-code">Q₂</code> 之間（兩班 ≥65 分皆約占 50%，但 50～65 分與 55～65 分這 10 個人究竟考 59 分還是 61 分，單憑盒狀圖完全無法得知！），故無法斷定誰及格人數一定較多。
-• 選項 (C) 錯誤：乙班全距 50 小於甲班全距 65。
-• 選項 (D) 錯誤：會考統計第一大陷阱！盒子較長只代表甲班這 25% 學生分數跨度較分散（65～80），兩班人數皆 40 人時，兩班在 Q₂～Q₃ 區間的人數皆約為 <code class="supp-code">40 × 25% ＝ 10</code> 人，並不會因為盒子較長人數就變多！</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版一致強調：「盒狀圖只能確定五個切點（0%, 25%, 50%, 75%, 100%）處的人數比例，凡是問切點中間某個非切點分數（如本題 60 分）一定誰多，一律答『無法確定』！」</li></ol>
-        </div>
-      </details>
-    </div>
-  </section>
-
-  <!-- Active Recall Self-Test + Myth Buster + Handwriting Lines + 1/3/7/14 Spaced Repetition -->
-  <section class="recall-section">
-    <h2><span class="sec-num">10</span>闔上筆記，試著回想（主動提取自測）</h2>
-    <ol class="questions">
-      <li>資料由小到大排序後，代表集中於中央 50% 數據分散範圍的統計量是？<ul class="options"><li>A．全距（Range）</li><li>B．四分位距（IQR）</li><li>C．算術平均數</li><li>D．眾數</li></ul></li><li>某班 40 位學生的成績盒狀圖中，盒子的左右兩端分別落在 55 分（Q₁）與 85 分（Q₃），則成績介於 55 分到 85 分之間的學生人數約有幾人？<ul class="options"><li>A．10 人</li><li>B．20 人</li><li>C．30 人</li><li>D．40 人</li></ul></li>
-      <li><strong>費曼遷移任務：</strong>收集全班最近一次測驗成績，排序後計算 Q₁、Q₂、Q₃ 及四分位距 IQR，並畫出一幅水平盒狀圖。</li>
-    </ol>
-    <div class="quick-myth-box">
-      <strong>⚡ 一句破迷思快問快答：</strong>甲班四分位數為 50、70、80，乙班為 65、70、75，哪班中間一半較集中？<br>
-      <span class="quiet">思考提示：只比較盒子的長度。</span>
-    </div>
-    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
-    <details class="answer-panel">
-      <summary>參考解答與自評</summary>
-      <div class="answer-body">
-        <p><strong>第 1 題：</strong>B（四分位距（IQR））。四分位距 IQR＝Q₃−Q₁，涵蓋了排序後排在中間 50% 的資料範圍，能有效排除極端值干擾。</p><p><strong>第 2 題：</strong>B（20 人）。Q₁ 到 Q₃ 之間包含整體資料的 50%，全班共 40 人，40×50%＝20 人。</p>
-        <p><strong>一句破迷思解答：</strong>甲的四分位距 30，乙為 10，故乙較集中。兩班中位數相同，不能據此推斷全距也相同。</p>
-        <p><strong>進階自測參考：</strong>某籃球隊 12 位球員單場得分由小到大排列為：4、6、8、10、11、13、15、18、20、24、27、35。求這組資料的 Q₁、Q₂（中位數）、Q₃ 與四分位距 IQR。 ➔ 總筆數 N ＝ 12：① 12×(1/4)＝3（整數），故 Q₁ ＝ (第 3 筆 ＋ 第 4 筆)÷2 ＝ (8＋10)÷2 ＝ 9；② 12×(2/4)＝6（整數），故 Q₂ ＝ (第 6 筆 ＋ 第 7 筆)÷2 ＝ (13＋15)÷2 ＝ 14；③ 12×(3/4)＝9（整數），故 Q₃ ＝ (第 9 筆 ＋ 第 10 筆)÷2 ＝ (20＋24)÷2 ＝ 22；④ 四分位距 IQR ＝ Q₃ − Q₁ ＝ 22 − 9 ＝ 13。</p>
-        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
-      </div>
-    </details>
+  <section class="recall-section" id="cap-prep">
+    <h2><span class="hn-sec">七</span>闔上筆記，試著回想<small>先寫，再看解答</small></h2>
+    <ol class="questions"><li>甲班 Q₁ 到 Q₃ 是 60 到 90，乙班是 70 到 80，兩班中位數都是 75。哪一班多數人的程度比較接近？</li><li>資料由小到大排序後，代表集中於中央 50% 數據分散範圍的統計量是？<ul class="options"><li>(A) 全距（Range）</li><li>(B) 四分位距（IQR）</li><li>(C) 算術平均數</li><li>(D) 眾數</li></ul></li><li>某班 40 位學生的成績盒狀圖中，盒子的左右兩端分別落在 55 分（Q₁）與 85 分（Q₃），則成績介於 55 分到 85 分之間的學生人數約有幾人？<ul class="options"><li>(A) 10 人</li><li>(B) 20 人</li><li>(C) 30 人</li><li>(D) 40 人</li></ul></li><li>甲、乙兩班各有 32 人參加自然實作評量，兩班內所有學生的分數皆為「互異整數」。已知甲班五數綜合為 (48, 66, 76, 86, 96)；乙班累積相對次數分配為：未滿 60 分占 12.5%、未滿 70 分占 25%、未滿 80 分占 50%、未滿 90 分占 75%、未滿 100 分占 100%。下列敘述何者必然正確？<ul class="options"><li>(A) 乙班成績的四分位距 IQR 必然大於甲班的四分位距 20 分</li><li>(B) 甲班成績在 80 分以上的人數必然超過乙班的 16 人</li><li>(C) 乙班成績的中位數 Q₂ 必然高於甲班的中位數 76 分</li><li>(D) 甲班 66～76 分的人數少於甲班 76～86 分的人數</li></ul></li><li>收集全班最近一次測驗成績，排序後計算 Q₁、Q₂、Q₃ 及四分位距 IQR，並畫出一幅水平盒狀圖。<span class="quiet">（開放題，寫完請說明用了哪一條重點）</span></li></ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="sr-bar">
-      <span><strong>科學間隔複習追蹤（1 / 3 / 7 / 14 天）</strong> <small class="quiet screen-only" id="sr-status"></small></span>
-      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      <span>隔幾天再想一次，記得更久 <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="間隔複習紀錄">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> 第 1 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> 第 3 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> 第 7 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> 第 14 天</label>
       </div>
-      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ 第 1 天</span><span>□ 第 3 天</span><span>□ 第 7 天</span><span>□ 第 14 天</span></div>
     </div>
+    <details class="answer-panel">
+      <summary>參考解答</summary>
+      <ol class="answer-body"><li value="1">乙班的四分位距只有 10，甲班有 30，所以乙班中間一半的分數較集中。中位數相同，不表示分布相同。</li><li value="2"><strong>(B)</strong>　四分位距 IQR＝Q₃−Q₁，涵蓋了排序後排在中間 50% 的資料範圍，能有效排除極端值干擾。</li><li value="3"><strong>(B)</strong>　Q₁ 到 Q₃ 之間包含整體資料的 50%，全班共 40 人，40×50%＝20 人。</li><li value="4"><strong>(C)</strong>　換算乙班累積人數：n＝32 時，未滿 60 分有 4 人、未滿 70 分有 8 人、未滿 80 分有 16 人、未滿 90 分有 24 人、未滿 100 分有 32 人，因此 70～79 分恰有 8 人，80～89 分恰有 8 人。夾擠乙班中位數 Q₂：n＝32 故 Q₂＝(x₁₆＋x₁₇) ÷ 2。由於 70～79 分有 8 個「互異整數」，最大那位 x₁₆ 最小也必達 70＋7＝77；而 x₁₇ 落在 80～89 分，最小為 80，所以乙班 Q₂≥(77＋80) ÷ 2＝78.5。逐項檢驗干擾項：乙班 Q₁ 介於 66.5～70.5（x₈∈[63,69]、x₉∈[70,72]），Q₃ 介於 88.5～90.5（x₂₄∈[87,89]、x₂₅∈[90,92]），故乙班 IQR 介於 18～24，未必大於甲班的 20。甲班只有 76 分以上確定有 16 人（因分數互異），80 分以上最多 16 人無法超過乙班。甲班兩半盒因分數互異各恰有 8 人，並非少於關係。鎖定結論：乙班 Q₂ 至少 78.5 分，必定嚴格高於甲班中位數 76 分，故正確選項為 C。<br><span class="quiet">留意：面對「累積相對次數＋互異整數」混合題，別只粗略把整組當成中點！務必利用「8 個互異整數至少跨 7 分」推出第 16 筆與第 8 筆的上下界，才能精準夾擠 Q₁、Q₂、Q₃。</span></li></ol>
+    </details>
   </section>
 
-  <!-- Official 108 Curriculum Citations & Links -->
   <footer>
-    <p><strong>課綱依據</strong>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=46" target="_blank" rel="noopener">D-9-1（PDF 46 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=43" target="_blank" rel="noopener">D-8-1（PDF 43 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=14" target="_blank" rel="noopener">d-IV-1（PDF 14 頁）</a></p>
-
-    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/math-9" target="_blank" rel="noopener">均一｜9 年級數學</a> · 知行學院學霸講義 A4 主版（A3 版等比放大 141%）</p>
-    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/math-27">盒狀圖、四分位距與累積次數分配</a> ｜ <strong>相關課綱補強</strong>　<a href="./math-data-summary.html">統計數據、集中趨勢與極端值</a>、<a href="./math-chance.html">等可能結果與實驗相對頻率</a></p>
+    <p>課綱依據　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=46" target="_blank" rel="noopener">D-9-1（第 46 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=43" target="_blank" rel="noopener">D-8-1（第 43 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=14" target="_blank" rel="noopener">d-IV-1（第 14 頁）</a></p>
+    <p>延伸閱讀　<a href="https://www.junyiacademy.org/topics/math-9" target="_blank" rel="noopener">均一｜9 年級數學</a></p>
+    <p class="note-links screen-only">互動課程　<a href="../../#/lesson/math-27">盒狀圖、四分位距與累積次數分配</a><br>相關補強　<a href="./math-data-summary.html">統計數據、集中趨勢與極端值</a>、<a href="./math-chance.html">等可能結果與實驗相對頻率</a></p>
   </footer>
 </article>
   <nav class="chapter-seq-nav screen-only" aria-label="同科目 A3 上下章導覽">

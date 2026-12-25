@@ -4,9 +4,9 @@
 const SR_KEY = 'zhixing-notes-sr-v1';
 const THEME_KEY = 'zhixing-notes-theme-v1';
 const THEMES = [
-  { id: 'sage', label: '🌿 柔綠' },
-  { id: 'paper', label: '📜 米紙' },
-  { id: 'dark', label: '🌙 夜讀' }
+  { id: 'sage', label: '柔綠' },
+  { id: 'paper', label: '米紙' },
+  { id: 'dark', label: '夜讀' }
 ];
 
 function loadSr() {
@@ -82,7 +82,7 @@ if (filters) {
       const badge = row.querySelector('.row-sr-badge');
       if (badge) {
         if (checks === 4) {
-          badge.textContent = '✓ 精熟 4/4';
+          badge.textContent = '已完成';
           badge.classList.add('done');
         } else if (checks > 0) {
           badge.textContent = `複習 ${checks}/4`;
@@ -94,7 +94,7 @@ if (filters) {
       }
     }
     if (progressPill) {
-      progressPill.textContent = `📊 本機複習進度：已複習 ${started} 章 · 四階精熟 ${mastered} / ${rows.length} 章`;
+      progressPill.textContent = `已複習 ${started} 章，完成四次複習 ${mastered} 章`;
       progressPill.hidden = false;
     }
   }
@@ -158,7 +158,7 @@ if (recallBtn) {
     const on = document.body.classList.toggle('recall-mode');
     recallBtn.classList.toggle('active-recall-on', on);
     recallBtn.setAttribute('aria-pressed', String(on));
-    recallBtn.textContent = on ? '👁 結束遮蔽 · 顯示全部' : '🙈 遮蔽重點自我提取';
+    recallBtn.textContent = on ? '顯示全部' : '遮住重點';
     if (!on) {
       document.querySelectorAll('.recall-target.is-revealed').forEach(el => el.classList.remove('is-revealed'));
     }
@@ -174,7 +174,7 @@ if (article) {
   const noteId = article.dataset.noteId;
   const boxes = Array.from(article.querySelectorAll('.sr-check'));
   const statusEl = article.querySelector('#sr-status');
-  const nextLabelMap = { 0: '建議今天完成第 1 次主動回想', 1: '3 天後再遮蔽複習一次', 2: '7 天後抽測易錯陷阱', 3: '14 天後最後提取即達精熟', 4: '✓ 已完成 1/3/7/14 天四階長期記憶鞏固！' };
+  const nextLabelMap = { 0: '今天先試一次', 1: '第 3 天再想一次', 2: '第 7 天再想一次', 3: '第 14 天做最後一次', 4: '四次都完成了' };
 
   function syncSrUi() {
     const sr = loadSr();

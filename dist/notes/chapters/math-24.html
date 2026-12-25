@@ -3,35 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="知行學院國中 108 課綱學霸重點講義（教科書級大字排版 × 雙視覺圖解 × 完整課綱與考題攻略），提供網頁版、A4 主版與 A3 等比放大版 PDF。">
-  <title>特殊四邊形與對角線幾何性質（A4 學霸重點講義）｜知行學院重點筆記</title>
+  <meta name="description" content="知行學院國中講義：每章一張主圖、逐步讀圖、附理由的例題與自測解答，提供網頁、A4 與 A3 放大版 PDF。">
+  <title>特殊四邊形與對角線幾何性質講義｜知行學院重點筆記</title>
   <link rel="stylesheet" href="../notes.css">
   <script src="../notes.js" defer></script>
 </head>
 <body>
 <a class="skip screen-only" href="#main">跳到主要內容</a>
 <header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
-  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 講義</span></a>
   <a href="../index.html#catalog">章節目錄</a>
   <a href="../index.html#downloads">A4 / A3 整冊下載</a>
   <a href="../cap.html">會考題型總覽</a>
-  <a href="../index.html#sources">均一與課綱依據</a>
+  <a href="../index.html#sources">參考資料</a>
   <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
 </nav></header>
 <main id="main" class="shell note-shell">
   <div class="note-toolbar screen-only">
     <div class="actions">
-      <a class="button" download href="../pdf/math-24.pdf">⬇ 下載 A4 重點講義 PDF</a>
-      <a class="button outline" href="../a3/math-24.html">🔍 切換 A3 放大版（141%）</a>
-      <a class="button outline" download href="../pdf-a3/math-24.pdf">⬇ 下載 A3 放大版 PDF</a>
-      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
-      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+      <a class="button" download href="../pdf/math-24.pdf">下載 A4 PDF</a>
+      <a class="button outline" href="../a3/math-24.html">看 A3 放大版</a>
+      <a class="button outline" download href="../pdf-a3/math-24.pdf">下載 A3 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>遮住重點</button>
+      <button class="button outline" type="button" id="print-note" hidden>列印</button>
     </div>
     <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
   </div>
   <article class="note" data-note-id="math-24" data-domain="數學">
-  <!-- Editorial Header -->
   <header class="note-head">
+    <div class="note-head-text">
+      <p class="metadata">數學　國二下學期　近七年會考 9 題</p>
+      <h1>特殊四邊形與對角線幾何性質</h1>
+      <p class="core">特殊四邊形具有特定的對角線幾何特徵：平行四邊形對角線互相平分；矩形對角線互相平分且等長；菱形對角線互相垂直且平分，面積等於兩對角線乘積的一半；正方形對角線互相垂直、平分且等長；等腰梯形兩對角線等長。</p>
+    </div>
     <div class="note-head-icon"><svg class="subject-vector-icon" width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
     <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
 
@@ -42,310 +46,76 @@
         <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
 
   </svg></div>
-    <div class="note-head-text">
-      <div class="note-head-meta">
-        <span class="metadata">數學領域 · 數學 · 國二下學期</span>
-        <span class="pill">核心章節講義</span>
-        <span class="pill">108 課綱 S-8-10 · S-8-11 · s-IV-8</span>
-        <span class="pill cap-hot">🔥 會考近七年 9 題</span>
-      </div>
-      <h1>特殊四邊形與對角線幾何性質</h1>
-      <p class="core"><strong class="core-tag">核心直覺｜</strong>特殊四邊形具有特定的對角線幾何特徵：平行四邊形對角線互相平分；矩形對角線互相平分且等長；菱形對角線互相垂直且平分，面積等於兩對角線乘積的一半；正方形對角線互相垂直、平分且等長；等腰梯形兩對角線等長。</p>
-    </div>
   </header>
 
-  <!-- Learning Outpost: Symmetric 2-Column Cue & Mnemonic Strip -->
-  <div class="prep-strip" aria-label="康乃爾提取線索與記憶口訣">
-    <div class="prep-box">
-      <div class="prep-box-label">▸ 康乃爾提取線索・考場題眼</div>
-      <p>題幹出現「對角線互相垂直／平分／等長之四邊形篩選」、「菱形與箏形面積＝兩對角線乘積÷2」、「等腰梯形對角線等長且作雙高切出中間長方形」或「梯形兩腰中點連線段長＝(上底＋下底)÷2」。</p>
-    </div>
-    <div class="prep-box mnemonic-box">
-      <div class="prep-box-label">★ 學霸記憶口訣錨點</div>
-      <p><span class="recall-target">① 抓基準：矩形（長方形）看仔細（四個角皆為直角，對角線等長且互相平分） ② 分左右：長方形對照菱形，關鍵就在「菱形」 ③ 避陷阱：小心「對角線互相垂直的四邊形不一定是菱形（如鳶形）；對」別中計 ④ 穩驗算：最後代回「對角線不等長，所以不是正方形；不要把 6 或 8」拿滿分！</span></p>
-    </div>
-  </div>
-
-  <!-- FIGURE 1: Concept Structure Visual Diagram -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">01</span>視覺結構圖解（圖 1：建立核心直覺）</h2>
-
-    <div class="diagram-box">
-      <div class="diagram-header">
-        <span class="diagram-icon">📐</span>
-        <div class="diagram-title-group">
-          <strong>特殊四邊形幾何性質與包含層次</strong>
-          <span class="subtle">平行四邊形、菱形、矩形與正方形的邊角與對角線特徵</span>
-        </div>
-      </div>
-      <div class="diagram-svg-wrap">
-        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="特殊四邊形層次圖" xmlns="http://www.w3.org/2000/svg">
-    <rect width="540" height="210" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/>
-
-      <!-- Hierarchy chart -->
-      <rect x="180" y="30" width="180" height="30" rx="6" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-green, #45825b)" stroke-width="1.5"/>
-      <text x="270" y="50" font-size="11" font-weight="800" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">平行四邊形（對邊平行且等長）</text>
-
-      <line x1="220" y1="60" x2="150" y2="90" stroke="var(--svg-teal, #2d5c48)" stroke-width="1.5"/>
-      <line x1="320" y1="60" x2="390" y2="90" stroke="var(--svg-teal, #2d5c48)" stroke-width="1.5"/>
-
-      <rect x="70" y="90" width="160" height="40" rx="6" fill="var(--svg-tint-blue, #e8f3fa)" stroke="var(--svg-blue, #3b789e)" stroke-width="1.5"/>
-      <text x="150" y="110" font-size="11" font-weight="800" fill="var(--svg-blue, #3b789e)" text-anchor="middle">菱形（四邊等長）</text>
-      <text x="150" y="123" font-size="9" fill="var(--svg-muted, #687b74)" text-anchor="middle">對角線互相垂直平分</text>
-
-      <rect x="310" y="90" width="160" height="40" rx="6" fill="var(--svg-tint-amber, #fdf4e3)" stroke="var(--svg-amber, #c4821a)" stroke-width="1.5"/>
-      <text x="390" y="110" font-size="11" font-weight="800" fill="var(--svg-amber, #c4821a)" text-anchor="middle">矩形（四個直角）</text>
-      <text x="390" y="123" font-size="9" fill="var(--svg-muted, #687b74)" text-anchor="middle">對角線互相等長平分</text>
-
-      <line x1="150" y1="130" x2="220" y2="155" stroke="var(--svg-teal, #2d5c48)" stroke-width="1.5"/>
-      <line x1="390" y1="130" x2="320" y2="155" stroke="var(--svg-teal, #2d5c48)" stroke-width="1.5"/>
-
-      <rect x="180" y="155" width="180" height="40" rx="6" fill="var(--svg-tint-red, #faece8)" stroke="var(--svg-red, #b84735)" stroke-width="2"/>
-      <text x="270" y="175" font-size="12" font-weight="800" fill="var(--svg-red, #b84735)" text-anchor="middle">正方形（完美幾何）</text>
-      <text x="270" y="188" font-size="9" fill="var(--svg-ink, #1e3831)" text-anchor="middle">對角線等長、垂直且平分</text>
-
-  </svg>
-      </div>
-      <p class="diagram-caption">四邊形家族有包含關係：菱形對角線垂直平分；矩形對角線等長平分；正方形兼具兩者性質（垂直、等長、平分）。</p>
-    </div>
-
+  <section class="hn-figure">
+    <h2><span class="hn-sec">一</span>四邊形的家族<small>先看圖，再照編號讀</small></h2>
+    <p class="hn-intro">正方形是不是長方形？依定義來看，是的。四邊形像一個大家族，條件越多，成員越少，也越特別。與其分別背五張性質表，不如看清楚誰住在誰的裡面：住在內圈的，會繼承外圈所有的性質，再多出自己的特長。</p>
+    <figure class="hn-plate"><svg class="concept-svg" viewBox="0 0 540 250" width="100%" style="height:auto" role="img" aria-label="四邊形的家族" xmlns="http://www.w3.org/2000/svg"><rect x=".6" y=".6" width="538.8" height="248.8" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/><rect x="16" y="16" width="508" height="220" rx="7" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-teal, #2d5c48)" stroke-width="1.6"/><text x="270" y="34" font-size="13" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">平行四邊形：對角線互相平分</text><polygon points="36,196 76,196 86,166 46,166" fill="var(--svg-card, #ffffff)" stroke="var(--svg-teal, #2d5c48)" stroke-width="2" stroke-linejoin="round"/><line x1="36" y1="196" x2="86" y2="166" stroke="var(--svg-red, #b03f2e)" stroke-width="1.3"/><line x1="76" y1="196" x2="46" y2="166" stroke="var(--svg-red, #b03f2e)" stroke-width="1.3"/><ellipse cx="216" cy="138" rx="112" ry="84" fill="var(--svg-tint-blue, #e8f3fa)" stroke="var(--svg-blue, #2f6c93)" stroke-width="2"/><ellipse cx="344" cy="138" rx="112" ry="84" fill="var(--svg-tint-amber, #fdf4e3)" stroke="var(--svg-amber, #a8690c)" stroke-width="2"/><path d="M280 69 A112 84 0 0 1 280 207 A112 84 0 0 1 280 69" fill="var(--svg-tint-purple, #f0ebf7)" stroke="var(--svg-purple, #6d528f)" stroke-width="2" stroke-linejoin="round"/><text x="180" y="86" font-size="13" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">長方形</text><text x="384" y="86" font-size="13" font-weight="700" fill="var(--svg-amber, #a8690c)" text-anchor="middle">菱形</text><text x="280" y="104" font-size="13" font-weight="700" fill="var(--svg-purple, #6d528f)" text-anchor="middle">正方形</text><polygon points="136,164 206,164 206,124 136,124" fill="var(--svg-card, #ffffff)" stroke="var(--svg-blue, #2f6c93)" stroke-width="2" stroke-linejoin="round"/><line x1="136" y1="164" x2="206" y2="124" stroke="var(--svg-red, #b03f2e)" stroke-width="1.4"/><line x1="136" y1="124" x2="206" y2="164" stroke="var(--svg-red, #b03f2e)" stroke-width="1.4"/><text x="168" y="184" font-size="12" fill="var(--svg-ink, #1e3831)" text-anchor="middle">對角線等長</text><polygon points="386,112 414,140 386,168 358,140" fill="var(--svg-card, #ffffff)" stroke="var(--svg-amber, #a8690c)" stroke-width="2" stroke-linejoin="round"/><line x1="386" y1="112" x2="386" y2="168" stroke="var(--svg-red, #b03f2e)" stroke-width="1.4"/><line x1="358" y1="140" x2="414" y2="140" stroke="var(--svg-red, #b03f2e)" stroke-width="1.4"/><text x="394" y="186" font-size="12" fill="var(--svg-ink, #1e3831)" text-anchor="middle">對角線垂直</text><polygon points="260,122 300,122 300,162 260,162" fill="var(--svg-card, #ffffff)" stroke="var(--svg-purple, #6d528f)" stroke-width="2" stroke-linejoin="round"/><line x1="260" y1="122" x2="300" y2="162" stroke="var(--svg-red, #b03f2e)" stroke-width="1.4"/><line x1="300" y1="122" x2="260" y2="162" stroke="var(--svg-red, #b03f2e)" stroke-width="1.4"/><text x="280" y="182" font-size="12" fill="var(--svg-ink, #1e3831)" text-anchor="middle">兩者都有</text><circle cx="32" cy="34" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="32" y="38.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">1</text><circle cx="124" cy="104" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="124" y="108.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">2</text><circle cx="436" cy="104" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="436" y="108.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">3</text><circle cx="280" cy="82" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="280" y="86.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">4</text></svg></figure>
+    <ol class="hn-guide" aria-label="照著編號讀圖"><li><span class="hn-no" aria-hidden="true">1</span><p><strong>最外層是平行四邊形</strong>　<span class="recall-target">兩雙對邊平行，所以對邊等長、對角相等，對角線互相平分。只要確認「互相平分」，就能反推它是平行四邊形。</span></p></li><li><span class="hn-no" aria-hidden="true">2</span><p><strong>長方形多了等長</strong>　<span class="recall-target">四個角是直角，兩條對角線一樣長，但一般不垂直。測量門框是否方正，師傅常量兩條對角線，就是用這個性質。</span></p></li><li><span class="hn-no" aria-hidden="true">3</span><p><strong>菱形多了垂直</strong>　<span class="recall-target">四邊等長，對角線互相垂直，並平分頂角。面積可以用兩條對角線相乘再除以 2，因為切成了四個直角三角形。</span></p></li><li><span class="hn-no" aria-hidden="true">4</span><p><strong>正方形在重疊處</strong>　<span class="recall-target">它同時是長方形與菱形，對角線等長、垂直又互相平分。但題目只說「對角線垂直」時，還不能說是正方形，因為還缺少其他條件。</span></p></li></ol>
+    <p class="hn-misread"><b>容易看成</b>正方形只能叫正方形，不能算長方形。</p><p class="hn-misread is-right"><b>其實是</b>圖中它站在重疊處，四個直角的條件一個也沒少，所以它是長方形，同時也是菱形。</p>
   </section>
 
-  <!-- Core Knowledge Comparison Table + Concept Contrasts -->
-  <section class="note-section">
-    <h2><span class="sec-num">02</span>章節核心重點完整比較表<span class="sec-subtitle">108 課綱關鍵定義 × 課本實例</span></h2>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:21%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:34%;">課本實例與應用</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">矩形（長方形）</th><td><span class="recall-target">四個角皆為直角，對角線等長且互相平分</span></td><td><span class="recall-target">平行四邊形只要「一角為直角」或「對角線等長」即為矩形</span></td></tr><tr><th scope="row">菱形</th><td><span class="recall-target">四邊皆等長，對角線互相垂直平分且平分內角</span></td><td><span class="recall-target">菱形面積 = 兩對角線乘積 / 2；平行四邊形「鄰邊等長」即為菱形</span></td></tr><tr><th scope="row">正方形</th><td><span class="recall-target">兼具矩形與菱形所有性質（四角直角、四邊等長、對角線垂直平分且等長）</span></td><td><span class="recall-target">正方形既是矩形也是菱形，為正四邊形</span></td></tr><tr><th scope="row">等腰梯形與箏形</th><td><span class="recall-target">等腰梯形兩腰等長、底角相等、對角線等長；箏形一對角線為對稱軸垂直平分另一對角線</span></td><td><span class="recall-target">梯形中線長 = (上底 + 下底) / 2；梯形面積 = 中線長 × 高</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="contrast-block">
-      <div class="contrast-title">▲ 易混觀念紅綠燈辨析（考場最常搞混的成對概念）</div>
-      <div class="note-table-wrap">
-        <table class="note-table contrast-table">
-          <thead><tr><th style="width:23%;">易混成對概念</th><th style="width:45%;">關鍵分界與辨析</th><th style="width:32%;">經典對照實例</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">平行四邊形五大判別法（小心反例！）</th><td><span class="recall-target">五種判別法：① 兩組對邊平行；② 兩組對邊等長；③ 一組對邊「平行且等長」；④ 兩組對角相等；⑤ 對角線互相平分。致命反例：「一組對邊平行、另一組對邊等長」可能是等腰梯形，不能判平行四邊形！</span></td><td><span class="recall-target">正方形、矩形、菱形全部屬於特殊的平行四邊形，但梯形與箏形「不是」平行四邊形。</span></td></tr><tr><th scope="row">菱形與箏形的「對角線垂直面積公式」</th><td><span class="recall-target">凡「兩對角線互相垂直」的任意四邊形（包含菱形、正方形、箏形與一般垂直對角線四邊形），面積一律等於「(對角線 1 × 對角線 2) ÷ 2」！</span></td><td><span class="recall-target">對角線 12 cm 與 16 cm 的菱形，面積＝12×16÷2＝96 cm²，且四邊長皆為 √(6²＋8²)＝10 cm！</span></td></tr><tr><th scope="row">梯形中線性質 vs. 等腰梯形輔助線切法</th><td><span class="recall-target">梯形兩腰中點連線（中線）必平行上下底且長度＝(上底＋下底)/2，故梯形面積＝中線長×高；解等腰梯形時，作「雙高」可切出中間矩形＋左右兩個全等直角三角形！</span></td><td><span class="recall-target">上底 8、下底 18 的等腰梯形作雙高後，下底切成 5、8、5 三段，腰長 13 立刻由 5-12-13 算出高 12！</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+  <section class="hn-worked">
+    <h2><span class="hn-sec">二</span>看著圖，解一題</h2>
+    <p class="hn-problem">菱形兩條對角線長 10 與 24，周長和面積各是多少？</p>
+    <ol class="steps"><li><span class="recall-target">菱形的對角線互相垂直平分，切成四個直角三角形，每個的兩股是 5 與 12。</span></li><li><span class="recall-target">斜邊就是菱形的邊長，√(25＋144)＝13，所以周長是 52。</span></li><li><span class="recall-target">面積是四個三角形 4×(5×12÷2)＝120，也等於 10×24÷2。</span></li></ol>
+    <p class="hn-check"><b>回頭檢查</b>若把它當長方形直接算 10×24，面積會多一倍。</p>
   </section>
 
-  <!-- 3-Publisher Comparison Horizontal Matrix -->
-  <section class="note-section pub-section">
-    <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材焦點對照</h2>
-    <div class="note-table-wrap">
-      <table class="note-table pub-table">
-        <thead><tr><th style="width:28%;">版本與編排焦點</th><th style="width:72%;">課本切入重點與學習提醒</th></tr></thead>
-        <tbody>
-          <tr><td><span class="pub-badge knsh">康軒</span><span class="pub-tag">8年級下：4-1平行；8年級下：4-2平行四邊形；8年級下：4-2平行四邊形。</span></td><td>矩形（長方形）：四個角皆為直角，對角線等長且互相平分。</td></tr><tr><td><span class="pub-badge hl">翰林</span><span class="pub-tag">比較判準</span></td><td>四邊皆等長，對角線互相垂直平分且平分內角｜實例與界線：菱形面積 = 兩對角線乘積 / 2。</td></tr><tr><td><span class="pub-badge nani">南一</span><span class="pub-tag">動手推理</span></td><td>解題三步思維鏈：菱形對角線互相垂直平分，半長為 3 與 4，形成直角三角形。 ➔ 邊長＝√(3²＋4²)＝5 公分。</td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section>
+    <h2><span class="hn-sec">三</span>重點整理<small>規則、意思與例子</small></h2>
+    <table class="note-table">
+      <thead><tr><th style="width:20%">項目</th><th style="width:44%">規則與意思</th><th>例子</th></tr></thead>
+      <tbody><tr><th scope="row">矩形（長方形）</th><td><span class="recall-target">四個角皆為直角，對角線等長且互相平分</span></td><td>平行四邊形只要「一角為直角」或「對角線等長」即為矩形</td></tr><tr><th scope="row">菱形</th><td><span class="recall-target">四邊皆等長，對角線互相垂直平分且平分內角</span></td><td>菱形面積 = 兩對角線乘積 / 2；平行四邊形「鄰邊等長」即為菱形</td></tr><tr><th scope="row">正方形</th><td><span class="recall-target">兼具矩形與菱形所有性質（四角直角、四邊等長、對角線垂直平分且等長）</span></td><td>正方形既是矩形也是菱形，為正四邊形</td></tr><tr><th scope="row">等腰梯形與箏形</th><td><span class="recall-target">等腰梯形兩腰等長、底角相等、對角線等長；箏形一對角線為對稱軸垂直平分另一對角線</span></td><td>梯形中線長 = (上底 + 下底) / 2；梯形面積 = 中線長 × 高</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- Deep Supplement & Boundary Verification Table (Core Units) -->
-  <section class="full-section">
-    <h2><span class="sec-num">04</span>深度補充與邊界檢核：特殊四邊形對角線充要判準、圓與菱形共構及中點四邊形</h2>
-    <ul class="deep-points">
-      <li>用對角線判別特殊四邊形時，「互相平分」是一切平行四邊形家族的前提地基（S-8-10、S-8-11）：對角線「互相平分且等長」才是矩形（只等長不平分可能是等腰梯形！）；對角線「互相垂直且平分」才是菱形（只垂直不平分可能是箏形／鳶形！）；三者兼具才是正方形。</li><li>凡是對角線互相垂直的四邊形（正方形、菱形、箏形），面積一律等於「兩對角線乘積 ÷ 2」；梯形兩腰中點連線長 ＝ (上底＋下底)÷2，梯形面積 ＝ 中線長 × 高。</li><li>會考與九上跨章考題極愛將「圓與菱形／矩形共構」：若圓心 O 與圓上三點 A、B、C 構成菱形 OABC，因四邊等長且 OA＝OB＝OC＝半徑 r，故對角線 OB＝r 直接把菱形切成兩個正三角形（內角 60°、120°，長對角線 AC＝√3r）！</li>
-    </ul>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">對角線判別防陷阱</th><td><span class="recall-target">對角線等長：矩形、正方形、等腰梯形（未必是矩形！）</span></td><td><span class="recall-target">必須同時檢查「互相平分」＋「等長」，才能保證為矩形</span></td></tr><tr><th scope="row">垂直對角線面積與周長</th><td><span class="recall-target">菱形對角線 d₁、d₂ ⇒ 面積＝d₁d₂/2，邊長＝√[(d₁/2)²＋(d₂/2)²]</span></td><td><span class="recall-target">對角線垂直平分交出 4 個全等直角三角形，配合畢氏定理求周長</span></td></tr><tr><th scope="row">圓心與圓上三點成菱形</th><td><span class="recall-target">圓 O 半徑 r，菱形 OABC 頂點 A, B, C 在圓上</span></td><td><span class="recall-target">OA＝AB＝BC＝CO＝OB＝r，△OAB 與 △OBC 均為邊長 r 的正三角形</span></td></tr><tr><th scope="row">四邊中點連線四邊形</th><td><span class="recall-target">順次回連任意四邊形四邊中點，必成平行四邊形（周長＝原對角線和）</span></td><td><span class="recall-target">原對角線等長 ⇒ 中點四邊形為菱形；原對角線垂直 ⇒ 中點四邊形為矩形</span></td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section>
+    <h2><span class="hn-sec">四</span>示範與推理<small>左邊寫步驟，右邊說理由</small></h2>
+    <p class="hn-problem">已知菱形 ABCD 的周長為 60 公分，其中一條對角線 AC 的長度為 18 公分。請求出：(1) 另一條對角線 BD 的長度；(2) 菱形 ABCD 的面積；(3) 相對兩邊 AB 與 CD 之間的垂直距離（即邊 AB 上的高）。</p>
+    <table class="note-table hn-steps">
+      <thead><tr><th style="width:52%">步驟</th><th>為什麼可以這樣做</th></tr></thead>
+      <tbody><tr><td><b class="hn-step-no">1</b>由菱形四邊等長的定義求單邊長：AB＝BC＝CD＝DA＝60÷4＝15 公分，同時畫出對角線 AC 與 BD 相交於點 O。</td><td><span class="recall-target">所有邊長與對角線幾何計算都建立在邊長圖上，先標記四邊皆為 15 公分能清晰辨識直角三角形的斜邊位置。</span></td></tr><tr><td><b class="hn-step-no">2</b>利用菱形對角線互相垂直平分的性質：得知 ∠AOB＝90°，且 AO＝AC÷2＝18÷2＝9 公分。</td><td><span class="recall-target">這一步是防止把整條 AC＝18 誤代入畢氏定理的關鍵防線，同時鎖定了斜邊是 AB＝15 而非 AO。</span></td></tr><tr><td><b class="hn-step-no">3</b>在直角 △AOB 中套用畢氏定理求另一股 BO：BO＝√(AB²−AO²)＝√(15²−9²)＝√(225−81)＝√144＝12 公分；再乘回 2 倍得到 BD＝2×12＝24 公分。</td><td><span class="recall-target">算出 BO＝12 後必須記得還原為完整對角線 BD＝24；此組 9－12－15 正是 3－4－5 放大 3 倍的畢氏數，非常適合快速驗算。</span></td></tr><tr><td><b class="hn-step-no">4</b>套用對角線垂直四邊形面積公式計算面積：面積＝AC×BD÷2＝18×24÷2＝216 平方公分。</td><td><span class="recall-target">不要忘記除以 2，否則算出的 432 會變成外接長方形面積；若用四個小直角三角形加總 4×(9×12÷2)＝216 也能核對一致。</span></td></tr><tr><td><b class="hn-step-no">5</b>運用「等積轉換」求平行邊距（高 h）：因為菱形也是平行四邊形，面積＝底×高，列出 15×h＝216，解得 h＝216÷15＝14.4 公分。</td><td><span class="recall-target">反代驗算 15×14.4＝210＋6＝216 平方公分，且合理檢查高度 14.4 略小於斜邊 15（因斜邊必大於垂直高），幾何直覺完全成立。</span></td></tr></tbody>
+    </table>
+    <p class="hn-check"><b>帶走一句</b>菱形綜合題的三部曲是「折半定直角股 → 畢氏定理還原全對角線 → 對角線面積等於底×高」，考場求高必想到等積轉換。</p>
   </section>
 
-  <!-- FIGURE 2: Exam-Solving Decision & Strategy Flowchart SVG -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">05</span>考場破題心智路線圖（圖 2：題型分流與解題決策）</h2>
-    <div class="diagram-box">
-    <div class="diagram-header">
-      <div class="diagram-title-group">
-        <strong>特殊四邊形與對角線幾何性質 · 考場解題四步心智路線圖</strong>
-        <span class="subtle">考場反射路徑：抓題眼 ➔ 分流題型 ➔ 套用破題策略 ➔ 避坑驗算</span>
-      </div>
-    </div>
-    <div class="diagram-svg-wrap">
-      <svg class="exam-flow-svg" viewBox="0 0 640 326" width="100%" style="height:auto" role="img" aria-label="特殊四邊形與對角線幾何性質 考場解題四步心智路線圖" xmlns="http://www.w3.org/2000/svg">
-        <rect x="1" y="1" width="638" height="324" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
-
-    <g transform="translate(14, 14)">
-      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#184e77" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e7f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e7f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#184e77"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">01</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#184e77">審題抓題眼（題幹關鍵訊號）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">題幹出現「對角線互相垂直／平分／等長</tspan><tspan x="11" dy="18">之四邊形篩選」、「菱形與箏形面積＝兩</tspan><tspan x="11" dy="18">對角線乘積÷2」。</tspan>
-      </text>
-    </g><path d="M 308 92 L 327 92" stroke="#184e77" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,92 325,87 325,97" fill="#184e77"/>
-    <g transform="translate(336, 14)">
-      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#1d588a" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e8f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1d588a"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">02</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#16466f">鎖定必考題型（段考 × 會考）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">1. 六大特殊四邊形「對角線性質（互相</tspan><tspan x="11" dy="18">平分、等長、互相垂直。</tspan><tspan x="11" dy="18">2. 菱形對角線垂直平分畢氏求周長與「</tspan><tspan x="11" dy="18">等積法求菱形兩平行邊距離（高）」</tspan><tspan x="11" dy="18">3. 等腰梯形作雙高畢氏計算與梯形兩腰</tspan><tspan x="11" dy="18">中點連線（中線公式）</tspan>
-      </text>
-    </g><path d="M 481 171.2 L 481 181.2 L 159 181.2 L 159 185.2" fill="none" stroke="#1d588a" stroke-width="2" stroke-linejoin="round"/><polygon points="159,191.2 154,183.2 164,183.2" fill="#1d588a"/>
-    <g transform="translate(14, 193.2)">
-      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#1c6b48" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f6ef"/>
-      <rect y="22" width="290" height="10" fill="#e8f6ef"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1c6b48"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">03</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#155237">核心破題路徑（出手 SOP）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">背熟「對角線三大屬性（平分、等長、垂</tspan><tspan x="11" dy="18">直）」對照表：① 互相平分 ⇔ 平行四邊</tspan><tspan x="11" dy="18">形家族（平行四邊形、矩形、菱形、正方</tspan><tspan x="11" dy="18">形）；② 對角線等長 ⇔ 矩形。</tspan>
-      </text>
-    </g><path d="M 308 252.2 L 327 252.2" stroke="#c97b1e" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,252.2 325,247.2 325,257.2" fill="#c97b1e"/>
-    <g transform="translate(336, 193.2)">
-      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#c97b1e" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#fdf3e2"/>
-      <rect y="22" width="290" height="10" fill="#fdf3e2"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#9a5208"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">04</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#7d4105">紅燈避坑防線（必檢驗算）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">對角線互相垂直的四邊形不一定是菱形（</tspan><tspan x="11" dy="18">如鳶形）；對角線等長的四邊形不一定是</tspan><tspan x="11" dy="18">矩形（如等腰梯形）。必須檢驗平分或垂</tspan><tspan x="11" dy="18">直條件是否齊全。</tspan>
-      </text>
-    </g>
-      </svg>
-    </div>
-  </div>
+  <section class="hn-myths">
+    <h2><span class="hn-sec">五</span>常見的想法，哪裡不對</h2>
+    <div class="hn-myth"><h3>四邊形只要兩條對角線一樣長就必為矩形，只要兩條對角線互相垂直就必為菱形。</h3><p>矩形反例：等腰梯形 A(0,0)、B(10,0)、C(7,4)、D(3,4)，兩條對角線皆等於 √65，但上底 4 不等於下底 10，交點把兩線皆切成 5：2 而不是平分，顯然不是矩形。菱形反例：箏形 A(0,6)、B(−4,0)、C(0,−10)、D(4,0)，兩條對角線 AC＝16 與 BD＝8 互相垂直，但 AC 未被 BD 平分，四邊長為兩條 2√13 與兩條 2√29，絕不是菱形。</p><p class="hn-why"><b>原因</b>這兩個常見錯判都漏掉了最根本的守門條件：「對角線互相平分」。互相平分能先保證四邊形是平行四邊形（對邊平行且等長）；在此前提上再補「對角線等長」，才會讓四段半對角線全等進而迫使四角皆 90°（矩形）；補上「互相垂直」，才會形成四個 SAS 全等直角三角形迫使四邊全等（菱形）。</p></div><div class="hn-myth"><h3>菱形與箏形對角線都互相垂直，所以已知一邊長與一條對角線時，兩者能用相同折半步驟求出另一條對角線。</h3><p>菱形若已知邊長 13 與任一條對角線 10，不論拿到哪一條都直接平分成 5，立刻算出另一半對角線 √(13²−5²)＝12，全長 24，面積 120。但換成箏形就大不相同：某箏形兩組鄰邊各為 13 與 20，若給定的 24 是「被平分的橫對角線」，才可平分成 12，算出主對角線上下兩段 √(13²−12²)＝5 與 √(20²−12²)＝16，全長 21、面積 252；如果只給一組邊長 13 與未確認身分的對角線 21，連圖形都無法唯一決定！</p><p class="hn-why"><b>原因</b>菱形的兩條對角線互相垂直平分，切割出的四個直角三角形完全全等，因此對角線身分可以互換。箏形則只有一條主對角線扮演對稱軸的角色，它負責垂直平分另一條橫對角線，自己卻通常不會被橫對角線平分，切出的四個直角三角形僅是「左右兩對各自全等」，上下兩對邊長與半軸長都不相同。</p></div><div class="hn-myth"><h3>對角線把平行四邊形切成面積相同的四塊，只有對角線等長的矩形與正方形才辦得到，歪斜的平行四邊形不行。</h3><p>考慮一個明顯歪斜的一般平行四邊形 ABCD，頂點設在 A(0,0)、B(10,0)、C(13,6)、D(3,6)。它的底為 10、高為 6，總面積為 60。驗證兩條對角線長度：AC＝√(13²＋6²)＝√205，BD＝√(7²＋6²)＝√85，明顯一長一短。兩線交點在 O(6.5, 3)，計算下方 △AOB 面積為 10×3÷2＝15；上方 △DOC 面積也是 10×3÷2＝15；而右半 △ABC 面積是 30，扣掉 △AOB 的 15 後，右側 △BOC 面積還是 15，左側 △AOD 同樣等於 15，四塊完全等積！</p><p class="hn-why"><b>原因</b>四個三角形面積是否相等，決定於「等底同高」而非「形狀全等」或「對角線等長」。因為任何平行四邊形的對角線都互相平分（OA＝OC、OB＝OD），相鄰兩三角形例如 △AOB 與 △COB 共享頂點 B 到直線 AC 的同一條高，底邊 OA 又等於 OC，面積必然相同；四塊依序傳遞便全部等積（只是歪斜時為兩對不同形狀的三角形）。</p></div>
+    <p class="hn-reminder"><b>本章提醒</b>對角線互相垂直的四邊形不一定是菱形（如鳶形）；對角線等長的四邊形不一定是矩形（如等腰梯形）。必須檢驗平分或垂直條件是否齊全。</p>
   </section>
 
-  <!-- School Midterm & CAP Exam Archetypes (Full-Width Stacked Cards) -->
-  <section class="full-section" id="cap-prep">
-    <h2><span class="sec-num">06</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
-    <div class="exam-radar-bar">
-      <p><strong>【命題定位】</strong>近七年會考（109～115）考查 6 次 · 八下第三次段考幾何分類與面積計算必考核心（國二下 · 第三次段考）</p>
-      <p><strong>【會考實況】</strong>依 109–115 年會考題目與單元對應整理，本單元「特殊四邊形與對角線幾何性質」七年累計出題 11 題（111–115 年官方統計平均通過率約 46%），年度分布為 109年5題、110年3題、113年2題、115年1題，代表真題包括：115 年數學第 18 題（官方通過率 48%。</p>
-      <p><strong>【核心破題心法】</strong><span class="recall-target">背熟「對角線三大屬性（平分、等長、垂直）」對照表：① 互相平分 ⇔ 平行四邊形家族（平行四邊形、矩形、菱形、正方形）；② 對角線等長 ⇔ 矩形、正方形、<strong>等腰梯形</strong>；③ 對角線互相垂直 ⇔ 菱形、正方形、<strong>箏形（鳶形）</strong>（凡對角線互相垂直的四邊形，面積皆等於 <code class="supp-code">d₁ × d₂ ÷ 2</code>！）！遇到等腰梯形必自上底兩端點向下底作「兩條垂直高」，拆成「中間長方形 ＋ 左右兩個全等直角三角形」！</span></p>
-    </div>
-    <div class="archetype-stack">
-      <div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 I</span>
-          <strong class="arch-title">六大特殊四邊形「對角線性質（互相平分、等長、互相垂直、平分內角）」清點題</strong>
-          <span class="arch-timing">八下第三次段考 100% 必考多選計數題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：① 對角線互相平分（4 種）：平、長、菱、正；② 對角線等長（3 種）：長方形、正方形、等腰梯形；③ 對角線互相垂直（3 種）：菱形、正方形、箏形（注意：箏形是一條對角線垂直平分另一條，並非『互相』平分！）；④ 對角線平分內角（2 種）：菱形、正方形。</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步畫一張 6×3 小表格逐一打勾 ➔ 第 2 步緊盯兩大伏兵：「等腰梯形對角線等長但不平分」、「箏形對角線垂直但不互相平分」 ➔ 第 3 步看清題目有無多加「互相垂直『且平分』」（加了平分就只剩菱形與正方形 2 種！）。</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 II</span>
-          <strong class="arch-title">菱形對角線垂直平分畢氏求周長與「等積法求菱形兩平行邊距離（高）」</strong>
-          <span class="arch-timing">八下第三次段考與會考核心計算題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：菱形既是對角線垂直四邊形（面積 <code class="supp-code">＝ d₁d₂ / 2</code>），同時也是平行四邊形（面積 <code class="supp-code">＝ 底邊長 a × 高 h</code>）！先由半對角線 <code class="supp-code">6, 8</code> 畢氏定理求出邊長 <code class="supp-code">a ＝ 10</code>，再由等積法 <code class="supp-code">10 × h ＝ (12 × 16) / 2 ＝ 96</code>，一秒解得菱形的高 <code class="supp-code">h ＝ 9.6</code>！</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步將兩對角線各除以 2 得兩股 ➔ 第 2 步畢氏定理求菱形單邊長 a（乘 4 得周長） ➔ 第 3 步用 <code class="supp-code">d₁d₂ / 2 ＝ a × h</code> 雙面積公式聯立求高 h。</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 III</span>
-          <strong class="arch-title">等腰梯形作雙高畢氏計算與梯形兩腰中點連線（中線公式）</strong>
-          <span class="arch-timing">八下第三次段考核心梯形計算題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：① 自上底兩端向下底作雙高，下底中間段 ＝ 上底 <code class="supp-code">6</code>，左右兩小段平分差額 <code class="supp-code">＝ (16 − 6) ÷ 2 ＝ 5</code>！在直角三角形中斜邊腰 <code class="supp-code">13</code>、底 <code class="supp-code">5</code> 秒得高 <code class="supp-code">h ＝ 12</code>；再看含對角線的大直角三角形，底為 <code class="supp-code">16 − 5 ＝ 11</code>（即 <code class="supp-code">(上底＋下底)/2</code>！）、高 <code class="supp-code">12</code>，畢氏得對角線 <code class="supp-code">√(11²＋12²) ＝ √265</code>！② 梯形兩腰中點連線長 <code class="supp-code">m ＝ (上底 ＋ 下底) ÷ 2</code>，故梯形面積亦可直接寫為 <code class="supp-code">中線長 m × 高 h</code>！</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步遇到等腰梯形立刻畫「雙垂直高」切出左右等底 <code class="supp-code">(下−上)/2</code> ➔ 第 2 步畢氏定理求高 h ➔ 第 3 步套中線 <code class="supp-code">m ＝ (上＋下)/2</code> 與面積 <code class="supp-code">m × h</code>。</span></p>
-      </div>
-    </div>
+  <section>
+    <h2><span class="hn-sec">六</span>遇到題目，怎麼選方法<small>從題目的線索開始</small></h2>
+    <table class="note-table hn-choose">
+      <thead><tr><th style="width:27%">題目這樣說</th><th style="width:43%">可以這樣做</th><th>別和什麼弄混</th></tr></thead>
+      <tbody><tr><th scope="row">題幹只列出對角線的幾項性質（如平分、等長、垂直），要你選出「一定符合」或「可能是反例」的四邊形名稱。</th><td>第一步，優先檢查有沒有出現「互相平分」：只要有，立刻將圖形圈定在平行四邊形以上；只要缺少，必須馬上派出「等腰梯形」（反駁等長）與「箏形」（反駁垂直），甚至任意交叉線段（反駁等長＋垂直）。第二步，確認平分成立後再看「等長」：有等長升格矩形。第三步，確認平分成立後再看「垂直」：有垂直升格菱形；等長與垂直同時成立，才鎖定唯一答案正方形。</td><td>最容易混淆的是「一條平分另一條」（箏形）與「兩條互相平分」（平行四邊形家族）；題目若寫「對角線互相垂直且平分」，要注意主詞有沒有限定「互相」，若只寫一條垂直平分另一條，反例必是箏形。</td></tr><tr><th scope="row">題幹給出菱形、正方形或箏形的對角線與邊長資訊，要求面積、周長、另一條對角線長或邊上的高。</th><td>第一步，判斷哪一條對角線確定會被交點「平分」：菱形與正方形兩條皆平分，箏形只有被對稱軸切過的那條橫骨會平分。第二步，圈出直角三角形並將已知平分的對角線折半填入股長，再套用畢氏定理求斜邊（邊長）或另一股（半軸長）。第三步，遇到求面積直接走 d₁×d₂÷2；遇到求平行邊之間的距離（高），就將對角線面積設等於「底×高」反解。</td><td>切記平行邊「底×高」只適用於有平行對邊的菱形與正方形，箏形沒有平行對邊不可套用單一底×高；反之，d₁×d₂÷2 卻適用於這三種垂直對角線圖形。</td></tr><tr><th scope="row">題幹提到矩形／正方形對角線交角 60° 或 120°，或提到等腰梯形對角線互相垂直求高度與對角線長。</th><td>第一步，確認等長對角線的對稱特徵：矩形交點切出四段等長半對角線，搭配 60° 夾角立刻圈出「正三角形」（配 120° 補角亦可找回 60°）；等腰梯形對角線交點切出上下兩組等長線段，搭配垂直 90° 立刻圈出兩個「等腰直角三角形」。第二步，分別利用正三角形三邊等長與等腰直角斜邊高為斜邊一半的性質找出關鍵線段。第三步，用畢氏定理收尾求出長邊或斜向對角線。</td><td>注意矩形交角為 60° 時，正三角形所對的邊一定是「較短邊」，另一邊必為其 √3 倍；不要把題幹給的較短邊誤配到 120° 鈍角等腰三角形的底邊上去。</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- Worked Reasoning + Pitfall Defense Radar (Balanced 2-Column Strip) -->
-  <div class="dual-strip">
-    <section class="work-card">
-      <h2><span class="sec-num">07</span>示範與推理</h2>
-      <p class="ex-prompt">菱形兩條對角線長 6 與 8 公分，求邊長及面積。</p>
-      <ol class="steps"><li><span class="recall-target">菱形對角線互相垂直平分，半長為 3 與 4，形成直角三角形。</span></li><li><span class="recall-target">邊長＝√(3²＋4²)＝5 公分。</span></li><li><span class="recall-target">面積為對角線乘積的一半：6×8÷2＝24 平方公分。</span></li></ol>
-    </section>
-    <section class="pitfall-card">
-      <h2><span class="sec-num">08</span>易錯避坑雷達</h2>
-      <p>對角線互相垂直的四邊形不一定是菱形（如鳶形）；對角線等長的四邊形不一定是矩形（如等腰梯形）。必須檢驗平分或垂直條件是否齊全。</p>
-      <p class="supp-tip"><strong>【防呆驗算檢核】</strong>對角線不等長，所以不是正方形；不要把 6 或 8 當成菱形的邊長。</p>
-      <div class="clinic-box">
-        <strong class="clinic-hd">【考場抓錯診所】四邊形 ABCD 的對角線 AC 與 BD 互相垂直，判斷它是否一定是菱形。</strong>
-        <p><strong>常見錯步：</strong>所以 ABCD 一定是菱形。</p>
-        <p><strong>診斷與正解：</strong>不一定是菱形。需要對角線「互相垂直且互相平分」才能判定：互相平分先得到平行四邊形，再加上垂直才是菱形。遇到「一定嗎」的題目，先試著找一個反例。</p>
-      </div>
-    </section>
-  </div>
-
-  <!-- Authentic 5-Step Exam Practice (Core Units) OR CAP Pattern Variation (Supplements) -->
-  <section class="full-section">
-    <h2><span class="sec-num">09</span>實戰典範例題與五步階梯詳解</h2>
-    <div class="exam-worked-box">
-      <p class="exam-worked-stem">【110 會考補考精選改編】菱形對角線垂直平分性質、周長與高綜合求解：已知菱形 ABCD 的兩條對角線長度分別為 AC ＝ 12 公分、BD ＝ 16 公分。請問此菱形 ABCD 的「周長」、「面積」以及「AB 邊與 CD 邊之間的垂直距離（高）」依序為何？</p>
-      <ul class="exam-worked-opts"><li><strong>(A)</strong> 周長 40 公分，面積 96 平方公分，兩對邊距離 9.6 公分</li><li><strong>(B)</strong> 周長 40 公分，面積 192 平方公分，兩對邊距離 19.2 公分</li><li><strong>(C)</strong> 周長 56 公分，面積 96 平方公分，兩對邊距離 8 公分</li><li><strong>(D)</strong> 周長 20 公分，面積 96 平方公分，兩對邊距離 4.8 公分</li></ul>
-      <details class="answer-panel">
-        <summary>✓ 正確答案（A）· 展開五步階梯詳解</summary>
-        <div class="answer-body">
-          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】四邊形 ABCD 為菱形（四邊等長，且對邊 AB ∥ CD），已知兩對角線全段長 <code class="supp-code">AC ＝ 12</code>、<code class="supp-code">BD ＝ 16</code>。要求周長、面積及平行對邊之間的垂直距離（高 h）。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱菱形性質（S-8-10）：
-1. 菱形兩條對角線「互相垂直且平分」，將菱形切成 4 個全等直角三角形，兩股分別為對角線的一半 <code class="supp-code">6</code> 與 <code class="supp-code">8</code>。
-2. 菱形面積雙公式：<code class="supp-code">面積 ＝ (AC × BD) ÷ 2 ＝ 邊長 AB × 高 h</code>。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
-1. 求邊長與周長：半對角線為 <code class="supp-code">12÷2 ＝ 6</code> 與 <code class="supp-code">16÷2 ＝ 8</code>，由畢氏定理得邊長 <code class="supp-code">AB ＝ √(6² ＋ 8²) ＝ 10</code> 公分；周長 <code class="supp-code">＝ 4 × 10 ＝ 40</code> 公分。
-2. 求面積：<code class="supp-code">面積 ＝ (12 × 16) ÷ 2 ＝ 96</code> 平方公分。
-3. 求兩對邊垂直距離 h：將菱形視為底為 <code class="supp-code">AB ＝ 10</code> 的平行四邊形，由 <code class="supp-code">10 × h ＝ 96</code> 解得 <code class="supp-code">h ＝ 9.6</code> 公分，三問全對唯選 (A)！</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
-• 選項 (B) 錯誤：對角線求面積時忘記除以 2 算成 <code class="supp-code">12 × 16 ＝ 192</code>。
-• 選項 (C) 錯誤：誤拿兩對角線和乘 2 當周長。
-• 選項 (D) 錯誤：周長只乘 2，且求高時多除了一次 2。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】「面積等積法」是貫穿國中幾何的萬能鑰匙：直角三角形用 <code class="supp-code">兩股積 ＝ 斜邊 × 斜邊高</code>；菱形用 <code class="supp-code">對角線積 ÷ 2 ＝ 邊長 × 平行邊距</code>！</li></ol>
-        </div>
-      </details>
-    </div>
-  </section>
-
-  <!-- Active Recall Self-Test + Myth Buster + Handwriting Lines + 1/3/7/14 Spaced Repetition -->
-  <section class="recall-section">
-    <h2><span class="sec-num">10</span>闔上筆記，試著回想（主動提取自測）</h2>
-    <ol class="questions">
-      <li>下列關於特殊四邊形對角線性質的敘述，何者正確？<ul class="options"><li>A．矩形的對角線必定互相垂直</li><li>B．菱形的對角線必定互相平分且垂直</li><li>C．梯形的對角線必定互相平分</li><li>D．平行四邊形的對角線長度必相等</li></ul></li><li>一個菱形的兩條對角線長度分別為 10 公分與 24 公分，此菱形的周長為多少公分？<ul class="options"><li>A．48 公分</li><li>B．52 公分</li><li>C．60 公分</li><li>D．68 公分</li></ul></li>
-      <li><strong>費曼遷移任務：</strong>列出平行四邊形、矩形、菱形與正方形四種圖形，畫表格比較它們的對角線是否具備「互相平分」、「長度相等」、「互相垂直」三項性質。</li>
-    </ol>
-    <div class="quick-myth-box">
-      <strong>⚡ 一句破迷思快問快答：</strong>平行四邊形兩對角線等長，就一定是正方形嗎？<br>
-      <span class="quiet">思考提示：找長與寬不同的反例。</span>
-    </div>
-    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
-    <details class="answer-panel">
-      <summary>參考解答與自評</summary>
-      <div class="answer-body">
-        <p><strong>第 1 題：</strong>B（菱形的對角線必定互相平分且垂直）。菱形四邊等長，其對角線具備互相垂直平分且平分內角的性質；矩形對角線等長但不一定垂直。</p><p><strong>第 2 題：</strong>B（52 公分）。菱形對角線互相垂直平分，半長分別為 5 與 12。由畢氏定理得邊長為 √(5²＋12²)＝13 公分，周長＝13×4＝52 公分。</p>
-        <p><strong>一句破迷思解答：</strong>長 4 寬 3 的矩形兩對角線都長 5，卻有兩種邊長。還須加上鄰邊相等才能確定是正方形。</p>
-        <p><strong>進階自測參考：</strong>已知圓 O 的半徑為 8 公分，圓周上三點 A、B、C 與圓心 O 恰好構成一個菱形 OABC。求 ∠ABC 的度數、對角線 AC 的長度與菱形 OABC 的面積。 ➔ 連接 OB：因 A、B、C 在圓上，OA ＝ OB ＝ OC ＝ 半徑 8；又 OABC 為菱形，故 AB ＝ BC ＝ OA ＝ OC ＝ 8。因此 △OAB 與 △OBC 皆為邊長 8 公分的正三角形！① ∠ABC ＝ ∠ABO ＋ ∠CBO ＝ 60° ＋ 60° ＝ 120°；② 菱形對角線垂直平分，AC ＝ 2 × (8 × √3/2) ＝ 8√3 公分；③ 菱形面積 ＝ (OB × AC) ÷ 2 ＝ (8 × 8√3) ÷ 2 ＝ 32√3 平方公分。</p>
-        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
-      </div>
-    </details>
+  <section class="recall-section" id="cap-prep">
+    <h2><span class="hn-sec">七</span>闔上筆記，試著回想<small>先寫，再看解答</small></h2>
+    <ol class="questions"><li>四邊形的對角線互相平分而且等長，它一定是什麼？還差什麼才是正方形？</li><li>下列關於特殊四邊形對角線性質的敘述，何者正確？<ul class="options"><li>(A) 矩形的對角線必定互相垂直</li><li>(B) 菱形的對角線必定互相平分且垂直</li><li>(C) 梯形的對角線必定互相平分</li><li>(D) 平行四邊形的對角線長度必相等</li></ul></li><li>一個菱形的兩條對角線長度分別為 10 公分與 24 公分，此菱形的周長為多少公分？<ul class="options"><li>(A) 48 公分</li><li>(B) 52 公分</li><li>(C) 60 公分</li><li>(D) 68 公分</li></ul></li><li>在等腰梯形 ABCD 中，AD ∥ BC、AB＝CD，兩條對角線 AC 與 BD 恰好互相垂直並相交於點 O。已知上底 AD＝6 公分、下底 BC＝14 公分，請求出此等腰梯形的高、面積以及單條對角線 AC 的長度。<ul class="options"><li>(A) 高 10 公分、面積 100 平方公分、AC ＝ 10 公分</li><li>(B) 高 20 公分、面積 200 平方公分、AC ＝ 20 公分</li><li>(C) 高 10 公分、面積 100 平方公分、AC ＝ 10√2 公分</li><li>(D) 高 8 公分、面積 80 平方公分、AC ＝ 8√2 公分</li></ul></li><li>列出平行四邊形、矩形、菱形與正方形四種圖形，畫表格比較它們的對角線是否具備「互相平分」、「長度相等」、「互相垂直」三項性質。<span class="quiet">（開放題，寫完請說明用了哪一條重點）</span></li></ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="sr-bar">
-      <span><strong>科學間隔複習追蹤（1 / 3 / 7 / 14 天）</strong> <small class="quiet screen-only" id="sr-status"></small></span>
-      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      <span>隔幾天再想一次，記得更久 <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="間隔複習紀錄">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> 第 1 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> 第 3 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> 第 7 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> 第 14 天</label>
       </div>
-      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ 第 1 天</span><span>□ 第 3 天</span><span>□ 第 7 天</span><span>□ 第 14 天</span></div>
     </div>
+    <details class="answer-panel">
+      <summary>參考解答</summary>
+      <ol class="answer-body"><li value="1">互相平分得到平行四邊形，再加上等長就是長方形。若對角線又互相垂直，才是正方形。</li><li value="2"><strong>(B)</strong>　菱形四邊等長，其對角線具備互相垂直平分且平分內角的性質；矩形對角線等長但不一定垂直。</li><li value="3"><strong>(B)</strong>　菱形對角線互相垂直平分，半長分別為 5 與 12。由畢氏定理得邊長為 √(5²＋12²)＝13 公分，周長＝13×4＝52 公分。</li><li value="4"><strong>(C)</strong>　因等腰梯形對稱且對角線 AC⊥BD，上下兩個三角形 △AOD 與 △BOC 均為 45°−45°−90° 的等腰直角三角形（即 OA＝OD、OB＝OC，且 ∠AOD＝∠BOC＝90°）。在等腰直角三角形中，斜邊上的高同時也是斜邊中線，長度恰為斜邊的一半：△AOD 的高為 6÷2＝3 公分，△BOC 的高為 14÷2＝7 公分，因此梯形總高 h＝3＋7＝10 公分。由梯形面積公式算得：(6＋14)×10÷2＝20×10÷2＝100 平方公分；同時在等腰直角 △AOD 與 △BOC 中，股長 OA＝6÷√2＝3√2、OC＝14÷√2＝7√2，相加得 AC＝OA＋OC＝10√2 公分。交叉驗算：因兩對角線互相垂直且等長，AC×BD÷2＝(10√2×10√2)÷2＝200÷2＝100 平方公分，與梯形面積公式結果完全相同，對應選項 (C)。<br><span class="quiet">留意：「等腰梯形＋對角線互相垂直」是會考級經典模型，這組條件隱藏著「高恰好等於兩底平均值 (上底＋下底)÷2」與「單條對角線＝高×√2」兩大結論，作圖時務必在交點 O 畫垂直兩底的高線看清兩個等腰直角三角形。</span></li></ol>
+    </details>
   </section>
 
-  <!-- Official 108 Curriculum Citations & Links -->
   <footer>
-    <p><strong>課綱依據</strong>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=42" target="_blank" rel="noopener">S-8-10（PDF 42 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=42" target="_blank" rel="noopener">S-8-11（PDF 42 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=13" target="_blank" rel="noopener">s-IV-8（PDF 13 頁）</a></p>
-
-    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/math-8" target="_blank" rel="noopener">均一｜8 年級數學</a> · 知行學院學霸講義 A4 主版（A3 版等比放大 141%）</p>
-    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/math-24">特殊四邊形與對角線幾何性質</a></p>
+    <p>課綱依據　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=42" target="_blank" rel="noopener">S-8-10（第 42 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=42" target="_blank" rel="noopener">S-8-11（第 42 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=13" target="_blank" rel="noopener">s-IV-8（第 13 頁）</a></p>
+    <p>延伸閱讀　<a href="https://www.junyiacademy.org/topics/math-8" target="_blank" rel="noopener">均一｜8 年級數學</a></p>
+    <p class="note-links screen-only">互動課程　<a href="../../#/lesson/math-24">特殊四邊形與對角線幾何性質</a></p>
   </footer>
 </article>
   <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">

@@ -1,5 +1,5 @@
 // scripts/build-curriculum-notes.mjs
-// Builds Textbook-Grade Large-Typography A4 Study Handouts (Web + PDF) AND
+// Builds figure-led A4 study handouts (Web + PDF) AND
 // Direct 141.4%-Enlarged A3 Portrait Editions (Web + PDF, 1:1 identical layout & pagination to A4).
 // Covers: 188 curriculum chapters + 44 MOE/Junyi completeness supplements = 232 complete study notes
 // across all 8 domains & 21 subjects, plus the CAP Question Patterns Guide (cap.html + cap-guide.pdf).
@@ -22,13 +22,8 @@ import { units, subjects, subjectById, unitById } from '../dist/curriculum.js';
 import { officialAlignment, officialSources } from '../dist/official-alignment-data.js';
 import { teachingTables } from '../dist/teaching.js';
 import { workedCases } from '../dist/worked-cases.js';
-import { getPublisherGuideForUnit } from '../dist/publisher-matrix.js';
-import { examTypesData } from '../dist/exam-types-data.js';
-import { unitWonderData } from '../dist/joyful-learning.js';
-import { supplements } from '../dist/supplements.js';
-import { getDiagram } from '../dist/diagrams.js';
+import { figures, svgOf } from '../dist/figures/index.js';
 import { getSubjectIconSVG } from '../dist/lesson-illustrations.js';
-import { cases as shortAnswerCases } from '../dist/short-answers.js';
 import { addedNotes } from './curriculum-note-supplements.mjs';
 import { capGroups, capPatterns } from './cap-note-patterns.mjs';
 import { capIndexUrl, capReferences, capYears } from './cap-note-sources.mjs';
@@ -42,24 +37,12 @@ const grades = { 7: '國一', 8: '國二', 9: '國三' };
 const semesters = [7, 8, 9].flatMap(grade => [1, 2].map(term => ({
   grade, term, key: `${grade}-${term}`, label: `${grades[grade]}${term === 1 ? '上' : '下'}學期`,
 })));
-const labelFor = { chapter: '核心章節講義', supplement: '課綱完整性補強' };
 const general = { label: '教育部十二年國教課綱總綱', url: 'https://edu.law.moe.gov.tw/LawContent.aspx?id=GL002057' };
 const learningGuideUrl = 'https://ies.ed.gov/ncee/WWC/PracticeGuide/1/Published';
 
-// Domain accent palettes (matched to notes.css for SVG diagrams)
-const domainColors = {
-  '語文': { accent: '#0f5c50', soft: '#e6f4f0', tint: '#f3faf8' },
-  '數學': { accent: '#184e77', soft: '#e7f2fa', tint: '#f3f9fd' },
-  '自然科學': { accent: '#1a6345', soft: '#e7f5ee', tint: '#f3faf6' },
-  '社會': { accent: '#7f431e', soft: '#f9eee6', tint: '#fdf7f3' },
-  '科技': { accent: '#2b4980', soft: '#eaf0fa', tint: '#f4f7fd' },
-  '藝術': { accent: '#6c3a6e', soft: '#f5ebf6', tint: '#fbf5fc' },
-  '健康與體育': { accent: '#14666b', soft: '#e6f5f6', tint: '#f2fbfb' },
-  '綜合活動': { accent: '#526124', soft: '#f0f5e3', tint: '#f8faf0' },
-};
-
-// Load prep-mastery per-subject enrichment (conceptContrasts, examSpectrum, capCount, clinic)
+// Load prep-mastery per-subject enrichment (capCount) and the deep-tutor explanations
 const prepMasteryByUnit = new Map();
+const deepByUnit = new Map();
 for (const s of subjects) {
   const p = path.join(distDir, 'prep-mastery', `${s.id}.json`);
   if (fsSync.existsSync(p)) {
@@ -68,6 +51,7 @@ for (const s of subjects) {
       prepMasteryByUnit.set(uid, data);
     }
   }
+  for (const [uid, data] of Object.entries(JSON.parse(fsSync.readFileSync(path.join(distDir, 'deep-tutor', `${s.id}.json`), 'utf8')))) deepByUnit.set(uid, data);
 }
 
 // Map CAP exam patterns to chapters
@@ -80,10 +64,10 @@ for (const pat of capPatterns) {
 }
 
 const guide = [
-  ['01 雙圖解建立骨架', '每章皆配「核心觀念圖解」＋「考場破題心智路線圖」兩大視覺圖表，先建立圖像直覺再讀細項。'],
-  ['02 易混辨析＋三版對照', '完整收錄全章重點表、易混觀念紅綠燈對照、康軒／翰林／南一三版焦點與深度補充判準表。'],
-  ['03 段考×會考題型全覽', '以舒適大字滿版卡片逐題拆解必考題型與破題 SOP，搭配實戰五步詳解與考場避坑雷達。'],
-  ['04 主動提取＋A4／A3 雙印', '內建遮蔽自測、寬敞手寫線與 1/3/7/14 天複習打卡；A3 版由 A4 等比放大 141%，大字超清晰。'],
+  ['先看圖', '每章從一張重新繪製的圖開始。圖上有 ①②③④，旁邊的文字用同樣的編號，一步一步帶你讀。'],
+  ['再懂理由', '例題的左邊寫步驟，右邊說為什麼可以這樣做。不必背流程，也知道下一步從哪裡來。'],
+  ['釐清想法', '把常見的誤會攤開來看，用反例和原因說清楚，並整理題目的線索適合哪一種方法。'],
+  ['自己想一次', '遮住重點、寫下答案，再對照解答。隔幾天重做一次，比連續重讀更容易記住。'],
 ];
 
 const research = [
@@ -136,327 +120,21 @@ const fmt = value => esc(value)
 const stripMd = value => String(value ?? '').replace(/\*\*/g, '').replace(/`/g, '').replace(/\s+/g, ' ').trim();
 const link = (url, label) => `<a href="${esc(url)}"${url.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${esc(label)}</a>`;
 
-// Truncate only on complete sentence/clause boundaries when a concise summary is needed inside SVG nodes
-function conciseText(raw, maxChars = 76) {
-  const s = stripMd(raw);
-  if (s.length <= maxChars) return s;
-  const sub = s.slice(0, maxChars);
-  const cut = Math.max(sub.lastIndexOf('。'), sub.lastIndexOf('；'), sub.lastIndexOf('，'), sub.lastIndexOf('、'));
-  if (cut >= Math.floor(maxChars * 0.55)) {
-    const out = sub.slice(0, cut + 1).replace(/[，、；]$/, '。');
-    return out;
-  }
-  return sub.trim() + '…';
-}
-
-function wrapSvgText(raw, maxUnits = 24, maxLines = 6) {
-  const text = stripMd(raw);
-  const tokens = text.match(/[A-Za-z0-9._%+-]+|[\s]|./gu) || [];
-  const weight = tok => [...tok].reduce((n, ch) => n + (/[\u3000-\u9fff\uff00-\uffef]/.test(ch) ? 2 : 1.08), 0);
-  const noLineStart = /^[。，、；：！？）」』】》〉.,;:!?\)]$/;
-  const lines = [];
-  let cur = '', u = 0;
-  for (const tok of tokens) {
-    const w = weight(tok);
-    if (u + w > maxUnits && cur.trim() && !(noLineStart.test(tok) && u + w <= maxUnits + 2.2)) {
-      lines.push(cur.trim());
-      if (lines.length === maxLines) {
-        const last = lines[maxLines - 1];
-        lines[maxLines - 1] = last.length > 2 ? last.slice(0, -1) + '…' : last + '…';
-        return lines;
-      }
-      cur = tok.trimStart();
-      u = weight(cur);
-    } else {
-      cur += tok;
-      u += w;
-    }
-  }
-  if (cur.trim() && lines.length < maxLines) lines.push(cur.trim());
-  return lines.length ? lines : [''];
-}
-
-// ============================================================================
-// FIGURE 1 FOR SUPPLEMENTS: Zero-Truncation Crisp 3-Pillar Concept Diagram SVG
-// ============================================================================
-function renderSupplementDiagramSVG(note) {
-  const domain = subjectById[note.subject]?.domain || '語文';
-  const dc = domainColors[domain] || domainColors['語文'];
-  const pts = note.points.slice(0, 3);
-  const palettes = [
-    { stroke: dc.accent, fill: dc.soft, text: dc.accent },
-    { stroke: '#1d5b8c', fill: '#e8f3fb', text: '#164972' },
-    { stroke: '#8c4c10', fill: '#fdf3e2', text: '#7d4108' },
-  ];
-
-  // ViewBox width 640 => 1 SVG unit ≈ 0.773pt on A4; 13px header ≈ 10pt, 12px body ≈ 9.3pt!
-  const parsed = pts.map(([term, meaning, use], i) => {
-    const tLines = wrapSvgText(term, 18, 2);
-    const mLines = wrapSvgText(meaning, 22, 8);
-    const uLines = wrapSvgText(`實例：${use}`, 23, 7);
-    const hdrH = tLines.length > 1 ? 46 : 34;
-    const bodyH = mLines.length * 18 + 14;
-    const useH = uLines.length * 16.5 + 14;
-    return { tLines, mLines, uLines, hdrH, bodyH, useH, totalH: hdrH + bodyH + useH + 14, c: palettes[i % 3] };
-  });
-
-  const cardH = Math.max(210, ...parsed.map(p => p.totalH));
-  const svgH = cardH + 26;
-  const cardW = 192;
-  const gap = 18;
-  const startX = 14;
-
-  const boxes = parsed.map((p, i) => {
-    const x = startX + i * (cardW + gap);
-    const mStartY = p.hdrH + 20;
-    const divY = p.hdrH + p.bodyH + 6;
-    const uStartY = divY + 19;
-    const midY = 13 + Math.round(cardH / 2);
-    const arrow = i < parsed.length - 1
-      ? `<path d="M ${x + cardW + 3} ${midY} L ${x + cardW + gap - 6} ${midY}" stroke="${p.c.stroke}" stroke-width="2.2" stroke-linecap="round"/><polygon points="${x + cardW + gap - 1},${midY} ${x + cardW + gap - 9},${midY - 5} ${x + cardW + gap - 9},${midY + 5}" fill="${p.c.stroke}"/>`
-      : '';
-    return `
-      <g transform="translate(${x}, 13)">
-        <rect width="${cardW}" height="${cardH}" rx="10" fill="#ffffff" stroke="${p.c.stroke}" stroke-width="1.6"/>
-        <rect width="${cardW}" height="${p.hdrH}" rx="10" fill="${p.c.fill}"/>
-        <rect y="${p.hdrH - 10}" width="${cardW}" height="10" fill="${p.c.fill}"/>
-        <text x="10" y="${p.tLines.length > 1 ? 18 : 22}" font-size="13" font-weight="800" fill="${p.c.text}">
-          ${p.tLines.map((ln, idx) => `<tspan x="10" dy="${idx === 0 ? 0 : 17}">${idx === 0 ? `0${i + 1} ` : ''}${esc(ln)}</tspan>`).join('')}
-        </text>
-        <text x="10" y="${mStartY}" font-size="12" fill="#162627">
-          ${p.mLines.map((ln, idx) => `<tspan x="10" dy="${idx === 0 ? 0 : 17.8}">${esc(ln)}</tspan>`).join('')}
-        </text>
-        <line x1="10" y1="${divY}" x2="${cardW - 10}" y2="${divY}" stroke="#cfdcd8" stroke-width="1" stroke-dasharray="3.5,2.5"/>
-        <text x="10" y="${uStartY}" font-size="11.2" fill="#3b5253">
-          ${p.uLines.map((ln, idx) => `<tspan x="10" dy="${idx === 0 ? 0 : 16.2}">${esc(ln)}</tspan>`).join('')}
-        </text>
-      </g>${arrow}`;
-  }).join('');
-
-  return `<div class="diagram-box">
-    <div class="diagram-header">
-      <div class="diagram-title-group">
-        <strong>${esc(note.title)} · 課綱核心架構圖解</strong>
-        <span class="subtle">三階概念拆解：辨識定義 ➔ 核心機制 ➔ 實例判準</span>
-      </div>
-    </div>
-    <div class="diagram-svg-wrap">
-      <svg class="concept-svg" viewBox="0 0 640 ${svgH}" width="100%" style="height:auto" role="img" aria-label="${esc(note.title)} 核心架構圖解" xmlns="http://www.w3.org/2000/svg">
-        <rect x="1" y="1" width="638" height="${svgH - 2}" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
-        ${boxes}
-      </svg>
-    </div>
-    <p class="diagram-caption">${esc(note.core)}</p>
-  </div>`;
-}
-
-// ============================================================================
-// FIGURE 2 FOR ALL 232 CHAPTERS: Exam-Solving Decision & Strategy Flowchart SVG
-// ============================================================================
-function renderExamFlowDiagramSVG(note) {
-  const domain = subjectById[note.subject]?.domain || '語文';
-  const dc = domainColors[domain] || domainColors['語文'];
-
-  // ViewBox width 640 => 13px header ≈ 10pt printed, 12px body ≈ 9.3pt printed!
-  const s1Text = conciseText(note.clues || `核心焦點：${note.points.slice(0, 3).map(p => p[0]).join('、')}`, 72);
-  const archLines = (note.schoolArchetypes || []).slice(0, 3).map((sa, idx) =>
-    `${idx + 1}. ${conciseText(sa.title, 34)}`
-  );
-  const s3Text = conciseText(note.strategy || `先依定義確認條件，再分步推導並核對單位與前提。`, 74);
-  const s4Text = conciseText(note.pitfall || '檢查符號、單位與限制條件，避免誤選誘答。', 72);
-
-  const l1 = wrapSvgText(s1Text, 36, 5);
-  const l2 = archLines.length ? archLines.flatMap(a => wrapSvgText(a, 36, 2)).slice(0, 6) : wrapSvgText(note.core, 36, 5);
-  const l3 = wrapSvgText(s3Text, 36, 5);
-  const l4 = wrapSvgText(s4Text, 36, 5);
-
-  const row1H = Math.max(104, Math.max(l1.length, l2.length) * 18.2 + 46);
-  const row2H = Math.max(104, Math.max(l3.length, l4.length) * 18.2 + 46);
-  const topY = 14;
-  const vGap = 24;
-  const row2Y = topY + row1H + vGap;
-  const svgH = row2Y + row2H + 14;
-
-  const boxW = 290;
-  const leftX = 14;
-  const rightX = 336;
-  const midGapX = leftX + boxW;
-  const row1MidY = topY + Math.round(row1H / 2);
-  const row2MidY = row2Y + Math.round(row2H / 2);
-
-  const drawBox = (x, y, h, num, title, lines, { stroke, fill, badgeBg, text }) => `
-    <g transform="translate(${x}, ${y})">
-      <rect width="${boxW}" height="${h}" rx="10" fill="#ffffff" stroke="${stroke}" stroke-width="1.6"/>
-      <rect width="${boxW}" height="32" rx="10" fill="${fill}"/>
-      <rect y="22" width="${boxW}" height="10" fill="${fill}"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="${badgeBg}"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">${num}</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="${text}">${esc(title)}</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        ${lines.map((ln, idx) => `<tspan x="11" dy="${idx === 0 ? 0 : 18}">${esc(ln)}</tspan>`).join('')}
-      </text>
-    </g>`;
-
-  const box1 = drawBox(leftX, topY, row1H, '01', '審題抓題眼（題幹關鍵訊號）', l1, {
-    stroke: dc.accent, fill: dc.soft, badgeBg: dc.accent, text: dc.accent,
-  });
-  const box2 = drawBox(rightX, topY, row1H, '02', '鎖定必考題型（段考 × 會考）', l2, {
-    stroke: '#1d588a', fill: '#e8f2fa', badgeBg: '#1d588a', text: '#16466f',
-  });
-  const box3 = drawBox(leftX, row2Y, row2H, '03', '核心破題路徑（出手 SOP）', l3, {
-    stroke: '#1c6b48', fill: '#e8f6ef', badgeBg: '#1c6b48', text: '#155237',
-  });
-  const box4 = drawBox(rightX, row2Y, row2H, '04', '紅燈避坑防線（必檢驗算）', l4, {
-    stroke: '#c97b1e', fill: '#fdf3e2', badgeBg: '#9a5208', text: '#7d4105',
-  });
-
-  const arrow12 = `<path d="M ${midGapX + 4} ${row1MidY} L ${rightX - 9} ${row1MidY}" stroke="${dc.accent}" stroke-width="2.2" stroke-linecap="round"/><polygon points="${rightX - 2},${row1MidY} ${rightX - 11},${row1MidY - 5} ${rightX - 11},${row1MidY + 5}" fill="${dc.accent}"/>`;
-  const midGapY = topY + row1H + Math.round(vGap / 2);
-  const arrow23 = `<path d="M ${rightX + Math.round(boxW / 2)} ${topY + row1H + 2} L ${rightX + Math.round(boxW / 2)} ${midGapY} L ${leftX + Math.round(boxW / 2)} ${midGapY} L ${leftX + Math.round(boxW / 2)} ${row2Y - 8}" fill="none" stroke="#1d588a" stroke-width="2" stroke-linejoin="round"/><polygon points="${leftX + Math.round(boxW / 2)},${row2Y - 2} ${leftX + Math.round(boxW / 2) - 5},${row2Y - 10} ${leftX + Math.round(boxW / 2) + 5},${row2Y - 10}" fill="#1d588a"/>`;
-  const arrow34 = `<path d="M ${midGapX + 4} ${row2MidY} L ${rightX - 9} ${row2MidY}" stroke="#c97b1e" stroke-width="2.2" stroke-linecap="round"/><polygon points="${rightX - 2},${row2MidY} ${rightX - 11},${row2MidY - 5} ${rightX - 11},${row2MidY + 5}" fill="#c97b1e"/>`;
-
-  return `<div class="diagram-box">
-    <div class="diagram-header">
-      <div class="diagram-title-group">
-        <strong>${esc(note.title)} · 考場解題四步心智路線圖</strong>
-        <span class="subtle">考場反射路徑：抓題眼 ➔ 分流題型 ➔ 套用破題策略 ➔ 避坑驗算</span>
-      </div>
-    </div>
-    <div class="diagram-svg-wrap">
-      <svg class="exam-flow-svg" viewBox="0 0 640 ${svgH}" width="100%" style="height:auto" role="img" aria-label="${esc(note.title)} 考場解題四步心智路線圖" xmlns="http://www.w3.org/2000/svg">
-        <rect x="1" y="1" width="638" height="${svgH - 2}" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
-        ${box1}${arrow12}${box2}${arrow23}${box3}${arrow34}${box4}
-      </svg>
-    </div>
-  </div>`;
-}
-
-function extractMnemonic(unitId) {
-  const raw = unitWonderData[unitId]?.mnemonic || '';
-  if (!raw) return '';
-  return raw.replace(/^[^：\n]*快樂秒殺口訣[^：\n]*[：:\n]?\s*/u, '').replace(/\s+/g, ' ').trim();
-}
-
-function cleanCompleteSentence(text, fallback) {
-  const s = stripMd(text);
-  if (!s) return fallback;
-  // Detect mid-sentence truncation from publisher-matrix (e.g., "...看到的細胞數通常" without terminal punctuation)
-  if (s.length > 50 && !/[。！？；」』）\.]$/.test(s)) {
-    const cut = Math.max(s.lastIndexOf('。'), s.lastIndexOf('；'), s.lastIndexOf('！'));
-    if (cut >= 18) return s.slice(0, cut + 1).replace(/；$/, '。');
-    return fallback;
-  }
-  return s.replace(/；$/, '。');
-}
-
-function extractPubFull(unit, worked) {
-  const pg = getPublisherGuideForUnit(unit);
-  const defaults = {
-    康軒: ['生活實境圖解導入', '著重具象情境觀察與基礎規則推演，適合先建立直覺影像。'],
-    翰林: ['定義邏輯嚴謹推演', '著重符號規範、雙向條件判準與正反實例對照。'],
-    南一: ['跨題圖表素養應用', '著重生活長文情境、圖表轉譯與多步驟遷移推理。'],
-  };
-  const clsMap = { 康軒: 'knsh', 翰林: 'hl', 南一: 'nani' };
-  if (!pg?.versions) {
-    return Object.entries(defaults).map(([p, [tag, desc]]) => ({ pub: p, cls: clsMap[p], tag, desc }));
-  }
-  return ['康軒', '翰林', '南一'].map(p => {
-    const v = pg.versions[p] || {};
-    let status = stripMd(v.chapterStatus || '')
-      .replace(/^本站建議[：:]/, '')
-      .replace(new RegExp(`^${p}\\s*`, 'g'), '')
-      .replace(new RegExp(`；${p}\\s*`, 'g'), '；')
-      .trim();
-    const style = stripMd(v.styleTag || '').replace(/^本站建議[：:]/, '').trim();
-    const fallbackDesc = p === '南一' && worked?.steps?.length
-      ? `解題思維鏈：${worked.steps.slice(0, 2).join(' ➔ ')}`
-      : defaults[p][1];
-    const desc = cleanCompleteSentence(v.coreFocus, fallbackDesc);
-    const tag = (status && !status.startsWith('依 108 課綱')) ? conciseText(status, 48) : (style || defaults[p][0]);
-    return { pub: p, cls: clsMap[p], tag, desc };
-  });
-}
-
-function extractPrepEnrichment(unitId) {
-  const pm = prepMasteryByUnit.get(unitId);
-  if (!pm) return { contrasts: [], capCount: 0, capSummary: '', midtermLabel: '', clinic: null };
-
-  const contrasts = (pm.prepBridge?.conceptContrasts || [])
-    .filter(c => c.concept && !c.concept.includes('基本直球題'))
-    .slice(0, 3)
-    .map(c => ({
-      concept: stripMd(c.concept),
-      difference: stripMd(c.difference),
-      example: stripMd(c.example),
-    }));
-
-  const capCount = Number(pm.capCount || 0);
-  let capSummary = '';
-  const rawCap = stripMd(pm.teachingDeepDive?.examSpectrum?.capFocus || '');
-  if (capCount > 0 && rawCap) {
-    // Keep concise first sentence (frequency + pass rate + representative official items)
-    const firstSentence = rawCap.split('。').filter(Boolean)[0] || '';
-    capSummary = conciseText(firstSentence, 155);
-  }
-
-  let midtermLabel = '';
-  const rawMid = stripMd(pm.teachingDeepDive?.examSpectrum?.midtermFocus || '');
-  const midMatch = rawMid.match(/對應([^（(。]+)/);
-  if (midMatch) midtermLabel = midMatch[1].trim();
-
-  const rawClinic = pm.studio?.clinic;
-  const clinic = rawClinic?.problem ? {
-    problem: stripMd(rawClinic.problem),
-    wrongStep: stripMd((rawClinic.work || [])[Math.max(0, (rawClinic.errorAt || 1) - 1)] || ''),
-    why: stripMd(rawClinic.why || ''),
-    fix: stripMd(rawClinic.fix || ''),
-  } : null;
-
-  return { contrasts, capCount, capSummary, midtermLabel, clinic };
-}
-
 // Build complete, richly enriched note objects for all 188 core units
 const baseNotes = units.map(unit => {
   const alignment = officialAlignment[unit.id];
   const worked = workedCases[unit.id];
-  const etFull = examTypesData[unit.id] || {};
-  const et = etFull.examType || {};
-  const supp = supplements[unit.id] || null;
-  const rows = teachingTables[unit.id]?.rows || [];
-  const prep = extractPrepEnrichment(unit.id);
-  const shortCase = shortAnswerCases[unit.id] || null;
-
   return {
-    id: unit.id,
-    title: unit.title,
-    subject: unit.subject,
-    grade: unit.grade,
-    term: unit.term,
-    kind: 'chapter',
+    id: unit.id, title: unit.title, subject: unit.subject, grade: unit.grade, term: unit.term, kind: 'chapter',
     sourceId: alignment.sourceId,
     refs: alignment.refs,
-    scope: alignment.scope,
     core: unit.concept,
-    clues: et.clues || '',
-    strategy: et.strategy || '',
-    frequency: et.frequency || '',
-    mnemonic: extractMnemonic(unit.id),
-    publishers: extractPubFull(unit, worked),
-    points: rows.map(row => row.map(c => String(c).trim())),
-    contrasts: prep.contrasts,
-    capCount: prep.capCount,
-    capSummary: prep.capSummary,
-    midtermLabel: prep.midtermLabel,
-    clinic: prep.clinic,
-    shortCase,
-    diagramHtml: getDiagram(unit) || '',
-    deepSupplement: supp,
-    schoolArchetypes: etFull.schoolExamArchetypes || [],
-    workedExample: etFull.workedExample || null,
+    points: (teachingTables[unit.id]?.rows || []).map(row => row.map(c => String(c).trim())),
+    capCount: Number(prepMasteryByUnit.get(unit.id)?.capCount || 0),
+    deep: deepByUnit.get(unit.id),
     capLinkedPatterns: capPatternsByChapter.get(unit.id) || [],
     example: worked.problem,
     steps: worked.steps,
-    check: worked.check,
     pitfall: unit.pitfall,
     questions: unit.questions,
     apply: unit.task,
@@ -490,80 +168,20 @@ const revisedNotes = {
 for (const note of baseNotes) Object.assign(note, revisedNotes[note.id]);
 
 // Build complete note objects for all 44 MOE/Junyi curriculum supplements
-const supplementNotes = addedNotes.map(note => {
-  const firstUnit = unitById[note.links[0]];
-  const codeList = note.refs.map(([code]) => code).join('、');
-  const linkedPats = capPatternsByChapter.get(note.id) || [];
-  const full = {
-    ...note,
-    kind: 'supplement',
-    sourceId: note.sourceId ?? officialAlignment[note.links[0]].sourceId,
-    refs: note.refs.map(([code, page, kind = '學習內容']) => ({ code, page, kind })),
-    clues: `核心課綱節點：${note.points.map(p => p[0]).join('、')}；題幹常出現與「${firstUnit?.title || note.title}」相連的條件判讀或變式計算。`,
-    strategy: `先辨識「${note.points[0][0]}」的前提條件，再結合「${note.points[1][0]}」與「${note.points[2][0]}」分步推理，最後代回原題核對單位與界線。`,
-    frequency: `對照均一教育平台與 108 課綱（${codeList}）之國中核心延伸補強節點`,
-    mnemonic: `三步串聯記憶：${note.points[0][0]} ➔ ${note.points[1][0]} ➔ ${note.points[2][0]}`,
-    publishers: [
-      { pub: '康軒', cls: 'knsh', tag: '情境圖解對照', desc: `銜接同冊「${firstUnit?.title || note.title}」，以生活情境與圖表導入「${note.points[0][0]}」核心觀察。` },
-      { pub: '翰林', cls: 'hl', tag: '定義判準比較', desc: `強調「${note.points[1][0]}」的嚴謹前提與雙向判準，釐清易混淆概念界線。` },
-      { pub: '南一', cls: 'nani', tag: '素養遷移實作', desc: `結合「${note.points[2][0]}」之跨題與生活應用，建議同步搭配均一平台對應單元檢核。` },
-    ],
-    contrasts: [],
-    capCount: linkedPats.reduce((n, p) => n + p.refs.length, 0),
-    capSummary: linkedPats.length
-      ? `對應歷屆會考高頻練法：${linkedPats.map(p => `「${p.title}」（${p.refs.length} 題參照）`).join('、')}。`
-      : '',
-    midtermLabel: '',
-    clinic: null,
-    shortCase: null,
-    deepSupplement: null,
-    capLinkedPatterns: linkedPats,
-    schoolArchetypes: [
-      {
-        code: '題型一',
-        examTiming: '段考基礎概念判別',
-        title: `${note.points[0][0]}：定義與情境直接應用`,
-        requiredKnowledge: `${note.points[0][1]}（例：${note.points[0][2]}）`,
-        sop: `先確認題幹前提是否符合「${note.points[0][0]}」，再套用對應規則與實例判準作答。`,
-      },
-      {
-        code: '題型二',
-        examTiming: '段考／會考進階比較',
-        title: `${note.points[1][0]}與${note.points[2][0]}整合判讀`,
-        requiredKnowledge: `${note.points[1][1]}；${note.points[2][1]}`,
-        sop: `將已知數據或文本線索對照表格條件，逐項比較異同並排除誘答選項。`,
-      },
-      {
-        code: '題型三',
-        examTiming: '素養推理與跨章遷移',
-        title: `${note.title}：綜合生活情境與反例辨識`,
-        requiredKnowledge: `${note.core}（銜接主單元「${firstUnit?.title || note.title}」，對應課綱 ${codeList}）。`,
-        sop: `依示範推理步驟分步拆解，最後核對前提、單位與適用界線，主動避開易錯陷阱。`,
-      },
-    ],
-    workedExample: null,
-    check: `三步防呆檢核：① 確認題幹條件對應哪一項課綱規則 ② 檢查單位、符號與前提邊界 ③ 代回原題驗證是否踩中上方陷阱。`,
-    questions: [{
-      prompt: note.prompt,
-      options: note.options || null,
-      answer: null,
-      explanation: note.answer,
-    }],
-    apply: note.apply || `請結合「${note.points[0][0]}」與「${note.points[1][0]}」，舉出一個生活或考題應用實例，並寫出判斷依據與檢核方式。`,
-  };
-  full.diagramHtml = renderSupplementDiagramSVG(full);
-  return full;
-});
+const supplementNotes = addedNotes.map(note => ({
+  ...note,
+  kind: 'supplement',
+  sourceId: note.sourceId ?? officialAlignment[note.links[0]].sourceId,
+  refs: note.refs.map(([code, page, kind = '學習內容']) => ({ code, page, kind })),
+  capCount: 0,
+  capLinkedPatterns: capPatternsByChapter.get(note.id) || [],
+  questions: [{ prompt: note.prompt, options: note.options || null, answer: null, explanation: note.answer }],
+}));
 
 const notes = [...baseNotes, ...supplementNotes].sort((a, b) =>
   a.grade - b.grade || a.term - b.term || subjects.indexOf(subjectById[a.subject]) - subjects.indexOf(subjectById[b.subject])
 );
 const noteById = new Map(notes.map(n => [n.id, n]));
-
-// Pre-render Figure 2 (Exam Decision Flowchart SVG) for all 232 notes
-for (const note of notes) {
-  note.examFlowHtml = renderExamFlowDiagramSVG(note);
-}
 
 const supplementsByUnit = new Map();
 for (const note of supplementNotes) {
@@ -585,7 +203,7 @@ function layout(title, body, { prefix = './', cssFile = 'notes.css', printOnly =
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="知行學院國中 108 課綱學霸重點講義（教科書級大字排版 × 雙視覺圖解 × 完整課綱與考題攻略），提供網頁版、A4 主版與 A3 等比放大版 PDF。">
+  <meta name="description" content="知行學院國中講義：每章一張主圖、逐步讀圖、附理由的例題與自測解答，提供網頁、A4 與 A3 放大版 PDF。">
   <title>${esc(title)}｜知行學院重點筆記</title>
   ${inlineCss ? `<style>${inlineCss}</style>` : `<link rel="stylesheet" href="${prefix}${cssFile}">`}
   ${printOnly ? '' : `<script src="${prefix}notes.js" defer></script>`}
@@ -599,235 +217,153 @@ ${body}
 function masthead(prefix) {
   return `<a class="skip screen-only" href="#main">跳到主要內容</a>
 <header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
-  <a class="brand" href="${prefix}../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a class="brand" href="${prefix}../"><span class="brand-dot">知</span><span>知行學院 · 講義</span></a>
   <a href="${prefix}index.html#catalog">章節目錄</a>
   <a href="${prefix}index.html#downloads">A4 / A3 整冊下載</a>
   <a href="${prefix}cap.html">會考題型總覽</a>
-  <a href="${prefix}index.html#sources">均一與課綱依據</a>
+  <a href="${prefix}index.html#sources">參考資料</a>
   <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
 </nav></header>`;
 }
 
 // ============================================================================
-// MASTER STUDY HANDOUT ARTICLE (A4 PRIMARY LAYOUT — DIRECTLY ENLARGED 141% FOR A3)
+// 講義本文：圖 → 讀圖步驟 → 重點 → 一步一步解題 → 想法釐清 → 選方法 → 自測
 // ============================================================================
+const CN = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十'];
+const SUBS = { ...Object.fromEntries([...'0123456789'].map((c, i) => [c, '₀₁₂₃₄₅₆₇₈₉'[i]])) };
+/** 只整理呈現方式（下標、箭頭、口號式標記），不改動內容。 */
+const tidy = raw => stripMd(raw)
+  .replace(/(?<=[A-Za-z])’(?=[A-Za-z]|\s|$)/g, "'")
+  .replace(/([A-Za-zα-ωΔ])_([0-9]+)(?![A-Za-z])/g, (_, a, n) => a + [...n].map(c => SUBS[c]).join(''))
+  .replace(/➔/g, '→').replace(/[⚡🔥💥]/gu, '')
+  .replace(/！！+/g, '！').replace(/作功/g, '做功').replace(/^(?:結論|迷思)?破解[：:]\s*/, '');
+/** 已有編號的步驟，去掉文字裡重複的「步驟一：」。 */
+const step = raw => say(tidy(raw).replace(/^[【（(]?(?:第\s*[一二三四五六七八九十\d]+\s*步|步驟\s*[一二三四五六七八九十\d]+)[】）)]?\s*[：:、,，]?\s*/, '').replace(/^（([^（）]+)）\s*[：:]/, '$1：'));
+const inner = raw => say(tidy(raw).replace(/「/g, '『').replace(/」/g, '』'));
+const model = raw => { const t = tidy(raw).replace(/（.*$/, ''); return [...t].length <= 18 ? `<strong>${say(t)}</strong><br>` : ''; };
+const say = value => esc(tidy(value)).replace(/([A-Za-zρτμ])_([\u4e00-\u9fffA-Za-z⊥∥]{1,4})(?![A-Za-z_])/g, '$1<sub>$2</sub>');
+
+function figureBlock(note) {
+  const f = figures[note.id];
+  return `<section class="hn-figure">
+    <h2>${esc(f.title)}</h2>
+    <p class="hn-intro">${say(f.intro)}</p>
+    <figure class="hn-plate">${svgOf(f)}</figure>
+    <ol class="hn-guide" aria-label="照著編號讀圖">${f.guide.map(([t, d], i) => `<li><span class="hn-no" aria-hidden="true">${i + 1}</span><p><strong>${say(t)}</strong>　<span class="recall-target">${say(d)}</span></p></li>`).join('')}</ol>
+    ${f.misread ? `<p class="hn-misread"><b>容易看成</b>${say(f.misread[0])}</p><p class="hn-misread is-right"><b>其實是</b>${say(f.misread[1])}</p>` : ''}
+  </section>`;
+}
+
+const answerItem = (n, body) => `<li value="${n}">${body}</li>`;
+
 function renderStudyNote(note, printOnly = false) {
   const subject = subjectById[note.subject];
   const source = note.sourceId === 'general' ? general : officialSources[note.sourceId];
   const semester = semesters.find(s => s.grade === note.grade && s.term === note.term);
   const resource = getResource(note);
   const related = supplementsByUnit.get(note.id) ?? [];
-  const scope = note.scope?.trim();
-  const codeSummary = note.refs.map(r => r.code).join(' · ');
+  const f = figures[note.id];
+  const deep = note.deep;
+  const cap = note.capLinkedPatterns?.[0] || null;
+  let sec = 0;
+  const h = (title, hint = '') => `<h2><span class="hn-sec">${CN[sec++]}</span>${title}${hint ? `<small>${hint}</small>` : ''}</h2>`;
+  const figureHtml = figureBlock(note).replace(/<h2>(.*?)<\/h2>/, (_, t) => h(t, '先看圖，再照編號讀'));
+  const [wProblem, ...wRest] = f.worked, wCheck = wRest.pop();
+  const full = deep?.fadedLadder?.fullExample;
+  const challenge = deep?.fadedLadder?.challenge;
 
-  // Clean sequential section counter (01, 02, 03...)
-  let secIdx = 0;
-  const nextSec = () => String(++secIdx).padStart(2, '0');
-
-  const firstCapPattern = note.capLinkedPatterns?.[0] || null;
+  // 自測題與解答
+  const qs = [], as = [];
+  const add = (q, a) => { qs.push(`<li>${q}</li>`); as.push(answerItem(qs.length, a)); };
+  const optionList = opts => `<ul class="options">${opts.map((o, i) => `<li>(${'ABCD'[i]}) ${say(o)}</li>`).join('')}</ul>`;
+  add(say(f.ask[0]), say(f.ask[1]));
+  for (const q of note.questions) {
+    add(`${say(q.prompt)}${q.options ? optionList(q.options) : ''}`, `${q.options && Number.isInteger(q.answer) ? `<strong>(${'ABCD'[q.answer]})</strong>　` : ''}${say(q.explanation)}`);
+  }
+  if (challenge) {
+    add(`${say(challenge.stem)}${optionList(challenge.options)}`, `<strong>(${'ABCD'[challenge.answer]})</strong>　${challenge.steps.map(step).join('')}${challenge.trapAlert ? `<br><span class="quiet">留意：${say(challenge.trapAlert)}</span>` : ''}`);
+  } else if (cap) {
+    add(say(cap.prompt), `${say(cap.answer)}<br><span class="quiet">留意：${say(cap.trap)}</span>`);
+  }
 
   return `<article class="note" data-note-id="${esc(note.id)}" data-domain="${esc(subject.domain)}">
-  <!-- Editorial Header -->
   <header class="note-head">
-    <div class="note-head-icon">${getSubjectIconSVG(note.subject, 52)}</div>
     <div class="note-head-text">
-      <div class="note-head-meta">
-        <span class="metadata">${esc(subject.domain)}領域 · ${esc(subject.name)} · ${semester.label}</span>
-        <span class="pill${note.kind === 'supplement' ? ' supp' : ''}">${labelFor[note.kind]}</span>
-        ${codeSummary ? `<span class="pill">108 課綱 ${esc(codeSummary)}</span>` : ''}
-        ${note.capCount > 0 ? `<span class="pill cap-hot">🔥 會考近七年 ${note.capCount} 題</span>` : ''}
-      </div>
+      <p class="metadata">${esc(subject.name)}　${semester.label}${note.kind === 'supplement' ? '　課綱補強' : ''}${note.capCount > 0 ? `　近七年會考 ${note.capCount} 題` : ''}</p>
       <h1>${esc(note.title)}</h1>
-      <p class="core"><strong class="core-tag">核心直覺｜</strong>${fmt(note.core)}</p>
+      <p class="core">${say(note.core)}</p>
     </div>
+    <div class="note-head-icon">${getSubjectIconSVG(note.subject, 52)}</div>
   </header>
 
-  <!-- Learning Outpost: Symmetric 2-Column Cue & Mnemonic Strip -->
-  <div class="prep-strip" aria-label="康乃爾提取線索與記憶口訣">
-    <div class="prep-box">
-      <div class="prep-box-label">▸ 康乃爾提取線索・考場題眼</div>
-      <p>${fmt(note.clues || `核心焦點：${note.points.map(p => p[0]).join('、')}`)}</p>
-    </div>
-    <div class="prep-box mnemonic-box">
-      <div class="prep-box-label">★ 學霸記憶口訣錨點</div>
-      <p><span class="recall-target">${fmt(note.mnemonic || note.strategy)}</span></p>
-    </div>
-  </div>
+  ${figureHtml}
 
-  <!-- FIGURE 1: Concept Structure Visual Diagram -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">${nextSec()}</span>視覺結構圖解（圖 1：建立核心直覺）</h2>
-    ${note.diagramHtml}
+  <section class="hn-worked">
+    ${h('看著圖，解一題')}
+    <p class="hn-problem">${say(wProblem)}</p>
+    <ol class="steps">${wRest.map(s => `<li><span class="recall-target">${say(s)}</span></li>`).join('')}</ol>
+    <p class="hn-check"><b>回頭檢查</b>${say(wCheck)}</p>
   </section>
 
-  <!-- Core Knowledge Comparison Table + Concept Contrasts -->
-  <section class="note-section">
-    <h2><span class="sec-num">${nextSec()}</span>章節核心重點完整比較表<span class="sec-subtitle">108 課綱關鍵定義 × 課本實例</span></h2>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:21%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:34%;">課本實例與應用</th></tr></thead>
-        <tbody>
-          ${note.points.map(([term, meaning, use]) => `<tr><th scope="row">${fmt(term)}</th><td><span class="recall-target">${fmt(meaning)}</span></td><td><span class="recall-target">${fmt(use)}</span></td></tr>`).join('')}
-        </tbody>
-      </table>
-    </div>
-
-    ${note.contrasts?.length ? `<div class="contrast-block">
-      <div class="contrast-title">▲ 易混觀念紅綠燈辨析（考場最常搞混的成對概念）</div>
-      <div class="note-table-wrap">
-        <table class="note-table contrast-table">
-          <thead><tr><th style="width:23%;">易混成對概念</th><th style="width:45%;">關鍵分界與辨析</th><th style="width:32%;">經典對照實例</th></tr></thead>
-          <tbody>
-            ${note.contrasts.map(c => `<tr><th scope="row">${fmt(c.concept)}</th><td><span class="recall-target">${fmt(c.difference)}</span></td><td><span class="recall-target">${fmt(c.example)}</span></td></tr>`).join('')}
-          </tbody>
-        </table>
-      </div>
-    </div>` : ''}
+  <section>
+    ${h('重點整理', '規則、意思與例子')}
+    <table class="note-table">
+      <thead><tr><th style="width:20%">項目</th><th style="width:44%">規則與意思</th><th>例子</th></tr></thead>
+      <tbody>${note.points.map(([term, meaning, use]) => `<tr><th scope="row">${say(term)}</th><td><span class="recall-target">${say(meaning)}</span></td><td>${say(use)}</td></tr>`).join('')}</tbody>
+    </table>
   </section>
 
-  <!-- 3-Publisher Comparison Horizontal Matrix -->
-  <section class="note-section pub-section">
-    <h2><span class="sec-num">${nextSec()}</span>康軒 · 翰林 · 南一 三版教材焦點對照</h2>
-    <div class="note-table-wrap">
-      <table class="note-table pub-table">
-        <thead><tr><th style="width:28%;">版本與編排焦點</th><th style="width:72%;">課本切入重點與學習提醒</th></tr></thead>
-        <tbody>
-          ${note.publishers.map(p => `<tr><td><span class="pub-badge ${p.cls}">${esc(p.pub)}</span><span class="pub-tag">${esc(p.tag)}</span></td><td>${esc(p.desc)}</td></tr>`).join('')}
-        </tbody>
-      </table>
-    </div>
+  <section>
+    ${h('示範與推理', full ? '左邊寫步驟，右邊說理由' : '一步一步寫出理由')}
+    ${full ? `<p class="hn-problem">${say(full.problem)}</p>
+    <table class="note-table hn-steps">
+      <thead><tr><th style="width:52%">步驟</th><th>為什麼可以這樣做</th></tr></thead>
+      <tbody>${full.steps.map((s, i) => `<tr><td><b class="hn-step-no">${i + 1}</b>${step(s.step)}</td><td><span class="recall-target">${say(s.why)}</span></td></tr>`).join('')}</tbody>
+    </table>
+    ${full.takeaway ? `<p class="hn-check"><b>帶走一句</b>${say(full.takeaway)}</p>` : ''}`
+    : `<p class="hn-problem">${say(note.example)}</p>
+    <ol class="steps">${note.steps.map(s => `<li><span class="recall-target">${say(s)}</span></li>`).join('')}</ol>`}
   </section>
 
-  <!-- Deep Supplement & Boundary Verification Table (Core Units) -->
-  ${note.deepSupplement ? `<section class="full-section">
-    <h2><span class="sec-num">${nextSec()}</span>深度補充與邊界檢核：${esc(note.deepSupplement.title)}</h2>
-    <ul class="deep-points">
-      ${note.deepSupplement.points.map(p => `<li>${fmt(p)}</li>`).join('')}
-    </ul>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
-        <tbody>
-          ${note.deepSupplement.rows.map(r => `<tr><th scope="row">${fmt(r[0])}</th><td><span class="recall-target">${fmt(r[1])}</span></td><td><span class="recall-target">${fmt(r[2])}</span></td></tr>`).join('')}
-        </tbody>
-      </table>
-    </div>
+  <section class="hn-myths">
+    ${h(deep ? '常見的想法，哪裡不對' : '容易弄錯的地方')}
+    ${deep ? deep.refutations.slice(0, 3).map(r => `<div class="hn-myth"><h3>${inner(r.myth)}</h3><p>${say(r.counterexample)}</p><p class="hn-why"><b>原因</b>${say(r.mechanism)}</p></div>`).join('') : ''}
+    <p class="hn-reminder"><b>本章提醒</b>${say(note.pitfall)}</p>
+  </section>
+
+  ${deep ? `<section>
+    ${h('遇到題目，怎麼選方法', '從題目的線索開始')}
+    <table class="note-table hn-choose">
+      <thead><tr><th style="width:27%">題目這樣說</th><th style="width:43%">可以這樣做</th><th>別和什麼弄混</th></tr></thead>
+      <tbody>${deep.decisionTree.slice(0, 4).map(d => `<tr><th scope="row">${say(d.trigger)}</th><td>${model(d.model)}${say(d.steps)}</td><td>${say(d.distinguish)}</td></tr>`).join('')}</tbody>
+    </table>
+  </section>` : cap ? `<section>
+    ${h('遇到題目，怎麼選方法', esc(cap.title))}
+    <p><b>題目的線索</b>　${say(cap.clue)}</p>
+    <ol class="steps">${cap.steps.map(s => `<li>${say(s)}</li>`).join('')}</ol>
   </section>` : ''}
 
-  <!-- FIGURE 2: Exam-Solving Decision & Strategy Flowchart SVG -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">${nextSec()}</span>考場破題心智路線圖（圖 2：題型分流與解題決策）</h2>
-    ${note.examFlowHtml}
-  </section>
-
-  <!-- School Midterm & CAP Exam Archetypes (Full-Width Stacked Cards) -->
-  <section class="full-section" id="cap-prep">
-    <h2><span class="sec-num">${nextSec()}</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
-    ${(note.frequency || note.capSummary || note.strategy) ? `<div class="exam-radar-bar">
-      ${note.frequency ? `<p><strong>【命題定位】</strong>${esc(note.frequency)}${note.midtermLabel ? `（${esc(note.midtermLabel)}）` : ''}</p>` : ''}
-      ${note.capSummary ? `<p><strong>【會考實況】</strong>${esc(note.capSummary)}</p>` : ''}
-      ${note.strategy ? `<p><strong>【核心破題心法】</strong><span class="recall-target">${fmt(note.strategy)}</span></p>` : ''}
-    </div>` : ''}
-    <div class="archetype-stack">
-      ${note.schoolArchetypes.map(sa => `<div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">${esc(sa.code)}</span>
-          <strong class="arch-title">${fmt(sa.title)}</strong>
-          <span class="arch-timing">${esc(sa.examTiming)}</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>${fmt(sa.requiredKnowledge)}</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">${fmt(sa.sop)}</span></p>
-      </div>`).join('')}
-    </div>
-  </section>
-
-  <!-- Worked Reasoning + Pitfall Defense Radar (Balanced 2-Column Strip) -->
-  <div class="dual-strip">
-    <section class="work-card">
-      <h2><span class="sec-num">${nextSec()}</span>示範與推理</h2>
-      <p class="ex-prompt">${fmt(note.example)}</p>
-      <ol class="steps">${note.steps.map(step => `<li><span class="recall-target">${fmt(step)}</span></li>`).join('')}</ol>
-    </section>
-    <section class="pitfall-card">
-      <h2><span class="sec-num">${nextSec()}</span>易錯避坑雷達</h2>
-      <p>${fmt(note.pitfall)}</p>
-      ${note.check ? `<p class="supp-tip"><strong>【防呆驗算檢核】</strong>${fmt(note.check)}</p>` : ''}
-      ${note.clinic ? `<div class="clinic-box">
-        <strong class="clinic-hd">【考場抓錯診所】${fmt(note.clinic.problem)}</strong>
-        ${note.clinic.wrongStep ? `<p><strong>常見錯步：</strong>${fmt(note.clinic.wrongStep)}</p>` : ''}
-        <p><strong>診斷與正解：</strong>${fmt(note.clinic.fix)}</p>
-      </div>` : ''}
-    </section>
-  </div>
-
-  <!-- Authentic 5-Step Exam Practice (Core Units) OR CAP Pattern Variation (Supplements) -->
-  ${note.workedExample ? `<section class="full-section">
-    <h2><span class="sec-num">${nextSec()}</span>實戰典範例題與五步階梯詳解</h2>
-    <div class="exam-worked-box">
-      <p class="exam-worked-stem">${fmt(note.workedExample.title)}：${fmt(note.workedExample.stem)}</p>
-      <ul class="exam-worked-opts">${note.workedExample.options.map((opt, idx) => `<li><strong>(${'ABCD'[idx]})</strong> ${fmt(opt)}</li>`).join('')}</ul>
-      <details class="answer-panel"${printOnly ? ' open' : ''}>
-        <summary>✓ 正確答案（${'ABCD'[note.workedExample.answer]}）· 展開五步階梯詳解</summary>
-        <div class="answer-body">
-          <ol class="exam-steps-list">${note.workedExample.steps.map(st => `<li>${fmt(st)}</li>`).join('')}</ol>
-        </div>
-      </details>
-    </div>
-  </section>` : firstCapPattern ? `<section class="full-section">
-    <h2><span class="sec-num">${nextSec()}</span>會考高頻變式演練：${esc(firstCapPattern.title)}</h2>
-    <div class="exam-worked-box">
-      <p class="exam-worked-stem">【原創會考變式】${fmt(firstCapPattern.prompt)}</p>
-      <p style="margin-bottom:.45rem;"><strong>解題檢核線索：</strong>${esc(firstCapPattern.clue)}</p>
-      <ol class="steps">${firstCapPattern.steps.map(st => `<li><span class="recall-target">${fmt(st)}</span></li>`).join('')}</ol>
-      <details class="answer-panel"${printOnly ? ' open' : ''}>
-        <summary>✓ 展開變式詳解與避錯提醒</summary>
-        <div class="answer-body">
-          <p><strong>參考解析：</strong>${fmt(firstCapPattern.answer)}</p>
-          <p><strong>考場避錯：</strong>${fmt(firstCapPattern.trap)}</p>
-        </div>
-      </details>
-    </div>
-  </section>` : ''}
-
-  <!-- Active Recall Self-Test + Myth Buster + Handwriting Lines + 1/3/7/14 Spaced Repetition -->
-  <section class="recall-section">
-    <h2><span class="sec-num">${nextSec()}</span>闔上筆記，試著回想（主動提取自測）</h2>
-    <ol class="questions">
-      ${note.questions.map(q => `<li>${fmt(q.prompt)}${q.options ? `<ul class="options">${q.options.map((option, i) => `<li>${'ABCD'[i]}．${fmt(option)}</li>`).join('')}</ul>` : ''}</li>`).join('')}
-      ${note.apply ? `<li><strong>費曼遷移任務：</strong>${fmt(note.apply)}</li>` : ''}
-    </ol>
-    ${note.shortCase ? `<div class="quick-myth-box">
-      <strong>⚡ 一句破迷思快問快答：</strong>${fmt(note.shortCase[0])}<br>
-      <span class="quiet">思考提示：${fmt(note.shortCase[1])}</span>
-    </div>` : ''}
-    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
-    <details class="answer-panel"${printOnly ? ' open' : ''}>
-      <summary>參考解答與自評</summary>
-      <div class="answer-body">
-        ${note.questions.map((q, idx) => `<p><strong>第 ${idx + 1} 題：</strong>${q.options && Number.isInteger(q.answer) ? `${'ABCD'[q.answer]}（${fmt(q.options[q.answer])}）。` : ''}${fmt(q.explanation)}</p>`).join('')}
-        ${note.shortCase ? `<p><strong>一句破迷思解答：</strong>${fmt(note.shortCase[2])}</p>` : ''}
-        ${note.deepSupplement?.task ? `<p><strong>進階自測參考：</strong>${fmt(note.deepSupplement.task)} ➔ ${fmt(note.deepSupplement.answer)}</p>` : ''}
-        ${note.apply ? `<p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>` : ''}
-      </div>
-    </details>
+  <section class="recall-section" id="cap-prep">
+    ${h('闔上筆記，試著回想', '先寫，再看解答')}
+    <ol class="questions">${qs.join('')}${note.apply ? `<li>${say(note.apply)}<span class="quiet">（開放題，寫完請說明用了哪一條重點）</span></li>` : ''}</ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="sr-bar">
-      <span><strong>科學間隔複習追蹤（1 / 3 / 7 / 14 天）</strong> <small class="quiet screen-only" id="sr-status"></small></span>
-      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      <span>隔幾天再想一次，記得更久 <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="間隔複習紀錄">
+        ${[['d1', '第 1 天'], ['d3', '第 3 天'], ['d7', '第 7 天'], ['d14', '第 14 天']].map(([k, t]) => `<label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="${k}"> ${t}</label>`).join('')}
       </div>
-      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ 第 1 天</span><span>□ 第 3 天</span><span>□ 第 7 天</span><span>□ 第 14 天</span></div>
     </div>
+    <details class="answer-panel"${printOnly ? ' open' : ''}>
+      <summary>參考解答</summary>
+      <ol class="answer-body">${as.join('')}</ol>
+    </details>
   </section>
 
-  <!-- Official 108 Curriculum Citations & Links -->
   <footer>
-    <p><strong>課綱依據</strong>　${link(source.url, source.label)}${note.refs.length ? `　${note.refs.map(ref => link(`${source.url}#page=${ref.page}`, `${ref.code}（PDF ${ref.page} 頁）`)).join('、')}` : ''}</p>
-    ${scope ? `<p><strong>國中課綱範圍</strong>　${esc(scope)}</p>` : ''}
-    <p><strong>均一／官方延伸資源</strong>　${resource ? link(resource[1], resource[0]) : '教育部 108 課綱'} · 知行學院學霸講義 A4 主版（A3 版等比放大 141%）${printOnly ? ` · ${link(`${rootUrl}notes/chapters/${note.id}.html`, '線上互動版')} · ${link(`${rootUrl}notes/a3/${note.id}.html`, 'A3 放大版')}` : ''}</p>
-    ${printOnly ? '' : `<p class="note-links screen-only"><strong>完整互動教學頁</strong>　${note.links.map(id => link(`../../#/lesson/${id}`, unitById[id].title)).join('、')}${related.length ? ` ｜ <strong>相關課綱補強</strong>　${related.map(item => link(`./${item.id}.html`, item.title)).join('、')}` : ''}</p>`}
+    <p>課綱依據　${link(source.url, source.label)}${note.refs.length ? `　${note.refs.map(ref => link(`${source.url}#page=${ref.page}`, `${ref.code}（第 ${ref.page} 頁）`)).join('、')}` : ''}</p>
+    <p>延伸閱讀　${resource ? link(resource[1], resource[0]) : link(general.url, general.label)}${printOnly ? `　${link(`${rootUrl}notes/chapters/${note.id}.html`, '本章線上版')}` : ''}</p>
+    ${printOnly ? '' : `<p class="note-links screen-only">互動課程　${note.links.map(id => link(`../../#/lesson/${id}`, unitById[id].title)).join('、')}${related.length ? `<br>相關補強　${related.map(item => link(`./${item.id}.html`, item.title)).join('、')}` : ''}</p>`}
   </footer>
 </article>`;
 }
@@ -874,8 +410,8 @@ function capPage() {
     <p class="lede">先找題幹線索，確認出手條件，自己做一道變式，再回正式題本驗證會不會遷移。</p>
     <p class="metadata">${capPatterns.length} 種練法 · ${linkedChapterCount} 份章節筆記已連結 · ${capReferences.size} 筆正式試題參照</p>
     <div class="actions cap-intro-actions">
-      <a class="button" download href="./pdf/cap-guide.pdf">⬇ 下載會考題型 A4 PDF</a>
-      <a class="button outline" download href="./pdf-a3/cap-guide.pdf">⬇ 下載會考題型 A3 放大版 PDF</a>
+      <a class="button" download href="./pdf/cap-guide.pdf">下載 A4 PDF</a>
+      <a class="button outline" download href="./pdf-a3/cap-guide.pdf">下載 A3 PDF</a>
       <a class="button outline" href="#papers">依年份找題本與答案</a>
     </div>
     <p class="quiet">參照為代表題目及寫作題本。解題步驟、變式與答法由本站編寫，依題本的完整題組、圖表和錄音作答。</p>
@@ -888,7 +424,7 @@ function capPage() {
     <ul>${capYears.map(y => `<li><strong>${y.year} 年會考：</strong>${y.items.map(f => link(`../${f.pdf}`, f.label)).join(' · ')} · ${link(`../${y.answers}`, '參考答案')} · ${link(`../${y.notes}`, '試題說明')}</li>`).join('')}</ul>
   </section>
 </main>
-<footer class="site-footer shell">知行學院｜民國 109–115 年國中教育會考題型與變式演練（A4 主版 ＋ A3 141% 放大版）</footer>`, { prefix: './', cssFile: 'notes.css' });
+<footer class="site-footer shell">知行學院｜民國 109–115 年國中教育會考題型與變式演練</footer>`, { prefix: './', cssFile: 'notes.css' });
 }
 
 function renderCapGuidePrintHtml() {
@@ -909,15 +445,15 @@ function a4ChapterPage(note) {
   const next = idx >= 0 && idx < sameSubject.length - 1 ? sameSubject[idx + 1] : null;
   const subject = subjectById[note.subject];
 
-  return layout(`${note.title}（A4 學霸重點講義）`, `${masthead(prefix)}
+  return layout(`${note.title}講義`, `${masthead(prefix)}
 <main id="main" class="shell note-shell">
   <div class="note-toolbar screen-only">
     <div class="actions">
-      <a class="button" download href="../pdf/${note.id}.pdf">⬇ 下載 A4 重點講義 PDF</a>
-      <a class="button outline" href="../a3/${note.id}.html">🔍 切換 A3 放大版（141%）</a>
-      <a class="button outline" download href="../pdf-a3/${note.id}.pdf">⬇ 下載 A3 放大版 PDF</a>
-      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
-      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+      <a class="button" download href="../pdf/${note.id}.pdf">下載 A4 PDF</a>
+      <a class="button outline" href="../a3/${note.id}.html">看 A3 放大版</a>
+      <a class="button outline" download href="../pdf-a3/${note.id}.pdf">下載 A3 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>遮住重點</button>
+      <button class="button outline" type="button" id="print-note" hidden>列印</button>
     </div>
     <a href="../index.html?subject=${note.subject}#catalog" class="quiet">← 回${esc(subject.name)}目錄</a>
   </div>
@@ -938,20 +474,17 @@ function a3ChapterPage(note) {
   const next = idx >= 0 && idx < sameSubject.length - 1 ? sameSubject[idx + 1] : null;
   const subject = subjectById[note.subject];
 
-  return layout(`${note.title}（A3 等比放大版講義）`, `${masthead(prefix)}
+  return layout(`${note.title}講義（A3 放大版）`, `${masthead(prefix)}
 <main id="main" class="a3-shell">
   <div class="note-toolbar screen-only">
     <div class="actions">
-      <a class="button" download href="../pdf-a3/${note.id}.pdf">⬇ 下載 A3 放大版 PDF</a>
-      <a class="button outline" href="../chapters/${note.id}.html">📄 切換 A4 標準版</a>
-      <a class="button outline" download href="../pdf/${note.id}.pdf">⬇ 下載 A4 PDF</a>
-      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
-      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A3 放大版</button>
+      <a class="button" download href="../pdf-a3/${note.id}.pdf">下載 A3 PDF</a>
+      <a class="button outline" href="../chapters/${note.id}.html">看 A4 版</a>
+      <a class="button outline" download href="../pdf/${note.id}.pdf">下載 A4 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>遮住重點</button>
+      <button class="button outline" type="button" id="print-note" hidden>列印</button>
     </div>
     <a href="../index.html?subject=${note.subject}#catalog" class="quiet">← 回${esc(subject.name)}目錄</a>
-  </div>
-  <div class="a3-scale-notice screen-only">
-    <span><strong>🔍 A3 等比放大版（297 × 420 mm）</strong>｜直接將 A4 完整講義無損放大 141.4%，分頁結構與圖表比例 100% 一致，字體更大、留白更寬敞，適合教室投影、大紙手寫筆記與護眼閱讀。</span>
   </div>
   ${renderStudyNote(note, false)}
   <nav class="chapter-seq-nav screen-only" aria-label="同科目 A3 上下章導覽">
@@ -979,56 +512,48 @@ function renderRow(note) {
 }
 
 function indexPage() {
-  return layout('國中 108 課綱學霸重點講義（網頁版 / A4 主版 & A3 141% 放大版 PDF）', `${masthead('./')}
+  return layout('國中各科講義', `${masthead('./')}
 <main id="main" class="shell">
   <header class="intro">
-    <p class="overline">臺灣十二年國教 108 課綱 × 學霸筆記講義編排 × 雙視覺圖解 × A4／A3 大字好讀版</p>
-    <h1>國中課綱重點筆記與學霸講義</h1>
-    <p class="lede">以最易讀的 <strong>A4 教科書級大字版面（10.5pt 正文、每章至少 2 頁＋雙原生 SVG 圖解）</strong>為主體，完整編排 108 課綱定義、易混觀念紅綠燈辨析、康軒／翰林／南一三版焦點、段考×會考必考題型與破題 SOP、實戰五步詳解與主動提取自測。<strong>A3 版本則將 A4 講義直接等比放大 141.4%（297×420mm）</strong>，確保大字護眼與寬敞手寫空間，絕不擠字壓縮。</p>
-    <div class="hero-stats">
-      <span class="pill">八大領域 · ${subjects.length} 門科目</span>
-      <span class="pill">${baseNotes.length} 核心章節 ＋ ${addedNotes.length} 課綱補強 ＝ ${notes.length} 份完整講義</span>
-      <span class="pill">雙規格下載：A4 教科書大字版 ＋ A3 等比放大 141% PDF</span>
-      <span class="progress-pill" id="notes-progress-pill" hidden></span>
-    </div>
+    <h1>國中各科講義</h1>
+    <p class="lede">${baseNotes.length} 章課程和 ${addedNotes.length} 份課綱補強，每份都從一張圖講起，接著說明重點、示範解題、釐清常見的誤會，最後留給你自己回想。A3 版內容相同，字放大 1.41 倍，適合張貼或在旁邊寫筆記。</p>
+    <p class="progress-pill" id="notes-progress-pill" hidden></p>
     <dl class="study-guide">${guide.map(([label, body]) => `<div><dt>${esc(label)}</dt><dd>${esc(body)}</dd></div>`).join('')}</dl>
-    <p class="quiet">科學學習設計參照${link(learningGuideUrl, '美國教育科學研究院學習實務指南')}與提取／間隔記憶實證；課程完整性全面對照均一教育平台、教育部因材網與國教院官方領綱。</p>
+    <p class="quiet">回想與間隔複習的安排，參考${link(learningGuideUrl, '美國教育科學研究院的學習實務指南')}。</p>
   </header>
 
   <section class="packs-grid" id="downloads" aria-labelledby="downloads-title">
     <div class="pack-card">
-      <h2 id="downloads-title">📦 依學期下載整冊講義 PDF（A4 標準大字版 ／ A3 等比放大版）</h2>
-      <p class="quiet">收錄該學期全部核心章節與課綱補強，含雙 SVG 圖解、易混辨析、三版對照、段考／會考題型與五步詳解。A3 冊為 A4 冊直接放大 141.4% 之大字護眼版。</p>
+      <h2 id="downloads-title">依學期下載</h2>
       <div class="actions" style="margin-top:.7rem;">
-        <strong class="quiet" style="min-width:6.2rem;">A4 標準大字冊：</strong>
-        ${semesters.map(s => `<a class="button outline" download href="./pdf/semester-${s.key}.pdf">⬇ ${s.label} A4</a>`).join('')}
+        <strong class="quiet" style="min-width:6.2rem;">A4</strong>
+        ${semesters.map(s => `<a class="button outline" download href="./pdf/semester-${s.key}.pdf">${s.label}</a>`).join('')}
       </div>
       <div class="actions" style="margin-top:.55rem;">
-        <strong class="quiet" style="min-width:6.2rem;">A3 放大 141%：</strong>
-        ${semesters.map(s => `<a class="button" download href="./pdf-a3/semester-${s.key}.pdf">🔍 ${s.label} A3</a>`).join('')}
+        <strong class="quiet" style="min-width:6.2rem;">A3 放大</strong>
+        ${semesters.map(s => `<a class="button" download href="./pdf-a3/semester-${s.key}.pdf">${s.label}</a>`).join('')}
       </div>
       <div class="actions" style="margin-top:.65rem;padding-top:.65rem;border-top:1px dashed var(--line);">
-        <strong class="quiet" style="min-width:6.2rem;">會考題型專冊：</strong>
-        <a class="button outline" href="./cap.html">📖 線上讀會考 62 種題型</a>
-        <a class="button outline" download href="./pdf/cap-guide.pdf">⬇ 會考題型 A4 PDF</a>
-        <a class="button" download href="./pdf-a3/cap-guide.pdf">🔍 會考題型 A3 放大 PDF</a>
+        <strong class="quiet" style="min-width:6.2rem;">會考題型</strong>
+        <a class="button outline" href="./cap.html">線上閱讀</a>
+        <a class="button outline" download href="./pdf/cap-guide.pdf">A4 PDF</a>
+        <a class="button" download href="./pdf-a3/cap-guide.pdf">A3 PDF</a>
       </div>
     </div>
 
     <div class="pack-card">
-      <h2>📚 依學科下載全三年總複習 PDF（21 門科目 · A4 主版 ＋ A3 放大版）</h2>
-      <p class="quiet">適合段考分科衝刺與國三會考總複習，一次打包國中三年完整雙圖解、易混辨析、三版表格與必考題型解析。</p>
+      <h2>依科目下載</h2>
       <div class="subject-pack-grid">
         ${subjects.map(s => {
           const cnt = notes.filter(n => n.subject === s.id).length;
           return `<div class="subject-pack-link" style="flex-direction:column;align-items:stretch;gap:.4rem;">
             <div style="display:flex;align-items:center;gap:.5rem;">
               ${getSubjectIconSVG(s.id, 30)}
-              <span class="subject-pack-meta"><strong>${esc(s.name)}</strong><small>共 ${cnt} 章完整收錄</small></span>
+              <span class="subject-pack-meta"><strong>${esc(s.name)}</strong><small>共 ${cnt} 章</small></span>
             </div>
             <div class="actions" style="gap:.35rem;">
-              <a class="button outline" style="flex:1;min-height:1.95rem;padding:.2rem .4rem;font-size:.78rem;" download href="./pdf/subject-${s.id}.pdf">A4 PDF ↓</a>
-              <a class="button" style="flex:1;min-height:1.95rem;padding:.2rem .4rem;font-size:.78rem;" download href="./pdf-a3/subject-${s.id}.pdf">A3 放大 ↓</a>
+              <a class="button outline" style="flex:1;min-height:1.95rem;padding:.2rem .4rem;font-size:.78rem;" download href="./pdf/subject-${s.id}.pdf">A4</a>
+              <a class="button" style="flex:1;min-height:1.95rem;padding:.2rem .4rem;font-size:.78rem;" download href="./pdf-a3/subject-${s.id}.pdf">A3</a>
             </div>
           </div>`;
         }).join('')}
@@ -1037,7 +562,7 @@ function indexPage() {
   </section>
 
   <section class="catalog" id="catalog" aria-labelledby="catalog-title">
-    <h2 id="catalog-title">🗂️ 找章節（線上學霸筆記 · A3 放大預覽 · A4／A3 PDF 下載）</h2>
+    <h2 id="catalog-title">找章節</h2>
     <form id="note-filters" aria-label="筆記篩選" hidden>
       <div class="filters">
         <div class="filter-field"><label for="filter-query">關鍵字搜尋</label><input id="filter-query" type="search" name="query" maxlength="100" placeholder="輸入章節、觀念、科目或課綱代碼（如 Eb-IV-2）"></div>
@@ -1048,7 +573,7 @@ function indexPage() {
       <div class="filter-footer">
         <div class="actions">
           <p class="quiet" id="note-count" role="status">共 ${notes.length} 章</p>
-          <label class="filter-toggle"><input type="checkbox" id="filter-unreviewed"> 只看尚未四階精熟</label>
+          <label class="filter-toggle"><input type="checkbox" id="filter-unreviewed"> 只看還沒複習完的</label>
         </div>
         <button class="clear" type="reset">清除篩選</button>
       </div>
@@ -1061,12 +586,12 @@ function indexPage() {
   </section>
 
   <section class="source-list" id="sources" aria-labelledby="sources-title">
-    <h2 id="sources-title">🔗 均一教育平台、官方課綱與認知科學依據</h2>
-    <p class="quiet">每份講義皆標註國教院官方 108 領綱 PDF 實體頁碼與均一／因材網對應連結，方便學員雙向延伸查核。</p>
+    <h2 id="sources-title">參考資料</h2>
+    <p class="quiet">每份講義的頁尾都附有課綱的頁碼連結，可以直接查對原文。</p>
     <ul>${research.map(([name, url, use]) => `<li>${link(url, name)}：${esc(use)}</li>`).join('')}</ul>
   </section>
 </main>
-<footer class="site-footer shell">知行學院｜國中全科 108 課綱學霸重點講義（A4 教科書大字版 ＋ A3 141% 等比放大版）· 免費下載列印</footer>`);
+<footer class="site-footer shell">知行學院｜國中各科講義，可自由下載列印</footer>`);
 }
 
 // ============================================================================
@@ -1104,8 +629,8 @@ if (process.argv.includes('--pdf')) {
   const MM = 1 / 25.4;
   const SQRT2 = Math.SQRT2;
 
-  const footerA4 = '<div style="width:100%;text-align:center;font:8.5px \'Microsoft JhengHei\',Arial,sans-serif;color:#4f6465">知行學院 · 國中 108 課綱學霸重點講義（A4 主版）　第 <span class="pageNumber"></span> / <span class="totalPages"></span> 頁</div>';
-  const footerA3 = '<div style="width:100%;text-align:center;font:12px \'Microsoft JhengHei\',Arial,sans-serif;color:#4f6465">知行學院 · 國中 108 課綱學霸重點講義（A3 放大 141% 版）　第 <span class="pageNumber"></span> / <span class="totalPages"></span> 頁</div>';
+  const footerA4 = '<div style="width:100%;text-align:center;font:8.5px \'Microsoft JhengHei\',Arial,sans-serif;color:#4f6465">知行學院國中講義　第 <span class="pageNumber"></span> / <span class="totalPages"></span> 頁</div>';
+  const footerA3 = '<div style="width:100%;text-align:center;font:12px \'Microsoft JhengHei\',Arial,sans-serif;color:#4f6465">知行學院國中講義　第 <span class="pageNumber"></span> / <span class="totalPages"></span> 頁</div>';
 
   const a4PrintBase = {
     preferCSSPageSize: false,
@@ -1134,18 +659,18 @@ if (process.argv.includes('--pdf')) {
     footerTemplate: footerA3,
   };
 
-  const sampleIds = new Set(['math-1', 'biology-1', 'chinese-1', 'physics-torque-lever', 'biology-abo-blood', 'civics-labor-rights']);
+  const sampleIds = new Set(['health-1', 'math-1', 'biology-1', 'chinese-1', 'physics-torque-lever', 'biology-abo-blood', 'civics-labor-rights']);
 
   // Unified job list: each job renders HTML ONCE, then outputs A4 PDF and/or A3 enlarged PDF!
   const allJobs = [
     ...notes.map(note => ({ id: note.id, title: note.title, kind: 'single', chapters: [note] })),
     { id: 'cap-guide', title: '歷屆會考題型與變式演練', kind: 'bundle', isCapGuide: true },
     ...semesters.map(s => ({
-      id: `semester-${s.key}`, title: `${s.label}完整重點講義`, kind: 'bundle',
+      id: `semester-${s.key}`, title: `${s.label}講義`, kind: 'bundle',
       chapters: notes.filter(note => note.grade === s.grade && note.term === s.term),
     })),
     ...subjects.map(s => ({
-      id: `subject-${s.id}`, title: `${s.name}全三年重點講義`, kind: 'bundle',
+      id: `subject-${s.id}`, title: `${s.name}三年講義`, kind: 'bundle',
       chapters: notes.filter(note => note.subject === s.id),
     })),
   ];
@@ -1182,6 +707,7 @@ if (process.argv.includes('--pdf')) {
   let totalA4Pages = 0;
   let totalA3Pages = 0;
   let parityMismatches = 0;
+  const compact = new Set();
   let doneJobs = targetJobs.length - pendingJobs.length;
 
   async function printWithFallback(session, outPath, opts) {
@@ -1201,7 +727,7 @@ if (process.argv.includes('--pdf')) {
     const isBundle = job.kind === 'bundle';
     const bodyHtml = job.isCapGuide
       ? renderCapGuidePrintHtml()
-      : `<main>${job.chapters.map(note => renderStudyNote(note, true)).join('\n')}</main>`;
+      : `<main>${job.chapters.map(note => compact.has(note.id) ? renderStudyNote(note, true).replace('class="note"', 'class="note is-compact"') : renderStudyNote(note, true)).join('\n')}</main>`;
     const html = layout(job.title, bodyHtml, { inlineCss: pdfCss, printOnly: true });
 
     await session.setContent(html);
@@ -1211,11 +737,38 @@ if (process.argv.includes('--pdf')) {
     const tagOpts = { generateTaggedPDF: !isBundle, generateDocumentOutline: !isBundle };
 
     if (job.needA4) {
-      a4Res = await printWithFallback(session, path.join(root, 'pdf', `${job.id}.pdf`), { ...a4PrintBase, ...tagOpts });
+      const a4Path = path.join(root, 'pdf', `${job.id}.pdf`);
+      a4Res = await printWithFallback(session, a4Path, { ...a4PrintBase, ...tagOpts });
+      // 行距稍微收緊就能少印一頁時，改用緊湊版，避免最後一頁只剩兩三行。合冊沿用同一個選擇。
+      if (job.kind === 'single' && !job.isCapGuide) {
+        await session.setContent(html.replace('class="note"', 'class="note is-compact"'));
+        const tight = await printWithFallback(session, `${a4Path}.tmp`, { ...a4PrintBase, ...tagOpts });
+        if (tight.pages < a4Res.pages) {
+          compact.add(job.id);
+          await fs.rename(`${a4Path}.tmp`, a4Path);
+          a4Res = tight;
+        } else {
+          await fs.rm(`${a4Path}.tmp`);
+          await session.setContent(html);
+        }
+      }
       totalA4Pages += a4Res.pages;
     }
     if (job.needA3) {
       a3Res = await printWithFallback(session, path.join(root, 'pdf-a3', `${job.id}.pdf`), { ...a3PrintBase, ...tagOpts });
+      totalA3Pages += a3Res.pages;
+    }
+
+    // 頁數卡在邊界而不一致時，兩種尺寸都換成另一種行距，維持頁碼一致。
+    if (job.kind === 'single' && !job.isCapGuide && a4Res && a3Res && a4Res.pages !== a3Res.pages) {
+      const useCompact = !compact.delete(job.id);
+      if (useCompact) compact.add(job.id);
+      totalA4Pages -= a4Res.pages;
+      totalA3Pages -= a3Res.pages;
+      await session.setContent(useCompact ? html.replace('class="note"', 'class="note is-compact"') : html);
+      a4Res = await printWithFallback(session, path.join(root, 'pdf', `${job.id}.pdf`), { ...a4PrintBase, ...tagOpts });
+      a3Res = await printWithFallback(session, path.join(root, 'pdf-a3', `${job.id}.pdf`), { ...a3PrintBase, ...tagOpts });
+      totalA4Pages += a4Res.pages;
       totalA3Pages += a3Res.pages;
     }
 
@@ -1253,7 +806,15 @@ if (process.argv.includes('--pdf')) {
   await runInBatches(singleJobs, { batchSize: 60, concurrency: sampleOnly ? 2 : 4 });
   // Phase 2: Multi-chapter semester/subject/CAP bundles in fresh Chrome batches of 6 (concurrency 1 for zero OOM)
   await runInBatches(bundleJobs, { batchSize: 6, concurrency: 1 });
-  console.log(`PDFs built: ${pendingJobs.length} jobs (A4 ${totalA4Pages}p, A3 ${totalA3Pages}p, parity mismatches: ${parityMismatches})`);
+  // 學習資料庫與本頁共用同一套講義 PDF，不另存第二份。
+  if (!sampleOnly && !process.argv.includes('--a3-only')) {
+    const files = await Promise.all(units.map(async u => {
+      const file = `notes/pdf/${u.id}.pdf`, bytes = await fs.readFile(path.join(distDir, file));
+      return { unitId: u.id, title: u.title, grade: u.grade, term: u.term, subject: u.subject, path: file, bytes: bytes.length, pages: (bytes.toString('latin1').match(/\/Type\s*\/Page\b/g) || []).length };
+    }));
+    await fs.writeFile(path.join(distDir, 'handouts-manifest.json'), JSON.stringify({ generatedAt: '2026-12-25', files }, null, 2));
+  }
+  console.log(`PDFs built: ${pendingJobs.length} jobs (A4 ${totalA4Pages}p, A3 ${totalA3Pages}p, parity mismatches: ${parityMismatches}, compact: ${compact.size})`);
 }
 
 console.log(`Notes built: ${baseNotes.length} chapters + ${addedNotes.length} supplements (${notes.length} A4 web + ${notes.length} A3 enlarged web + cap.html)`);

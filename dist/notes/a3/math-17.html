@@ -3,38 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="知行學院國中 108 課綱學霸重點講義（教科書級大字排版 × 雙視覺圖解 × 完整課綱與考題攻略），提供網頁版、A4 主版與 A3 等比放大版 PDF。">
-  <title>圓、切線與圓周角（A3 等比放大版講義）｜知行學院重點筆記</title>
+  <meta name="description" content="知行學院國中講義：每章一張主圖、逐步讀圖、附理由的例題與自測解答，提供網頁、A4 與 A3 放大版 PDF。">
+  <title>圓、切線與圓周角講義（A3 放大版）｜知行學院重點筆記</title>
   <link rel="stylesheet" href="../notes-a3.css">
   <script src="../notes.js" defer></script>
 </head>
 <body>
 <a class="skip screen-only" href="#main">跳到主要內容</a>
 <header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
-  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 講義</span></a>
   <a href="../index.html#catalog">章節目錄</a>
   <a href="../index.html#downloads">A4 / A3 整冊下載</a>
   <a href="../cap.html">會考題型總覽</a>
-  <a href="../index.html#sources">均一與課綱依據</a>
+  <a href="../index.html#sources">參考資料</a>
   <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
 </nav></header>
 <main id="main" class="a3-shell">
   <div class="note-toolbar screen-only">
     <div class="actions">
-      <a class="button" download href="../pdf-a3/math-17.pdf">⬇ 下載 A3 放大版 PDF</a>
-      <a class="button outline" href="../chapters/math-17.html">📄 切換 A4 標準版</a>
-      <a class="button outline" download href="../pdf/math-17.pdf">⬇ 下載 A4 PDF</a>
-      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
-      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A3 放大版</button>
+      <a class="button" download href="../pdf-a3/math-17.pdf">下載 A3 PDF</a>
+      <a class="button outline" href="../chapters/math-17.html">看 A4 版</a>
+      <a class="button outline" download href="../pdf/math-17.pdf">下載 A4 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>遮住重點</button>
+      <button class="button outline" type="button" id="print-note" hidden>列印</button>
     </div>
     <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
   </div>
-  <div class="a3-scale-notice screen-only">
-    <span><strong>🔍 A3 等比放大版（297 × 420 mm）</strong>｜直接將 A4 完整講義無損放大 141.4%，分頁結構與圖表比例 100% 一致，字體更大、留白更寬敞，適合教室投影、大紙手寫筆記與護眼閱讀。</span>
-  </div>
   <article class="note" data-note-id="math-17" data-domain="數學">
-  <!-- Editorial Header -->
   <header class="note-head">
+    <div class="note-head-text">
+      <p class="metadata">數學　國三上學期　近七年會考 13 題</p>
+      <h1>圓、切線與圓周角</h1>
+      <p class="core">同弧的圓周角是圓心角的一半。切線與切點半徑垂直。讀圓的題目先找圓心、半徑與對應弧。</p>
+    </div>
     <div class="note-head-icon"><svg class="subject-vector-icon" width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
     <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
 
@@ -45,320 +46,76 @@
         <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
 
   </svg></div>
-    <div class="note-head-text">
-      <div class="note-head-meta">
-        <span class="metadata">數學領域 · 數學 · 國三上學期</span>
-        <span class="pill">核心章節講義</span>
-        <span class="pill">108 課綱 S-9-6 · S-9-7 · s-IV-14</span>
-        <span class="pill cap-hot">🔥 會考近七年 13 題</span>
-      </div>
-      <h1>圓、切線與圓周角</h1>
-      <p class="core"><strong class="core-tag">核心直覺｜</strong>同弧的圓周角是圓心角的一半。切線與切點半徑垂直。讀圓的題目先找圓心、半徑與對應弧。</p>
-    </div>
   </header>
 
-  <!-- Learning Outpost: Symmetric 2-Column Cue & Mnemonic Strip -->
-  <div class="prep-strip" aria-label="康乃爾提取線索與記憶口訣">
-    <div class="prep-box">
-      <div class="prep-box-label">▸ 康乃爾提取線索・考場題眼</div>
-      <p>題幹出現「圓 O 直徑 AB」、「圓心角 vs 圓周角對同弧」、「圓內接四邊形外角等於內對角」、「圓心到弦垂直平分（弦心距畢氏定理）」或「切線垂直過切點之半徑／圓外一點兩切線段等長」。</p>
-    </div>
-    <div class="prep-box mnemonic-box">
-      <div class="prep-box-label">★ 學霸記憶口訣錨點</div>
-      <p><span class="recall-target">① 抓基準：圓心角與弧度看仔細（圓心角頂點在圓心，其角度度數等於所對弧的度數） ② 分左右：圓心角對照圓周角，關鍵就在「圓周角定理」 ③ 避陷阱：小心「圓周角的頂點在圓上，圓心角的頂點在圓心」別中計 ④ 穩驗算：最後代回「若 C 改在小弧 AB 上，所對的是 260° 」拿滿分！</span></p>
-    </div>
-  </div>
-
-  <!-- FIGURE 1: Concept Structure Visual Diagram -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">01</span>視覺結構圖解（圖 1：建立核心直覺）</h2>
-
-    <div class="diagram-box">
-      <div class="diagram-header">
-        <span class="diagram-icon">📐</span>
-        <div class="diagram-title-group">
-          <strong>三角形三心特質模型：外心、內心與重心</strong>
-          <span class="subtle">外心（三中垂線/外接圓）、內心（三角平分線/內切圓）、重心（三中線/2:1）</span>
-        </div>
-      </div>
-      <div class="diagram-svg-wrap">
-        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="三角形三心特質" xmlns="http://www.w3.org/2000/svg">
-    <rect width="540" height="210" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/>
-
-      <!-- Center 1: Circumcenter -->
-      <g transform="translate(30, 25)">
-        <rect x="0" y="0" width="145" height="155" rx="8" fill="var(--svg-card, #ffffff)" stroke="var(--svg-border, #d6dfd9)"/>
-        <polygon points="20,120 125,120 70,35" fill="none" stroke="var(--svg-green, #45825b)" stroke-width="1.5"/>
-        <circle cx="72" cy="85" r="5" fill="var(--svg-green, #45825b)"/>
-        <text x="72" y="105" font-size="13" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">外心 (O)</text>
-        <text x="72" y="125" font-size="10" fill="var(--svg-muted, #687b74)" text-anchor="middle">三邊中垂線交點</text>
-        <text x="72" y="142" font-size="11" font-weight="700" fill="var(--svg-green, #45825b)" text-anchor="middle">到三頂點等距</text>
-      </g>
-      <!-- Center 2: Incenter -->
-      <g transform="translate(195, 25)">
-        <rect x="0" y="0" width="145" height="155" rx="8" fill="var(--svg-card, #ffffff)" stroke="var(--svg-border, #d6dfd9)"/>
-        <polygon points="20,120 125,120 70,35" fill="none" stroke="var(--svg-amber, #c4821a)" stroke-width="1.5"/>
-        <circle cx="72" cy="90" r="28" fill="none" stroke="var(--svg-amber, #c4821a)" stroke-width="1.2" stroke-dasharray="3,3"/>
-        <circle cx="72" cy="90" r="5" fill="var(--svg-amber, #c4821a)"/>
-        <text x="72" y="105" font-size="13" font-weight="700" fill="var(--svg-amber, #c4821a)" text-anchor="middle">內心 (I)</text>
-        <text x="72" y="125" font-size="10" fill="var(--svg-muted, #687b74)" text-anchor="middle">三角平分線交點</text>
-        <text x="72" y="142" font-size="11" font-weight="700" fill="var(--svg-amber, #c4821a)" text-anchor="middle">到三邊等距</text>
-      </g>
-      <!-- Center 3: Centroid -->
-      <g transform="translate(360, 25)">
-        <rect x="0" y="0" width="145" height="155" rx="8" fill="var(--svg-card, #ffffff)" stroke="var(--svg-border, #d6dfd9)"/>
-        <polygon points="20,120 125,120 70,35" fill="none" stroke="var(--svg-blue, #3b789e)" stroke-width="1.5"/>
-        <line x1="70" y1="35" x2="72" y2="120" stroke="var(--svg-blue, #3b789e)" stroke-width="1" stroke-dasharray="3,2"/>
-        <circle cx="72" cy="92" r="5" fill="var(--svg-red, #b84735)"/>
-        <text x="72" y="105" font-size="13" font-weight="700" fill="var(--svg-red, #b84735)" text-anchor="middle">重心 (G)</text>
-        <text x="72" y="125" font-size="10" fill="var(--svg-muted, #687b74)" text-anchor="middle">三中線交點</text>
-        <text x="72" y="142" font-size="11" font-weight="700" fill="var(--svg-blue, #3b789e)" text-anchor="middle">頂點至底邊 2:1</text>
-      </g>
-
-  </svg>
-      </div>
-      <p class="diagram-caption">重心 G 將每條中線分成 2:1 長度比，並將三角形面積六等分；直角三角形外心位於斜邊中點；鈍角三角形外心在三角形外部。</p>
-    </div>
-
+  <section class="hn-figure">
+    <h2><span class="hn-sec">一</span>同一段弧，看它的人站在哪裡<small>先看圖，再照編號讀</small></h2>
+    <p class="hn-intro">在同一座圓形劇場裡，坐在圓心的人，看見舞台占了很寬的視野；坐在圓周上的人，看見的角度剛好是一半。圓的性質常從「看著哪一段弧」開始。而當一條直線只輕輕碰到圓一次，它與半徑的關係就是垂直，這是所有切線題的起點。</p>
+    <figure class="hn-plate"><svg class="concept-svg" viewBox="0 0 540 250" width="100%" style="height:auto" role="img" aria-label="同一段弧，看它的人站在哪裡" xmlns="http://www.w3.org/2000/svg"><rect x=".6" y=".6" width="538.8" height="248.8" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/><circle cx="150" cy="125" r="92" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-teal, #2d5c48)" stroke-width="1.8"/><circle cx="150" cy="125" r="4" fill="var(--svg-ink, #1e3831)"/><text x="150" y="143" font-size="13" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">O</text><path d="M84.9 190.1 A92 92 0 0 0 215.1 190.1" fill="none" stroke="var(--svg-amber, #a8690c)" stroke-width="5" stroke-linejoin="round"/><line x1="150" y1="125" x2="84.9" y2="190.1" stroke="var(--svg-amber, #a8690c)" stroke-width="2.2"/><line x1="150" y1="125" x2="215.1" y2="190.1" stroke="var(--svg-amber, #a8690c)" stroke-width="2.2"/><line x1="130" y1="35.2" x2="84.9" y2="190.1" stroke="var(--svg-blue, #2f6c93)" stroke-width="2.2"/><line x1="130" y1="35.2" x2="215.1" y2="190.1" stroke="var(--svg-blue, #2f6c93)" stroke-width="2.2"/><text x="74" y="206" font-size="13" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">A</text><text x="228" y="206" font-size="13" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">B</text><text x="126" y="24" font-size="13" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">P</text><text x="150" y="108" font-size="13" font-weight="700" fill="var(--svg-amber, #a8690c)" text-anchor="middle">90°</text><text x="141" y="74" font-size="13" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">45°</text><text x="150" y="234" font-size="13" font-weight="700" fill="var(--svg-amber, #a8690c)" text-anchor="middle">弧 AB ＝ 90°</text><circle cx="400" cy="125" r="62" fill="var(--svg-tint-blue, #e8f3fa)" stroke="var(--svg-blue, #2f6c93)" stroke-width="1.8"/><circle cx="400" cy="125" r="4" fill="var(--svg-ink, #1e3831)"/><text x="388" y="130" font-size="13" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">O</text><line x1="462" y1="20" x2="462" y2="230" stroke="var(--svg-red, #b03f2e)" stroke-width="2.6"/><line x1="400" y1="125" x2="462" y2="125" stroke="var(--svg-teal, #2d5c48)" stroke-width="2.6"/><polygon points="454,125 454,117 462,117" fill="none" stroke="var(--svg-ink, #1e3831)" stroke-width="1.4" stroke-linejoin="round"/><text x="430" y="118" font-size="12" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">半徑</text><text x="476" y="129" font-size="13" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">T</text><text x="476" y="34" font-size="13" font-weight="700" fill="var(--svg-red, #b03f2e)" text-anchor="start">切線</text><circle cx="200" cy="224" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="200" y="228.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">1</text><circle cx="172" cy="152" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="172" y="156.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">2</text><circle cx="112" cy="48" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="112" y="52.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">3</text><circle cx="448" cy="142" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="448" y="146.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">4</text></svg></figure>
+    <ol class="hn-guide" aria-label="照著編號讀圖"><li><span class="hn-no" aria-hidden="true">1</span><p><strong>先描出所對的弧</strong>　<span class="recall-target">橘色的弧 AB 是兩個角共同「看著」的部分。做題時先把弧描粗，再找頂點在哪裡，比直接套公式可靠。</span></p></li><li><span class="hn-no" aria-hidden="true">2</span><p><strong>圓心角等於弧的度數</strong>　<span class="recall-target">頂點在圓心 O，弧 AB 是 90 度，圓心角就是 90 度。弧的度數說的是占圓周的比例，弧長則還要看半徑大小。</span></p></li><li><span class="hn-no" aria-hidden="true">3</span><p><strong>圓周角是一半</strong>　<span class="recall-target">頂點 P 在圓周上，角度為 45 度。P 沿著大弧移動，角度都不變。若弧是半圓 180 度，圓周角便是 90 度。</span></p></li><li><span class="hn-no" aria-hidden="true">4</span><p><strong>切線與半徑垂直</strong>　<span class="recall-target">切點 T 是唯一碰到圓的地方，連接圓心與切點，必得直角。看到切線，先補上這條半徑，就常能使用畢氏定理。</span></p></li></ol>
+    <p class="hn-misread"><b>容易看成</b>看到兩個角張開的樣子差不多，就說度數一樣。</p><p class="hn-misread is-right"><b>其實是</b>先看頂點在圓心還是圓上，再看各自對著哪一段弧；同一段弧，圓心上的角是圓周上的兩倍。</p>
   </section>
 
-  <!-- Core Knowledge Comparison Table + Concept Contrasts -->
-  <section class="note-section">
-    <h2><span class="sec-num">02</span>章節核心重點完整比較表<span class="sec-subtitle">108 課綱關鍵定義 × 課本實例</span></h2>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:21%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:34%;">課本實例與應用</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">圓心角與弧度</th><td><span class="recall-target">圓心角頂點在圓心，其角度度數等於所對弧的度數</span></td><td><span class="recall-target">所對弧為 60°，則圓心角 ∠AOB = 60°</span></td></tr><tr><th scope="row">圓周角定理</th><td><span class="recall-target">圓周角頂點在圓上，其度數等於所對弧度數的一半</span></td><td><span class="recall-target">同弧所對之圓周角皆相等；半圓上的圓周角恆為直角 90°</span></td></tr><tr><th scope="row">弦切角性質</th><td><span class="recall-target">頂點在圓上的切線與弦所夾的角，度數等於所夾弧度數的一半</span></td><td><span class="recall-target">弦切角度數等於其所夾弧所對的圓周角度數</span></td></tr><tr><th scope="row">圓內接四邊形</th><td><span class="recall-target">四頂點皆在同一圓周上，其「對角互補」（和為 180°）</span></td><td><span class="recall-target">四邊形 ABCD 內接於圓，則 ∠A + ∠C = 180°，∠B + ∠D = 180°</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="contrast-block">
-      <div class="contrast-title">▲ 易混觀念紅綠燈辨析（考場最常搞混的成對概念）</div>
-      <div class="note-table-wrap">
-        <table class="note-table contrast-table">
-          <thead><tr><th style="width:23%;">易混成對概念</th><th style="width:45%;">關鍵分界與辨析</th><th style="width:32%;">經典對照實例</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">「圓心角」vs.「圓周角」</th><td><span class="recall-target">頂點在圓心叫圓心角（度數＝所對弧度）；頂點在圓周上叫圓周角（度數＝所對弧度的一半），因此同弧所對圓周角恆等於圓心角的一半！</span></td><td><span class="recall-target">直徑所對的圓周角必為 180°÷2＝90°（直角），看到直徑立刻連出直角三角形！</span></td></tr><tr><th scope="row">弦長與「弦心距」的反消長關係</th><td><span class="recall-target">同圓中，弦越長代表越靠近圓心，因此弦心距越短！由垂徑定理與畢氏定理，永遠滿足「(半弦長)²＋(弦心距)²＝(半徑)²」。</span></td><td><span class="recall-target">半徑 10 的圓中，弦長 16（半弦 8）的弦心距為 6；較短弦長 12（半弦 6）的弦心距反而較長為 8。</span></td></tr><tr><th scope="row">圓外切線段等長與公切線條數</th><td><span class="recall-target">從圓外一點 P 向圓作兩條切線 PA、PB，切線段必等長（PA＝PB）且 PO 平分 ∠APB；兩圓位置關係決定公切線數：外離 4 條、外切 3 條、相交 2 條、內切 1 條、內離 0 條。</span></td><td><span class="recall-target">兩圓半徑 7 與 3，連心線長 d＝10 時恰外切（3 條公切線）；d＝4 時恰內切（1 條公切線）。</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+  <section class="hn-worked">
+    <h2><span class="hn-sec">二</span>看著圖，解一題</h2>
+    <p class="hn-problem">圓內接四邊形 ABCD 中，∠A＝70 度，∠C 是多少？</p>
+    <ol class="steps"><li><span class="recall-target">∠A 看著的弧 BCD 是 140 度，因為圓周角是所對弧的一半。</span></li><li><span class="recall-target">圓周一圈 360 度，剩下的弧 BAD 是 220 度。</span></li><li><span class="recall-target">∠C 看著這段弧，所以是 110 度。</span></li></ol>
+    <p class="hn-check"><b>回頭檢查</b>70＋110＝180，圓內接四邊形的對角一定互補；兩個角看著的弧合起來，剛好是一整圈。</p>
   </section>
 
-  <!-- 3-Publisher Comparison Horizontal Matrix -->
-  <section class="note-section pub-section">
-    <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材焦點對照</h2>
-    <div class="note-table-wrap">
-      <table class="note-table pub-table">
-        <thead><tr><th style="width:28%;">版本與編排焦點</th><th style="width:72%;">課本切入重點與學習提醒</th></tr></thead>
-        <tbody>
-          <tr><td><span class="pub-badge knsh">康軒</span><span class="pub-tag">9年級上：2-1點、直線與圓之間的位置關係；9年級上：2-2圓心角、圓周角與弧的關係。</span></td><td>圓心角與弧度：圓心角頂點在圓心，其角度度數等於所對弧的度數。</td></tr><tr><td><span class="pub-badge hl">翰林</span><span class="pub-tag">比較判準</span></td><td>圓周角頂點在圓上，其度數等於所對弧度數的一半｜實例與界線：同弧所對之圓周角皆相等。</td></tr><tr><td><span class="pub-badge nani">南一</span><span class="pub-tag">動手推理</span></td><td>解題三步思維鏈：∠ACB 的頂點 C 在圓周上，因此是圓周角。 ➔ 它截得不含 C 的小弧 AB，度數為 100°。</td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section>
+    <h2><span class="hn-sec">三</span>重點整理<small>規則、意思與例子</small></h2>
+    <table class="note-table">
+      <thead><tr><th style="width:20%">項目</th><th style="width:44%">規則與意思</th><th>例子</th></tr></thead>
+      <tbody><tr><th scope="row">圓心角與弧度</th><td><span class="recall-target">圓心角頂點在圓心，其角度度數等於所對弧的度數</span></td><td>所對弧為 60°，則圓心角 ∠AOB = 60°</td></tr><tr><th scope="row">圓周角定理</th><td><span class="recall-target">圓周角頂點在圓上，其度數等於所對弧度數的一半</span></td><td>同弧所對之圓周角皆相等；半圓上的圓周角恆為直角 90°</td></tr><tr><th scope="row">弦切角性質</th><td><span class="recall-target">頂點在圓上的切線與弦所夾的角，度數等於所夾弧度數的一半</span></td><td>弦切角度數等於其所夾弧所對的圓周角度數</td></tr><tr><th scope="row">圓內接四邊形</th><td><span class="recall-target">四頂點皆在同一圓周上，其「對角互補」（和為 180°）</span></td><td>四邊形 ABCD 內接於圓，則 ∠A + ∠C = 180°，∠B + ∠D = 180°</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- Deep Supplement & Boundary Verification Table (Core Units) -->
-  <section class="full-section">
-    <h2><span class="sec-num">04</span>深度補充與邊界檢核：直徑所對直角判準、弦心距畢氏三元組與圓內接四邊形對角互補</h2>
-    <ul class="deep-points">
-      <li>圓心角度數等於所對弧度數，圓周角度數等於所對弧度數的一半（同弧圓周角＝1/2 圓心角）；特別地，半圓（直徑）所對的圓周角必為 90°，反之圓周角為 90° 所對的弦必為直徑——故圓內接長方形的對角線交點即為圓心！</li><li>過圓心 O 作弦 AB 的垂線必平分弦 AB（S-9-6），「半徑 r、弦心距 d、半弦長 L/2」永遠構成黃金直角三角形：r² ＝ d² ＋ (L/2)²；同一圓中弦心距越短則弦越長（最長的弦即為通過圓心 d＝0 的直徑 2r）。</li><li>圓內接四邊形的「對角必互補」（相加等於 180°，因為兩對角所對兩弧合起來恰為全圓 360° 的一半），且任一外角等於其內對角；在圓周上依序標點求直徑端點時，只需計算累積弧長相差半圓（180° 或半周長）之點對。</li>
-    </ul>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">直徑與 90° 雙向判準</th><td><span class="recall-target">AB 為直徑 ⇔ 圓上任異點 C 滿足 ∠ACB＝90°</span></td><td><span class="recall-target">看到直徑連圓周角標 90°；看到直角三角形立刻知斜邊即外接圓直徑</span></td></tr><tr><th scope="row">弦心距畢氏公式</th><td><span class="recall-target">半徑 r、弦心距 d、弦長 L ⇒ r² ＝ d² ＋ (L/2)²</span></td><td><span class="recall-target">算弦長最後務必把求出的半弦 (L/2) 乘以 2 還原全弦長！</span></td></tr><tr><th scope="row">圓內接四邊形對角互補</th><td><span class="recall-target">四邊形 ABCD 內接於圓 ⇒ ∠A＋∠C＝180°、∠B＋∠D＝180°</span></td><td><span class="recall-target">平行四邊形若內接於圓，因對角既相等又互補，必為矩形</span></td></tr><tr><th scope="row">切線垂直過切點半徑</th><td><span class="recall-target">直線 L 切圓 O 於 P ⇒ OP ⊥ L，圓外一點 A 兩切線段長相等</span></td><td><span class="recall-target">AP ＝ √(OA² − r²)，OA 平分兩切線夾角且垂直平分切點弦</span></td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section>
+    <h2><span class="hn-sec">四</span>示範與推理<small>左邊寫步驟，右邊說理由</small></h2>
+    <p class="hn-problem">已知圓 O 半徑為 6，P 為圓外一點且 OP ＝ 10。過 P 作圓 O 之兩條切線，切點分別為 A 與 B，連接線段 AB 並與 OP 交於 M 點；另在優弧 AB 上取一點 C。試求：(1) 切線長 PA 與四邊形 PAOB 面積；(2) 線段 AB 的長度與 OM、PM 之長；(3) 說明 ∠ACB 為何必等於 ∠PAB。</p>
+    <table class="note-table hn-steps">
+      <thead><tr><th style="width:52%">步驟</th><th>為什麼可以這樣做</th></tr></thead>
+      <tbody><tr><td><b class="hn-step-no">1</b>連接半徑 OA、OB，由切線垂直半徑得 ∠OAP ＝ ∠OBP ＝ 90°。在直角 △OAP 中，PA ＝ √(OP² − OA²) ＝ √(10² − 6²) ＝ √(100 − 36) ＝ √64 ＝ 8，同理 PB ＝ 8。</td><td><span class="recall-target">看到切線第一反應就是「圓心連切點標直角」，把幾何敘述立刻轉譯成可套用畢氏定理的直角三角形。</span></td></tr><tr><td><b class="hn-step-no">2</b>直角 △OAP 的面積 ＝ (1 ÷ 2) × OA × PA ＝ (1 ÷ 2) × 6 × 8 ＝ 24。由於 △OAP ≅ △OBP（RHS 全等），四邊形 PAOB 面積 ＝ 2 × 24 ＝ 48。</td><td><span class="recall-target">圓外切線構成的四邊形 PAOB 由兩個全等直角三角形拼成，直接用兩股相乘就能同時算出面積，不必另外找底和高。</span></td></tr><tr><td><b class="hn-step-no">3</b>因 OA ＝ OB 且 PA ＝ PB，點 O、P 皆在線段 AB 的中垂線上，故 OP ⊥ AB 且 AM ＝ BM。利用 △OAP 面積的另一種算法：(1 ÷ 2) × OP × AM ＝ 24 → 5 × AM ＝ 24 → AM ＝ 4.8，因此 AB ＝ 2 × 4.8 ＝ 9.6。</td><td><span class="recall-target">切點弦 AB 必與連心線 OP 垂直平分，把 AM 當成斜邊 OP 上的高，就能用等積法直接求出線段長，避開複雜的相似比例。</span></td></tr><tr><td><b class="hn-step-no">4</b>再驗算兩段截長：OM ＝ √(6² − 4.8²) ＝ √(36 − 23.04) ＝ √12.96 ＝ 3.6；PM ＝ √(8² − 4.8²) ＝ √(64 − 23.04) ＝ √40.96 ＝ 6.4。相加得 OM ＋ PM ＝ 3.6 ＋ 6.4 ＝ 10 ＝ OP，完全吻合！</td><td><span class="recall-target">考場上多花五秒檢驗兩段長總和是否回到已知的 OP ＝ 10，能立刻抓出小數點計算錯誤或忘記將 AM 乘 2 的粗心。</span></td></tr><tr><td><b class="hn-step-no">5</b>角度檢驗：∠AOB ＋ ∠APB ＝ 180°，所以 ∠ACB ＝ (1 ÷ 2)∠AOB ＝ 90° − (1 ÷ 2)∠APB；又 △PAB 中 PA ＝ PB，頂角 ∠APB 對應的底角 ∠PAB ＝ (180° − ∠APB) ÷ 2 ＝ 90° − (1 ÷ 2)∠APB，故 ∠ACB ＝ ∠PAB。</td><td><span class="recall-target">這個等式獨立驗證了弦切角定理：不靠弧度硬記，只用等腰三角形與對角互補就能看穿 ∠ACB 與 ∠PAB 其實同源。</span></td></tr></tbody>
+    </table>
+    <p class="hn-check"><b>帶走一句</b>圓外切線題是一套經典三連擊：先連切點半徑標直角算 PA，再靠對稱全等算 PAOB 面積與等積法求切點弦高 AM，最後記住 AM 必乘 2 才是 AB，並用 OM ＋ PM ＝ OP 閉環驗算。</p>
   </section>
 
-  <!-- FIGURE 2: Exam-Solving Decision & Strategy Flowchart SVG -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">05</span>考場破題心智路線圖（圖 2：題型分流與解題決策）</h2>
-    <div class="diagram-box">
-    <div class="diagram-header">
-      <div class="diagram-title-group">
-        <strong>圓、切線與圓周角 · 考場解題四步心智路線圖</strong>
-        <span class="subtle">考場反射路徑：抓題眼 ➔ 分流題型 ➔ 套用破題策略 ➔ 避坑驗算</span>
-      </div>
-    </div>
-    <div class="diagram-svg-wrap">
-      <svg class="exam-flow-svg" viewBox="0 0 640 326" width="100%" style="height:auto" role="img" aria-label="圓、切線與圓周角 考場解題四步心智路線圖" xmlns="http://www.w3.org/2000/svg">
-        <rect x="1" y="1" width="638" height="324" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
-
-    <g transform="translate(14, 14)">
-      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#184e77" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e7f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e7f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#184e77"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">01</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#184e77">審題抓題眼（題幹關鍵訊號）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">題幹出現「圓 O 直徑 AB」、「圓心角</tspan><tspan x="11" dy="18">vs 圓周角對同弧」、「圓內接四邊形外</tspan><tspan x="11" dy="18">角等於內對角」。</tspan>
-      </text>
-    </g><path d="M 308 92 L 327 92" stroke="#184e77" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,92 325,87 325,97" fill="#184e77"/>
-    <g transform="translate(336, 14)">
-      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#1d588a" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e8f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1d588a"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">02</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#16466f">鎖定必考題型（段考 × 會考）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">1. 弦心距垂直平分弦之畢氏定理（r²</tspan><tspan x="11" dy="18">＝ d² ＋ 半弦²）與平行雙弦距…</tspan><tspan x="11" dy="18">2. 圓心角、圓周角、直徑 90° 直角與</tspan><tspan x="11" dy="18">圓內接四邊形對角互補綜合推導</tspan><tspan x="11" dy="18">3. 圓外一點作兩切線段等長（PA＝PB）</tspan><tspan x="11" dy="18">與圓外切四邊形對邊和相等</tspan>
-      </text>
-    </g><path d="M 481 171.2 L 481 181.2 L 159 181.2 L 159 185.2" fill="none" stroke="#1d588a" stroke-width="2" stroke-linejoin="round"/><polygon points="159,191.2 154,183.2 164,183.2" fill="#1d588a"/>
-    <g transform="translate(14, 193.2)">
-      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#1c6b48" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f6ef"/>
-      <rect y="22" width="290" height="10" fill="#e8f6ef"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1c6b48"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">03</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#155237">核心破題路徑（出手 SOP）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">解圓幾何題四大黃金反射動作：① 看到</tspan><tspan x="11" dy="18">「弦長」立刻從圓心作垂直弦心距平分弦，</tspan><tspan x="11" dy="18">連半徑湊畢氏定理 r² ＝ d² ＋ (L/2)</tspan><tspan x="11" dy="18">²。</tspan>
-      </text>
-    </g><path d="M 308 252.2 L 327 252.2" stroke="#c97b1e" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,252.2 325,247.2 325,257.2" fill="#c97b1e"/>
-    <g transform="translate(336, 193.2)">
-      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#c97b1e" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#fdf3e2"/>
-      <rect y="22" width="290" height="10" fill="#fdf3e2"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#9a5208"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">04</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#7d4105">紅燈避坑防線（必檢驗算）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">圓周角的頂點在圓上，圓心角的頂點在圓</tspan><tspan x="11" dy="18">心。</tspan>
-      </text>
-    </g>
-      </svg>
-    </div>
-  </div>
+  <section class="hn-myths">
+    <h2><span class="hn-sec">五</span>常見的想法，哪裡不對</h2>
+    <div class="hn-myth"><h3>只要兩個圓的圓心角都是 60°，那這兩個圓心角所對的『弧度數』與『弧長』一定會完全相等。</h3><p>想像一塊半徑 r₁ ＝ 6 公分的個人小披薩，和一塊半徑 r₂ ＝ 12 公分的大披薩，兩邊都切出圓心角 60° 的切片。小披薩弧的度數是 60°，大披薩弧的度數也是 60°，這部分確實相同。然而算起外圈餅皮的弧長，小披薩只有 2 × π × 6 × (60° ÷ 360°) ＝ 2π 公分，大披薩卻有 2 × π × 12 × (60° ÷ 360°) ＝ 4π 公分，整整長了一倍！若只看 60° 就斷定弧長相同，顯然把大小餅皮混為一談。</p><p class="hn-why"><b>原因</b>弧的度數衡量的是「佔整圓幾分之幾的角度比例」，只取決於圓心角，與圓的大小無關；弧長則是「那個比例乘上整圓周長 2πr」，同時受圓心角與半徑雙重控制。唯有在「同圓或等圓」這個前提下，等圓心角才會同時推出等弧度數與等弧長；一旦半徑不同，度數相同並不保證長度相同。</p></div><div class="hn-myth"><h3>給定圓上固定一條弦 AB，只要點 C 位於圓周上的任何位置，所形成的圓周角 ∠ACB 度數一定全部相同。</h3><p>設圓 O 上弦 AB 所對的劣弧 AB 為 80°，那麼剩下的優弧 AB 就是 360° − 80° ＝ 280°。當點 C 落在優弧 AB 上時，∠ACB 面對劣弧 80°，度數是 40°；可是一旦點 E 跑到弦 AB 另一側的劣弧 AB 上，∠AEB 面對的變成優弧 280°，度數瞬間跳成 140°！40° 和 140° 差了 100°，只有「C 停留在弦 AB 的同一側弧上」時，圓周角才會全部相等。</p><p class="hn-why"><b>原因</b>「同弧所對圓周角相等」裡的「同弧」兩個字是不可省略的核心條件。一條非直徑的弦把圓周切成一長一短兩段弧：落在同側弧的點共享同一段被對的弧，度數自然恆定；跨到另一側則對到另一段弧，兩者度數相加恆等於 180°。唯一例外是弦 AB 剛好為直徑，此時兩側皆為 180° 半圓，兩邊的圓周角才都是 90°。</p></div><div class="hn-myth"><h3>從圓外一點 P 畫兩條切線 PA、PB 切圓 O 於 A、B，夾角 ∠APB 與對應圓心角 ∠AOB 的度數必定相等。</h3><p>假設半徑 OA ＝ 5、圓心到點 P 的距離 OP ＝ 10。因為 OA ⊥ PA，直角三角形 OAP 的斜邊是股的 2 倍，符合 30°-60°-90° 特殊邊長比 1 : √3 : 2，因此 ∠APO ＝ 30°、∠AOP ＝ 60°。由對稱性可知 ∠APB ＝ 2 × 30° ＝ 60°，而圓心角 ∠AOB ＝ 2 × 60° ＝ 120°！兩者不但不相等，而且剛好差了兩倍，相加 60° ＋ 120° ＝ 180°。</p><p class="hn-why"><b>原因</b>切線性質強制 ∠PAO ＝ ∠PBO ＝ 90°。在四邊形 PAOB 裡面，四個內角總和固定為 360°，扣掉切點上的兩個直角（共 180°）之後，剩下的 ∠APB ＋ ∠AOB 必定等於 180°。因此 ∠APB 與 ∠AOB 其實是「互補」關係；只有當 ∠APB ＝ ∠AOB ＝ 90°（也就是 OP ＝ √2 r）的瞬間，兩者才會巧合相等。</p></div>
+    <p class="hn-reminder"><b>本章提醒</b>圓周角的頂點在圓上，圓心角的頂點在圓心。</p>
   </section>
 
-  <!-- School Midterm & CAP Exam Archetypes (Full-Width Stacked Cards) -->
-  <section class="full-section" id="cap-prep">
-    <h2><span class="sec-num">06</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
-    <div class="exam-radar-bar">
-      <p><strong>【命題定位】</strong>近七年會考（109～115）考查 7 次 · 九上第二次段考絕對主力與會考圓幾何核心（國三上 · 第二次段考）</p>
-      <p><strong>【會考實況】</strong>依 109–115 年會考題目與單元對應整理，本單元「圓、切線與圓周角」七年累計出題 13 題（111–115 年官方統計平均通過率約 44%），年度分布為 109年3題、110年3題、111年2題、112年1題、113年2題、114年1題、115年1題。</p>
-      <p><strong>【核心破題心法】</strong><span class="recall-target">解圓幾何題四大黃金反射動作：① 看到「弦長」立刻從圓心作垂直弦心距平分弦，連半徑湊畢氏定理 <code class="supp-code">r² ＝ d² ＋ (L/2)²</code>；② 看到「切線」立刻連圓心到切點標上 <code class="supp-code">90°</code> 直角（圓外一點兩切線段等長）；③ 看到「直徑」立刻找圓周上的點連出 <code class="supp-code">90°</code> 直徑圓周角；④ 看到「圓內接四邊形」立刻標記對角相加 <code class="supp-code">＝ 180°</code>！</span></p>
-    </div>
-    <div class="archetype-stack">
-      <div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 I</span>
-          <strong class="arch-title">弦心距垂直平分弦之畢氏定理（r² ＝ d² ＋ 半弦²）與平行雙弦距離兩解</strong>
-          <span class="arch-timing">九上第二次段考必考計算題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：弦心距 d 必垂直平分弦長 L；半徑 13、弦 24（半弦 12）得弦心距 d₁＝5；半徑 13、弦 10（半弦 5）得弦心距 d₂＝12；若題目未附圖指定兩平行弦在圓心同側或異側，必有 <code class="supp-code">12 ＋ 5 ＝ 17</code>（異側）與 <code class="supp-code">12 − 5 ＝ 7</code>（同側）兩解！</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步先將每條弦長除以 2 得「半弦長（千萬別直接拿全弦長平方！）」 ➔ 第 2 步連圓心與弦端點用畢氏定理求各弦心距 ➔ 第 3 步檢查題意同側（相減）或異側（相加）。</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 II</span>
-          <strong class="arch-title">圓心角、圓周角、直徑 90° 直角與圓內接四邊形對角互補綜合推導</strong>
-          <span class="arch-timing">九上第二次段考與會考最高頻角度題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：① 全圓弧度 360°；② 圓心角 ＝ 所對弧度，圓周角 ＝ ½ 所對弧度（同弧圓周角 ＝ ½ 圓心角，且同弧所對的所有圓周角皆相等）；③ 半圓（180° 弧）所對圓周角恆為 <code class="supp-code">90°</code>；④ 圓內接四邊形對角互補（∠A＋∠C ＝ 180°，外角等於內對角）。</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步把已知圓心角或圓周角全部先換算標記到外圍的「弧度數」上（以弧度當共同貨幣最清楚！） ➔ 第 2 步看到直徑標半圓 180°（圓周角 90°） ➔ 第 3 步將目標角所對的弧度除以 2 即得圓周角。</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 III</span>
-          <strong class="arch-title">圓外一點作兩切線段等長（PA＝PB）與圓外切四邊形對邊和相等</strong>
-          <span class="arch-timing">九上第二次段考核心切線題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：① 過切點半徑垂直切線（∠OAP＝∠OBP＝90°），由 RHS 全等證得 <code class="supp-code">PA ＝ PB</code> 且 OP 垂直平分切點弦 AB（用直角三角形斜邊高公式秒求半弦長！）；② 四邊形若四邊皆與圓相切（圓外切四邊形），由四組切線段等長推得「兩組對邊長之和相等（AB ＋ CD ＝ AD ＋ BC）」！</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步連 OA、OB 標 90° 直角，由畢氏定理求切線段長 <code class="supp-code">PA ＝ √(OP² − r²)</code> ➔ 第 2 步求切點弦 AB 時，先算直角 △OAP 斜邊上的高 h（即半弦長），再乘以 2 得 <code class="supp-code">AB ＝ 2h</code>！</span></p>
-      </div>
-    </div>
+  <section>
+    <h2><span class="hn-sec">六</span>遇到題目，怎麼選方法<small>從題目的線索開始</small></h2>
+    <table class="note-table hn-choose">
+      <thead><tr><th style="width:27%">題目這樣說</th><th style="width:43%">可以這樣做</th><th>別和什麼弄混</th></tr></thead>
+      <tbody><tr><th scope="row">題幹出現「圓心角、圓周角、同弧、劣弧與優弧」等關鍵字，並詢問某個未標示角的度數或判斷兩角大小關係時</th><td>第一步，用筆尖點出所求角的頂點，確認它在圓心（等於弧度數）還是圓周上（等於弧度數的一半），切忌看圖用肉眼估大小。第二步，順著該角的兩條射線延伸到圓周上的兩個交點，用螢光筆描出它夾住的那一段弧，特別留意是劣弧還是超過 180° 的優弧。第三步，如果題目給的是另一側弧上所對的角，先用「360° − 已知弧」或「180° − 已知角」換到目標弧。第四步，列出整圓弧度加總等式（各弧度數相加＝360°）回推答案。</td><td>與「三角形外角或平行線截角」不同，圓周角不能直接套同位角或內錯角平移，必須透過共同對應的「弧」作為中介橋梁；此外「弦 AB 兩側」的圓周角是互補（相加 180°）而非相等，若看到題目沒標示 C 在優弧或劣弧，要警惕是否可能有雙解。</td></tr><tr><th scope="row">題目提到「切線、切點、圓外一點兩切線、與圓相切」並要求邊長、面積、弦心距或角度時</th><td>第一步，只要看到切點 A、B，立刻動手連接 OA、OB 並在切點標出直角記號（∠OAP ＝ ∠OBP ＝ 90°），這是解切線題最具爆發力的輔助線。第二步，判斷所求為邊長還是角度：邊長就鎖定直角 △OAP 套用畢氏定理 OA² ＋ PA² ＝ OP²，若遇切點弦 AB 再接等積法求高 AM（別忘乘 2）；角度就套用四邊形內角和 ∠APB ＋ ∠AOB ＝ 180°。第三步，若只知一條弦與切線的夾角（弦切角），立刻把它標成「所夾弧度數的一半」，連結到圓周角。</td><td>要注意區分「直線與圓心距離 d」跟「半徑 r」的三種關係：d ＞ r 不相交、d ＝ r 才是切線、d ＜ r 則是割線。千萬不要把割線誤連成直角，割線題要作「弦心距 OH ⊥ 弦 AB」，它垂直平分的是弦，直角三角形斜邊則是半徑 r（r² ＝ d² ＋ 半弦²）。</td></tr><tr><th scope="row">圖中出現「直徑」或「四個頂點都在圓上的四邊形（或四點共圓）」且角度條件看似很少時</th><td>第一步，先掃描圖上有沒有通過圓心 O 的線段（直徑 AB）。一找到直徑，就尋找圓周上另外的頂點 C，立刻把 ∠ACB 標上直角記號，這往往就是解開題目缺少條件的隱藏鑰匙！第二步，清點圖上哪些四邊形是「四頂點全在圓上」的圓內接四邊形（小心圓心 O 不是圓周點！）。第三步，對圓內接四邊形寫出兩組互補式 ∠A ＋ ∠C ＝ 180°、∠B ＋ ∠D ＝ 180°；若出現延長線外角，直接套用「外角＝內對角」。第四步，把已知條件依序代入消去未知角。</td><td>考場最常混進「假圓內接四邊形」：例如 PAOB（O 在圓心不在圓周），它確實也有 ∠A ＋ ∠B ＝ 180° 與 ∠P ＋ ∠O ＝ 180°，但那是因為切點給了兩個直角，而不是因為四邊都在圓上；若換成圓心 O 與弦 AB 連成的 OAIB（I 任意在圓內），對角就不會互補。</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- Worked Reasoning + Pitfall Defense Radar (Balanced 2-Column Strip) -->
-  <div class="dual-strip">
-    <section class="work-card">
-      <h2><span class="sec-num">07</span>示範與推理</h2>
-      <p class="ex-prompt">同一圓中，小弧 AB 為 100°，C 在不含小弧 AB 的另一側圓周上，求 ∠ACB。</p>
-      <ol class="steps"><li><span class="recall-target">∠ACB 的頂點 C 在圓周上，因此是圓周角。</span></li><li><span class="recall-target">它截得不含 C 的小弧 AB，度數為 100°。</span></li><li><span class="recall-target">圓周角為所對弧的一半，所以 ∠ACB＝50°。</span></li></ol>
-    </section>
-    <section class="pitfall-card">
-      <h2><span class="sec-num">08</span>易錯避坑雷達</h2>
-      <p>圓周角的頂點在圓上，圓心角的頂點在圓心。</p>
-      <p class="supp-tip"><strong>【防呆驗算檢核】</strong>若 C 改在小弧 AB 上，所對的是 260° 大弧，角會變成 130°；位置不能省略。</p>
-      <div class="clinic-box">
-        <strong class="clinic-hd">【考場抓錯診所】圓的半徑為 13，弦 AB 的弦心距為 5，求 AB 的長。</strong>
-        <p><strong>常見錯步：</strong>所以 AB＝12。</p>
-        <p><strong>診斷與正解：</strong>半弦長是 12，AB＝12×2＝24。畫圖時把垂足標成 M，寫下 AM＝12、AB＝2AM，就不容易漏掉乘 2。也可以檢查：弦長 24 小於直徑 26，合理。</p>
-      </div>
-    </section>
-  </div>
-
-  <!-- Authentic 5-Step Exam Practice (Core Units) OR CAP Pattern Variation (Supplements) -->
-  <section class="full-section">
-    <h2><span class="sec-num">09</span>實戰典範例題與五步階梯詳解</h2>
-    <div class="exam-worked-box">
-      <p class="exam-worked-stem">【110 會考數學精選改編】直徑所對圓周角 90° 與同弧圓周角相等應用：在圓 O 中，線段 AB 為圓 O 的直徑，C、D 為圓周上位於直徑 AB 同側的相異兩點，連接 AC、CD、BD、AD 與 BC。若已知圓周角 ∠ACD ＝ 35°，請問圓周角 ∠BAD 的度數為何？</p>
-      <ul class="exam-worked-opts"><li><strong>(A)</strong> 45°</li><li><strong>(B)</strong> 55°</li><li><strong>(C)</strong> 65°</li><li><strong>(D)</strong> 70°</li></ul>
-      <details class="answer-panel">
-        <summary>✓ 正確答案（B）· 展開五步階梯詳解</summary>
-        <div class="answer-body">
-          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】AB 為直徑（將圓周平分為上下各 180° 的半圓弧！），C、D 在圓周上，已知圓周角 <code class="supp-code">∠ACD ＝ 35°</code>（其張開夾住的是弧 AD），目標求圓周角 <code class="supp-code">∠BAD</code>（其張開夾住的是弧 BD）。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱圓周角定理（S-9-6）：
-1. 圓周角度數 ＝ ½ × 所對弧度數（即 所對弧度 ＝ 2 × 圓周角）。
-2. 直徑所對圓周角必為直角：<code class="supp-code">∠ADB ＝ 90°</code>（或直接由半圓弧 <code class="supp-code">弧 ADB ＝ 180° ＝ 弧 AD ＋ 弧 BD</code> 計算更快！）。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
-• 方法一（弧度貨幣法，最快最直觀）：
-  1. 由圓周角 <code class="supp-code">∠ACD ＝ 35°</code>，得所對 <code class="supp-code">弧 AD ＝ 35° × 2 ＝ 70°</code>。
-  2. 因 AB 為直徑，半圓弧度為 180°，故剩餘 <code class="supp-code">弧 BD ＝ 180° − 弧 AD ＝ 180° − 70° ＝ 110°</code>。
-  3. 所求圓周角 <code class="supp-code">∠BAD</code> 正好對著 <code class="supp-code">弧 BD</code>，故 <code class="supp-code">∠BAD ＝ 110° ÷ 2 ＝ 55°</code>！
-• 方法二（直徑直角輔助線法）：同弧 AD 所對圓周角 <code class="supp-code">∠ABD ＝ ∠ACD ＝ 35°</code>，又直徑圓周角 <code class="supp-code">∠ADB ＝ 90°</code>，故 <code class="supp-code">∠BAD ＝ 90° − 35° ＝ 55°</code>，兩種方法完美互證，選 (B)！</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
-• 選項 (A) 錯誤：看圖亂猜等腰直角 45°。
-• 選項 (C) 錯誤：減法借位粗心把 <code class="supp-code">90° − 35°</code> 算成 65°。
-• 選項 (D) 錯誤：算出 <code class="supp-code">弧 AD ＝ 70°</code> 後直接誤當成 <code class="supp-code">∠BAD</code> 的度數。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版一致推薦：做圓角度題時，養成「拿到一個角就立刻乘 2 寫在圓周外圈弧上」的習慣，整張圖瞬間變成加減法小學題，零死角！</li></ol>
-        </div>
-      </details>
-    </div>
-  </section>
-
-  <!-- Active Recall Self-Test + Myth Buster + Handwriting Lines + 1/3/7/14 Spaced Repetition -->
-  <section class="recall-section">
-    <h2><span class="sec-num">10</span>闔上筆記，試著回想（主動提取自測）</h2>
-    <ol class="questions">
-      <li>同弧圓心角 140°，圓周角為？<ul class="options"><li>A．35°</li><li>B．70°</li><li>C．140°</li><li>D．280°</li></ul></li><li>圓的半徑與切線在切點所夾的角為？<ul class="options"><li>A．30°</li><li>B．45°</li><li>C．60°</li><li>D．90°</li></ul></li>
-      <li><strong>費曼遷移任務：</strong>畫直徑 AB 與圓上第三點 C，觀察 ∠ACB 的大小。</li>
-    </ol>
-    <div class="quick-myth-box">
-      <strong>⚡ 一句破迷思快問快答：</strong>圓外點 P 到圓心距離 10，半徑 6，切線段 PT 多長？<br>
-      <span class="quiet">思考提示：連接圓心與切點 T。</span>
-    </div>
-    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
-    <details class="answer-panel">
-      <summary>參考解答與自評</summary>
-      <div class="answer-body">
-        <p><strong>第 1 題：</strong>B（70°）。圓周角為同弧圓心角的一半，140÷2＝70°。</p><p><strong>第 2 題：</strong>D（90°）。圓的切線垂直於切點的半徑。</p>
-        <p><strong>一句破迷思解答：</strong>半徑垂直切線，圓心到 P 的線段是斜邊。PT＝√(100−36)＝8。10−6 是到圓的最短距離。</p>
-        <p><strong>進階自測參考：</strong>圓 O 的半徑為 10 公分，圓內有兩條互相平行的弦 AB ＝ 16 公分、CD ＝ 12 公分。求這兩條平行弦 AB 與 CD 之間的垂直距離（注意圓心位置有兩種可能！）。 ➔ 由弦心距畢氏公式：圓心 O 到 AB 的弦心距 d₁ ＝ √(10² − 8²) ＝ 6 公分；O 到 CD 的弦心距 d₂ ＝ √(10² − 6²) ＝ 8 公分。分類討論：① 若兩弦在圓心的「異側」，距離 ＝ d₁ ＋ d₂ ＝ 6 ＋ 8 ＝ 14 公分；② 若兩弦在圓心的「同側」，距離 ＝ |d₂ − d₁| ＝ 8 − 6 ＝ 2 公分。故距離為 14 公分或 2 公分。</p>
-        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
-      </div>
-    </details>
+  <section class="recall-section" id="cap-prep">
+    <h2><span class="hn-sec">七</span>闔上筆記，試著回想<small>先寫，再看解答</small></h2>
+    <ol class="questions"><li>圓外一點 Q 到圓心的距離是 13，半徑是 5，Q 到切點的切線長是多少？</li><li>同弧圓心角 140°，圓周角為？<ul class="options"><li>(A) 35°</li><li>(B) 70°</li><li>(C) 140°</li><li>(D) 280°</li></ul></li><li>圓的半徑與切線在切點所夾的角為？<ul class="options"><li>(A) 30°</li><li>(B) 45°</li><li>(C) 60°</li><li>(D) 90°</li></ul></li><li>如圖構造，已知 P 為圓 O 外一點，PA、PB 分別切圓 O 於 A、B 兩點，且兩切線夾角 ∠APB ＝ 72°。若 C 為優弧 AB 上一點，且測得 ∠BAC ＝ 58°，試求 ∠ABC 的度數為何？<ul class="options"><li>(A) 50°</li><li>(B) 54°</li><li>(C) 64°</li><li>(D) 68°</li></ul></li><li>畫直徑 AB 與圓上第三點 C，觀察 ∠ACB 的大小。<span class="quiet">（開放題，寫完請說明用了哪一條重點）</span></li></ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="sr-bar">
-      <span><strong>科學間隔複習追蹤（1 / 3 / 7 / 14 天）</strong> <small class="quiet screen-only" id="sr-status"></small></span>
-      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      <span>隔幾天再想一次，記得更久 <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="間隔複習紀錄">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> 第 1 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> 第 3 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> 第 7 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> 第 14 天</label>
       </div>
-      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ 第 1 天</span><span>□ 第 3 天</span><span>□ 第 7 天</span><span>□ 第 14 天</span></div>
     </div>
+    <details class="answer-panel">
+      <summary>參考解答</summary>
+      <ol class="answer-body"><li value="1">半徑垂直切線，形成直角三角形，斜邊為 13。切線長＝√(169−25)＝12。</li><li value="2"><strong>(B)</strong>　圓周角為同弧圓心角的一半，140÷2＝70°。</li><li value="3"><strong>(D)</strong>　圓的切線垂直於切點的半徑。</li><li value="4"><strong>(D)</strong>　連接半徑 OA、OB，由切線垂直切點半徑得 ∠PAO ＝ ∠PBO ＝ 90°，故四邊形 PAOB 中圓心角 ∠AOB ＝ 180° − ∠APB ＝ 180° − 72° ＝ 108°，劣弧 AB 度數為 108°。因 C 位於優弧 AB 上，圓周角 ∠ACB 正對劣弧 AB，故 ∠ACB ＝ 108° ÷ 2 ＝ 54°（亦可由等腰 △PAB 的底角 ∠PAB ＝ (180° − 72°) ÷ 2 ＝ 54° 搭配弦切角定理驗證）。觀察 △ABC 的內角和：已知 ∠BAC ＝ 58°、∠ACB ＝ 54°，因此 ∠ABC ＝ 180° − 58° − 54° ＝ 68°。以整圓弧度複核：弧 BC ＝ 2 × 58° ＝ 116°，弧 CA ＝ 360° − 108° − 116° ＝ 136°（確為正值，C 在優弧上），∠ABC ＝ 136° ÷ 2 ＝ 68°，故選（D）。<br><span class="quiet">留意：本題最常見的連環誤區是將 ∠APB 直接塞給 ∠ACB，或者在算出 △PAB 底角 54° 後忘記它對應的是 ∠ACB 而非 ∠ABC。解題時務必在草稿圖上用雙色或寫上「劣弧＝108°」，再把 ∠ACB＝54° 明確標在頂點 C 上。</span></li></ol>
+    </details>
   </section>
 
-  <!-- Official 108 Curriculum Citations & Links -->
   <footer>
-    <p><strong>課綱依據</strong>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=44" target="_blank" rel="noopener">S-9-6（PDF 44 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=44" target="_blank" rel="noopener">S-9-7（PDF 44 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=13" target="_blank" rel="noopener">s-IV-14（PDF 13 頁）</a></p>
-
-    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/math-9" target="_blank" rel="noopener">均一｜9 年級數學</a> · 知行學院學霸講義 A4 主版（A3 版等比放大 141%）</p>
-    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/math-17">圓、切線與圓周角</a> ｜ <strong>相關課綱補強</strong>　<a href="./math-arcs.html">圓弧長、扇形面積與弓形</a></p>
+    <p>課綱依據　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=44" target="_blank" rel="noopener">S-9-6（第 44 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=44" target="_blank" rel="noopener">S-9-7（第 44 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=13" target="_blank" rel="noopener">s-IV-14（第 13 頁）</a></p>
+    <p>延伸閱讀　<a href="https://www.junyiacademy.org/topics/math-9" target="_blank" rel="noopener">均一｜9 年級數學</a></p>
+    <p class="note-links screen-only">互動課程　<a href="../../#/lesson/math-17">圓、切線與圓周角</a><br>相關補強　<a href="./math-arcs.html">圓弧長、扇形面積與弓形</a></p>
   </footer>
 </article>
   <nav class="chapter-seq-nav screen-only" aria-label="同科目 A3 上下章導覽">

@@ -20,8 +20,12 @@ import { examDrills } from '../dist/exam-drills-data.js';
 import mathStudio from './prep-math-studio.mjs';
 import lifeStudio from './prep-life-studio.mjs';
 
+const CORE_STUDIO_PATH = 'scripts/prep-core-studio.generated.json';
+const coreStudio = fs.existsSync(CORE_STUDIO_PATH)
+  ? JSON.parse(fs.readFileSync(CORE_STUDIO_PATH, 'utf8'))
+  : {};
 const capSubjects = new Set(['chinese', 'english', 'biology', 'physics', 'chemistry', 'earth', 'history', 'geography', 'civics']);
-const studios = { ...mathStudio, ...lifeStudio };
+const studios = { ...mathStudio, ...lifeStudio, ...coreStudio };
 
 const SRC_DIR = 'scripts/prep-mastery-2026-sources';
 const OUT_DIR = 'dist/prep-mastery';
@@ -294,9 +298,9 @@ for (const u of targetUnits) {
     errors.push(`${tag}: appliedLab malformed or too brief`);
   }
 
-  // 5. 找錯與完整示範（數學及藝術、科技、健體、綜合、本土語）
-  if (!capSubjects.has(u.subject)) {
-    const st = studios[u.id];
+  // 5. 找錯與完整示範（全 188 課：數學、藝能生活，以及透過 deep-tutor 產出的 127 課會考核心科 studio）
+  const st = studios[u.id];
+  if (!capSubjects.has(u.subject) || st) {
     if (!st || st.clinic?.length !== 5 || st.clinic[1].length < 3 || !(st.clinic[2] >= 1 && st.clinic[2] <= st.clinic[1].length) ||
         st.written?.length !== 3 || st.written[1].length < 4 || st.written[2].length < 3 || !(st.drills?.length >= 2) || st.drills.some(d => d.length !== 3 || d.some(x => !x.trim()))) {
       errors.push(`${tag}: studio malformed`);

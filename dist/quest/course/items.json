@@ -3238,16 +3238,16 @@
       "id": "info.english-7.kp1",
       "kind": "concept",
       "type": "info",
-      "title": "名詞單複數、指示代名詞與祈使句 · S + V（完全不及物）",
-      "formula": "動詞自身意思完整，不需受詞也不需補語｜實例與界線：Birds fly. / The baby cried loudly.（loudly 為副詞修飾動詞，非受詞）",
-      "body": "對照判準與實例：動詞自身意思完整，不需受詞也不需補語。Birds fly. / The baby cried loudly.（loudly 為副詞修飾動詞，非受詞）。",
-      "explanation": "辨認「S + V（完全不及物）」時，先說出「動詞自身意思完整，不需受詞也不需補語」，再核對「Birds fly. / The baby cried loudly.（loudly 為副詞修飾動詞，非受詞）」。段考與大考複習時，請用自己的話說明例子如何對應判準，並指出使用時需要注意的限制條件，避免與「S + V + C（不完全不及物）」混淆。",
-      "examIntel": "段考・會考自測：遮住說明，試著解釋「Birds fly. / The baby cried loudly.（loudly 為副詞修飾動詞，非受詞）」與「動詞自身意思完整，不需受詞也不需補語」的關係，並檢查若條件改變是否仍能套用。",
+      "title": "名詞單複數、指示代名詞與祈使句 · 規則複數",
+      "formula": "多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es｜實例與界線：book → books；box → boxes；baby → babies",
+      "body": "對照判準與實例：多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es。book → books；box → boxes；baby → babies。",
+      "explanation": "辨認「規則複數」時，先說出「多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es」，再核對「book → books；box → boxes；baby → babies」。段考與大考複習時，請用自己的話說明例子如何對應判準，並指出使用時需要注意的限制條件，避免與「不規則複數」混淆。",
+      "examIntel": "段考・會考自測：遮住說明，試著解釋「book → books；box → boxes；baby → babies」與「多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es」的關係，並檢查若條件改變是否仍能套用。",
       "bloom": "理解",
       "examWeight": 3,
-      "example": "核對本點實例與界線：Birds fly. / The baby cried loudly.（loudly 為副詞修飾動詞，非受詞）（考前務必與「S + V + C（不完全不及物）」並排比對一次）",
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 410\" class=\"kp-svg-infograph\" role=\"img\" aria-label=\"S + V（完全不及物）：概念、規則與實例\"><title>S + V（完全不及物）</title><desc>依同一筆原創比較表整理。依序閱讀，不表示因果循環或數值比例。</desc><rect x=\"1\" y=\"1\" width=\"598\" height=\"408\" rx=\"16\" fill=\"var(--svg-bg, #f0f5fa)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"14\" width=\"560\" height=\"40\" rx=\"11\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".35\"/><g transform=\"translate(30, 22) scale(1)\"><path d=\"M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16Zm0 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z\" fill=\"#4879a5\" fill-opacity=\".22\" stroke=\"#2f5577\" stroke-width=\"1.9\"/></g><text x=\"62\" y=\"39\" font-size=\"15\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">英語溝通｜KP #1 · 核心概念錨定圖卡</text><g>\n      <rect x=\"20\" y=\"66\" width=\"560\" height=\"80\" rx=\"13\" fill=\"var(--svg-tint-green, #eef8f2)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"66\" width=\"7\" height=\"80\" rx=\"3.5\" fill=\"#2f5577\"/>\n      <rect x=\"36\" y=\"76\" width=\"110\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#2f5577\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"92.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">01 概念核心</text>\n      <text x=\"38\" y=\"122\" font-size=\"16.5\" font-weight=\"700\" fill=\"var(--svg-ink, #1a3249)\"><tspan x=\"38\" dy=\"0\">S + V（完全不及物）</tspan></text>\n    </g><path d=\"M46 146 V160\" stroke=\"#2f5577\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"160\" r=\"3.5\" fill=\"#2f5577\"/><g>\n      <rect x=\"20\" y=\"162\" width=\"560\" height=\"80\" rx=\"13\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"162\" width=\"7\" height=\"80\" rx=\"3.5\" fill=\"#4879a5\"/>\n      <rect x=\"36\" y=\"172\" width=\"122\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#4879a5\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"188.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">02 規則與特徵</text>\n      <text x=\"38\" y=\"218\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #1a3249)\"><tspan x=\"38\" dy=\"0\">動詞自身意思完整，不需受詞也不需補語</tspan></text>\n    </g><path d=\"M46 242 V256\" stroke=\"#2f5577\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"256\" r=\"3.5\" fill=\"#2f5577\"/><g>\n      <rect x=\"20\" y=\"258\" width=\"560\" height=\"106\" rx=\"13\" fill=\"var(--svg-tint-amber, #fff7ea)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"258\" width=\"7\" height=\"106\" rx=\"3.5\" fill=\"#b45309\"/>\n      <rect x=\"36\" y=\"268\" width=\"122\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#b45309\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"284.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">03 實例與界線</text>\n      <text x=\"38\" y=\"314\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #1a3249)\"><tspan x=\"38\" dy=\"0\">Birds fly. / The baby cried loudly.（loudly 為副詞</tspan><tspan x=\"38\" dy=\"26\">修飾動詞，非受詞）</tspan></text>\n    </g><text x=\"24\" y=\"398\" font-size=\"11.5\" fill=\"var(--svg-muted, #1a3249)\">108 課綱結構化閱讀圖卡 · 段考／會考檢核對照（閱讀順序示意，不代表數值比例）</text></svg>",
-      "infographTitle": "S + V（完全不及物）｜規則與實例",
+      "example": "核對本點實例與界線：book → books；box → boxes；baby → babies（考前務必與「不規則複數」並排比對一次）",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 410\" class=\"kp-svg-infograph\" role=\"img\" aria-label=\"規則複數：概念、規則與實例\"><title>規則複數</title><desc>依同一筆原創比較表整理。依序閱讀，不表示因果循環或數值比例。</desc><rect x=\"1\" y=\"1\" width=\"598\" height=\"408\" rx=\"16\" fill=\"var(--svg-bg, #f0f5fa)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"14\" width=\"560\" height=\"40\" rx=\"11\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".35\"/><g transform=\"translate(30, 22) scale(1)\"><path d=\"M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16Zm0 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z\" fill=\"#4879a5\" fill-opacity=\".22\" stroke=\"#2f5577\" stroke-width=\"1.9\"/></g><text x=\"62\" y=\"39\" font-size=\"15\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">英語溝通｜KP #1 · 核心概念錨定圖卡</text><g>\n      <rect x=\"20\" y=\"66\" width=\"560\" height=\"80\" rx=\"13\" fill=\"var(--svg-tint-green, #eef8f2)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"66\" width=\"7\" height=\"80\" rx=\"3.5\" fill=\"#2f5577\"/>\n      <rect x=\"36\" y=\"76\" width=\"110\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#2f5577\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"92.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">01 概念核心</text>\n      <text x=\"38\" y=\"122\" font-size=\"16.5\" font-weight=\"700\" fill=\"var(--svg-ink, #1a3249)\"><tspan x=\"38\" dy=\"0\">規則複數</tspan></text>\n    </g><path d=\"M46 146 V160\" stroke=\"#2f5577\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"160\" r=\"3.5\" fill=\"#2f5577\"/><g>\n      <rect x=\"20\" y=\"162\" width=\"560\" height=\"106\" rx=\"13\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"162\" width=\"7\" height=\"106\" rx=\"3.5\" fill=\"#4879a5\"/>\n      <rect x=\"36\" y=\"172\" width=\"122\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#4879a5\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"188.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">02 規則與特徵</text>\n      <text x=\"38\" y=\"218\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #1a3249)\"><tspan x=\"38\" dy=\"0\">多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y</tspan><tspan x=\"38\" dy=\"26\"> 結尾時改 y 為 i，再加 -es</tspan></text>\n    </g><path d=\"M46 268 V282\" stroke=\"#2f5577\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"282\" r=\"3.5\" fill=\"#2f5577\"/><g>\n      <rect x=\"20\" y=\"284\" width=\"560\" height=\"80\" rx=\"13\" fill=\"var(--svg-tint-amber, #fff7ea)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"284\" width=\"7\" height=\"80\" rx=\"3.5\" fill=\"#b45309\"/>\n      <rect x=\"36\" y=\"294\" width=\"122\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#b45309\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"310.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">03 實例與界線</text>\n      <text x=\"38\" y=\"340\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #1a3249)\"><tspan x=\"38\" dy=\"0\">book → books；box → boxes；baby → babies</tspan></text>\n    </g><text x=\"24\" y=\"398\" font-size=\"11.5\" fill=\"var(--svg-muted, #1a3249)\">108 課綱結構化閱讀圖卡 · 段考／會考檢核對照（閱讀順序示意，不代表數值比例）</text></svg>",
+      "infographTitle": "規則複數｜規則與實例",
       "infographCaption": "依同一筆比較表整理概念、規則與實例。卡片排列是閱讀順序，不表示科學因果、循環或數值比例。",
       "badge": "英語文 · 核心觀念",
       "unitId": "english-7",
@@ -3259,22 +3259,22 @@
       "type": "choice",
       "unitId": "english-7",
       "level": 2,
-      "prompt": "【概念辨識】在「五大基本句型與補語辨析 (S+V, S+V+O, S+V+C, S+V+O+O, S+V+O+C)」比較表中，「S + V（完全不及物）」對應哪一項規則或特徵？",
+      "prompt": "【概念辨識】在「名詞單複數、指示代名詞與祈使句」比較表中，「規則複數」對應哪一項規則或特徵？",
       "options": [
-        "連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態",
-        "雙賓動詞有兩個受詞（間接受詞人 + 直接受詞物）；受詞補語修飾受詞狀態",
-        "動詞需接受動作的對象（受詞 O）",
-        "動詞自身意思完整，不需受詞也不需補語"
+        "整個字改變形狀，已經是複數，不再加 s",
+        "以原形動詞開頭，省略主詞 you；否定用 Don’t＋原形動詞；加 please 較有禮貌",
+        "先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變",
+        "多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es"
       ],
-      "answer": "動詞自身意思完整，不需受詞也不需補語",
-      "hint": "先回想「S + V（完全不及物）」的定義，再與同課其他概念比較。",
-      "why": "S + V（完全不及物）：動詞自身意思完整，不需受詞也不需補語。實例與界線：Birds fly. / The baby cried loudly.（loudly 為副詞修飾動詞，非受詞）",
+      "answer": "多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es",
+      "hint": "先回想「規則複數」的定義，再與同課其他概念比較。",
+      "why": "規則複數：多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es。實例與界線：book → books；box → boxes；baby → babies",
       "sourceBasis": "teachingTables.english-7.rows.0",
       "optionExplanations": {
-        "動詞自身意思完整，不需受詞也不需補語": "符合本表判準：S + V（完全不及物） → 動詞自身意思完整，不需受詞也不需補語",
-        "連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態": "這段描述在本表對應「S + V + C（不完全不及物）」，請再比較與「S + V（完全不及物）」的差異。",
-        "動詞需接受動作的對象（受詞 O）": "這段描述在本表對應「S + V + O（完全及物）」，請再比較與「S + V（完全不及物）」的差異。",
-        "雙賓動詞有兩個受詞（間接受詞人 + 直接受詞物）；受詞補語修飾受詞狀態": "這段描述在本表對應「S+V+O+O vs S+V+O+C」，請再比較與「S + V（完全不及物）」的差異。"
+        "多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es": "符合本表判準：規則複數 → 多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es",
+        "整個字改變形狀，已經是複數，不再加 s": "這段描述在本表對應「不規則複數」，請再比較與「規則複數」的差異。",
+        "先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變": "這段描述在本表對應「指示代名詞」，請再比較與「規則複數」的差異。",
+        "以原形動詞開頭，省略主詞 you；否定用 Don’t＋原形動詞；加 please 較有禮貌": "這段描述在本表對應「祈使句」，請再比較與「規則複數」的差異。"
       },
       "src": "#lesson/english-7"
     },
@@ -3300,27 +3300,27 @@
       "id": "match.english-7.table",
       "kind": "concept",
       "type": "match",
-      "prompt": "請將「五大基本句型與補語辨析 (S+V, S+V+O, S+V+C, S+V+O+O, S+V+O+C)」之對應概念與核心特徵配對",
+      "prompt": "請將「名詞單複數、指示代名詞與祈使句」之對應概念與核心特徵配對",
       "pairs": [
         [
-          "S + V（完全不及物）",
-          "動詞自身意思完整，不需受詞也不需補語"
+          "規則複數",
+          "多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es"
         ],
         [
-          "S + V + C（不完全不及物）",
-          "連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態"
+          "不規則複數",
+          "整個字改變形狀，已經是複數，不再加 s"
         ],
         [
-          "S + V + O（完全及物）",
-          "動詞需接受動作的對象（受詞 O）"
+          "指示代名詞",
+          "先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變"
         ],
         [
-          "S+V+O+O vs S+V+O+C",
-          "雙賓動詞有兩個受詞（間接受詞人 + 直接受詞物）；受詞補語修飾受詞狀態"
+          "祈使句",
+          "以原形動詞開頭，省略主詞 you；否定用 Don’t＋原形動詞；加 please 較有禮貌"
         ]
       ],
       "answer": "match",
-      "why": "【S + V（完全不及物）】動詞自身意思完整，不需受詞也不需補語；【S + V + C（不完全不及物）】連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態；【S + V + O（完全及物）】動詞需接受動作的對象（受詞 O）；【S+V+O+O vs S+V+O+C】雙賓動詞有兩個受詞（間接受詞人 + 直接受詞物）；受詞補語修飾受詞狀態",
+      "why": "【規則複數】多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es；【不規則複數】整個字改變形狀，已經是複數，不再加 s；【指示代名詞】先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變；【祈使句】以原形動詞開頭，省略主詞 you；否定用 Don’t＋原形動詞；加 please 較有禮貌",
       "level": 1,
       "unitId": "english-7",
       "src": "#lesson/english-7"
@@ -3329,16 +3329,16 @@
       "id": "info.english-7.kp2",
       "kind": "rule",
       "type": "info",
-      "title": "名詞單複數、指示代名詞與祈使句 · S + V + C（不完全不及物）",
-      "formula": "連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態｜實例與界線：She looks happy.（happy 為形容詞補語）；He became a teacher.",
-      "body": "對照判準與實例：連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態。She looks happy.（happy 為形容詞補語）；He became a teacher.。",
-      "explanation": "辨認「S + V + C（不完全不及物）」時，先說出「連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態」，再核對「She looks happy.（happy 為形容詞補語）；He became a teacher.」。段考與大考複習時，請用自己的話說明例子如何對應判準，並指出使用時需要注意的限制條件，避免與「S + V + O（完全及物）」混淆。",
-      "examIntel": "段考・會考自測：遮住說明，試著解釋「She looks happy.（happy 為形容詞補語）；He became a teacher.」與「連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態」的關係，並檢查若條件改變是否仍能套用。",
+      "title": "名詞單複數、指示代名詞與祈使句 · 不規則複數",
+      "formula": "整個字改變形狀，已經是複數，不再加 s｜實例與界線：child → children；foot → feet；man → men；sheep 單複數同形",
+      "body": "對照判準與實例：整個字改變形狀，已經是複數，不再加 s。child → children；foot → feet；man → men；sheep 單複數同形。",
+      "explanation": "辨認「不規則複數」時，先說出「整個字改變形狀，已經是複數，不再加 s」，再核對「child → children；foot → feet；man → men；sheep 單複數同形」。段考與大考複習時，請用自己的話說明例子如何對應判準，並指出使用時需要注意的限制條件，避免與「指示代名詞」混淆。",
+      "examIntel": "段考・會考自測：遮住說明，試著解釋「child → children；foot → feet；man → men；sheep 單複數同形」與「整個字改變形狀，已經是複數，不再加 s」的關係，並檢查若條件改變是否仍能套用。",
       "bloom": "應用",
       "examWeight": 2,
-      "example": "核對本點實例與界線：She looks happy.（happy 為形容詞補語）；He became a teacher.（考前務必與「S + V + O（完全及物）」並排比對一次）",
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 410\" class=\"kp-svg-infograph\" role=\"img\" aria-label=\"S + V + C（不完全不及物）：概念、規則與實例\"><title>S + V + C（不完全不及物）</title><desc>依同一筆原創比較表整理。依序閱讀，不表示因果循環或數值比例。</desc><rect x=\"1\" y=\"1\" width=\"598\" height=\"408\" rx=\"16\" fill=\"var(--svg-bg, #f0f5fa)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"14\" width=\"560\" height=\"40\" rx=\"11\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".35\"/><g transform=\"translate(30, 22) scale(1)\"><path d=\"M13 2L4 14h7l-1 8 9-12h-7l1-8Z\" fill=\"#4879a5\" fill-opacity=\".22\" stroke=\"#2f5577\" stroke-width=\"1.9\"/></g><text x=\"62\" y=\"39\" font-size=\"15\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">英語溝通｜KP #2 · 判準檢驗階梯圖解</text><g>\n      <rect x=\"20\" y=\"66\" width=\"560\" height=\"80\" rx=\"13\" fill=\"var(--svg-tint-green, #eef8f2)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"66\" width=\"7\" height=\"80\" rx=\"3.5\" fill=\"#2f5577\"/>\n      <rect x=\"36\" y=\"76\" width=\"158\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#2f5577\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"92.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">STEP 1 辨識重點</text>\n      <text x=\"38\" y=\"122\" font-size=\"16.5\" font-weight=\"700\" fill=\"var(--svg-ink, #1a3249)\"><tspan x=\"38\" dy=\"0\">S + V + C（不完全不及物）</tspan></text>\n    </g><path d=\"M46 146 V160\" stroke=\"#2f5577\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"160\" r=\"3.5\" fill=\"#2f5577\"/><g>\n      <rect x=\"20\" y=\"162\" width=\"560\" height=\"80\" rx=\"13\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"162\" width=\"7\" height=\"80\" rx=\"3.5\" fill=\"#4879a5\"/>\n      <rect x=\"36\" y=\"172\" width=\"170\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#4879a5\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"188.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">STEP 2 規則與特徵</text>\n      <text x=\"38\" y=\"218\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #1a3249)\"><tspan x=\"38\" dy=\"0\">連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態</tspan></text>\n    </g><path d=\"M46 242 V256\" stroke=\"#2f5577\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"256\" r=\"3.5\" fill=\"#2f5577\"/><g>\n      <rect x=\"20\" y=\"258\" width=\"560\" height=\"106\" rx=\"13\" fill=\"var(--svg-tint-amber, #fff7ea)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"258\" width=\"7\" height=\"106\" rx=\"3.5\" fill=\"#b45309\"/>\n      <rect x=\"36\" y=\"268\" width=\"170\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#b45309\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"284.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">STEP 3 實例與界線</text>\n      <text x=\"38\" y=\"314\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #1a3249)\"><tspan x=\"38\" dy=\"0\">She looks happy.（happy 為形容詞補語）；He became a </tspan><tspan x=\"38\" dy=\"26\">teacher.</tspan></text>\n    </g><text x=\"24\" y=\"398\" font-size=\"11.5\" fill=\"var(--svg-muted, #1a3249)\">108 課綱結構化閱讀圖卡 · 段考／會考檢核對照（閱讀順序示意，不代表數值比例）</text></svg>",
-      "infographTitle": "S + V + C（不完全不及物）｜規則與實例",
+      "example": "核對本點實例與界線：child → children；foot → feet；man → men；sheep 單複數同形（考前務必與「指示代名詞」並排比對一次）",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 410\" class=\"kp-svg-infograph\" role=\"img\" aria-label=\"不規則複數：概念、規則與實例\"><title>不規則複數</title><desc>依同一筆原創比較表整理。依序閱讀，不表示因果循環或數值比例。</desc><rect x=\"1\" y=\"1\" width=\"598\" height=\"408\" rx=\"16\" fill=\"var(--svg-bg, #f0f5fa)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"14\" width=\"560\" height=\"40\" rx=\"11\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".35\"/><g transform=\"translate(30, 22) scale(1)\"><path d=\"M13 2L4 14h7l-1 8 9-12h-7l1-8Z\" fill=\"#4879a5\" fill-opacity=\".22\" stroke=\"#2f5577\" stroke-width=\"1.9\"/></g><text x=\"62\" y=\"39\" font-size=\"15\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">英語溝通｜KP #2 · 判準檢驗階梯圖解</text><g>\n      <rect x=\"20\" y=\"66\" width=\"560\" height=\"80\" rx=\"13\" fill=\"var(--svg-tint-green, #eef8f2)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"66\" width=\"7\" height=\"80\" rx=\"3.5\" fill=\"#2f5577\"/>\n      <rect x=\"36\" y=\"76\" width=\"158\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#2f5577\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"92.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">STEP 1 辨識重點</text>\n      <text x=\"38\" y=\"122\" font-size=\"16.5\" font-weight=\"700\" fill=\"var(--svg-ink, #1a3249)\"><tspan x=\"38\" dy=\"0\">不規則複數</tspan></text>\n    </g><path d=\"M46 146 V160\" stroke=\"#2f5577\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"160\" r=\"3.5\" fill=\"#2f5577\"/><g>\n      <rect x=\"20\" y=\"162\" width=\"560\" height=\"80\" rx=\"13\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"162\" width=\"7\" height=\"80\" rx=\"3.5\" fill=\"#4879a5\"/>\n      <rect x=\"36\" y=\"172\" width=\"170\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#4879a5\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"188.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">STEP 2 規則與特徵</text>\n      <text x=\"38\" y=\"218\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #1a3249)\"><tspan x=\"38\" dy=\"0\">整個字改變形狀，已經是複數，不再加 s</tspan></text>\n    </g><path d=\"M46 242 V256\" stroke=\"#2f5577\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"256\" r=\"3.5\" fill=\"#2f5577\"/><g>\n      <rect x=\"20\" y=\"258\" width=\"560\" height=\"106\" rx=\"13\" fill=\"var(--svg-tint-amber, #fff7ea)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"258\" width=\"7\" height=\"106\" rx=\"3.5\" fill=\"#b45309\"/>\n      <rect x=\"36\" y=\"268\" width=\"170\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#b45309\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"284.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">STEP 3 實例與界線</text>\n      <text x=\"38\" y=\"314\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #1a3249)\"><tspan x=\"38\" dy=\"0\">child → children；foot → feet；man → men；sheep </tspan><tspan x=\"38\" dy=\"26\">單複數同形</tspan></text>\n    </g><text x=\"24\" y=\"398\" font-size=\"11.5\" fill=\"var(--svg-muted, #1a3249)\">108 課綱結構化閱讀圖卡 · 段考／會考檢核對照（閱讀順序示意，不代表數值比例）</text></svg>",
+      "infographTitle": "不規則複數｜規則與實例",
       "infographCaption": "依同一筆比較表整理概念、規則與實例。卡片排列是閱讀順序，不表示科學因果、循環或數值比例。",
       "badge": "英語文 · 推演法則",
       "unitId": "english-7",
@@ -3350,22 +3350,22 @@
       "type": "choice",
       "unitId": "english-7",
       "level": 2,
-      "prompt": "【概念辨識】在「五大基本句型與補語辨析 (S+V, S+V+O, S+V+C, S+V+O+O, S+V+O+C)」比較表中，「S + V + C（不完全不及物）」對應哪一項規則或特徵？",
+      "prompt": "【概念辨識】在「名詞單複數、指示代名詞與祈使句」比較表中，「不規則複數」對應哪一項規則或特徵？",
       "options": [
-        "雙賓動詞有兩個受詞（間接受詞人 + 直接受詞物）；受詞補語修飾受詞狀態",
-        "連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態",
-        "動詞自身意思完整，不需受詞也不需補語",
-        "動詞需接受動作的對象（受詞 O）"
+        "以原形動詞開頭，省略主詞 you；否定用 Don’t＋原形動詞；加 please 較有禮貌",
+        "整個字改變形狀，已經是複數，不再加 s",
+        "多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es",
+        "先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變"
       ],
-      "answer": "連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態",
-      "hint": "先回想「S + V + C（不完全不及物）」的定義，再與同課其他概念比較。",
-      "why": "S + V + C（不完全不及物）：連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態。實例與界線：She looks happy.（happy 為形容詞補語）；He became a teacher.",
+      "answer": "整個字改變形狀，已經是複數，不再加 s",
+      "hint": "先回想「不規則複數」的定義，再與同課其他概念比較。",
+      "why": "不規則複數：整個字改變形狀，已經是複數，不再加 s。實例與界線：child → children；foot → feet；man → men；sheep 單複數同形",
       "sourceBasis": "teachingTables.english-7.rows.1",
       "optionExplanations": {
-        "連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態": "符合本表判準：S + V + C（不完全不及物） → 連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態",
-        "動詞自身意思完整，不需受詞也不需補語": "這段描述在本表對應「S + V（完全不及物）」，請再比較與「S + V + C（不完全不及物）」的差異。",
-        "動詞需接受動作的對象（受詞 O）": "這段描述在本表對應「S + V + O（完全及物）」，請再比較與「S + V + C（不完全不及物）」的差異。",
-        "雙賓動詞有兩個受詞（間接受詞人 + 直接受詞物）；受詞補語修飾受詞狀態": "這段描述在本表對應「S+V+O+O vs S+V+O+C」，請再比較與「S + V + C（不完全不及物）」的差異。"
+        "整個字改變形狀，已經是複數，不再加 s": "符合本表判準：不規則複數 → 整個字改變形狀，已經是複數，不再加 s",
+        "多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es": "這段描述在本表對應「規則複數」，請再比較與「不規則複數」的差異。",
+        "先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變": "這段描述在本表對應「指示代名詞」，請再比較與「不規則複數」的差異。",
+        "以原形動詞開頭，省略主詞 you；否定用 Don’t＋原形動詞；加 please 較有禮貌": "這段描述在本表對應「祈使句」，請再比較與「不規則複數」的差異。"
       },
       "src": "#lesson/english-7"
     },
@@ -3445,16 +3445,16 @@
       "id": "info.english-7.kp3",
       "kind": "mastery",
       "type": "info",
-      "title": "名詞單複數、指示代名詞與祈使句 · S + V + O（完全及物）",
-      "formula": "動詞需接受動作的對象（受詞 O）｜實例與界線：They play basketball every Sunday. / I bought a new computer.",
-      "body": "對照判準與實例：動詞需接受動作的對象（受詞 O）。They play basketball every Sunday. / I bought a new computer.。",
-      "explanation": "辨認「S + V + O（完全及物）」時，先說出「動詞需接受動作的對象（受詞 O）」，再核對「They play basketball every Sunday. / I bought a new computer.」。段考與大考複習時，請用自己的話說明例子如何對應判準，並指出使用時需要注意的限制條件，避免與「S + V（完全不及物）」混淆。",
-      "examIntel": "段考・會考自測：遮住說明，試著解釋「They play basketball every Sunday. / I bought a new computer.」與「動詞需接受動作的對象（受詞 O）」的關係，並檢查若條件改變是否仍能套用。",
+      "title": "名詞單複數、指示代名詞與祈使句 · 指示代名詞",
+      "formula": "先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變｜實例與界線：This is my pen. / Those birds are colorful.",
+      "body": "對照判準與實例：先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變。This is my pen. / Those birds are colorful.。",
+      "explanation": "辨認「指示代名詞」時，先說出「先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變」，再核對「This is my pen. / Those birds are colorful.」。段考與大考複習時，請用自己的話說明例子如何對應判準，並指出使用時需要注意的限制條件，避免與「規則複數」混淆。",
+      "examIntel": "段考・會考自測：遮住說明，試著解釋「This is my pen. / Those birds are colorful.」與「先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變」的關係，並檢查若條件改變是否仍能套用。",
       "bloom": "分析",
       "examWeight": 3,
-      "example": "核對本點實例與界線：They play basketball every Sunday. / I bought a new computer.（考前務必與「S + V（完全不及物）」並排比對一次）",
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 410\" class=\"kp-svg-infograph\" role=\"img\" aria-label=\"S + V + O（完全及物）：概念、規則與實例\"><title>S + V + O（完全及物）</title><desc>依同一筆原創比較表整理。依序閱讀，不表示因果循環或數值比例。</desc><rect x=\"1\" y=\"1\" width=\"598\" height=\"408\" rx=\"16\" fill=\"var(--svg-bg, #f0f5fa)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"14\" width=\"560\" height=\"40\" rx=\"11\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".35\"/><g transform=\"translate(30, 22) scale(1)\"><path d=\"M12 3l8 3.5v5.5c0 5-3.4 9.3-8 10.5-4.6-1.2-8-5.5-8-10.5V6.5L12 3Z\" fill=\"#4879a5\" fill-opacity=\".22\" stroke=\"#2f5577\" stroke-width=\"1.9\"/></g><text x=\"62\" y=\"39\" font-size=\"15\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">英語溝通｜KP #3 · 實證界線防禦圖表</text><g>\n      <rect x=\"20\" y=\"66\" width=\"560\" height=\"80\" rx=\"13\" fill=\"var(--svg-tint-green, #eef8f2)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"66\" width=\"7\" height=\"80\" rx=\"3.5\" fill=\"#2f5577\"/>\n      <rect x=\"36\" y=\"76\" width=\"98\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#2f5577\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"92.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">防線核心概念</text>\n      <text x=\"38\" y=\"122\" font-size=\"16.5\" font-weight=\"700\" fill=\"var(--svg-ink, #1a3249)\"><tspan x=\"38\" dy=\"0\">S + V + O（完全及物）</tspan></text>\n    </g><path d=\"M46 146 V160\" stroke=\"#2f5577\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"160\" r=\"3.5\" fill=\"#2f5577\"/><g>\n      <rect x=\"20\" y=\"162\" width=\"560\" height=\"80\" rx=\"13\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"162\" width=\"7\" height=\"80\" rx=\"3.5\" fill=\"#4879a5\"/>\n      <rect x=\"36\" y=\"172\" width=\"110\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#4879a5\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"188.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">成立規則與特徵</text>\n      <text x=\"38\" y=\"218\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #1a3249)\"><tspan x=\"38\" dy=\"0\">動詞需接受動作的對象（受詞 O）</tspan></text>\n    </g><path d=\"M46 242 V256\" stroke=\"#2f5577\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"256\" r=\"3.5\" fill=\"#2f5577\"/><g>\n      <rect x=\"20\" y=\"258\" width=\"560\" height=\"106\" rx=\"13\" fill=\"var(--svg-tint-amber, #fff7ea)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"258\" width=\"7\" height=\"106\" rx=\"3.5\" fill=\"#b45309\"/>\n      <rect x=\"36\" y=\"268\" width=\"110\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#b45309\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"284.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">實例與界線檢核</text>\n      <text x=\"38\" y=\"314\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #1a3249)\"><tspan x=\"38\" dy=\"0\">They play basketball every Sunday. / I bought a ne</tspan><tspan x=\"38\" dy=\"26\">w computer.</tspan></text>\n    </g><text x=\"24\" y=\"398\" font-size=\"11.5\" fill=\"var(--svg-muted, #1a3249)\">108 課綱結構化閱讀圖卡 · 段考／會考檢核對照（閱讀順序示意，不代表數值比例）</text></svg>",
-      "infographTitle": "S + V + O（完全及物）｜規則與實例",
+      "example": "核對本點實例與界線：This is my pen. / Those birds are colorful.（考前務必與「規則複數」並排比對一次）",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 410\" class=\"kp-svg-infograph\" role=\"img\" aria-label=\"指示代名詞：概念、規則與實例\"><title>指示代名詞</title><desc>依同一筆原創比較表整理。依序閱讀，不表示因果循環或數值比例。</desc><rect x=\"1\" y=\"1\" width=\"598\" height=\"408\" rx=\"16\" fill=\"var(--svg-bg, #f0f5fa)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"14\" width=\"560\" height=\"40\" rx=\"11\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".35\"/><g transform=\"translate(30, 22) scale(1)\"><path d=\"M12 3l8 3.5v5.5c0 5-3.4 9.3-8 10.5-4.6-1.2-8-5.5-8-10.5V6.5L12 3Z\" fill=\"#4879a5\" fill-opacity=\".22\" stroke=\"#2f5577\" stroke-width=\"1.9\"/></g><text x=\"62\" y=\"39\" font-size=\"15\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">英語溝通｜KP #3 · 實證界線防禦圖表</text><g>\n      <rect x=\"20\" y=\"66\" width=\"560\" height=\"80\" rx=\"13\" fill=\"var(--svg-tint-green, #eef8f2)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"66\" width=\"7\" height=\"80\" rx=\"3.5\" fill=\"#2f5577\"/>\n      <rect x=\"36\" y=\"76\" width=\"98\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#2f5577\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"92.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">防線核心概念</text>\n      <text x=\"38\" y=\"122\" font-size=\"16.5\" font-weight=\"700\" fill=\"var(--svg-ink, #1a3249)\"><tspan x=\"38\" dy=\"0\">指示代名詞</tspan></text>\n    </g><path d=\"M46 146 V160\" stroke=\"#2f5577\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"160\" r=\"3.5\" fill=\"#2f5577\"/><g>\n      <rect x=\"20\" y=\"162\" width=\"560\" height=\"106\" rx=\"13\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"162\" width=\"7\" height=\"106\" rx=\"3.5\" fill=\"#4879a5\"/>\n      <rect x=\"36\" y=\"172\" width=\"110\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#4879a5\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"188.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">成立規則與特徵</text>\n      <text x=\"38\" y=\"218\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #1a3249)\"><tspan x=\"38\" dy=\"0\">先看遠近，再看數量：近用 this／these，遠用 that／those</tspan><tspan x=\"38\" dy=\"26\">；名詞與動詞跟著變</tspan></text>\n    </g><path d=\"M46 268 V282\" stroke=\"#2f5577\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"282\" r=\"3.5\" fill=\"#2f5577\"/><g>\n      <rect x=\"20\" y=\"284\" width=\"560\" height=\"80\" rx=\"13\" fill=\"var(--svg-tint-amber, #fff7ea)\" stroke=\"var(--svg-border, #4879a5)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"284\" width=\"7\" height=\"80\" rx=\"3.5\" fill=\"#b45309\"/>\n      <rect x=\"36\" y=\"294\" width=\"110\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#b45309\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"310.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2f5577)\">實例與界線檢核</text>\n      <text x=\"38\" y=\"340\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #1a3249)\"><tspan x=\"38\" dy=\"0\">This is my pen. / Those birds are colorful.</tspan></text>\n    </g><text x=\"24\" y=\"398\" font-size=\"11.5\" fill=\"var(--svg-muted, #1a3249)\">108 課綱結構化閱讀圖卡 · 段考／會考檢核對照（閱讀順序示意，不代表數值比例）</text></svg>",
+      "infographTitle": "指示代名詞｜規則與實例",
       "infographCaption": "依同一筆比較表整理概念、規則與實例。卡片排列是閱讀順序，不表示科學因果、循環或數值比例。",
       "badge": "英語文 · 考場避坑",
       "unitId": "english-7",
@@ -3466,22 +3466,22 @@
       "type": "choice",
       "unitId": "english-7",
       "level": 2,
-      "prompt": "【概念辨識】在「五大基本句型與補語辨析 (S+V, S+V+O, S+V+C, S+V+O+O, S+V+O+C)」比較表中，「S + V + O（完全及物）」對應哪一項規則或特徵？",
+      "prompt": "【概念辨識】在「名詞單複數、指示代名詞與祈使句」比較表中，「指示代名詞」對應哪一項規則或特徵？",
       "options": [
-        "連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態",
-        "雙賓動詞有兩個受詞（間接受詞人 + 直接受詞物）；受詞補語修飾受詞狀態",
-        "動詞需接受動作的對象（受詞 O）",
-        "動詞自身意思完整，不需受詞也不需補語"
+        "整個字改變形狀，已經是複數，不再加 s",
+        "以原形動詞開頭，省略主詞 you；否定用 Don’t＋原形動詞；加 please 較有禮貌",
+        "先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變",
+        "多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es"
       ],
-      "answer": "動詞需接受動作的對象（受詞 O）",
-      "hint": "先回想「S + V + O（完全及物）」的定義，再與同課其他概念比較。",
-      "why": "S + V + O（完全及物）：動詞需接受動作的對象（受詞 O）。實例與界線：They play basketball every Sunday. / I bought a new computer.",
+      "answer": "先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變",
+      "hint": "先回想「指示代名詞」的定義，再與同課其他概念比較。",
+      "why": "指示代名詞：先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變。實例與界線：This is my pen. / Those birds are colorful.",
       "sourceBasis": "teachingTables.english-7.rows.2",
       "optionExplanations": {
-        "動詞需接受動作的對象（受詞 O）": "符合本表判準：S + V + O（完全及物） → 動詞需接受動作的對象（受詞 O）",
-        "動詞自身意思完整，不需受詞也不需補語": "這段描述在本表對應「S + V（完全不及物）」，請再比較與「S + V + O（完全及物）」的差異。",
-        "連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態": "這段描述在本表對應「S + V + C（不完全不及物）」，請再比較與「S + V + O（完全及物）」的差異。",
-        "雙賓動詞有兩個受詞（間接受詞人 + 直接受詞物）；受詞補語修飾受詞狀態": "這段描述在本表對應「S+V+O+O vs S+V+O+C」，請再比較與「S + V + O（完全及物）」的差異。"
+        "先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變": "符合本表判準：指示代名詞 → 先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變",
+        "多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es": "這段描述在本表對應「規則複數」，請再比較與「指示代名詞」的差異。",
+        "整個字改變形狀，已經是複數，不再加 s": "這段描述在本表對應「不規則複數」，請再比較與「指示代名詞」的差異。",
+        "以原形動詞開頭，省略主詞 you；否定用 Don’t＋原形動詞；加 please 較有禮貌": "這段描述在本表對應「祈使句」，請再比較與「指示代名詞」的差異。"
       },
       "src": "#lesson/english-7"
     },
@@ -3593,21 +3593,21 @@
       "kind": "reasoning",
       "type": "choice",
       "level": 2,
-      "prompt": "【判準辨識｜名詞單複數、指示代名詞與祈使句】在「五大基本句型與補語辨析 (S+V, S+V+O, S+V+C, S+V+O+O, S+V+O+C)」比較表中，哪一項對應以下判準？\n動詞自身意思完整，不需受詞也不需補語",
+      "prompt": "【判準辨識｜名詞單複數、指示代名詞與祈使句】在「名詞單複數、指示代名詞與祈使句」比較表中，哪一項對應以下判準？\n多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es",
       "options": [
-        "S + V（完全不及物）",
-        "S + V + C（不完全不及物）",
-        "S + V + O（完全及物）",
-        "S+V+O+O vs S+V+O+C"
+        "規則複數",
+        "不規則複數",
+        "指示代名詞",
+        "祈使句"
       ],
-      "answer": "S + V（完全不及物）",
-      "hint": "先回想各選項的定義；找出能完整符合「動詞自身意思完整，不需受詞也不需補語」的項目。",
-      "why": "判準：S + V（完全不及物） → 動詞自身意思完整，不需受詞也不需補語。例子或補充：Birds fly. / The baby cried loudly.（loudly 為副詞修飾動詞，非受詞）。\n比較：S + V + C（不完全不及物） → 連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態；S + V + O（完全及物） → 動詞需接受動作的對象（受詞 O）。\n回想練習：遮住解析，說明這些項目的差異，再回到單元例題檢查自己的理解。",
+      "answer": "規則複數",
+      "hint": "先回想各選項的定義；找出能完整符合「多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es」的項目。",
+      "why": "判準：規則複數 → 多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es。例子或補充：book → books；box → boxes；baby → babies。\n比較：不規則複數 → 整個字改變形狀，已經是複數，不再加 s；指示代名詞 → 先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變。\n回想練習：遮住解析，說明這些項目的差異，再回到單元例題檢查自己的理解。",
       "optionExplanations": {
-        "S + V（完全不及物）": "符合判準：動詞自身意思完整，不需受詞也不需補語",
-        "S + V + C（不完全不及物）": "你選的「S + V + C（不完全不及物）」在本表的判準是「連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態」。題目指定的是「動詞自身意思完整，不需受詞也不需補語」，應對應「S + V（完全不及物）」。",
-        "S + V + O（完全及物）": "你選的「S + V + O（完全及物）」在本表的判準是「動詞需接受動作的對象（受詞 O）」。題目指定的是「動詞自身意思完整，不需受詞也不需補語」，應對應「S + V（完全不及物）」。",
-        "S+V+O+O vs S+V+O+C": "你選的「S+V+O+O vs S+V+O+C」在本表的判準是「雙賓動詞有兩個受詞（間接受詞人 + 直接受詞物）；受詞補語修飾受詞狀態」。題目指定的是「動詞自身意思完整，不需受詞也不需補語」，應對應「S + V（完全不及物）」。"
+        "規則複數": "符合判準：多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es",
+        "不規則複數": "你選的「不規則複數」在本表的判準是「整個字改變形狀，已經是複數，不再加 s」。題目指定的是「多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es」，應對應「規則複數」。",
+        "指示代名詞": "你選的「指示代名詞」在本表的判準是「先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變」。題目指定的是「多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es」，應對應「規則複數」。",
+        "祈使句": "你選的「祈使句」在本表的判準是「以原形動詞開頭，省略主詞 you；否定用 Don’t＋原形動詞；加 please 較有禮貌」。題目指定的是「多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es」，應對應「規則複數」。"
       },
       "sourceBasis": "teachingTables.english-7",
       "enrichment": true,
@@ -3619,21 +3619,21 @@
       "kind": "reasoning",
       "type": "choice",
       "level": 2,
-      "prompt": "【判準辨識｜名詞單複數、指示代名詞與祈使句】在「五大基本句型與補語辨析 (S+V, S+V+O, S+V+C, S+V+O+O, S+V+O+C)」比較表中，哪一項對應以下判準？\n連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態",
+      "prompt": "【判準辨識｜名詞單複數、指示代名詞與祈使句】在「名詞單複數、指示代名詞與祈使句」比較表中，哪一項對應以下判準？\n整個字改變形狀，已經是複數，不再加 s",
       "options": [
-        "S + V（完全不及物）",
-        "S + V + O（完全及物）",
-        "S+V+O+O vs S+V+O+C",
-        "S + V + C（不完全不及物）"
+        "規則複數",
+        "指示代名詞",
+        "祈使句",
+        "不規則複數"
       ],
-      "answer": "S + V + C（不完全不及物）",
-      "hint": "先回想各選項的定義；找出能完整符合「連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態」的項目。",
-      "why": "判準：S + V + C（不完全不及物） → 連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態。例子或補充：She looks happy.（happy 為形容詞補語）；He became a teacher。\n比較：S + V（完全不及物） → 動詞自身意思完整，不需受詞也不需補語；S + V + O（完全及物） → 動詞需接受動作的對象（受詞 O）。\n回想練習：遮住解析，說明這些項目的差異，再回到單元例題檢查自己的理解。",
+      "answer": "不規則複數",
+      "hint": "先回想各選項的定義；找出能完整符合「整個字改變形狀，已經是複數，不再加 s」的項目。",
+      "why": "判準：不規則複數 → 整個字改變形狀，已經是複數，不再加 s。例子或補充：child → children；foot → feet；man → men；sheep 單複數同形。\n比較：規則複數 → 多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es；指示代名詞 → 先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變。\n回想練習：遮住解析，說明這些項目的差異，再回到單元例題檢查自己的理解。",
       "optionExplanations": {
-        "S + V + C（不完全不及物）": "符合判準：連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態",
-        "S + V（完全不及物）": "你選的「S + V（完全不及物）」在本表的判準是「動詞自身意思完整，不需受詞也不需補語」。題目指定的是「連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態」，應對應「S + V + C（不完全不及物）」。",
-        "S + V + O（完全及物）": "你選的「S + V + O（完全及物）」在本表的判準是「動詞需接受動作的對象（受詞 O）」。題目指定的是「連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態」，應對應「S + V + C（不完全不及物）」。",
-        "S+V+O+O vs S+V+O+C": "你選的「S+V+O+O vs S+V+O+C」在本表的判準是「雙賓動詞有兩個受詞（間接受詞人 + 直接受詞物）；受詞補語修飾受詞狀態」。題目指定的是「連綴動詞需主詞補語 (SC) 補充說明主詞身分或狀態」，應對應「S + V + C（不完全不及物）」。"
+        "不規則複數": "符合判準：整個字改變形狀，已經是複數，不再加 s",
+        "規則複數": "你選的「規則複數」在本表的判準是「多數名詞加 -s；字尾為 s、x、ch、sh 時多加 -es；子音加 y 結尾時改 y 為 i，再加 -es」。題目指定的是「整個字改變形狀，已經是複數，不再加 s」，應對應「不規則複數」。",
+        "指示代名詞": "你選的「指示代名詞」在本表的判準是「先看遠近，再看數量：近用 this／these，遠用 that／those；名詞與動詞跟著變」。題目指定的是「整個字改變形狀，已經是複數，不再加 s」，應對應「不規則複數」。",
+        "祈使句": "你選的「祈使句」在本表的判準是「以原形動詞開頭，省略主詞 you；否定用 Don’t＋原形動詞；加 please 較有禮貌」。題目指定的是「整個字改變形狀，已經是複數，不再加 s」，應對應「不規則複數」。"
       },
       "sourceBasis": "teachingTables.english-7",
       "enrichment": true,
@@ -66452,7 +66452,7 @@
       "level": 2,
       "prompt": "【概念辨識】在「大洋洲島嶼三大群落生態與極地環境脆弱性保護」比較表中，「大洋洲島嶼三大群」對應哪一項規則或特徵？",
       "options": [
-        "北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）",
+        "北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）",
         "長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）",
         "玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）",
         "極地冰川與海冰融化加速全球海平面上升，大洋洲低海拔環礁國家（吐瓦魯、吉里巴斯）面臨滅頂沉沒危機"
@@ -66464,7 +66464,7 @@
       "optionExplanations": {
         "玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）": "符合本表判準：大洋洲島嶼三大群 → 玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）",
         "長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）": "這段描述在本表對應「澳洲古老孤立生態」，請再比較與「大洋洲島嶼三大群」的差異。",
-        "北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）": "這段描述在本表對應「極地環境特徵比較」，請再比較與「大洋洲島嶼三大群」的差異。",
+        "北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）": "這段描述在本表對應「極地環境特徵比較」，請再比較與「大洋洲島嶼三大群」的差異。",
         "極地冰川與海冰融化加速全球海平面上升，大洋洲低海拔環礁國家（吐瓦魯、吉里巴斯）面臨滅頂沉沒危機": "這段描述在本表對應「全球暖化脆弱性衝擊」，請再比較與「大洋洲島嶼三大群」的差異。"
       },
       "src": "#lesson/geography-13"
@@ -66503,7 +66503,7 @@
         ],
         [
           "極地環境特徵比較",
-          "北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）"
+          "北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）"
         ],
         [
           "全球暖化脆弱性衝擊",
@@ -66511,7 +66511,7 @@
         ]
       ],
       "answer": "match",
-      "why": "【大洋洲島嶼三大群】玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）；【澳洲古老孤立生態】長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）；【極地環境特徵比較】北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）；【全球暖化脆弱性衝擊】極地冰川與海冰融化加速全球海平面上升，大洋洲低海拔環礁國家（吐瓦魯、吉里巴斯）面臨滅頂沉沒危機",
+      "why": "【大洋洲島嶼三大群】玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）；【澳洲古老孤立生態】長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）；【極地環境特徵比較】北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）；【全球暖化脆弱性衝擊】極地冰川與海冰融化加速全球海平面上升，大洋洲低海拔環礁國家（吐瓦魯、吉里巴斯）面臨滅頂沉沒危機",
       "level": 1,
       "unitId": "geography-13",
       "src": "#lesson/geography-13"
@@ -66544,7 +66544,7 @@
       "prompt": "【概念辨識】在「大洋洲島嶼三大群落生態與極地環境脆弱性保護」比較表中，「澳洲古老孤立生態」對應哪一項規則或特徵？",
       "options": [
         "長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）",
-        "北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）",
+        "北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）",
         "玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）",
         "極地冰川與海冰融化加速全球海平面上升，大洋洲低海拔環礁國家（吐瓦魯、吉里巴斯）面臨滅頂沉沒危機"
       ],
@@ -66555,7 +66555,7 @@
       "optionExplanations": {
         "長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）": "符合本表判準：澳洲古老孤立生態 → 長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）",
         "玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）": "這段描述在本表對應「大洋洲島嶼三大群」，請再比較與「澳洲古老孤立生態」的差異。",
-        "北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）": "這段描述在本表對應「極地環境特徵比較」，請再比較與「澳洲古老孤立生態」的差異。",
+        "北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）": "這段描述在本表對應「極地環境特徵比較」，請再比較與「澳洲古老孤立生態」的差異。",
         "極地冰川與海冰融化加速全球海平面上升，大洋洲低海拔環礁國家（吐瓦魯、吉里巴斯）面臨滅頂沉沒危機": "這段描述在本表對應「全球暖化脆弱性衝擊」，請再比較與「澳洲古老孤立生態」的差異。"
       },
       "src": "#lesson/geography-13"
@@ -66637,14 +66637,14 @@
       "kind": "mastery",
       "type": "info",
       "title": "澳洲、紐西蘭與大洋洲島嶼地理環境 · 極地環境特徵比較",
-      "formula": "北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）｜實例與界線：南極大陸（被南冰洋環繞的高原陸地，覆蓋全球 90% 陸地冰川，平均海拔最高、氣溫最低、風力最強大陸）",
-      "body": "對照判準與實例：北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）。南極大陸（被南冰洋環繞的高原陸地，覆蓋全球 90% 陸地冰川，平均海拔最高、氣溫最低、風力最強大陸）。",
-      "explanation": "辨認「極地環境特徵比較」時，先說出「北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）」，再核對「南極大陸（被南冰洋環繞的高原陸地，覆蓋全球 90% 陸地冰川，平均海拔最高、氣溫最低、風力最強大陸）」。段考與大考複習時，請用自己的話說明例子如何對應判準，並指出使用時需要注意的限制條件，避免與「大洋洲島嶼三大群」混淆。",
-      "examIntel": "段考・會考自測：遮住說明，試著解釋「南極大陸（被南冰洋環繞的高原陸地，覆蓋全球 90% 陸地冰川，平均海拔最高、氣溫最低、風力最強大陸）」與「北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）」的關係，並檢查若條件改變是否仍能套用。",
+      "formula": "北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）｜實例與界線：南極大陸（被南冰洋環繞的高原陸地，覆蓋全球 90% 陸地冰川，平均海拔最高、氣溫最低、風力最強大陸）",
+      "body": "對照判準與實例：北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）。南極大陸（被南冰洋環繞的高原陸地，覆蓋全球 90% 陸地冰川，平均海拔最高、氣溫最低、風力最強大陸）。",
+      "explanation": "辨認「極地環境特徵比較」時，先說出「北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）」，再核對「南極大陸（被南冰洋環繞的高原陸地，覆蓋全球 90% 陸地冰川，平均海拔最高、氣溫最低、風力最強大陸）」。段考與大考複習時，請用自己的話說明例子如何對應判準，並指出使用時需要注意的限制條件，避免與「大洋洲島嶼三大群」混淆。",
+      "examIntel": "段考・會考自測：遮住說明，試著解釋「南極大陸（被南冰洋環繞的高原陸地，覆蓋全球 90% 陸地冰川，平均海拔最高、氣溫最低、風力最強大陸）」與「北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）」的關係，並檢查若條件改變是否仍能套用。",
       "bloom": "分析",
       "examWeight": 3,
       "example": "核對本點實例與界線：南極大陸（被南冰洋環繞的高原陸地，覆蓋全球 90% 陸地冰川，平均海拔最高、氣溫最低、風力最強大陸）（考前務必與「大洋洲島嶼三大群」並排比對一次）",
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 436\" class=\"kp-svg-infograph\" role=\"img\" aria-label=\"極地環境特徵比較：概念、規則與實例\"><title>極地環境特徵比較</title><desc>依同一筆原創比較表整理。依序閱讀，不表示因果循環或數值比例。</desc><rect x=\"1\" y=\"1\" width=\"598\" height=\"434\" rx=\"16\" fill=\"var(--svg-bg, #eef6f3)\" stroke=\"var(--svg-border, #458570)\" stroke-opacity=\".5\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"14\" width=\"560\" height=\"40\" rx=\"11\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #458570)\" stroke-opacity=\".35\"/><g transform=\"translate(30, 22) scale(1)\"><path d=\"M12 3l8 3.5v5.5c0 5-3.4 9.3-8 10.5-4.6-1.2-8-5.5-8-10.5V6.5L12 3Z\" fill=\"#458570\" fill-opacity=\".22\" stroke=\"#2e5d4d\" stroke-width=\"1.9\"/></g><text x=\"62\" y=\"39\" font-size=\"15\" font-weight=\"800\" fill=\"var(--svg-ink, #2e5d4d)\">地理空間｜KP #3 · 實證界線防禦圖表</text><g>\n      <rect x=\"20\" y=\"66\" width=\"560\" height=\"80\" rx=\"13\" fill=\"var(--svg-tint-green, #eef8f2)\" stroke=\"var(--svg-border, #458570)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"66\" width=\"7\" height=\"80\" rx=\"3.5\" fill=\"#2e5d4d\"/>\n      <rect x=\"36\" y=\"76\" width=\"98\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#2e5d4d\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"92.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2e5d4d)\">防線核心概念</text>\n      <text x=\"38\" y=\"122\" font-size=\"16.5\" font-weight=\"700\" fill=\"var(--svg-ink, #18362c)\"><tspan x=\"38\" dy=\"0\">極地環境特徵比較</tspan></text>\n    </g><path d=\"M46 146 V160\" stroke=\"#2e5d4d\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"160\" r=\"3.5\" fill=\"#2e5d4d\"/><g>\n      <rect x=\"20\" y=\"162\" width=\"560\" height=\"106\" rx=\"13\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #458570)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"162\" width=\"7\" height=\"106\" rx=\"3.5\" fill=\"#458570\"/>\n      <rect x=\"36\" y=\"172\" width=\"110\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#458570\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"188.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2e5d4d)\">成立規則與特徵</text>\n      <text x=\"38\" y=\"218\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #18362c)\"><tspan x=\"38\" dy=\"0\">北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住</tspan><tspan x=\"38\" dy=\"26\">民國家，蘊藏豐富油氣資源）</tspan></text>\n    </g><path d=\"M46 268 V282\" stroke=\"#2e5d4d\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"282\" r=\"3.5\" fill=\"#2e5d4d\"/><g>\n      <rect x=\"20\" y=\"284\" width=\"560\" height=\"106\" rx=\"13\" fill=\"var(--svg-tint-amber, #fff7ea)\" stroke=\"var(--svg-border, #458570)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"284\" width=\"7\" height=\"106\" rx=\"3.5\" fill=\"#b45309\"/>\n      <rect x=\"36\" y=\"294\" width=\"110\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#b45309\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"310.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2e5d4d)\">實例與界線檢核</text>\n      <text x=\"38\" y=\"340\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #18362c)\"><tspan x=\"38\" dy=\"0\">南極大陸（被南冰洋環繞的高原陸地，覆蓋全球 90% 陸地冰川，</tspan><tspan x=\"38\" dy=\"26\">平均海拔最高、氣溫最低、風力最強大陸）</tspan></text>\n    </g><text x=\"24\" y=\"424\" font-size=\"11.5\" fill=\"var(--svg-muted, #18362c)\">108 課綱結構化閱讀圖卡 · 段考／會考檢核對照（閱讀順序示意，不代表數值比例）</text></svg>",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 436\" class=\"kp-svg-infograph\" role=\"img\" aria-label=\"極地環境特徵比較：概念、規則與實例\"><title>極地環境特徵比較</title><desc>依同一筆原創比較表整理。依序閱讀，不表示因果循環或數值比例。</desc><rect x=\"1\" y=\"1\" width=\"598\" height=\"434\" rx=\"16\" fill=\"var(--svg-bg, #eef6f3)\" stroke=\"var(--svg-border, #458570)\" stroke-opacity=\".5\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"14\" width=\"560\" height=\"40\" rx=\"11\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #458570)\" stroke-opacity=\".35\"/><g transform=\"translate(30, 22) scale(1)\"><path d=\"M12 3l8 3.5v5.5c0 5-3.4 9.3-8 10.5-4.6-1.2-8-5.5-8-10.5V6.5L12 3Z\" fill=\"#458570\" fill-opacity=\".22\" stroke=\"#2e5d4d\" stroke-width=\"1.9\"/></g><text x=\"62\" y=\"39\" font-size=\"15\" font-weight=\"800\" fill=\"var(--svg-ink, #2e5d4d)\">地理空間｜KP #3 · 實證界線防禦圖表</text><g>\n      <rect x=\"20\" y=\"66\" width=\"560\" height=\"80\" rx=\"13\" fill=\"var(--svg-tint-green, #eef8f2)\" stroke=\"var(--svg-border, #458570)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"66\" width=\"7\" height=\"80\" rx=\"3.5\" fill=\"#2e5d4d\"/>\n      <rect x=\"36\" y=\"76\" width=\"98\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#2e5d4d\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"92.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2e5d4d)\">防線核心概念</text>\n      <text x=\"38\" y=\"122\" font-size=\"16.5\" font-weight=\"700\" fill=\"var(--svg-ink, #18362c)\"><tspan x=\"38\" dy=\"0\">極地環境特徵比較</tspan></text>\n    </g><path d=\"M46 146 V160\" stroke=\"#2e5d4d\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"160\" r=\"3.5\" fill=\"#2e5d4d\"/><g>\n      <rect x=\"20\" y=\"162\" width=\"560\" height=\"106\" rx=\"13\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #458570)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"162\" width=\"7\" height=\"106\" rx=\"3.5\" fill=\"#458570\"/>\n      <rect x=\"36\" y=\"172\" width=\"110\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#458570\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"188.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2e5d4d)\">成立規則與特徵</text>\n      <text x=\"38\" y=\"218\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #18362c)\"><tspan x=\"38\" dy=\"0\">北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何</tspan><tspan x=\"38\" dy=\"26\">一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）</tspan></text>\n    </g><path d=\"M46 268 V282\" stroke=\"#2e5d4d\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"282\" r=\"3.5\" fill=\"#2e5d4d\"/><g>\n      <rect x=\"20\" y=\"284\" width=\"560\" height=\"106\" rx=\"13\" fill=\"var(--svg-tint-amber, #fff7ea)\" stroke=\"var(--svg-border, #458570)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"284\" width=\"7\" height=\"106\" rx=\"3.5\" fill=\"#b45309\"/>\n      <rect x=\"36\" y=\"294\" width=\"110\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#b45309\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"310.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #2e5d4d)\">實例與界線檢核</text>\n      <text x=\"38\" y=\"340\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #18362c)\"><tspan x=\"38\" dy=\"0\">南極大陸（被南冰洋環繞的高原陸地，覆蓋全球 90% 陸地冰川，</tspan><tspan x=\"38\" dy=\"26\">平均海拔最高、氣溫最低、風力最強大陸）</tspan></text>\n    </g><text x=\"24\" y=\"424\" font-size=\"11.5\" fill=\"var(--svg-muted, #18362c)\">108 課綱結構化閱讀圖卡 · 段考／會考檢核對照（閱讀順序示意，不代表數值比例）</text></svg>",
       "infographTitle": "極地環境特徵比較｜規則與實例",
       "infographCaption": "依同一筆比較表整理概念、規則與實例。卡片排列是閱讀順序，不表示科學因果、循環或數值比例。",
       "badge": "地理 · 考場避坑",
@@ -66660,16 +66660,16 @@
       "prompt": "【概念辨識】在「大洋洲島嶼三大群落生態與極地環境脆弱性保護」比較表中，「極地環境特徵比較」對應哪一項規則或特徵？",
       "options": [
         "極地冰川與海冰融化加速全球海平面上升，大洋洲低海拔環礁國家（吐瓦魯、吉里巴斯）面臨滅頂沉沒危機",
-        "北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）",
+        "北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）",
         "玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）",
         "長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）"
       ],
-      "answer": "北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）",
+      "answer": "北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）",
       "hint": "先回想「極地環境特徵比較」的定義，再與同課其他概念比較。",
-      "why": "極地環境特徵比較：北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）。實例與界線：南極大陸（被南冰洋環繞的高原陸地，覆蓋全球 90% 陸地冰川，平均海拔最高、氣溫最低、風力最強大陸）",
+      "why": "極地環境特徵比較：北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）。實例與界線：南極大陸（被南冰洋環繞的高原陸地，覆蓋全球 90% 陸地冰川，平均海拔最高、氣溫最低、風力最強大陸）",
       "sourceBasis": "teachingTables.geography-13.rows.2",
       "optionExplanations": {
-        "北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）": "符合本表判準：極地環境特徵比較 → 北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）",
+        "北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）": "符合本表判準：極地環境特徵比較 → 北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）",
         "玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）": "這段描述在本表對應「大洋洲島嶼三大群」，請再比較與「極地環境特徵比較」的差異。",
         "長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）": "這段描述在本表對應「澳洲古老孤立生態」，請再比較與「極地環境特徵比較」的差異。",
         "極地冰川與海冰融化加速全球海平面上升，大洋洲低海拔環礁國家（吐瓦魯、吉里巴斯）面臨滅頂沉沒危機": "這段描述在本表對應「全球暖化脆弱性衝擊」，請再比較與「極地環境特徵比較」的差異。"
@@ -66760,11 +66760,11 @@
       ],
       "answer": "大洋洲島嶼三大群",
       "hint": "先回想各選項的定義；找出能完整符合「玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）」的項目。",
-      "why": "判準：大洋洲島嶼三大群 → 玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）。例子或補充：按島嶼成因分為大陸島（面積大礦產豐）、火山島（地勢高聳土壤肥沃）與珊瑚礁島（低平環礁淡水匱乏）。\n比較：澳洲古老孤立生態 → 長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）；極地環境特徵比較 → 北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）。\n回想練習：遮住解析，說明這些項目的差異，再回到單元例題檢查自己的理解。",
+      "why": "判準：大洋洲島嶼三大群 → 玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）。例子或補充：按島嶼成因分為大陸島（面積大礦產豐）、火山島（地勢高聳土壤肥沃）與珊瑚礁島（低平環礁淡水匱乏）。\n比較：澳洲古老孤立生態 → 長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）；極地環境特徵比較 → 北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）。\n回想練習：遮住解析，說明這些項目的差異，再回到單元例題檢查自己的理解。",
       "optionExplanations": {
         "大洋洲島嶼三大群": "符合判準：玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）",
         "澳洲古老孤立生態": "你選的「澳洲古老孤立生態」在本表的判準是「長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）」。題目指定的是「玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）」，應對應「大洋洲島嶼三大群」。",
-        "極地環境特徵比較": "你選的「極地環境特徵比較」在本表的判準是「北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）」。題目指定的是「玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）」，應對應「大洋洲島嶼三大群」。",
+        "極地環境特徵比較": "你選的「極地環境特徵比較」在本表的判準是「北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）」。題目指定的是「玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）」，應對應「大洋洲島嶼三大群」。",
         "全球暖化脆弱性衝擊": "你選的「全球暖化脆弱性衝擊」在本表的判準是「極地冰川與海冰融化加速全球海平面上升，大洋洲低海拔環礁國家（吐瓦魯、吉里巴斯）面臨滅頂沉沒危機」。題目指定的是「玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）」，應對應「大洋洲島嶼三大群」。"
       },
       "sourceBasis": "teachingTables.geography-13",
@@ -66786,11 +66786,11 @@
       ],
       "answer": "澳洲古老孤立生態",
       "hint": "先回想各選項的定義；找出能完整符合「長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）」的項目。",
-      "why": "判準：澳洲古老孤立生態 → 長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）。例子或補充：氣候呈半環狀分布，內陸廣大熱帶乾燥沙漠，人口與經濟高度集中於東南沿海溫和濕潤地帶。\n比較：大洋洲島嶼三大群 → 玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）；極地環境特徵比較 → 北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）。\n回想練習：遮住解析，說明這些項目的差異，再回到單元例題檢查自己的理解。",
+      "why": "判準：澳洲古老孤立生態 → 長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）。例子或補充：氣候呈半環狀分布，內陸廣大熱帶乾燥沙漠，人口與經濟高度集中於東南沿海溫和濕潤地帶。\n比較：大洋洲島嶼三大群 → 玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）；極地環境特徵比較 → 北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）。\n回想練習：遮住解析，說明這些項目的差異，再回到單元例題檢查自己的理解。",
       "optionExplanations": {
         "澳洲古老孤立生態": "符合判準：長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）",
         "大洋洲島嶼三大群": "你選的「大洋洲島嶼三大群」在本表的判準是「玻里尼西亞（多島之意，夏威夷、紐西蘭、復活節島）；美拉尼西亞（黑膚之意，新幾內亞、斐濟）；密克羅尼西亞（微小之意，關島、帛琉）」。題目指定的是「長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）」，應對應「澳洲古老孤立生態」。",
-        "極地環境特徵比較": "你選的「極地環境特徵比較」在本表的判準是「北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）」。題目指定的是「長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）」，應對應「澳洲古老孤立生態」。",
+        "極地環境特徵比較": "你選的「極地環境特徵比較」在本表的判準是「北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）」。題目指定的是「長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）」，應對應「澳洲古老孤立生態」。",
         "全球暖化脆弱性衝擊": "你選的「全球暖化脆弱性衝擊」在本表的判準是「極地冰川與海冰融化加速全球海平面上升，大洋洲低海拔環礁國家（吐瓦魯、吉里巴斯）面臨滅頂沉沒危機」。題目指定的是「長期孤立於南半球古大陸漂移，演化出獨特古老有袋類動物（袋鼠、無尾熊）與卵生單孔類（鴨嘴獸）」，應對應「澳洲古老孤立生態」。"
       },
       "sourceBasis": "teachingTables.geography-13",
@@ -66841,14 +66841,14 @@
       "level": 3,
       "prompt": "【Type C 頂標壓軸挑戰】面對逆向壓軸情境：「澳洲面積很大，是否表示大部分居民住在內陸，且各地人口密度相近？…」，若要達成 A++ 零失誤破關，應該採取哪項策略？",
       "options": [
-        "結合「極地環境特徵比較（北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源））」分步逆推（土地面積不能直接推人口分布，還須看降水、供水、交通及就業），最後執行「國土面積與人口數是不同變項，平均密度會掩蓋局部擁擠與稀疏」代回驗算",
+        "結合「極地環境特徵比較（北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源））」分步逆推（土地面積不能直接推人口分布，還須看降水、供水、交通及就業），最後執行「國土面積與人口數是不同變項，平均密度會掩蓋局部擁擠與稀疏」代回驗算",
         "直接跳過中間推理步驟，用未經驗證的極端假設猜測答案並省略驗算",
         "只套用「大洋洲島嶼三大群」的單向公式，忽略題幹給定的邊界限制與「澳洲大自流盆地的地下水含鹽度較高，多屬於「微鹹水」，不能直接用於農作物灌溉，主要用於牧牛牧羊之飲水；紐西蘭南島以冰河峽灣著稱，北島以火山地熱為主」",
         "認為逆向題無法用課本概念解決，放棄核對「國土面積與人口數是不同變項，平均密度會掩蓋局部擁擠與稀疏」的檢驗條件"
       ],
-      "answer": "結合「極地環境特徵比較（北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源））」分步逆推（土地面積不能直接推人口分布，還須看降水、供水、交通及就業），最後執行「國土面積與人口數是不同變項，平均密度會掩蓋局部擁擠與稀疏」代回驗算",
+      "answer": "結合「極地環境特徵比較（北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源））」分步逆推（土地面積不能直接推人口分布，還須看降水、供水、交通及就業），最後執行「國土面積與人口數是不同變項，平均密度會掩蓋局部擁擠與稀疏」代回驗算",
       "hint": "結合「極地環境特徵比較」分步逆推，並務必執行「國土面積與人口數是不同變項，平均密度會掩蓋局部擁擠與稀疏」驗算。",
-      "why": "破關關鍵：Type C 壓軸題考驗逆向拆解與邊界防禦！結合「極地環境特徵比較：北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，無常住原住民國家，蘊藏豐富油氣資源）」逐步推演，最後一定要用「國土面積與人口數是不同變項，平均密度會掩蓋局部擁擠與稀疏」反向代回驗算，這就是會考 A++ 滿分高手的秘密武器！\n⚡ 標準破題 SOP：第 1 步將題幹結果逆向拆解為子條件（土地面積不能直接推人口分布，還須看降水、供水、交通及就業） ➔ 第 2 步聯立「澳洲古老孤立生態」與「極地環境特徵比較」推演（沿海都市集中較多人口，內陸許多地區人口稀少） ➔ 第 3 步將所得結論代回原情境執行「國土面積與人口數是不同變項，平均密度會掩蓋局部擁擠與稀疏」雙向驗算。",
+      "why": "破關關鍵：Type C 壓軸題考驗逆向拆解與邊界防禦！結合「極地環境特徵比較：北極地區（被歐亞與北美大陸包圍的冰凍北冰洋海盆，不屬於任何一國，沿岸有因紐特等原住民族，蘊藏豐富油氣資源）」逐步推演，最後一定要用「國土面積與人口數是不同變項，平均密度會掩蓋局部擁擠與稀疏」反向代回驗算，這就是會考 A++ 滿分高手的秘密武器！\n⚡ 標準破題 SOP：第 1 步將題幹結果逆向拆解為子條件（土地面積不能直接推人口分布，還須看降水、供水、交通及就業） ➔ 第 2 步聯立「澳洲古老孤立生態」與「極地環境特徵比較」推演（沿海都市集中較多人口，內陸許多地區人口稀少） ➔ 第 3 步將所得結論代回原情境執行「國土面積與人口數是不同變項，平均密度會掩蓋局部擁擠與稀疏」雙向驗算。",
       "src": "#lesson/geography-13"
     },
     "info.civics-12.kp1": {
@@ -78370,14 +78370,14 @@
       "kind": "concept",
       "type": "info",
       "title": "媒體素養、全球化與永續消費 · 媒體第四權角色",
-      "formula": "新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色｜實例與界線：媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導",
-      "body": "對照判準與實例：新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色。媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導。",
-      "explanation": "辨認「媒體第四權角色」時，先說出「新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色」，再核對「媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導」。段考與大考複習時，請用自己的話說明例子如何對應判準，並指出使用時需要注意的限制條件，避免與「媒介建構真實批判」混淆。",
-      "examIntel": "段考・會考自測：遮住說明，試著解釋「媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導」與「新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色」的關係，並檢查若條件改變是否仍能套用。",
+      "formula": "新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色｜實例與界線：媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導",
+      "body": "對照判準與實例：新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色。媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導。",
+      "explanation": "辨認「媒體第四權角色」時，先說出「新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色」，再核對「媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導」。段考與大考複習時，請用自己的話說明例子如何對應判準，並指出使用時需要注意的限制條件，避免與「媒介建構真實批判」混淆。",
+      "examIntel": "段考・會考自測：遮住說明，試著解釋「媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導」與「新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色」的關係，並檢查若條件改變是否仍能套用。",
       "bloom": "理解",
       "examWeight": 3,
       "example": "核對本點實例與界線：媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導（考前務必與「媒介建構真實批判」並排比對一次）",
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 436\" class=\"kp-svg-infograph\" role=\"img\" aria-label=\"媒體第四權角色：概念、規則與實例\"><title>媒體第四權角色</title><desc>依同一筆原創比較表整理。依序閱讀，不表示因果循環或數值比例。</desc><rect x=\"1\" y=\"1\" width=\"598\" height=\"434\" rx=\"16\" fill=\"var(--svg-bg, #fbf2ed)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".5\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"14\" width=\"560\" height=\"40\" rx=\"11\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".35\"/><g transform=\"translate(30, 22) scale(1)\"><path d=\"M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16Zm0 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z\" fill=\"#b07150\" fill-opacity=\".22\" stroke=\"#7d4d34\" stroke-width=\"1.9\"/></g><text x=\"62\" y=\"39\" font-size=\"15\" font-weight=\"800\" fill=\"var(--svg-ink, #7d4d34)\">公民法治｜KP #1 · 核心概念錨定圖卡</text><g>\n      <rect x=\"20\" y=\"66\" width=\"560\" height=\"80\" rx=\"13\" fill=\"var(--svg-tint-green, #eef8f2)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"66\" width=\"7\" height=\"80\" rx=\"3.5\" fill=\"#7d4d34\"/>\n      <rect x=\"36\" y=\"76\" width=\"110\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#7d4d34\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"92.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #7d4d34)\">01 概念核心</text>\n      <text x=\"38\" y=\"122\" font-size=\"16.5\" font-weight=\"700\" fill=\"var(--svg-ink, #4d2b1a)\"><tspan x=\"38\" dy=\"0\">媒體第四權角色</tspan></text>\n    </g><path d=\"M46 146 V160\" stroke=\"#7d4d34\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"160\" r=\"3.5\" fill=\"#7d4d34\"/><g>\n      <rect x=\"20\" y=\"162\" width=\"560\" height=\"106\" rx=\"13\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"162\" width=\"7\" height=\"106\" rx=\"3.5\" fill=\"#b07150\"/>\n      <rect x=\"36\" y=\"172\" width=\"122\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#b07150\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"188.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #7d4d34)\">02 規則與特徵</text>\n      <text x=\"38\" y=\"218\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #4d2b1a)\"><tspan x=\"38\" dy=\"0\">新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公</tspan><tspan x=\"38\" dy=\"26\">眾知情權的防狗角色</tspan></text>\n    </g><path d=\"M46 268 V282\" stroke=\"#7d4d34\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"282\" r=\"3.5\" fill=\"#7d4d34\"/><g>\n      <rect x=\"20\" y=\"284\" width=\"560\" height=\"106\" rx=\"13\" fill=\"var(--svg-tint-amber, #fff7ea)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"284\" width=\"7\" height=\"106\" rx=\"3.5\" fill=\"#b45309\"/>\n      <rect x=\"36\" y=\"294\" width=\"122\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#b45309\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"310.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #7d4d34)\">03 實例與界線</text>\n      <text x=\"38\" y=\"340\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #4d2b1a)\"><tspan x=\"38\" dy=\"0\">媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽</tspan><tspan x=\"38\" dy=\"26\">色腥誇大不實報導</tspan></text>\n    </g><text x=\"24\" y=\"424\" font-size=\"11.5\" fill=\"var(--svg-muted, #4d2b1a)\">108 課綱結構化閱讀圖卡 · 段考／會考檢核對照（閱讀順序示意，不代表數值比例）</text></svg>",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 436\" class=\"kp-svg-infograph\" role=\"img\" aria-label=\"媒體第四權角色：概念、規則與實例\"><title>媒體第四權角色</title><desc>依同一筆原創比較表整理。依序閱讀，不表示因果循環或數值比例。</desc><rect x=\"1\" y=\"1\" width=\"598\" height=\"434\" rx=\"16\" fill=\"var(--svg-bg, #fbf2ed)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".5\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"14\" width=\"560\" height=\"40\" rx=\"11\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".35\"/><g transform=\"translate(30, 22) scale(1)\"><path d=\"M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16Zm0 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z\" fill=\"#b07150\" fill-opacity=\".22\" stroke=\"#7d4d34\" stroke-width=\"1.9\"/></g><text x=\"62\" y=\"39\" font-size=\"15\" font-weight=\"800\" fill=\"var(--svg-ink, #7d4d34)\">公民法治｜KP #1 · 核心概念錨定圖卡</text><g>\n      <rect x=\"20\" y=\"66\" width=\"560\" height=\"80\" rx=\"13\" fill=\"var(--svg-tint-green, #eef8f2)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"66\" width=\"7\" height=\"80\" rx=\"3.5\" fill=\"#7d4d34\"/>\n      <rect x=\"36\" y=\"76\" width=\"110\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#7d4d34\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"92.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #7d4d34)\">01 概念核心</text>\n      <text x=\"38\" y=\"122\" font-size=\"16.5\" font-weight=\"700\" fill=\"var(--svg-ink, #4d2b1a)\"><tspan x=\"38\" dy=\"0\">媒體第四權角色</tspan></text>\n    </g><path d=\"M46 146 V160\" stroke=\"#7d4d34\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"160\" r=\"3.5\" fill=\"#7d4d34\"/><g>\n      <rect x=\"20\" y=\"162\" width=\"560\" height=\"106\" rx=\"13\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"162\" width=\"7\" height=\"106\" rx=\"3.5\" fill=\"#b07150\"/>\n      <rect x=\"36\" y=\"172\" width=\"122\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#b07150\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"188.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #7d4d34)\">02 規則與特徵</text>\n      <text x=\"38\" y=\"218\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #4d2b1a)\"><tspan x=\"38\" dy=\"0\">新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公</tspan><tspan x=\"38\" dy=\"26\">眾知情權的看門狗角色</tspan></text>\n    </g><path d=\"M46 268 V282\" stroke=\"#7d4d34\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"282\" r=\"3.5\" fill=\"#7d4d34\"/><g>\n      <rect x=\"20\" y=\"284\" width=\"560\" height=\"106\" rx=\"13\" fill=\"var(--svg-tint-amber, #fff7ea)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"284\" width=\"7\" height=\"106\" rx=\"3.5\" fill=\"#b45309\"/>\n      <rect x=\"36\" y=\"294\" width=\"122\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#b45309\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"310.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #7d4d34)\">03 實例與界線</text>\n      <text x=\"38\" y=\"340\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #4d2b1a)\"><tspan x=\"38\" dy=\"0\">媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽</tspan><tspan x=\"38\" dy=\"26\">色腥誇大不實報導</tspan></text>\n    </g><text x=\"24\" y=\"424\" font-size=\"11.5\" fill=\"var(--svg-muted, #4d2b1a)\">108 課綱結構化閱讀圖卡 · 段考／會考檢核對照（閱讀順序示意，不代表數值比例）</text></svg>",
       "infographTitle": "媒體第四權角色｜規則與實例",
       "infographCaption": "依同一筆比較表整理概念、規則與實例。卡片排列是閱讀順序，不表示科學因果、循環或數值比例。",
       "badge": "公民與社會 · 核心觀念",
@@ -78394,16 +78394,16 @@
       "options": [
         "社交媒體演算法依用戶喜好推薦相似觀點內容，導致「過濾泡泡」與「同溫層回音室效應」強化偏見",
         "面對網路爭議訊息遵循「不製造、不輕信、不轉傳」原則，善用第三方獨立事實查核機構",
-        "媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌",
-        "新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色"
+        "媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌",
+        "新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色"
       ],
-      "answer": "新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色",
+      "answer": "新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色",
       "hint": "先回想「媒體第四權角色」的定義，再與同課其他概念比較。",
-      "why": "媒體第四權角色：新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色。實例與界線：媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導",
+      "why": "媒體第四權角色：新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色。實例與界線：媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導",
       "sourceBasis": "teachingTables.civics-6.rows.0",
       "optionExplanations": {
-        "新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色": "符合本表判準：媒體第四權角色 → 新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色",
-        "媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌": "這段描述在本表對應「媒介建構真實批判」，請再比較與「媒體第四權角色」的差異。",
+        "新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色": "符合本表判準：媒體第四權角色 → 新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色",
+        "媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌": "這段描述在本表對應「媒介建構真實批判」，請再比較與「媒體第四權角色」的差異。",
         "社交媒體演算法依用戶喜好推薦相似觀點內容，導致「過濾泡泡」與「同溫層回音室效應」強化偏見": "這段描述在本表對應「演算法同溫層效應」，請再比較與「媒體第四權角色」的差異。",
         "面對網路爭議訊息遵循「不製造、不輕信、不轉傳」原則，善用第三方獨立事實查核機構": "這段描述在本表對應「假訊息查核查證行動」，請再比較與「媒體第四權角色」的差異。"
       },
@@ -78435,11 +78435,11 @@
       "pairs": [
         [
           "媒體第四權角色",
-          "新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色"
+          "新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色"
         ],
         [
           "媒介建構真實批判",
-          "媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌"
+          "媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌"
         ],
         [
           "演算法同溫層效應",
@@ -78451,7 +78451,7 @@
         ]
       ],
       "answer": "match",
-      "why": "【媒體第四權角色】新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色；【媒介建構真實批判】媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌；【演算法同溫層效應】社交媒體演算法依用戶喜好推薦相似觀點內容，導致「過濾泡泡」與「同溫層回音室效應」強化偏見；【假訊息查核查證行動】面對網路爭議訊息遵循「不製造、不輕信、不轉傳」原則，善用第三方獨立事實查核機構",
+      "why": "【媒體第四權角色】新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色；【媒介建構真實批判】媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌；【演算法同溫層效應】社交媒體演算法依用戶喜好推薦相似觀點內容，導致「過濾泡泡」與「同溫層回音室效應」強化偏見；【假訊息查核查證行動】面對網路爭議訊息遵循「不製造、不輕信、不轉傳」原則，善用第三方獨立事實查核機構",
       "level": 1,
       "unitId": "civics-6",
       "src": "#lesson/civics-6"
@@ -78461,14 +78461,14 @@
       "kind": "rule",
       "type": "info",
       "title": "媒體素養、全球化與永續消費 · 媒介建構真實批判",
-      "formula": "媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌｜實例與界線：受眾需具備「媒體素養」，主動解構新聞產製背後的意識形態、商業利益驅力或特定政治立場",
-      "body": "對照判準與實例：媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌。受眾需具備「媒體素養」，主動解構新聞產製背後的意識形態、商業利益驅力或特定政治立場。",
-      "explanation": "辨認「媒介建構真實批判」時，先說出「媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌」，再核對「受眾需具備「媒體素養」，主動解構新聞產製背後的意識形態、商業利益驅力或特定政治立場」。段考與大考複習時，請用自己的話說明例子如何對應判準，並指出使用時需要注意的限制條件，避免與「演算法同溫層效應」混淆。",
-      "examIntel": "段考・會考自測：遮住說明，試著解釋「受眾需具備「媒體素養」，主動解構新聞產製背後的意識形態、商業利益驅力或特定政治立場」與「媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌」的關係，並檢查若條件改變是否仍能套用。",
+      "formula": "媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌｜實例與界線：受眾需具備「媒體素養」，主動解構新聞產製背後的意識形態、商業利益驅力或特定政治立場",
+      "body": "對照判準與實例：媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌。受眾需具備「媒體素養」，主動解構新聞產製背後的意識形態、商業利益驅力或特定政治立場。",
+      "explanation": "辨認「媒介建構真實批判」時，先說出「媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌」，再核對「受眾需具備「媒體素養」，主動解構新聞產製背後的意識形態、商業利益驅力或特定政治立場」。段考與大考複習時，請用自己的話說明例子如何對應判準，並指出使用時需要注意的限制條件，避免與「演算法同溫層效應」混淆。",
+      "examIntel": "段考・會考自測：遮住說明，試著解釋「受眾需具備「媒體素養」，主動解構新聞產製背後的意識形態、商業利益驅力或特定政治立場」與「媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌」的關係，並檢查若條件改變是否仍能套用。",
       "bloom": "應用",
       "examWeight": 2,
       "example": "核對本點實例與界線：受眾需具備「媒體素養」，主動解構新聞產製背後的意識形態、商業利益驅力或特定政治立場（考前務必與「演算法同溫層效應」並排比對一次）",
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 436\" class=\"kp-svg-infograph\" role=\"img\" aria-label=\"媒介建構真實批判：概念、規則與實例\"><title>媒介建構真實批判</title><desc>依同一筆原創比較表整理。依序閱讀，不表示因果循環或數值比例。</desc><rect x=\"1\" y=\"1\" width=\"598\" height=\"434\" rx=\"16\" fill=\"var(--svg-bg, #fbf2ed)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".5\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"14\" width=\"560\" height=\"40\" rx=\"11\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".35\"/><g transform=\"translate(30, 22) scale(1)\"><path d=\"M13 2L4 14h7l-1 8 9-12h-7l1-8Z\" fill=\"#b07150\" fill-opacity=\".22\" stroke=\"#7d4d34\" stroke-width=\"1.9\"/></g><text x=\"62\" y=\"39\" font-size=\"15\" font-weight=\"800\" fill=\"var(--svg-ink, #7d4d34)\">公民法治｜KP #2 · 判準檢驗階梯圖解</text><g>\n      <rect x=\"20\" y=\"66\" width=\"560\" height=\"80\" rx=\"13\" fill=\"var(--svg-tint-green, #eef8f2)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"66\" width=\"7\" height=\"80\" rx=\"3.5\" fill=\"#7d4d34\"/>\n      <rect x=\"36\" y=\"76\" width=\"158\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#7d4d34\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"92.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #7d4d34)\">STEP 1 辨識重點</text>\n      <text x=\"38\" y=\"122\" font-size=\"16.5\" font-weight=\"700\" fill=\"var(--svg-ink, #4d2b1a)\"><tspan x=\"38\" dy=\"0\">媒介建構真實批判</tspan></text>\n    </g><path d=\"M46 146 V160\" stroke=\"#7d4d34\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"160\" r=\"3.5\" fill=\"#7d4d34\"/><g>\n      <rect x=\"20\" y=\"162\" width=\"560\" height=\"106\" rx=\"13\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"162\" width=\"7\" height=\"106\" rx=\"3.5\" fill=\"#b07150\"/>\n      <rect x=\"36\" y=\"172\" width=\"170\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#b07150\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"188.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #7d4d34)\">STEP 2 規則與特徵</text>\n      <text x=\"38\" y=\"218\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #4d2b1a)\"><tspan x=\"38\" dy=\"0\">媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介</tspan><tspan x=\"38\" dy=\"26\">真實」，並非客觀客觀世界的全貌</tspan></text>\n    </g><path d=\"M46 268 V282\" stroke=\"#7d4d34\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"282\" r=\"3.5\" fill=\"#7d4d34\"/><g>\n      <rect x=\"20\" y=\"284\" width=\"560\" height=\"106\" rx=\"13\" fill=\"var(--svg-tint-amber, #fff7ea)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"284\" width=\"7\" height=\"106\" rx=\"3.5\" fill=\"#b45309\"/>\n      <rect x=\"36\" y=\"294\" width=\"170\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#b45309\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"310.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #7d4d34)\">STEP 3 實例與界線</text>\n      <text x=\"38\" y=\"340\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #4d2b1a)\"><tspan x=\"38\" dy=\"0\">受眾需具備「媒體素養」，主動解構新聞產製背後的意識形態、商</tspan><tspan x=\"38\" dy=\"26\">業利益驅力或特定政治立場</tspan></text>\n    </g><text x=\"24\" y=\"424\" font-size=\"11.5\" fill=\"var(--svg-muted, #4d2b1a)\">108 課綱結構化閱讀圖卡 · 段考／會考檢核對照（閱讀順序示意，不代表數值比例）</text></svg>",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 436\" class=\"kp-svg-infograph\" role=\"img\" aria-label=\"媒介建構真實批判：概念、規則與實例\"><title>媒介建構真實批判</title><desc>依同一筆原創比較表整理。依序閱讀，不表示因果循環或數值比例。</desc><rect x=\"1\" y=\"1\" width=\"598\" height=\"434\" rx=\"16\" fill=\"var(--svg-bg, #fbf2ed)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".5\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"14\" width=\"560\" height=\"40\" rx=\"11\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".35\"/><g transform=\"translate(30, 22) scale(1)\"><path d=\"M13 2L4 14h7l-1 8 9-12h-7l1-8Z\" fill=\"#b07150\" fill-opacity=\".22\" stroke=\"#7d4d34\" stroke-width=\"1.9\"/></g><text x=\"62\" y=\"39\" font-size=\"15\" font-weight=\"800\" fill=\"var(--svg-ink, #7d4d34)\">公民法治｜KP #2 · 判準檢驗階梯圖解</text><g>\n      <rect x=\"20\" y=\"66\" width=\"560\" height=\"80\" rx=\"13\" fill=\"var(--svg-tint-green, #eef8f2)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"66\" width=\"7\" height=\"80\" rx=\"3.5\" fill=\"#7d4d34\"/>\n      <rect x=\"36\" y=\"76\" width=\"158\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#7d4d34\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"92.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #7d4d34)\">STEP 1 辨識重點</text>\n      <text x=\"38\" y=\"122\" font-size=\"16.5\" font-weight=\"700\" fill=\"var(--svg-ink, #4d2b1a)\"><tspan x=\"38\" dy=\"0\">媒介建構真實批判</tspan></text>\n    </g><path d=\"M46 146 V160\" stroke=\"#7d4d34\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"160\" r=\"3.5\" fill=\"#7d4d34\"/><g>\n      <rect x=\"20\" y=\"162\" width=\"560\" height=\"106\" rx=\"13\" fill=\"var(--svg-card, #ffffff)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"162\" width=\"7\" height=\"106\" rx=\"3.5\" fill=\"#b07150\"/>\n      <rect x=\"36\" y=\"172\" width=\"170\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#b07150\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"188.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #7d4d34)\">STEP 2 規則與特徵</text>\n      <text x=\"38\" y=\"218\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #4d2b1a)\"><tspan x=\"38\" dy=\"0\">媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介</tspan><tspan x=\"38\" dy=\"26\">真實」，並非客觀世界的全貌</tspan></text>\n    </g><path d=\"M46 268 V282\" stroke=\"#7d4d34\" stroke-width=\"2.2\" stroke-dasharray=\"3,2\"/><circle cx=\"46\" cy=\"282\" r=\"3.5\" fill=\"#7d4d34\"/><g>\n      <rect x=\"20\" y=\"284\" width=\"560\" height=\"106\" rx=\"13\" fill=\"var(--svg-tint-amber, #fff7ea)\" stroke=\"var(--svg-border, #b07150)\" stroke-opacity=\".5\" stroke-width=\"1.3\"/>\n      <rect x=\"20\" y=\"284\" width=\"7\" height=\"106\" rx=\"3.5\" fill=\"#b45309\"/>\n      <rect x=\"36\" y=\"294\" width=\"170\" height=\"24\" rx=\"7\" fill=\"var(--svg-card, #ffffff)\" fill-opacity=\".92\" stroke=\"#b45309\" stroke-opacity=\".4\"/>\n      <text x=\"46\" y=\"310.5\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--svg-ink, #7d4d34)\">STEP 3 實例與界線</text>\n      <text x=\"38\" y=\"340\" font-size=\"16.5\" font-weight=\"500\" fill=\"var(--svg-ink, #4d2b1a)\"><tspan x=\"38\" dy=\"0\">受眾需具備「媒體素養」，主動解構新聞產製背後的意識形態、商</tspan><tspan x=\"38\" dy=\"26\">業利益驅力或特定政治立場</tspan></text>\n    </g><text x=\"24\" y=\"424\" font-size=\"11.5\" fill=\"var(--svg-muted, #4d2b1a)\">108 課綱結構化閱讀圖卡 · 段考／會考檢核對照（閱讀順序示意，不代表數值比例）</text></svg>",
       "infographTitle": "媒介建構真實批判｜規則與實例",
       "infographCaption": "依同一筆比較表整理概念、規則與實例。卡片排列是閱讀順序，不表示科學因果、循環或數值比例。",
       "badge": "公民與社會 · 推演法則",
@@ -78483,18 +78483,18 @@
       "level": 2,
       "prompt": "【概念辨識】在「大眾傳播媒體素養、數位演算法與資訊識讀查證」比較表中，「媒介建構真實批判」對應哪一項規則或特徵？",
       "options": [
-        "新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色",
-        "媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌",
+        "新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色",
+        "媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌",
         "面對網路爭議訊息遵循「不製造、不輕信、不轉傳」原則，善用第三方獨立事實查核機構",
         "社交媒體演算法依用戶喜好推薦相似觀點內容，導致「過濾泡泡」與「同溫層回音室效應」強化偏見"
       ],
-      "answer": "媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌",
+      "answer": "媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌",
       "hint": "先回想「媒介建構真實批判」的定義，再與同課其他概念比較。",
-      "why": "媒介建構真實批判：媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌。實例與界線：受眾需具備「媒體素養」，主動解構新聞產製背後的意識形態、商業利益驅力或特定政治立場",
+      "why": "媒介建構真實批判：媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌。實例與界線：受眾需具備「媒體素養」，主動解構新聞產製背後的意識形態、商業利益驅力或特定政治立場",
       "sourceBasis": "teachingTables.civics-6.rows.1",
       "optionExplanations": {
-        "媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌": "符合本表判準：媒介建構真實批判 → 媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌",
-        "新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色": "這段描述在本表對應「媒體第四權角色」，請再比較與「媒介建構真實批判」的差異。",
+        "媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌": "符合本表判準：媒介建構真實批判 → 媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌",
+        "新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色": "這段描述在本表對應「媒體第四權角色」，請再比較與「媒介建構真實批判」的差異。",
         "社交媒體演算法依用戶喜好推薦相似觀點內容，導致「過濾泡泡」與「同溫層回音室效應」強化偏見": "這段描述在本表對應「演算法同溫層效應」，請再比較與「媒介建構真實批判」的差異。",
         "面對網路爭議訊息遵循「不製造、不輕信、不轉傳」原則，善用第三方獨立事實查核機構": "這段描述在本表對應「假訊息查核查證行動」，請再比較與「媒介建構真實批判」的差異。"
       },
@@ -78600,9 +78600,9 @@
       "prompt": "【概念辨識】在「大眾傳播媒體素養、數位演算法與資訊識讀查證」比較表中，「演算法同溫層效應」對應哪一項規則或特徵？",
       "options": [
         "社交媒體演算法依用戶喜好推薦相似觀點內容，導致「過濾泡泡」與「同溫層回音室效應」強化偏見",
-        "媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌",
+        "媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌",
         "面對網路爭議訊息遵循「不製造、不輕信、不轉傳」原則，善用第三方獨立事實查核機構",
-        "新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色"
+        "新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色"
       ],
       "answer": "社交媒體演算法依用戶喜好推薦相似觀點內容，導致「過濾泡泡」與「同溫層回音室效應」強化偏見",
       "hint": "先回想「演算法同溫層效應」的定義，再與同課其他概念比較。",
@@ -78610,8 +78610,8 @@
       "sourceBasis": "teachingTables.civics-6.rows.2",
       "optionExplanations": {
         "社交媒體演算法依用戶喜好推薦相似觀點內容，導致「過濾泡泡」與「同溫層回音室效應」強化偏見": "符合本表判準：演算法同溫層效應 → 社交媒體演算法依用戶喜好推薦相似觀點內容，導致「過濾泡泡」與「同溫層回音室效應」強化偏見",
-        "新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色": "這段描述在本表對應「媒體第四權角色」，請再比較與「演算法同溫層效應」的差異。",
-        "媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌": "這段描述在本表對應「媒介建構真實批判」，請再比較與「演算法同溫層效應」的差異。",
+        "新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色": "這段描述在本表對應「媒體第四權角色」，請再比較與「演算法同溫層效應」的差異。",
+        "媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌": "這段描述在本表對應「媒介建構真實批判」，請再比較與「演算法同溫層效應」的差異。",
         "面對網路爭議訊息遵循「不製造、不輕信、不轉傳」原則，善用第三方獨立事實查核機構": "這段描述在本表對應「假訊息查核查證行動」，請再比較與「演算法同溫層效應」的差異。"
       },
       "src": "#lesson/civics-6"
@@ -78658,7 +78658,7 @@
       "kind": "reasoning",
       "type": "choice",
       "level": 2,
-      "prompt": "【判準辨識｜媒體素養、全球化與永續消費】在「大眾傳播媒體素養、數位演算法與資訊識讀查證」比較表中，哪一項對應以下判準？\n新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色",
+      "prompt": "【判準辨識｜媒體素養、全球化與永續消費】在「大眾傳播媒體素養、數位演算法與資訊識讀查證」比較表中，哪一項對應以下判準？\n新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色",
       "options": [
         "媒體第四權角色",
         "媒介建構真實批判",
@@ -78666,13 +78666,13 @@
         "假訊息查核查證行動"
       ],
       "answer": "媒體第四權角色",
-      "hint": "先回想各選項的定義；找出能完整符合「新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色」的項目。",
-      "why": "判準：媒體第四權角色 → 新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色。例子或補充：媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導。\n比較：媒介建構真實批判 → 媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌；演算法同溫層效應 → 社交媒體演算法依用戶喜好推薦相似觀點內容，導致「過濾泡泡」與「同溫層回音室效應」強化偏見。\n回想練習：遮住解析，說明這些項目的差異，再回到單元例題檢查自己的理解。",
+      "hint": "先回想各選項的定義；找出能完整符合「新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色」的項目。",
+      "why": "判準：媒體第四權角色 → 新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色。例子或補充：媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導。\n比較：媒介建構真實批判 → 媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌；演算法同溫層效應 → 社交媒體演算法依用戶喜好推薦相似觀點內容，導致「過濾泡泡」與「同溫層回音室效應」強化偏見。\n回想練習：遮住解析，說明這些項目的差異，再回到單元例題檢查自己的理解。",
       "optionExplanations": {
-        "媒體第四權角色": "符合判準：新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色",
-        "媒介建構真實批判": "你選的「媒介建構真實批判」在本表的判準是「媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌」。題目指定的是「新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色」，應對應「媒體第四權角色」。",
-        "演算法同溫層效應": "你選的「演算法同溫層效應」在本表的判準是「社交媒體演算法依用戶喜好推薦相似觀點內容，導致「過濾泡泡」與「同溫層回音室效應」強化偏見」。題目指定的是「新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色」，應對應「媒體第四權角色」。",
-        "假訊息查核查證行動": "你選的「假訊息查核查證行動」在本表的判準是「面對網路爭議訊息遵循「不製造、不輕信、不轉傳」原則，善用第三方獨立事實查核機構」。題目指定的是「新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色」，應對應「媒體第四權角色」。"
+        "媒體第四權角色": "符合判準：新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色",
+        "媒介建構真實批判": "你選的「媒介建構真實批判」在本表的判準是「媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌」。題目指定的是「新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色」，應對應「媒體第四權角色」。",
+        "演算法同溫層效應": "你選的「演算法同溫層效應」在本表的判準是「社交媒體演算法依用戶喜好推薦相似觀點內容，導致「過濾泡泡」與「同溫層回音室效應」強化偏見」。題目指定的是「新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色」，應對應「媒體第四權角色」。",
+        "假訊息查核查證行動": "你選的「假訊息查核查證行動」在本表的判準是「面對網路爭議訊息遵循「不製造、不輕信、不轉傳」原則，善用第三方獨立事實查核機構」。題目指定的是「新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色」，應對應「媒體第四權角色」。"
       },
       "sourceBasis": "teachingTables.civics-6",
       "enrichment": true,
@@ -78684,7 +78684,7 @@
       "kind": "reasoning",
       "type": "choice",
       "level": 2,
-      "prompt": "【判準辨識｜媒體素養、全球化與永續消費】在「大眾傳播媒體素養、數位演算法與資訊識讀查證」比較表中，哪一項對應以下判準？\n媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌",
+      "prompt": "【判準辨識｜媒體素養、全球化與永續消費】在「大眾傳播媒體素養、數位演算法與資訊識讀查證」比較表中，哪一項對應以下判準？\n媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌",
       "options": [
         "媒體第四權角色",
         "演算法同溫層效應",
@@ -78692,13 +78692,13 @@
         "媒介建構真實批判"
       ],
       "answer": "媒介建構真實批判",
-      "hint": "先回想各選項的定義；找出能完整符合「媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌」的項目。",
-      "why": "判準：媒介建構真實批判 → 媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌。例子或補充：受眾需具備「媒體素養」，主動解構新聞產製背後的意識形態、商業利益驅力或特定政治立場。\n比較：媒體第四權角色 → 新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色；演算法同溫層效應 → 社交媒體演算法依用戶喜好推薦相似觀點內容，導致「過濾泡泡」與「同溫層回音室效應」強化偏見。\n回想練習：遮住解析，說明這些項目的差異，再回到單元例題檢查自己的理解。",
+      "hint": "先回想各選項的定義；找出能完整符合「媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌」的項目。",
+      "why": "判準：媒介建構真實批判 → 媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌。例子或補充：受眾需具備「媒體素養」，主動解構新聞產製背後的意識形態、商業利益驅力或特定政治立場。\n比較：媒體第四權角色 → 新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色；演算法同溫層效應 → 社交媒體演算法依用戶喜好推薦相似觀點內容，導致「過濾泡泡」與「同溫層回音室效應」強化偏見。\n回想練習：遮住解析，說明這些項目的差異，再回到單元例題檢查自己的理解。",
       "optionExplanations": {
-        "媒介建構真實批判": "符合判準：媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌",
-        "媒體第四權角色": "你選的「媒體第四權角色」在本表的判準是「新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色」。題目指定的是「媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌」，應對應「媒介建構真實批判」。",
-        "演算法同溫層效應": "你選的「演算法同溫層效應」在本表的判準是「社交媒體演算法依用戶喜好推薦相似觀點內容，導致「過濾泡泡」與「同溫層回音室效應」強化偏見」。題目指定的是「媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌」，應對應「媒介建構真實批判」。",
-        "假訊息查核查證行動": "你選的「假訊息查核查證行動」在本表的判準是「面對網路爭議訊息遵循「不製造、不輕信、不轉傳」原則，善用第三方獨立事實查核機構」。題目指定的是「媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌」，應對應「媒介建構真實批判」。"
+        "媒介建構真實批判": "符合判準：媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌",
+        "媒體第四權角色": "你選的「媒體第四權角色」在本表的判準是「新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色」。題目指定的是「媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌」，應對應「媒介建構真實批判」。",
+        "演算法同溫層效應": "你選的「演算法同溫層效應」在本表的判準是「社交媒體演算法依用戶喜好推薦相似觀點內容，導致「過濾泡泡」與「同溫層回音室效應」強化偏見」。題目指定的是「媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌」，應對應「媒介建構真實批判」。",
+        "假訊息查核查證行動": "你選的「假訊息查核查證行動」在本表的判準是「面對網路爭議訊息遵循「不製造、不輕信、不轉傳」原則，善用第三方獨立事實查核機構」。題目指定的是「媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌」，應對應「媒介建構真實批判」。"
       },
       "sourceBasis": "teachingTables.civics-6",
       "enrichment": true,
@@ -78714,12 +78714,12 @@
       "options": [
         "忽略基準前提，誤以為在任何情況下「截圖可能缺乏上下文；搜尋到多篇相同文章，也可能都抄同一錯誤來源」皆不影響結果",
         "將「媒體第四權角色」與「傳播情境」混淆，直接套用相反方向的規則",
-        "依據「媒體第四權角色」判準：新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色（課本實例核對：媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導）",
+        "依據「媒體第四權角色」判準：新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色（課本實例核對：媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導）",
         "僅憑直覺猜測單一數值，不檢查單位與「媒體第四權角色」的成立條件"
       ],
-      "answer": "依據「媒體第四權角色」判準：新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色（課本實例核對：媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導）",
-      "hint": "回想「媒體第四權角色」的核心定義：新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色。",
-      "why": "破關關鍵：Type A 基礎題重在穩拿基本分！只要對準「媒體第四權角色：新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的防狗角色」，並以「媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導」核對、避開「截圖可能缺乏上下文；搜尋到多篇相同文章，也可能都抄同一錯誤來源」，就能一秒鎖定正確答案！\n⚡ 標準破題 SOP：第 1 步先圈出題幹基準量與單位 ➔ 第 2 步直接套用「媒體第四權角色」判準 ➔ 第 3 步核對是否觸犯「截圖可能缺乏上下文；搜尋到多篇相同文章，也可能都抄同一錯誤來源」基本防線。",
+      "answer": "依據「媒體第四權角色」判準：新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色（課本實例核對：媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導）",
+      "hint": "回想「媒體第四權角色」的核心定義：新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色。",
+      "why": "破關關鍵：Type A 基礎題重在穩拿基本分！只要對準「媒體第四權角色：新聞自由受憲法保障，扮演監督政府施政、揭露社會不公、維護公眾知情權的看門狗角色」，並以「媒體報導應嚴格遵守客觀中立、平衡報導、事實查證原則，避免煽色腥誇大不實報導」核對、避開「截圖可能缺乏上下文；搜尋到多篇相同文章，也可能都抄同一錯誤來源」，就能一秒鎖定正確答案！\n⚡ 標準破題 SOP：第 1 步先圈出題幹基準量與單位 ➔ 第 2 步直接套用「媒體第四權角色」判準 ➔ 第 3 步核對是否觸犯「截圖可能缺乏上下文；搜尋到多篇相同文章，也可能都抄同一錯誤來源」基本防線。",
       "src": "#lesson/civics-6"
     },
     "q.civics-6.archetype.TypeB": {
@@ -78733,11 +78733,11 @@
         "把「訊息內容」與「傳播情境」當成完全相同的條件，直接平均兩者數據",
         "只看圖表或題幹的最後一個數字，完全忽略「媒介建構真實批判」的轉換關係",
         "掉入「截圖可能缺乏上下文；搜尋到多篇相同文章，也可能都抄同一錯誤來源」陷阱，把「傳播情境」的特徵張冠李戴到「訊息內容」",
-        "先鎖定控制變因，區分「訊息內容（分辨可查證的事實、推論與意見）」與「傳播情境（查來源、時間、原始資料及是否斷章取義）」，再依「媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌」推導"
+        "先鎖定控制變因，區分「訊息內容（分辨可查證的事實、推論與意見）」與「傳播情境（查來源、時間、原始資料及是否斷章取義）」，再依「媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌」推導"
       ],
-      "answer": "先鎖定控制變因，區分「訊息內容（分辨可查證的事實、推論與意見）」與「傳播情境（查來源、時間、原始資料及是否斷章取義）」，再依「媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌」推導",
+      "answer": "先鎖定控制變因，區分「訊息內容（分辨可查證的事實、推論與意見）」與「傳播情境（查來源、時間、原始資料及是否斷章取義）」，再依「媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌」推導",
       "hint": "先分清楚「訊息內容」與「傳播情境」的差異，再套用「媒介建構真實批判」。",
-      "why": "破關關鍵：Type B 是從 B++ 衝上 A 級的決勝區！先切分「訊息內容（分辨可查證的事實、推論與意見）」與「傳播情境（查來源、時間、原始資料及是否斷章取義）」，再運用「媒介建構真實批判：媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀客觀世界的全貌」，就不會被張冠李戴的選項騙倒！\n⚡ 標準破題 SOP：第 1 步標出圖表橫縱軸或雙情境的控制變因 ➔ 第 2 步以「媒介建構真實批判」區隔「訊息內容」與「傳播情境」 ➔ 第 3 步刪除偷換條件或張冠李戴的誘答選項。",
+      "why": "破關關鍵：Type B 是從 B++ 衝上 A 級的決勝區！先切分「訊息內容（分辨可查證的事實、推論與意見）」與「傳播情境（查來源、時間、原始資料及是否斷章取義）」，再運用「媒介建構真實批判：媒體呈現的訊息是經過篩選、剪輯、框架與詮釋後建構出的「媒介真實」，並非客觀世界的全貌」，就不會被張冠李戴的選項騙倒！\n⚡ 標準破題 SOP：第 1 步標出圖表橫縱軸或雙情境的控制變因 ➔ 第 2 步以「媒介建構真實批判」區隔「訊息內容」與「傳播情境」 ➔ 第 3 步刪除偷換條件或張冠李戴的誘答選項。",
       "src": "#lesson/civics-6"
     },
     "q.civics-6.archetype.TypeC": {

@@ -3,35 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="知行學院國中 108 課綱學霸重點講義（教科書級大字排版 × 雙視覺圖解 × 完整課綱與考題攻略），提供網頁版、A4 主版與 A3 等比放大版 PDF。">
-  <title>坐標與資料圖表（A4 學霸重點講義）｜知行學院重點筆記</title>
+  <meta name="description" content="知行學院國中講義：每章一張主圖、逐步讀圖、附理由的例題與自測解答，提供網頁、A4 與 A3 放大版 PDF。">
+  <title>坐標與資料圖表講義｜知行學院重點筆記</title>
   <link rel="stylesheet" href="../notes.css">
   <script src="../notes.js" defer></script>
 </head>
 <body>
 <a class="skip screen-only" href="#main">跳到主要內容</a>
 <header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
-  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 講義</span></a>
   <a href="../index.html#catalog">章節目錄</a>
   <a href="../index.html#downloads">A4 / A3 整冊下載</a>
   <a href="../cap.html">會考題型總覽</a>
-  <a href="../index.html#sources">均一與課綱依據</a>
+  <a href="../index.html#sources">參考資料</a>
   <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
 </nav></header>
 <main id="main" class="shell note-shell">
   <div class="note-toolbar screen-only">
     <div class="actions">
-      <a class="button" download href="../pdf/math-8.pdf">⬇ 下載 A4 重點講義 PDF</a>
-      <a class="button outline" href="../a3/math-8.html">🔍 切換 A3 放大版（141%）</a>
-      <a class="button outline" download href="../pdf-a3/math-8.pdf">⬇ 下載 A3 放大版 PDF</a>
-      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
-      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+      <a class="button" download href="../pdf/math-8.pdf">下載 A4 PDF</a>
+      <a class="button outline" href="../a3/math-8.html">看 A3 放大版</a>
+      <a class="button outline" download href="../pdf-a3/math-8.pdf">下載 A3 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>遮住重點</button>
+      <button class="button outline" type="button" id="print-note" hidden>列印</button>
     </div>
     <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
   </div>
   <article class="note" data-note-id="math-8" data-domain="數學">
-  <!-- Editorial Header -->
   <header class="note-head">
+    <div class="note-head-text">
+      <p class="metadata">數學　國一下學期　近七年會考 18 題</p>
+      <h1>坐標與資料圖表</h1>
+      <p class="core">平面坐標先讀 x 再讀 y；平均數受極端值影響，中位數依排序找中央，眾數是出現次數最多的值。</p>
+    </div>
     <div class="note-head-icon"><svg class="subject-vector-icon" width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
     <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
 
@@ -42,308 +46,76 @@
         <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
 
   </svg></div>
-    <div class="note-head-text">
-      <div class="note-head-meta">
-        <span class="metadata">數學領域 · 數學 · 國一下學期</span>
-        <span class="pill">核心章節講義</span>
-        <span class="pill">108 課綱 G-7-1 · A-7-6 · D-7-1 · d-IV-1</span>
-        <span class="pill cap-hot">🔥 會考近七年 18 題</span>
-      </div>
-      <h1>坐標與資料圖表</h1>
-      <p class="core"><strong class="core-tag">核心直覺｜</strong>平面坐標先讀 x 再讀 y；平均數受極端值影響，中位數依排序找中央，眾數是出現次數最多的值。</p>
-    </div>
   </header>
 
-  <!-- Learning Outpost: Symmetric 2-Column Cue & Mnemonic Strip -->
-  <div class="prep-strip" aria-label="康乃爾提取線索與記憶口訣">
-    <div class="prep-box">
-      <div class="prep-box-label">▸ 康乃爾提取線索・考場題眼</div>
-      <p>題幹出現「點 P(a,b) 象限符號推理」、「到 x 軸／y 軸距離」、「直線 ax＋by＝c 與兩軸圍成三角形面積」或「列聯表、長條圖、折線圖、圓形圖與平均數／中位數／眾數判讀」。</p>
-    </div>
-    <div class="prep-box mnemonic-box">
-      <div class="prep-box-label">★ 學霸記憶口訣錨點</div>
-      <p><span class="recall-target">① 抓基準：坐標順序看仔細（(x,y)：先水平、再鉛直） ② 分左右：資料點對照連接線，關鍵就在「象限」 ③ 避陷阱：小心「圖表縱軸若不是從 0 起算，視覺差距可能被放大」別中計 ④ 穩驗算：最後代回「中點落在 x 軸上，不屬於任何象限；用畫圖可檢查」拿滿分！</span></p>
-    </div>
-  </div>
-
-  <!-- FIGURE 1: Concept Structure Visual Diagram -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">01</span>視覺結構圖解（圖 1：建立核心直覺）</h2>
-
-    <div class="diagram-box">
-      <div class="diagram-header">
-        <span class="diagram-icon">📐</span>
-        <div class="diagram-title-group">
-          <strong>直角坐標系四象限模型</strong>
-          <span class="subtle">橫軸 x 軸，縱軸 y 軸，交於原點 (0,0)，逆時針劃分四個象限</span>
-        </div>
-      </div>
-      <div class="diagram-svg-wrap">
-        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="直角坐標系" xmlns="http://www.w3.org/2000/svg">
-    <rect width="540" height="210" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/>
-
-      <!-- Axes -->
-      <line x1="60" y1="105" x2="480" y2="105" stroke="var(--svg-teal, #2d5c48)" stroke-width="2"/>
-      <line x1="270" y1="20" x2="270" y2="190" stroke="var(--svg-teal, #2d5c48)" stroke-width="2"/>
-      <text x="475" y="98" font-size="13" font-weight="700" fill="var(--svg-teal, #2d5c48)">x</text>
-      <text x="278" y="32" font-size="13" font-weight="700" fill="var(--svg-teal, #2d5c48)">y</text>
-      <!-- Quadrants -->
-      <rect x="290" y="35" width="160" height="55" rx="6" fill="var(--svg-tint-green, #e6f3eb)" fill-opacity="0.4"/>
-      <text x="370" y="58" font-size="13" font-weight="700" fill="var(--svg-green, #45825b)" text-anchor="middle">第一象限 (Ⅰ)</text>
-      <text x="370" y="78" font-size="12" fill="var(--svg-muted, #687b74)" text-anchor="middle">(+, +) 例如 (3, 4)</text>
-
-      <rect x="90" y="35" width="160" height="55" rx="6" fill="var(--svg-tint-blue, #e8f3fa)" fill-opacity="0.4"/>
-      <text x="170" y="58" font-size="13" font-weight="700" fill="var(--svg-blue, #3b789e)" text-anchor="middle">第二象限 (Ⅱ)</text>
-      <text x="170" y="78" font-size="12" fill="var(--svg-muted, #687b74)" text-anchor="middle">(−, +) 例如 (−2, 3)</text>
-
-      <rect x="90" y="120" width="160" height="55" rx="6" fill="var(--svg-tint-amber, #fdf4e3)" fill-opacity="0.4"/>
-      <text x="170" y="143" font-size="13" font-weight="700" fill="var(--svg-amber, #c4821a)" text-anchor="middle">第三象限 (Ⅲ)</text>
-      <text x="170" y="163" font-size="12" fill="var(--svg-muted, #687b74)" text-anchor="middle">(−, −) 例如 (−4, −1)</text>
-
-      <rect x="290" y="120" width="160" height="55" rx="6" fill="var(--svg-tint-purple, #f0ebf7)" fill-opacity="0.4"/>
-      <text x="370" y="143" font-size="13" font-weight="700" fill="var(--svg-purple, #6d528f)" text-anchor="middle">第四象限 (Ⅳ)</text>
-      <text x="370" y="163" font-size="12" fill="var(--svg-muted, #687b74)" text-anchor="middle">(+, −) 例如 (5, −3)</text>
-
-  </svg>
-      </div>
-      <p class="diagram-caption">點 P(x,y) 的符號規律：第一象限 (+,+)，第二象限 (−,+)，第三象限 (−,−)，第四象限 (+,−)。</p>
-    </div>
-
+  <section class="hn-figure">
+    <h2><span class="hn-sec">一</span>用兩個數，說清楚一個位置<small>先看圖，再照編號讀</small></h2>
+    <p class="hn-intro">在電影院找座位，要知道第幾排、第幾號；在平面上找一個點，也需要兩個數。橫軸說左右，縱軸說上下，兩個數依固定順序寫下來，全世界的人就能找到同一個點。資料圖表也是這樣，先看清楚兩條軸各代表什麼，圖上的每一點才有意義。</p>
+    <figure class="hn-plate"><svg class="concept-svg" viewBox="0 0 540 250" width="100%" style="height:auto" role="img" aria-label="用兩個數，說清楚一個位置" xmlns="http://www.w3.org/2000/svg"><rect x=".6" y=".6" width="538.8" height="248.8" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/><line x1="60" y1="125" x2="480" y2="125" stroke="var(--svg-teal, #2d5c48)" stroke-width="2"/><polygon points="480,125 470.8,129.8 470.8,120.2" fill="var(--svg-teal, #2d5c48)"/><line x1="270" y1="235" x2="270" y2="15" stroke="var(--svg-teal, #2d5c48)" stroke-width="2"/><polygon points="270,15 274.8,24.2 265.2,24.2" fill="var(--svg-teal, #2d5c48)"/><text x="488" y="129" font-size="13" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="start">x</text><text x="284" y="22" font-size="13" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">y</text><line x1="90" y1="121" x2="90" y2="129" stroke="var(--svg-ink, #1e3831)" stroke-width="1.3"/><text x="90" y="142" font-size="12" fill="var(--svg-muted, #586b64)" text-anchor="middle">−4</text><line x1="135" y1="121" x2="135" y2="129" stroke="var(--svg-ink, #1e3831)" stroke-width="1.3"/><text x="135" y="142" font-size="12" fill="var(--svg-muted, #586b64)" text-anchor="middle">−3</text><line x1="180" y1="121" x2="180" y2="129" stroke="var(--svg-ink, #1e3831)" stroke-width="1.3"/><text x="180" y="142" font-size="12" fill="var(--svg-muted, #586b64)" text-anchor="middle">−2</text><line x1="225" y1="121" x2="225" y2="129" stroke="var(--svg-ink, #1e3831)" stroke-width="1.3"/><text x="225" y="142" font-size="12" fill="var(--svg-muted, #586b64)" text-anchor="middle">−1</text><line x1="315" y1="121" x2="315" y2="129" stroke="var(--svg-ink, #1e3831)" stroke-width="1.3"/><text x="315" y="142" font-size="12" fill="var(--svg-muted, #586b64)" text-anchor="middle">1</text><line x1="360" y1="121" x2="360" y2="129" stroke="var(--svg-ink, #1e3831)" stroke-width="1.3"/><text x="360" y="142" font-size="12" fill="var(--svg-muted, #586b64)" text-anchor="middle">2</text><line x1="405" y1="121" x2="405" y2="129" stroke="var(--svg-ink, #1e3831)" stroke-width="1.3"/><text x="405" y="142" font-size="12" fill="var(--svg-muted, #586b64)" text-anchor="middle">3</text><line x1="450" y1="121" x2="450" y2="129" stroke="var(--svg-ink, #1e3831)" stroke-width="1.3"/><text x="450" y="142" font-size="12" fill="var(--svg-muted, #586b64)" text-anchor="middle">4</text><line x1="266" y1="221" x2="274" y2="221" stroke="var(--svg-ink, #1e3831)" stroke-width="1.3"/><line x1="266" y1="197" x2="274" y2="197" stroke="var(--svg-ink, #1e3831)" stroke-width="1.3"/><line x1="266" y1="173" x2="274" y2="173" stroke="var(--svg-ink, #1e3831)" stroke-width="1.3"/><line x1="266" y1="149" x2="274" y2="149" stroke="var(--svg-ink, #1e3831)" stroke-width="1.3"/><line x1="266" y1="101" x2="274" y2="101" stroke="var(--svg-ink, #1e3831)" stroke-width="1.3"/><line x1="266" y1="77" x2="274" y2="77" stroke="var(--svg-ink, #1e3831)" stroke-width="1.3"/><line x1="266" y1="53" x2="274" y2="53" stroke="var(--svg-ink, #1e3831)" stroke-width="1.3"/><line x1="266" y1="29" x2="274" y2="29" stroke="var(--svg-ink, #1e3831)" stroke-width="1.3"/><text x="430" y="40" font-size="12" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">第一象限 (＋,＋)</text><text x="110" y="40" font-size="12" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">第二象限 (−,＋)</text><text x="110" y="220" font-size="12" font-weight="700" fill="var(--svg-amber, #a8690c)" text-anchor="middle">第三象限 (−,−)</text><text x="430" y="220" font-size="12" font-weight="700" fill="var(--svg-purple, #6d528f)" text-anchor="middle">第四象限 (＋,−)</text><line x1="270" y1="125" x2="405" y2="125" stroke="var(--svg-red, #b03f2e)" stroke-width="4"/><line x1="405" y1="125" x2="405" y2="77" stroke="var(--svg-red, #b03f2e)" stroke-width="3"/><polygon points="405,77 410.7,87.8 399.3,87.8" fill="var(--svg-red, #b03f2e)"/><circle cx="405" cy="72" r="6" fill="var(--svg-red, #b03f2e)"/><text x="405" y="60" font-size="13" font-weight="700" fill="var(--svg-red, #b03f2e)" text-anchor="middle">A (3, 2)</text><circle cx="180" cy="197" r="6" fill="var(--svg-blue, #2f6c93)"/><text x="180" y="185" font-size="13" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">B (−2, −3)</text><circle cx="256" cy="112" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="256" y="116.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">1</text><circle cx="340" cy="110" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="340" y="114.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">2</text><circle cx="420" cy="98" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="420" y="102.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">3</text><circle cx="118" cy="192" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="118" y="196.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">4</text></svg></figure>
+    <ol class="hn-guide" aria-label="照著編號讀圖"><li><span class="hn-no" aria-hidden="true">1</span><p><strong>從原點出發</strong>　<span class="recall-target">兩軸相交的地方是 (0, 0)。每一次描點都回到這裡重新開始，不要從上一個點接著走，否則錯誤會一路累積。</span></p></li><li><span class="hn-no" aria-hidden="true">2</span><p><strong>先左右</strong>　<span class="recall-target">A 的第一個數是 3，所以沿 x 軸往右三格。數對的順序不能交換，(3, 2) 與 (2, 3) 是兩個不同的地方。</span></p></li><li><span class="hn-no" aria-hidden="true">3</span><p><strong>再上下</strong>　<span class="recall-target">第二個數是 2，向上兩格，到達 A。若第二個數是負數，就往下。點剛好落在軸上時，不屬於任何一個象限。</span></p></li><li><span class="hn-no" aria-hidden="true">4</span><p><strong>符號說出它在哪一區</strong>　<span class="recall-target">B 的兩個數都是負的，在左下方的第三象限。象限由右上開始，逆時針依序是一、二、三、四，不必背位置，看正負號就能判斷。</span></p></li></ol>
+    <p class="hn-misread"><b>容易看成</b>把（3，−2）讀成先往下 2，再往右 3，就覺得算錯。</p><p class="hn-misread is-right"><b>其實是</b>走路的先後不影響終點，兩個數的位置才不能互換；寫的時候一定先左右、後上下。</p>
   </section>
 
-  <!-- Core Knowledge Comparison Table + Concept Contrasts -->
-  <section class="note-section">
-    <h2><span class="sec-num">02</span>章節核心重點完整比較表<span class="sec-subtitle">108 課綱關鍵定義 × 課本實例</span></h2>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:21%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:34%;">課本實例與應用</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">坐標順序</th><td><span class="recall-target">(x,y)：先水平、再鉛直</span></td><td><span class="recall-target">(−2,3) 是向左 2、向上 3</span></td></tr><tr><th scope="row">象限</th><td><span class="recall-target">依 x、y 正負判定</span></td><td><span class="recall-target">第一(+,+)、第二(−,+)、第三(−,−)、第四(+,−)</span></td></tr><tr><th scope="row">坐標軸</th><td><span class="recall-target">軸上的點不屬於四個象限</span></td><td><span class="recall-target">(0,3) 在 y 軸上</span></td></tr><tr><th scope="row">資料圖</th><td><span class="recall-target">檢查刻度間距、起點、單位</span></td><td><span class="recall-target">縱軸截斷可能放大視覺差異</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="contrast-block">
-      <div class="contrast-title">▲ 易混觀念紅綠燈辨析（考場最常搞混的成對概念）</div>
-      <div class="note-table-wrap">
-        <table class="note-table contrast-table">
-          <thead><tr><th style="width:23%;">易混成對概念</th><th style="width:45%;">關鍵分界與辨析</th><th style="width:32%;">經典對照實例</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">點到 x 軸距離 |y| vs. 到 y 軸距離 |x|</th><td><span class="recall-target">橫向座標 x 決定左右位置，因此到垂直的 y 軸距離是 |x|；縱向座標 y 決定上下高度，因此到水平的 x 軸距離是 |y|，兩者極易看反！</span></td><td><span class="recall-target">點 P(−3, 5) 到 x 軸距離是 |5|＝5，到 y 軸距離是 |−3|＝3，千萬別寫反。</span></td></tr><tr><th scope="row">水平線 y＝k vs. 鉛直線 x＝h</th><td><span class="recall-target">y＝k 代表所有點高度都固定為 k（平行 x 軸的水平線）；x＝h 代表所有點左右位置固定為 h（平行 y 軸的鉛直線）。</span></td><td><span class="recall-target">直線 x＝−5 是一條通過 (−5, 0) 且垂直於 x 軸的鉛直線，位於第二、三象限。</span></td></tr><tr><th scope="row">四個象限與坐標軸的歸屬</th><td><span class="recall-target">一 (+,+) 二 (−,+) 三 (−,−) 四 (+,−) 逆時針排列；凡 x＝0 或 y＝0 的點都落在「坐標軸上」，不屬於任何一個象限！</span></td><td><span class="recall-target">點 (0, −4) 在 y 軸負向上，點 (3, 0) 在 x 軸正向上，兩者皆不屬於任何象限。</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+  <section class="hn-worked">
+    <h2><span class="hn-sec">二</span>看著圖，解一題</h2>
+    <p class="hn-problem">圖書館在 (−2, 1)，學校在 (3, 1)，書店在學校正北方 4 格。圖書館到學校幾格？書店在哪裡？</p>
+    <ol class="steps"><li><span class="recall-target">兩點的第二個數相同，表示在同一條水平線上。</span></li><li><span class="recall-target">左邊的點離縱軸 2 格，右邊離 3 格，所以相距 5 格。</span></li><li><span class="recall-target">往北是向上，只改變第二個數，1＋4＝5，書店在 (3, 5)。</span></li></ol>
+    <p class="hn-check"><b>回頭檢查</b>書店的兩個數都是正的，位於右上方，與「學校北邊」相符。</p>
   </section>
 
-  <!-- 3-Publisher Comparison Horizontal Matrix -->
-  <section class="note-section pub-section">
-    <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材焦點對照</h2>
-    <div class="note-table-wrap">
-      <table class="note-table pub-table">
-        <thead><tr><th style="width:28%;">版本與編排焦點</th><th style="width:72%;">課本切入重點與學習提醒</th></tr></thead>
-        <tbody>
-          <tr><td><span class="pub-badge knsh">康軒</span><span class="pub-tag">7年級下：2-1直角坐標平面；7年級下：2-1直角坐標平面 【第一次評量週】。</span></td><td>坐標順序：(x,y)：先水平、再鉛直。</td></tr><tr><td><span class="pub-badge hl">翰林</span><span class="pub-tag">比較判準</span></td><td>依 x、y 正負判定｜實例與界線：第一(+,+)、第二(−,+)、第三(−,−)、第四(+,−)</td></tr><tr><td><span class="pub-badge nani">南一</span><span class="pub-tag">動手推理</span></td><td>解題三步思維鏈：水平移動只改 x：−3＋5＝2；向下使 y 減少：2−4＝−2。 ➔ B＝(2,−2)，不是 (−2,2)。</td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section>
+    <h2><span class="hn-sec">三</span>重點整理<small>規則、意思與例子</small></h2>
+    <table class="note-table">
+      <thead><tr><th style="width:20%">項目</th><th style="width:44%">規則與意思</th><th>例子</th></tr></thead>
+      <tbody><tr><th scope="row">坐標順序</th><td><span class="recall-target">(x,y)：先水平、再鉛直</span></td><td>(−2,3) 是向左 2、向上 3</td></tr><tr><th scope="row">象限</th><td><span class="recall-target">依 x、y 正負判定</span></td><td>第一(+,+)、第二(−,+)、第三(−,−)、第四(+,−)</td></tr><tr><th scope="row">坐標軸</th><td><span class="recall-target">軸上的點不屬於四個象限</span></td><td>(0,3) 在 y 軸上</td></tr><tr><th scope="row">資料圖</th><td><span class="recall-target">檢查刻度間距、起點、單位</span></td><td>縱軸截斷可能放大視覺差異</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- Deep Supplement & Boundary Verification Table (Core Units) -->
-  <section class="full-section">
-    <h2><span class="sec-num">04</span>深度補充與邊界檢核：平面坐標鉛直水平距離、象限軸點判準與雙向列聯表排除法</h2>
-    <ul class="deep-points">
-      <li>直角坐標點 P(x, y) 到 x 軸的垂直距離為 |y|（看縱坐標絕對值），到 y 軸的垂直距離為 |x|（看橫坐標絕對值）——距離與軸名恰好交叉對應！落在 x 軸上的點必滿足 y＝0，落在 y 軸上的點必滿足 x＝0，坐標軸上的點不屬於任何象限。</li><li>水平線段上各點 y 坐標固定，兩點距離為 |x₂−x₁|；鉛直線段上各點 x 坐標固定，兩點距離為 |y₂−y₁|；點 (a, b) 對稱 x 軸得 (a, −b)，對稱 y 軸得 (−a, b)，對稱原點得 (−a, −b)。</li><li>會考統計雙向分類列聯表（如品質等級×果實尺寸）常考否定聯集篩選：「淘汰（良級或大果）」等價於「只保留（非良級 且 非大果）」（笛摩根邏輯），直接在表格劃掉整列與整欄，將剩餘交叉格位相加最穩且絕不重複扣減！</li>
-    </ul>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">到坐標軸距離防反口訣</th><td><span class="recall-target">點 P(−3, 5) 到 x 軸距離＝|5|＝5，到 y 軸距離＝|−3|＝3</span></td><td><span class="recall-target">問到 x 軸距離看 |y|，問到 y 軸距離看 |x|，距離必非負</span></td></tr><tr><th scope="row">水平／鉛直線段長</th><td><span class="recall-target">A(−3, 4) 與 B(5, 4) 同在水平線 y＝4 上</span></td><td><span class="recall-target">線段 AB 長度＝|5 − (−3)|＝8</span></td></tr><tr><th scope="row">雙向表邊際總和反推</th><td><span class="recall-target">各列小計總和 ＝ 各欄小計總和 ＝ 樣本總數</span></td><td><span class="recall-target">先利用行列邊際和補齊表格未知格，再讀題目篩選條件</span></td></tr><tr><th scope="row">否定聯集劃線排除</th><td><span class="recall-target">剔除「良級或大果」⇔ 劃掉「良級列」與「大果欄」</span></td><td><span class="recall-target">直接加總未被劃掉的留存交叉格，避免扣兩次交集格</span></td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section>
+    <h2><span class="hn-sec">四</span>示範與推理<small>左邊寫步驟，右邊說理由</small></h2>
+    <p class="hn-problem">在直角坐標平面上，已知二元一次方程式 3x＋2y＝12 的圖形為一條直線 L。請依序完成三項任務：首先檢驗點 P(2, 3) 是否位在直線 L 上並判定其象限；接著求出直線 L 與 x 軸交點 A、與 y 軸交點 B 的坐標及軸線歸屬；最後算出 △OAB（O 為原點）的面積。</p>
+    <table class="note-table hn-steps">
+      <thead><tr><th style="width:52%">步驟</th><th>為什麼可以這樣做</th></tr></thead>
+      <tbody><tr><td><b class="hn-step-no">1</b>檢驗點 P(2, 3) 時，將 x＝2、y＝3 代入 3x＋2y＝12 左側得 3×2＋2×3＝6＋6＝12，與右側完全相等，因此 P 點在直線 L 上；其坐標符號為 (＋, ＋)，位在第一象限。</td><td><span class="recall-target">判斷一點是否在二元一次方程式圖形上的充要判準是坐標代入滿足等式，同時由橫縱坐標正負號就能直接確定所屬象限位置。</span></td></tr><tr><td><b class="hn-step-no">2</b>求與 x 軸交點 A 時，記住 x 軸上每個點的高度皆為 0，故代入 y＝0 得 3x＋0＝12，解出 x＝4，因此交點 A 的坐標為 (4, 0)。</td><td><span class="recall-target">許多學生常把求 x 軸交點誤代成 x＝0，用「在 x 軸上完全沒有上下移動所以 y＝0」的幾何畫面就能澈底防錯。</span></td></tr><tr><td><b class="hn-step-no">3</b>求與 y 軸交點 B 時，代入 x＝0 得 0＋2y＝12，解出 y＝6，因此交點 B 為 (0, 6)。A(4, 0) 位在 x 軸上、B(0, 6) 位在 y 軸上，兩點皆不屬於任何象限。</td><td><span class="recall-target">兩條坐標軸是分隔四個象限的邊界線，即使另一個坐標數值不為零，只要有任一個坐標恰好為 0 就絕不隸屬於任何象限。</span></td></tr><tr><td><b class="hn-step-no">4</b>觀察原點 O(0, 0)、A(4, 0)、B(0, 6) 三點圍成直角三角形，直角位於原點 O。底長線段 OA＝|4|＝4 單位，高長線段 OB＝|6|＝6 單位，面積為 4×6÷2＝12 平方單位。</td><td><span class="recall-target">兩條坐標軸互相垂直，計算線段長度時一律取坐標的絕對值（若交點在負向，底與高仍須取正數），絕不可能出現負數面積。</span></td></tr><tr><td><b class="hn-step-no">5</b>最後將 A(4, 0)、B(0, 6) 分別代回原式 3x＋2y＝12 覆核：12＋0＝12 與 0＋12＝12 皆成立，確認兩軸截點與面積計算無誤。</td><td><span class="recall-target">相異兩點決定唯一一條直線，快速將兩軸交點回代原方程式檢驗，能立刻抓出正負號誤移或除法失誤，確保幾何題鏈條穩固。</span></td></tr></tbody>
+    </table>
+    <p class="hn-check"><b>帶走一句</b>整合坐標與二元一次方程式圖形時，掌握「點代入驗等式、x 軸令 y＝0、y 軸令 x＝0、軸上點不屬象限、線段長度取絕對值」這五個動作，就能快速算出交點與圍成面積。</p>
   </section>
 
-  <!-- FIGURE 2: Exam-Solving Decision & Strategy Flowchart SVG -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">05</span>考場破題心智路線圖（圖 2：題型分流與解題決策）</h2>
-    <div class="diagram-box">
-    <div class="diagram-header">
-      <div class="diagram-title-group">
-        <strong>坐標與資料圖表 · 考場解題四步心智路線圖</strong>
-        <span class="subtle">考場反射路徑：抓題眼 ➔ 分流題型 ➔ 套用破題策略 ➔ 避坑驗算</span>
-      </div>
-    </div>
-    <div class="diagram-svg-wrap">
-      <svg class="exam-flow-svg" viewBox="0 0 640 311.2" width="100%" style="height:auto" role="img" aria-label="坐標與資料圖表 考場解題四步心智路線圖" xmlns="http://www.w3.org/2000/svg">
-        <rect x="1" y="1" width="638" height="309.2" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
-
-    <g transform="translate(14, 14)">
-      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#184e77" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e7f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e7f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#184e77"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">01</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#184e77">審題抓題眼（題幹關鍵訊號）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">題幹出現「點 P(a,b) 象限符號推理」、</tspan><tspan x="11" dy="18">「到 x 軸／y 軸距離」、「直線 ax＋</tspan><tspan x="11" dy="18">by＝c 與兩軸圍成三角形面積」或「列</tspan><tspan x="11" dy="18">聯表、長條圖。</tspan>
-      </text>
-    </g><path d="M 308 92 L 327 92" stroke="#184e77" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,92 325,87 325,97" fill="#184e77"/>
-    <g transform="translate(336, 14)">
-      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#1d588a" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e8f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1d588a"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">02</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#16466f">鎖定必考題型（段考 × 會考）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">1. 象限正負號代數推理與「點在坐標軸</tspan><tspan x="11" dy="18">上／到兩軸距離」陷阱</tspan><tspan x="11" dy="18">2. 二元一次直線與兩坐標軸（或兩直線）</tspan><tspan x="11" dy="18">圍成三角形面積</tspan><tspan x="11" dy="18">3. 雙向分類列聯表、圓形圖圓心角與集</tspan><tspan x="11" dy="18">中量數（平均、中位、眾數）</tspan>
-      </text>
-    </g><path d="M 481 171.2 L 481 181.2 L 159 181.2 L 159 185.2" fill="none" stroke="#1d588a" stroke-width="2" stroke-linejoin="round"/><polygon points="159,191.2 154,183.2 164,183.2" fill="#1d588a"/>
-    <g transform="translate(14, 193.2)">
-      <rect width="290" height="104" rx="10" fill="#ffffff" stroke="#1c6b48" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f6ef"/>
-      <rect y="22" width="290" height="10" fill="#e8f6ef"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1c6b48"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">03</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#155237">核心破題路徑（出手 SOP）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">坐標軸上的點先抓「在 x 軸上 ⇔ y＝0、</tspan><tspan x="11" dy="18">在 y 軸上 ⇔ x＝0」，到 x 軸距離為</tspan><tspan x="11" dy="18">|y|、到 y 軸距離為 |x|。</tspan>
-      </text>
-    </g><path d="M 308 245.2 L 327 245.2" stroke="#c97b1e" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,245.2 325,240.2 325,250.2" fill="#c97b1e"/>
-    <g transform="translate(336, 193.2)">
-      <rect width="290" height="104" rx="10" fill="#ffffff" stroke="#c97b1e" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#fdf3e2"/>
-      <rect y="22" width="290" height="10" fill="#fdf3e2"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#9a5208"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">04</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#7d4105">紅燈避坑防線（必檢驗算）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">圖表縱軸若不是從 0 起算，視覺差距可</tspan><tspan x="11" dy="18">能被放大。</tspan>
-      </text>
-    </g>
-      </svg>
-    </div>
-  </div>
+  <section class="hn-myths">
+    <h2><span class="hn-sec">五</span>常見的想法，哪裡不對</h2>
+    <div class="hn-myth"><h3>只要兩個坐標點的橫縱數字絕對值一樣大，像是 (−4, 4) 和 (4, −4)，它們的距離相同就代表位在同一個象限。</h3><p>在直角坐標平面上，P(−4, 4) 的橫坐標負、縱坐標正，位於原點左 4 格、上 4 格的第二象限；Q(4, −4) 的橫坐標正、縱坐標負，位於原點右 4 格、下 4 格的第四象限。雖然兩點到 x 軸的距離都是 4、到 y 軸距離也都是 4，但它們分別躲在原點的斜對角兩端，水平相距 8 單位、鉛直也相距 8 單位。此外像 R(0, 4) 縱使也有數字 4，卻緊貼在 y 軸正向上，根本不在任何象限內。</p><p class="hn-why"><b>原因</b>判定象限的唯一依據是 (x, y) 各自的正負號組合，與數字大小完全無關：第一象限 (＋, ＋)、第二象限 (−, ＋)、第三象限 (−, −)、第四象限 (＋, −)。同時要特別留意距離對應的軸線：「到 x 軸距離」看垂直高度也就是 |y|，「到 y 軸距離」看水平遠近也就是 |x|，兩者不可混淆。若任何一個坐標為 0，則該點落在軸線上而不隸屬象限。</p></div><div class="hn-myth"><h3>算術平均數完整涵蓋每一筆數據，所以不管面對什麼樣的班級或薪資資料，它永遠最能代表多數人的水準。</h3><p>某社區小店 6 名成員月薪分別為 28,000、29,000、29,000、30,000、31,000、93,000 元（最後一位是店東）。總和為 240,000 元，平均數恰好 40,000 元。若對外宣稱「平均月薪 4 萬元」，其實其餘 5 位員工（超過八成）實際收入都不到 3 萬 2 千元！相較之下，中位數 29,500 元與眾數 29,000 元，才貼近多數員工的真實月薪。</p><p class="hn-why"><b>原因</b>平均數只有在資料分布大致對稱、且「缺少明顯極端值」的前提之下，才能穩健呈現大多數成員的中心位置。因為它把所有數值直接加總平分，任何一筆異常高值或低值都會產生拉扯作用而造成失真。反觀中位數只與排序後的中央位置有關，抗極端值能力極佳；不過當我們需要由平均數推回總和（總薪資＝平均×人數）做預算規劃時，平均數仍是無法取代的指標。</p></div><div class="hn-myth"><h3>只要看到統計圖表畫成正規的長條圖或折線圖，直接比對柱子高低或線條陡峭度就能準確知道成長了幾倍。</h3><p>某手搖飲專題報告比較兩季加盟店數量：第一季 96 家、第二季 100 家，實際僅增加 4 家，成長幅度約 4÷96≈4.2%。但排版時若把縱軸起點截斷設為 95 家、頂點設在 101 家，第一季柱高變成 1 格、第二季柱高變成 5 格，畫面乍看之下宛如「業績暴增 5 倍」！同樣地，若折線圖的橫軸時間間距沒有等比例繪製（例如先隔 1 年再隔 5 年卻畫成同樣寬度），視覺陡緩度也會嚴重誤導趨勢判斷。</p><p class="hn-why"><b>原因</b>圖表上的視覺長度比例等於真實數值比例，必須仰賴兩個結構要件：縱軸從 0 起算，且橫縱軸刻度間距全程均勻一致。一旦截斷縱軸起點，柱長就從「數值本身」偷換成「超出起點的差額」，差額的相對倍數會被劇烈放大，造成誇大效應。若為了展現微小變化確實必須縮小縱軸區間，標準規範是在底部標出波浪折斷符號並直接印出實際數值，提醒讀者不可只用眼睛目測倍數。</p></div>
+    <p class="hn-reminder"><b>本章提醒</b>圖表縱軸若不是從 0 起算，視覺差距可能被放大。</p>
   </section>
 
-  <!-- School Midterm & CAP Exam Archetypes (Full-Width Stacked Cards) -->
-  <section class="full-section" id="cap-prep">
-    <h2><span class="sec-num">06</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
-    <div class="exam-radar-bar">
-      <p><strong>【命題定位】</strong>近七年會考考查 7 次 · 每年必考坐標與統計圖表題、七下第二／三次段考核心（國一下 · 第二次段考）</p>
-      <p><strong>【會考實況】</strong>依 109–115 年會考題目與單元對應整理，本單元「坐標與資料圖表」七年累計出題 18 題（111–115 年官方統計平均通過率約 74%），年度分布為 109年4題、110年4題、111年2題、112年2題、113年2題、114年2題、115年2題。</p>
-      <p><strong>【核心破題心法】</strong><span class="recall-target">坐標軸上的點先抓「在 x 軸上 ⇔ y＝0、在 y 軸上 ⇔ x＝0」，到 x 軸距離為 |y|、到 y 軸距離為 |x|；畫直線 ax＋by＝c 必找兩軸交點；讀統計圖表先核對縱軸單位起點與行列邊際總和！</span></p>
-    </div>
-    <div class="archetype-stack">
-      <div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 I</span>
-          <strong class="arch-title">象限正負號代數推理與「點在坐標軸上／到兩軸距離」陷阱</strong>
-          <span class="arch-timing">七下第二次段考必考基礎與中階題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：在 y 軸上代表橫坐標 x＝0（不是 y＝0！）；點 (x, y) 到 x 軸距離為 |y|、到 y 軸距離為 |x|，若「到兩坐標軸距離相等」則 |x|＝|y|，有 x＝y 或 x＝−y 兩種可能！</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步遇到抽象符號 ab＜0（異號）直接選具體數字如 a＝2, b＝−5 代入秒判正負 ➔ 第 2 步遇軸上點緊記「在誰軸上，另一坐標為 0」 ➔ 第 3 步距離必加絕對值防漏負解。</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 II</span>
-          <strong class="arch-title">二元一次直線與兩坐標軸（或兩直線）圍成三角形面積</strong>
-          <span class="arch-timing">七下第二次段考高頻幾何面積題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識（A-7-6）：令 y＝0 得與 x 軸交點 A(c/a, 0)，令 x＝0 得與 y 軸交點 B(0, c/b)；三角形以落在坐標軸上的線段為底（坐標相減取絕對值），第三頂點到該軸的垂直距離即為高！</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步列表代入 x＝0 與 y＝0 求出直線與兩軸交點 ➔ 第 2 步標示於十字坐標平面找出落在 x 軸或 y 軸上的「底邊長」 ➔ 第 3 步乘上對頂點垂直高除以 2 得面積。</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 III</span>
-          <strong class="arch-title">雙向分類列聯表、圓形圖圓心角與集中量數（平均、中位、眾數）</strong>
-          <span class="arch-timing">七下第三次段考與會考必考統計判讀題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識（D-7-1）：N 為奇數時中位數是排序後第 (N＋1)/2 筆，N 為偶數時是第 N/2 筆與第 (N/2＋1) 筆的平均；圓形圖某類圓心角 ＝ 360° × (該類人數 ÷ 總人數)。</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步求中位數前「務必先檢查資料是否已由小到大排序！」 ➔ 第 2 步雙向表先利用行列總和補齊空格 ➔ 第 3 步遇到否定聯集條件直接劃掉排除列與欄再加總剩餘格。</span></p>
-      </div>
-    </div>
+  <section>
+    <h2><span class="hn-sec">六</span>遇到題目，怎麼選方法<small>從題目的線索開始</small></h2>
+    <table class="note-table hn-choose">
+      <thead><tr><th style="width:27%">題目這樣說</th><th style="width:43%">可以這樣做</th><th>別和什麼弄混</th></tr></thead>
+      <tbody><tr><th scope="row">題目給出平面點位或含未知參數的 (x, y)，要求判定象限、是否在軸上、到軸距離或直線交點位置。</th><td>第一步確認兩個數字是否誤顛倒，牢記先橫向 x 再縱向 y。第二步優先檢查有沒有 0：x＝0 且 y＝0 是原點，僅 x＝0 在 y 軸上，僅 y＝0 在 x 軸上，三者皆不屬任何象限。第三步若兩數皆非零，依 (＋,＋)、(−,＋)、(−,−)、(＋,−) 分別對回第一至第四象限；求直線與軸交點則令另一變數為 0。若問到軸距離，記得「到 x 軸看 |y|、到 y 軸看 |x|」。</td><td>最容易混淆的是「到 x 軸距離」與「x 坐標值」：畫出簡圖就能一目了然，離水平地面的垂直高度是由 y 坐標控制的，所以到 x 軸距離等於 |y|（非負數）；同理到 y 軸距離等於 |x|，兩者絕對不能隨意對調。</td></tr><tr><th scope="row">題目給定一串未排序原始數值或含極端值的薪資、成績、來客數，要求計算統計量或推薦最適合的代表指標。</th><td>第一步不管題目怎麼問，拿到資料立刻由小到大排列並數出總筆數 n，圈出重複次數最多的數值作為眾數。第二步計算平均數＝總和÷n（留意總和加減是否漏筆）。第三步找中位數：n 為奇數直接挑第 (n＋1)÷2 筆；n 為偶數則取第 n÷2 與第 (n÷2)＋1 筆兩者的平均。第四步觀察頭尾是否有異常大或異常小的極端值，若存在明顯極端值，代表多數狀況時優先推薦中位數或眾數。</td><td>必須辨別「中位數」與「算術平均數」各自回答的問題：平均數回答「如果大家平分每人會有多少，總和是多少」；中位數回答「排成一列剛好位在最中間那個人的表現如何」；眾數則回答「最常出現或最熱門的選項是什麼」。</td></tr><tr><th scope="row">題目出現長條圖、折線圖、直方圖或新聞文宣圖表，要求判斷增減倍數、趨勢快慢或指出圖表設計缺失。</th><td>第一步先讀標題、橫軸與縱軸的名稱與單位（例如人、萬元、百分點），判斷圖表類型：長條圖比較獨立類別、折線圖追蹤連續時間趨勢、直方圖呈現連續分組次數。第二步立刻檢查縱軸最下方是否從 0 開始、刻度間距是否等距，以及有無波浪折斷記號；檢查橫軸時間間隔是否均勻。第三步切勿用眼睛目測柱高倍數，一律親自讀出兩個資料點的實際數值，再以差值或比值重新計算比較。</td><td>要分清「長條圖」與「直方圖」：長條圖各類別彼此獨立，長條間留有空白且順序可調整；直方圖的橫軸是連續數值組距（如身高 150–155 公分），相鄰長條必須緊靠無縫隙。圓形圖則強調各部分佔整體 100% 的比例關係。</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- Worked Reasoning + Pitfall Defense Radar (Balanced 2-Column Strip) -->
-  <div class="dual-strip">
-    <section class="work-card">
-      <h2><span class="sec-num">07</span>示範與推理</h2>
-      <p class="ex-prompt">A(−3,2) 水平向右移 5 格，再向下移 4 格到 B，每格代表一單位，求 B 及 A、B 的中點。</p>
-      <ol class="steps"><li><span class="recall-target">水平移動只改 x：−3＋5＝2；向下使 y 減少：2−4＝−2。</span></li><li><span class="recall-target">B＝(2,−2)，不是 (−2,2)。</span></li><li><span class="recall-target">中點取兩軸平均：((−3＋2)/2,(2−2)/2)＝(−0.5,0)。</span></li></ol>
-    </section>
-    <section class="pitfall-card">
-      <h2><span class="sec-num">08</span>易錯避坑雷達</h2>
-      <p>圖表縱軸若不是從 0 起算，視覺差距可能被放大。</p>
-      <p class="supp-tip"><strong>【防呆驗算檢核】</strong>中點落在 x 軸上，不屬於任何象限；用畫圖可檢查它是否在兩點中間。</p>
-      <div class="clinic-box">
-        <strong class="clinic-hd">【考場抓錯診所】求點 P（−3，4）到 y 軸的距離。</strong>
-        <p><strong>常見錯步：</strong>題目問到 y 軸的距離，所以看 y 坐標。</p>
-        <p><strong>診斷與正解：</strong>到 y 軸的距離＝｜x 坐標｜＝｜−3｜＝3；到 x 軸的距離＝｜y 坐標｜＝4。距離不會是負的，所以一定要加絕對值。</p>
-      </div>
-    </section>
-  </div>
-
-  <!-- Authentic 5-Step Exam Practice (Core Units) OR CAP Pattern Variation (Supplements) -->
-  <section class="full-section">
-    <h2><span class="sec-num">09</span>實戰典範例題與五步階梯詳解</h2>
-    <div class="exam-worked-box">
-      <p class="exam-worked-stem">【110 會考數學精選改編】直角坐標象限符號推論與絕對值大小判定：直角坐標平面上，已知點 A(a, b) 位於第四象限，且滿足 |a| ＜ |b|。請問點 B(a ＋ b, a − b) 會落在第幾象限？</p>
-      <ul class="exam-worked-opts"><li><strong>(A)</strong> 第一象限</li><li><strong>(B)</strong> 第二象限</li><li><strong>(C)</strong> 第三象限</li><li><strong>(D)</strong> 第四象限</li></ul>
-      <details class="answer-panel">
-        <summary>✓ 正確答案（B）· 展開五步階梯詳解</summary>
-        <div class="answer-body">
-          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】已知點 A(a, b) 在第四象限，故橫坐標 a ＞ 0（正）、縱坐標 b ＜ 0（負）；且題幹給出關鍵條件 |a| ＜ |b|，代表負數 b 到原點的距離比正數 a 更大。目標為判定點 B 的新橫坐標 (a ＋ b) 與新縱坐標 (a − b) 之正負號。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱直角坐標四象限符號定義（G-7-1）：第一象限 (＋, ＋)、第二象限 (−, ＋)、第三象限 (−, −)、第四象限 (＋, −)；異號兩數相加取「絕對值較大者」的符號，正數減去負數則恆為正數。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
-1. 判斷點 B 的橫坐標 (a ＋ b)：因 a ＞ 0、b ＜ 0 為一正一負相加，且負數的絕對值較大（|b| ＞ |a|），故相加結果為負數，即 a ＋ b ＜ 0。
-2. 判斷點 B 的縱坐標 (a − b)：正數減負數等於正數加正數，a − b ＝ a ＋ (−b) ＞ 0。
-3. 對照象限符號：點 B 的坐標符號為 (−, ＋)，落在左上方「第二象限」，故正確答案為 (B)。</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
-• 選項 (A) 錯誤：忽略條件 |a| ＜ |b|，誤以為 a＋b 為正數得出 (＋, ＋) 第一象限。
-• 選項 (C) 錯誤：將 a − b 誤算為負數（混淆減負數變加正數），得出 (−, −) 第三象限。
-• 選項 (D) 錯誤：將橫坐標與縱坐標的正負結論寫反成 (＋, −) 第四象限。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒、翰林、南一三版一致傳授考場防粗心神技「特值代入法」：直接令符合第四象限且 |a|＜|b| 的簡單數字 a ＝ 2、b ＝ −5，代入得 B(2＋(−5), 2−(−5)) ＝ B(−3, 7)，一眼鎖定 (−, ＋) 第二象限，3 秒雙重驗證零失誤！</li></ol>
-        </div>
-      </details>
-    </div>
-  </section>
-
-  <!-- Active Recall Self-Test + Myth Buster + Handwriting Lines + 1/3/7/14 Spaced Repetition -->
-  <section class="recall-section">
-    <h2><span class="sec-num">10</span>闔上筆記，試著回想（主動提取自測）</h2>
-    <ol class="questions">
-      <li>點 (−2,3) 位於哪個象限？<ul class="options"><li>A．第一</li><li>B．第二</li><li>C．第三</li><li>D．第四</li></ul></li><li>資料 1、2、3、4、40 的中位數是？<ul class="options"><li>A．3</li><li>B．10</li><li>C．4</li><li>D．40</li></ul></li>
-      <li><strong>費曼遷移任務：</strong>找一份班級身高資料，說明平均數與中位數各回答什麼。</li>
-    </ol>
-    <div class="quick-myth-box">
-      <strong>⚡ 一句破迷思快問快答：</strong>圖表縱軸從 90 起，兩柱到 95 和 100。後者是否成長一倍？<br>
-      <span class="quiet">思考提示：分清柱子露出的長度與實際數值。</span>
-    </div>
-    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
-    <details class="answer-panel">
-      <summary>參考解答與自評</summary>
-      <div class="answer-body">
-        <p><strong>第 1 題：</strong>B（第二）。x 為負、y 為正，位於第二象限。</p><p><strong>第 2 題：</strong>A（3）。排序後第 3 個數是 3；10 是平均數，不是中位數。</p>
-        <p><strong>一句破迷思解答：</strong>柱長由 5 變 10，但數值只多 5。成長率是 5÷95，約 5.3%，應標出截斷的刻度。</p>
-        <p><strong>進階自測參考：</strong>某果園將採收的 200 顆水梨依品質分為「優、良、普」三列，依尺寸分為「大、中、小」三欄（共 3×3 九宮格）。若裝箱時先挑走所有「良級或大果」的水梨，請問剩下的水梨位於表格中哪幾個交叉格位？ ➔ 將「良級」整列劃掉，並將「大果」整欄劃掉後，留存的水梨必須同時滿足「非良級（即優級或普級）」且「非大果（即中果或小果）」，共位於（優,中）、（優,小）、（普,中）、（普,小）這 4 個交叉格位。</p>
-        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
-      </div>
-    </details>
+  <section class="recall-section" id="cap-prep">
+    <h2><span class="hn-sec">七</span>闔上筆記，試著回想<small>先寫，再看解答</small></h2>
+    <ol class="questions"><li>點 C 在 A 的正下方 5 格，C 的坐標是多少？它在第幾象限？</li><li>點 (−2,3) 位於哪個象限？<ul class="options"><li>(A) 第一</li><li>(B) 第二</li><li>(C) 第三</li><li>(D) 第四</li></ul></li><li>資料 1、2、3、4、40 的中位數是？<ul class="options"><li>(A) 3</li><li>(B) 10</li><li>(C) 4</li><li>(D) 40</li></ul></li><li>已知直角坐標平面上一點 A(a−5, a＋2) 嚴格位於「第二象限」（不落在任何坐標軸上）。據此推斷另一點 B(5−a, a−6) 在坐標平面上的位置，下列敘述何者一定正確？<ul class="options"><li>(A) 點 B 位在第一象限</li><li>(B) 點 B 位在第二象限</li><li>(C) 點 B 可能落在 y 軸上</li><li>(D) 點 B 位在第四象限</li></ul></li><li>找一份班級身高資料，說明平均數與中位數各回答什麼。<span class="quiet">（開放題，寫完請說明用了哪一條重點）</span></li></ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="sr-bar">
-      <span><strong>科學間隔複習追蹤（1 / 3 / 7 / 14 天）</strong> <small class="quiet screen-only" id="sr-status"></small></span>
-      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      <span>隔幾天再想一次，記得更久 <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="間隔複習紀錄">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> 第 1 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> 第 3 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> 第 7 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> 第 14 天</label>
       </div>
-      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ 第 1 天</span><span>□ 第 3 天</span><span>□ 第 7 天</span><span>□ 第 14 天</span></div>
     </div>
+    <details class="answer-panel">
+      <summary>參考解答</summary>
+      <ol class="answer-body"><li value="1">往下只改變第二個數：2−5＝−3，所以 C 是 (3, −3)，位於第四象限。</li><li value="2"><strong>(B)</strong>　x 為負、y 為正，位於第二象限。</li><li value="3"><strong>(A)</strong>　排序後第 3 個數是 3；10 是平均數，不是中位數。</li><li value="4"><strong>(D)</strong>　點 A(a−5, a＋2) 位於第二象限，符號必滿足 (−, ＋)，因此同時成立兩個條件：a−5&lt;0 且 a＋2&gt;0。分別化簡得出 −2&lt;a&lt;5（注意是嚴格不等號，a 不可能等於 −2 或 5，否則 A 會落在坐標軸上）。利用 −2&lt;a&lt;5 檢驗點 B(5−a, a−6) 的正負號：因為 a&lt;5，所以 5−a&gt;0（恆正）；又因 a&lt;5&lt;6，所以 a−6&lt;−1&lt;0（恆負）。點 B 的坐標符號恆為 (＋, −)，確定嚴格位於第四象限且可代 a＝0 得 B(5, −6) 覆核，故正確選項為 (D)。<br><span class="quiet">留意：本題巧妙結合不等式範圍與象限符號！許多人習慣「拿同一個式子直接代特值」，提醒你代特值（例如 a＝0）能快速驗證方向，但仍要確認端點 a＝5 已被第二象限排除，才能確定 B 不會溜到坐標軸上。</span></li></ol>
+    </details>
   </section>
 
-  <!-- Official 108 Curriculum Citations & Links -->
   <footer>
-    <p><strong>課綱依據</strong>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=39" target="_blank" rel="noopener">G-7-1（PDF 39 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=40" target="_blank" rel="noopener">A-7-6（PDF 40 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=40" target="_blank" rel="noopener">D-7-1（PDF 40 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=14" target="_blank" rel="noopener">d-IV-1（PDF 14 頁）</a></p>
-
-    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/math-7" target="_blank" rel="noopener">均一｜7 年級數學</a> · 知行學院學霸講義 A4 主版（A3 版等比放大 141%）</p>
-    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/math-8">坐標與資料圖表</a> ｜ <strong>相關課綱補強</strong>　<a href="./math-data-summary.html">統計數據、集中趨勢與極端值</a></p>
+    <p>課綱依據　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=39" target="_blank" rel="noopener">G-7-1（第 39 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=40" target="_blank" rel="noopener">A-7-6（第 40 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=40" target="_blank" rel="noopener">D-7-1（第 40 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=14" target="_blank" rel="noopener">d-IV-1（第 14 頁）</a></p>
+    <p>延伸閱讀　<a href="https://www.junyiacademy.org/topics/math-7" target="_blank" rel="noopener">均一｜7 年級數學</a></p>
+    <p class="note-links screen-only">互動課程　<a href="../../#/lesson/math-8">坐標與資料圖表</a><br>相關補強　<a href="./math-data-summary.html">統計數據、集中趨勢與極端值</a></p>
   </footer>
 </article>
   <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">

@@ -3,38 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="知行學院國中 108 課綱學霸重點講義（教科書級大字排版 × 雙視覺圖解 × 完整課綱與考題攻略），提供網頁版、A4 主版與 A3 等比放大版 PDF。">
-  <title>因式分解（A3 等比放大版講義）｜知行學院重點筆記</title>
+  <meta name="description" content="知行學院國中講義：每章一張主圖、逐步讀圖、附理由的例題與自測解答，提供網頁、A4 與 A3 放大版 PDF。">
+  <title>因式分解講義（A3 放大版）｜知行學院重點筆記</title>
   <link rel="stylesheet" href="../notes-a3.css">
   <script src="../notes.js" defer></script>
 </head>
 <body>
 <a class="skip screen-only" href="#main">跳到主要內容</a>
 <header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
-  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 講義</span></a>
   <a href="../index.html#catalog">章節目錄</a>
   <a href="../index.html#downloads">A4 / A3 整冊下載</a>
   <a href="../cap.html">會考題型總覽</a>
-  <a href="../index.html#sources">均一與課綱依據</a>
+  <a href="../index.html#sources">參考資料</a>
   <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
 </nav></header>
 <main id="main" class="a3-shell">
   <div class="note-toolbar screen-only">
     <div class="actions">
-      <a class="button" download href="../pdf-a3/math-11.pdf">⬇ 下載 A3 放大版 PDF</a>
-      <a class="button outline" href="../chapters/math-11.html">📄 切換 A4 標準版</a>
-      <a class="button outline" download href="../pdf/math-11.pdf">⬇ 下載 A4 PDF</a>
-      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
-      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A3 放大版</button>
+      <a class="button" download href="../pdf-a3/math-11.pdf">下載 A3 PDF</a>
+      <a class="button outline" href="../chapters/math-11.html">看 A4 版</a>
+      <a class="button outline" download href="../pdf/math-11.pdf">下載 A4 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>遮住重點</button>
+      <button class="button outline" type="button" id="print-note" hidden>列印</button>
     </div>
     <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
   </div>
-  <div class="a3-scale-notice screen-only">
-    <span><strong>🔍 A3 等比放大版（297 × 420 mm）</strong>｜直接將 A4 完整講義無損放大 141.4%，分頁結構與圖表比例 100% 一致，字體更大、留白更寬敞，適合教室投影、大紙手寫筆記與護眼閱讀。</span>
-  </div>
   <article class="note" data-note-id="math-11" data-domain="數學">
-  <!-- Editorial Header -->
   <header class="note-head">
+    <div class="note-head-text">
+      <p class="metadata">數學　國二上學期　近七年會考 3 題</p>
+      <h1>因式分解</h1>
+      <p class="core">因式分解是把和式寫成乘積，可先提公因式，再看平方差、完全平方或十字交乘。乘回原式可驗算。</p>
+    </div>
     <div class="note-head-icon"><svg class="subject-vector-icon" width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
     <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
 
@@ -45,307 +46,76 @@
         <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
 
   </svg></div>
-    <div class="note-head-text">
-      <div class="note-head-meta">
-        <span class="metadata">數學領域 · 數學 · 國二上學期</span>
-        <span class="pill">核心章節講義</span>
-        <span class="pill">108 課綱 A-8-4 · A-8-5 · a-IV-6</span>
-        <span class="pill cap-hot">🔥 會考近七年 3 題</span>
-      </div>
-      <h1>因式分解</h1>
-      <p class="core"><strong class="core-tag">核心直覺｜</strong>因式分解是把和式寫成乘積，可先提公因式，再看平方差、完全平方或十字交乘。乘回原式可驗算。</p>
-    </div>
   </header>
 
-  <!-- Learning Outpost: Symmetric 2-Column Cue & Mnemonic Strip -->
-  <div class="prep-strip" aria-label="康乃爾提取線索與記憶口訣">
-    <div class="prep-box">
-      <div class="prep-box-label">▸ 康乃爾提取線索・考場題眼</div>
-      <p>題幹出現「多項式 A 為多項式 B 的因式（整除餘式為 0）」、「(x−3) 與 (3−x) 變號提公因式」、「平方差／完全平方式分解」或「二次三項式 ax²＋bx＋c 十字交乘」。</p>
-    </div>
-    <div class="prep-box mnemonic-box">
-      <div class="prep-box-label">★ 學霸記憶口訣錨點</div>
-      <p><span class="recall-target">① 抓基準：提公因式看仔細（觀察各項共有因數或多項式因式，提出後保留括號內剩餘） ② 分左右：分解恆等式對照求解方程式，關鍵就在「公式法分解」 ③ 避陷阱：小心「公因式要提乾淨，且每一項都要除以公因式」別中計 ④ 穩驗算：最後代回「分解式本身不是「答案為 3」；求解要先有等於零的」拿滿分！</span></p>
-    </div>
-  </div>
-
-  <!-- FIGURE 1: Concept Structure Visual Diagram -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">01</span>視覺結構圖解（圖 1：建立核心直覺）</h2>
-
-    <div class="diagram-box">
-      <div class="diagram-header">
-        <span class="diagram-icon">📐</span>
-        <div class="diagram-title-group">
-          <strong>二元一次聯立方程式直線交點幾何模型</strong>
-          <span class="subtle">聯立方程式的解 (x, y)，即為兩條二元一次直線在坐標平面上的交點</span>
-        </div>
-      </div>
-      <div class="diagram-svg-wrap">
-        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="聯立方程式交點" xmlns="http://www.w3.org/2000/svg">
-    <rect width="540" height="210" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/>
-
-      <!-- Axes -->
-      <line x1="80" y1="110" x2="460" y2="110" stroke="var(--svg-border, #d6dfd9)" stroke-width="2"/>
-      <line x1="240" y1="20" x2="240" y2="190" stroke="var(--svg-border, #d6dfd9)" stroke-width="2"/>
-      <text x="455" y="105" font-size="12" fill="var(--svg-muted, #687b74)">x</text>
-      <text x="248" y="32" font-size="12" fill="var(--svg-muted, #687b74)">y</text>
-      <!-- Line 1: y = 2x - 1 (positive slope) -->
-      <line x1="140" y1="180" x2="380" y2="40" stroke="var(--svg-blue, #3b789e)" stroke-width="2.5"/>
-      <text x="390" y="48" font-size="12" font-weight="700" fill="var(--svg-blue, #3b789e)">L₁: 2x − y ＝ 1</text>
-      <!-- Line 2: y = -x + 5 (negative slope) -->
-      <line x1="150" y1="35" x2="370" y2="165" stroke="var(--svg-amber, #c4821a)" stroke-width="2.5"/>
-      <text x="380" y="168" font-size="12" font-weight="700" fill="var(--svg-amber, #c4821a)">L₂: x ＋ y ＝ 5</text>
-      <!-- Intersection Point (2, 3) -->
-      <circle cx="300" cy="85" r="6" fill="var(--svg-red, #b84735)"/>
-      <text x="300" y="70" font-size="13" font-weight="800" fill="var(--svg-red, #b84735)" text-anchor="middle">交點 P(2, 3)</text>
-      <!-- Box Callout -->
-      <rect x="50" y="35" width="130" height="60" rx="6" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-green, #45825b)"/>
-      <text x="115" y="58" font-size="12" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">代數解：</text>
-      <text x="115" y="80" font-size="14" font-weight="800" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">x ＝ 2 , y ＝ 3</text>
-
-  </svg>
-      </div>
-      <p class="diagram-caption">相交於一點有唯一解；平行不相交為無解；兩直線重合為無限多組解。代入消去與加減消去為代數核心手法。</p>
-    </div>
-
+  <section class="hn-figure">
+    <h2><span class="hn-sec">一</span>把面積拼回長與寬<small>先看圖，再照編號讀</small></h2>
+    <p class="hn-intro">乘法把長與寬變成面積，因式分解則從一塊面積，找回原來的長與寬。面對 x²＋5x＋6，我們想知道它能不能拼成一個完整的長方形。先看能不能抽出共同的部分，再試公式與十字交乘；拼好以後乘回去，便是最可靠的檢查。</p>
+    <figure class="hn-plate"><svg class="concept-svg" viewBox="0 0 540 236" width="100%" style="height:auto" role="img" aria-label="把面積拼回長與寬" xmlns="http://www.w3.org/2000/svg"><rect x=".6" y=".6" width="538.8" height="234.8" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/><polygon points="50,50 150,50 150,150 50,150" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-teal, #2d5c48)" stroke-width="2" stroke-linejoin="round"/><polygon points="150,50 210,50 210,150 150,150" fill="var(--svg-tint-amber, #fdf4e3)" stroke="var(--svg-amber, #a8690c)" stroke-width="2" stroke-linejoin="round"/><line x1="170" y1="50" x2="170" y2="150" stroke="var(--svg-amber, #a8690c)" stroke-width="1"/><line x1="190" y1="50" x2="190" y2="150" stroke="var(--svg-amber, #a8690c)" stroke-width="1"/><polygon points="50,150 150,150 150,190 50,190" fill="var(--svg-tint-blue, #e8f3fa)" stroke="var(--svg-blue, #2f6c93)" stroke-width="2" stroke-linejoin="round"/><line x1="50" y1="170" x2="150" y2="170" stroke="var(--svg-blue, #2f6c93)" stroke-width="1"/><polygon points="150,150 210,150 210,190 150,190" fill="var(--svg-tint-purple, #f0ebf7)" stroke="var(--svg-purple, #6d528f)" stroke-width="2" stroke-linejoin="round"/><line x1="170" y1="150" x2="170" y2="190" stroke="var(--svg-purple, #6d528f)" stroke-width="1"/><line x1="190" y1="150" x2="190" y2="190" stroke="var(--svg-purple, #6d528f)" stroke-width="1"/><line x1="150" y1="170" x2="210" y2="170" stroke="var(--svg-purple, #6d528f)" stroke-width="1"/><text x="100" y="106" font-size="19" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">x²</text><text x="180" y="105" font-size="15" font-weight="700" fill="var(--svg-amber, #a8690c)" text-anchor="middle">3x</text><text x="100" y="175" font-size="14" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">2x</text><text x="180" y="175" font-size="15" font-weight="700" fill="var(--svg-purple, #6d528f)" text-anchor="middle">6</text><text x="100" y="40" font-size="14" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">x</text><text x="180" y="40" font-size="14" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">3</text><text x="38" y="105" font-size="14" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">x</text><text x="38" y="175" font-size="14" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">2</text><text x="395" y="34" font-size="16" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">x² ＋ 5x ＋ 6</text><text x="330" y="76" font-size="17" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">x</text><text x="330" y="124" font-size="17" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">x</text><text x="440" y="76" font-size="17" font-weight="700" fill="var(--svg-amber, #a8690c)" text-anchor="middle">＋3</text><text x="440" y="124" font-size="17" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">＋2</text><line x1="345" y1="80" x2="418" y2="116" stroke="var(--svg-blue, #2f6c93)" stroke-width="2"/><line x1="345" y1="116" x2="418" y2="80" stroke="var(--svg-amber, #a8690c)" stroke-width="2"/><text x="395" y="156" font-size="13" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">2x ＋ 3x ＝ 5x　✓</text><rect x="300" y="176" width="190" height="34" rx="7" fill="var(--svg-tint-red, #faece8)" stroke="var(--svg-red, #b03f2e)" stroke-width="1.6"/><text x="395" y="198.8" font-size="16" font-weight="700" fill="var(--svg-red, #b03f2e)" text-anchor="middle">(x＋3)(x＋2)</text><circle cx="64" cy="64" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="64" y="68.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">1</text><circle cx="224" cy="52" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="224" y="56.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">2</text><circle cx="224" cy="178" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="224" y="182.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">3</text><circle cx="286" cy="100" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="286" y="104.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">4</text></svg></figure>
+    <ol class="hn-guide" aria-label="照著編號讀圖"><li><span class="hn-no" aria-hidden="true">1</span><p><strong>一塊 x² 當起點</strong>　<span class="recall-target">左上角的正方形邊長是 x。因式分解的目標，是把所有小塊排成一個沒有缺口的長方形，再讀出它的長與寬。</span></p></li><li><span class="hn-no" aria-hidden="true">2</span><p><strong>五條 x 分成三條和兩條</strong>　<span class="recall-target">右邊放三條，下面放兩條，合起來才是 5x。要怎麼分，由右下角能不能剛好補滿來決定。</span></p></li><li><span class="hn-no" aria-hidden="true">3</span><p><strong>右下角剛好六格</strong>　<span class="recall-target">3×2＝6，所以常數項是兩數的乘積；3＋2＝5，中間項是兩數的和。先想「相乘得 6」，再檢查「相加得 5」。</span></p></li><li><span class="hn-no" aria-hidden="true">4</span><p><strong>十字交乘是同一件事</strong>　<span class="recall-target">交叉相乘得到 2x 與 3x，相加為 5x 才成立。寫出 (x＋3)(x＋2) 後要展開驗算；若原式各項有公因式，應先提出來。</span></p></li></ol>
+    <p class="hn-misread"><b>容易看成</b>只要找兩個數相乘等於常數項，就算分解完成。</p><p class="hn-misread is-right"><b>其實是</b>兩塊長條還要合成中間那一項。乘出來是 6 的有 1 和 6、2 和 3，只有後者相加才是 5。</p>
   </section>
 
-  <!-- Core Knowledge Comparison Table + Concept Contrasts -->
-  <section class="note-section">
-    <h2><span class="sec-num">02</span>章節核心重點完整比較表<span class="sec-subtitle">108 課綱關鍵定義 × 課本實例</span></h2>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:21%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:34%;">課本實例與應用</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">提公因式</th><td><span class="recall-target">觀察各項共有因數或多項式因式，提出後保留括號內剩餘</span></td><td><span class="recall-target">3x² - 6x = 3x(x - 2)</span></td></tr><tr><th scope="row">公式法分解</th><td><span class="recall-target">辨識平方差 a² - b² 或完全平方 a² ± 2ab + b²</span></td><td><span class="recall-target">4x² - 9 = (2x + 3)(2x - 3)</span></td></tr><tr><th scope="row">十字交乘法</th><td><span class="recall-target">二次項係數拆兩端，常數項拆兩端，交叉相乘和等於一次項係數</span></td><td><span class="recall-target">x² - 5x + 6 = (x - 2)(x - 3)，(-2)+(-3)=-5</span></td></tr><tr><th scope="row">分組分解法</th><td><span class="recall-target">四項式分兩兩一組或三一分組（製造完全平方差）</span></td><td><span class="recall-target">x² - y² + 2x + 1 = (x + 1)² - y² = (x + 1 + y)(x + 1 - y)</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="contrast-block">
-      <div class="contrast-title">▲ 易混觀念紅綠燈辨析（考場最常搞混的成對概念）</div>
-      <div class="note-table-wrap">
-        <table class="note-table contrast-table">
-          <thead><tr><th style="width:23%;">易混成對概念</th><th style="width:45%;">關鍵分界與辨析</th><th style="width:32%;">經典對照實例</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">「因式分解」vs.「多項式展開」</th><td><span class="recall-target">展開是把乘積拆成和差（(x+2)(x+3) → x²+5x+6）；因式分解則必須寫成「幾個多項式的連乘積」，末尾若還留著加號或減號就不算完成分解！</span></td><td><span class="recall-target">x²＋5x＋6＝(x＋2)(x＋3) 是完成分解；寫成 x(x＋5)＋6 尾巴還有 ＋6，不是因式分解。</span></td></tr><tr><th scope="row">「提公因式變號」：(b−a) ＝ −(a−b)</th><td><span class="recall-target">當兩項括號內剛好順序相反時，別急著展開！只要提出負號把 (b−a) 改寫成 −(a−b)，公因式立刻浮現；且偶次方 (b−a)² 直接等於 (a−b)² 不需變號！</span></td><td><span class="recall-target">3(x−2)＋x(2−x)＝3(x−2)−x(x−2)＝(x−2)(3−x)。</span></td></tr><tr><th scope="row">完全平方式判別 vs. 十字交乘法</th><td><span class="recall-target">首尾皆正且中間項＝±2×(首開根號)×(尾開根號) 時可直接套完全平方公式；一般二次三項式 ax²＋bx＋c 則拆首項與常數項做十字交乘，檢驗交叉和＝一次項係數 b。</span></td><td><span class="recall-target">4x²−12x＋9＝(2x−3)²（完全平方）；6x²＋11x−10＝(2x＋5)(3x−2)（十字交乘）。</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+  <section class="hn-worked">
+    <h2><span class="hn-sec">二</span>看著圖，解一題</h2>
+    <p class="hn-problem">分解 2x²−18，並說明第一步為什麼不是平方差。</p>
+    <ol class="steps"><li><span class="recall-target">兩項都有因數 2，先提出來，得到 2(x²−9)。</span></li><li><span class="recall-target">括號裡是 x²−3²，可用平方差寫成 (x＋3)(x−3)。</span></li><li><span class="recall-target">完整答案是 2(x＋3)(x−3)。</span></li></ol>
+    <p class="hn-check"><b>回頭檢查</b>展開後 2(x²−9)＝2x²−18。若漏了前面的 2，圖形的面積會只剩一半，所以每次都要乘回去。</p>
   </section>
 
-  <!-- 3-Publisher Comparison Horizontal Matrix -->
-  <section class="note-section pub-section">
-    <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材焦點對照</h2>
-    <div class="note-table-wrap">
-      <table class="note-table pub-table">
-        <thead><tr><th style="width:28%;">版本與編排焦點</th><th style="width:72%;">課本切入重點與學習提醒</th></tr></thead>
-        <tbody>
-          <tr><td><span class="pub-badge knsh">康軒</span><span class="pub-tag">8年級上：3-1利用提公因式或乘法公式做因式分解；8年級上：3-2利用十字交乘法做因式分解 【第…</span></td><td>提公因式：觀察各項共有因數或多項式因式，提出後保留括號內剩餘。</td></tr><tr><td><span class="pub-badge hl">翰林</span><span class="pub-tag">比較判準</span></td><td>著重符號規範、雙向條件判準與正反實例對照。</td></tr><tr><td><span class="pub-badge nani">南一</span><span class="pub-tag">8年級上：乘法公式與多項式 平方根與畢氏定理 因式分解 一元二次方程式 統計資料處理與圖。</span></td><td>解題三步思維鏈：先提出共同因數 3：3(x²−9)。 ➔ x²−9 是平方差，因此原式＝3(x＋3)(x−3)。</td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section>
+    <h2><span class="hn-sec">三</span>重點整理<small>規則、意思與例子</small></h2>
+    <table class="note-table">
+      <thead><tr><th style="width:20%">項目</th><th style="width:44%">規則與意思</th><th>例子</th></tr></thead>
+      <tbody><tr><th scope="row">提公因式</th><td><span class="recall-target">觀察各項共有因數或多項式因式，提出後保留括號內剩餘</span></td><td>3x² - 6x = 3x(x - 2)</td></tr><tr><th scope="row">公式法分解</th><td><span class="recall-target">辨識平方差 a² - b² 或完全平方 a² ± 2ab + b²</span></td><td>4x² - 9 = (2x + 3)(2x - 3)</td></tr><tr><th scope="row">十字交乘法</th><td><span class="recall-target">二次項係數拆兩端，常數項拆兩端，交叉相乘和等於一次項係數</span></td><td>x² - 5x + 6 = (x - 2)(x - 3)，(-2)+(-3)=-5</td></tr><tr><th scope="row">分組分解法</th><td><span class="recall-target">四項式分兩兩一組或三一分組（製造完全平方差）</span></td><td>x² - y² + 2x + 1 = (x + 1)² - y² = (x + 1 + y)(x + 1 - y)</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- Deep Supplement & Boundary Verification Table (Core Units) -->
-  <section class="full-section">
-    <h2><span class="sec-num">04</span>深度補充與邊界檢核：因式分解四步決策樹、變號提公因式與十字交乘驗算</h2>
-    <ul class="deep-points">
-      <li>因式分解是把多項式的加減和差化為「整係數（或有理係數）因式的乘積」，必須分解到每一個括號內都不能再分解且不含公因數為止；黃金SOP依序為：① 優先提盡公因式 ➔ ② 二項式看平方差 ➔ ③ 三項式看完全平方或十字交乘 ➔ ④ 四項式分組分解。</li><li>提公因式兩大經典段考陷阱：第一，某項整個被提出後括號內必須留「1」佔位（如 3x²−3x＝3x(x−1) 而非 3x·x）；第二，遇到相反數括號 (b−a) 與 (a−b)² 時，牢記奇次方變號 (b−a)＝−(a−b)，偶次方不變號 (b−a)²＝(a−b)²！</li><li>十字交乘法分解 ax²＋bx＋c（A-8-5）時，若常數項 c＞0 則兩拆解數同號（與一次項 b 同正或同負）；若 c＜0 則兩拆解數異號，且絕對值較大的交叉乘積符號必與一次項 b 相同，寫橫排因式後務必花 3 秒展開核對中間項。</li>
-    </ul>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">相反數括號變號提公因式</th><td><span class="recall-target">x(a−b) ＋ y(b−a) ＝ x(a−b) − y(a−b) ＝ (a−b)(x−y)</span></td><td><span class="recall-target">把 (b−a) 改寫為 −(a−b)，切勿漏改前方加號</span></td></tr><tr><th scope="row">提完公因式再套平方差</th><td><span class="recall-target">2x³ − 18x ＝ 2x(x² − 9) ＝ 2x(x＋3)(x−3)</span></td><td><span class="recall-target">若停在 2x(x²−9) 未繼續分解 x²−9，段考非選題會扣分</span></td></tr><tr><th scope="row">四項式 3＋1 分組平方差</th><td><span class="recall-target">x² − 6x ＋ 9 − y² ＝ (x−3)² − y² ＝ (x−3＋y)(x−3−y)</span></td><td><span class="recall-target">前三項湊成完全平方後，與第四項構成 A²−B² 平方差</span></td></tr><tr><th scope="row">十字交乘橫寫防錯</th><td><span class="recall-target">6x²−7x−3：拆 (2x−3)(3x＋1)，交叉 2x−9x＝−7x</span></td><td><span class="recall-target">直排配對算交叉和，寫答案時務必「橫排成括號」再乘回驗算</span></td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section>
+    <h2><span class="hn-sec">四</span>示範與推理<small>左邊寫步驟，右邊說理由</small></h2>
+    <p class="hn-problem">請將多項式 4(x＋1)²−9(x−2)² 進行徹底的因式分解，確認括號內不再含有共同因數，並分別利用展開法與代值法驗證結果是否完全正確。</p>
+    <table class="note-table hn-steps">
+      <thead><tr><th style="width:52%">步驟</th><th>為什麼可以這樣做</th></tr></thead>
+      <tbody><tr><td><b class="hn-step-no">1</b>觀察整體結構為兩大塊完全平方相減，沒有全局公因式後，將 4(x＋1)² 改寫成 [2(x＋1)]²，將 9(x−2)² 改寫成 [3(x−2)]²。</td><td><span class="recall-target">直接展開兩組平方再合併同類項雖可行，但容易算錯正負號；先看成 A²−B² 的整體骨架，能把運算壓力降到最低且直取一次因式。</span></td></tr><tr><td><b class="hn-step-no">2</b>令 A＝2(x＋1)、B＝3(x−2)，套用平方差公式寫成 [2(x＋1)＋3(x−2)][2(x＋1)−3(x−2)]，外層務必使用中括號保護整體正負號。</td><td><span class="recall-target">第二個括號減去的是一個完整多項式 B，若偷懶省掉內層小括號，後面的 −2 很容易沒變號，導致常數項整題偏移。</span></td></tr><tr><td><b class="hn-step-no">3</b>依分配律展開並合併兩個中括號內部：第一個得 2x＋2＋3x−6＝5x−4；第二個得 2x＋2−3x＋6＝−x＋8，即改寫為 8−x 較俐落。</td><td><span class="recall-target">處理 −3(x−2) 時，負三乘以負二必須得正六；整理成 (5x−4)(8−x) 不僅閱讀清爽，也避免開頭出現多餘負號。</span></td></tr><tr><td><b class="hn-step-no">4</b>逐一檢查每個一次因式的係數：5 與 −4 互質，8 與 −1 互質，兩個括號內皆無可提公因數，也無法再套公式，確認分解已徹底完成。</td><td><span class="recall-target">很多學生做完平方差後忘了檢查內部是否還藏有公因數 2 或 3，多花三秒檢查係數互質，才能確保拿下滿分。</span></td></tr><tr><td><b class="hn-step-no">5</b>代兩組數檢驗：x＝2 時原式 4(9)−9(0)＝36，結果 (6)(6)＝36；x＝−1 時原式 4(0)−9(9)＝−81，結果 (−9)(9)＝−81，展開皆為 −5x²＋44x−32。</td><td><span class="recall-target">代兩個不同數值比只代一個數更有保障，能同時抓住係數倍率錯與常數項平移錯，展開對照更能百分之百鎖定零誤差。</span></td></tr></tbody>
+    </table>
+    <p class="hn-check"><b>帶走一句</b>把複雜括號視為單一積木 A 與 B 套公式時，減號後一定要用括號護住整體，合併完別忘了再掃描一次各因式內部是否仍藏公因數，最後靠兩組代值把關。</p>
   </section>
 
-  <!-- FIGURE 2: Exam-Solving Decision & Strategy Flowchart SVG -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">05</span>考場破題心智路線圖（圖 2：題型分流與解題決策）</h2>
-    <div class="diagram-box">
-    <div class="diagram-header">
-      <div class="diagram-title-group">
-        <strong>因式分解 · 考場解題四步心智路線圖</strong>
-        <span class="subtle">考場反射路徑：抓題眼 ➔ 分流題型 ➔ 套用破題策略 ➔ 避坑驗算</span>
-      </div>
-    </div>
-    <div class="diagram-svg-wrap">
-      <svg class="exam-flow-svg" viewBox="0 0 640 326" width="100%" style="height:auto" role="img" aria-label="因式分解 考場解題四步心智路線圖" xmlns="http://www.w3.org/2000/svg">
-        <rect x="1" y="1" width="638" height="324" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
-
-    <g transform="translate(14, 14)">
-      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#184e77" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e7f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e7f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#184e77"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">01</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#184e77">審題抓題眼（題幹關鍵訊號）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">題幹出現「多項式 A 為多項式 B 的因</tspan><tspan x="11" dy="18">式（整除餘式為 0）」、「(x−3) 與 (3</tspan><tspan x="11" dy="18">−x) 變號提公因式」。</tspan>
-      </text>
-    </g><path d="M 308 92 L 327 92" stroke="#184e77" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,92 325,87 325,97" fill="#184e77"/>
-    <g transform="translate(336, 14)">
-      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#1d588a" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e8f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1d588a"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">02</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#16466f">鎖定必考題型（段考 × 會考）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">1. 奇偶次方相反括號（x−y vs y−x）</tspan><tspan x="11" dy="18">提公因式與「提盡為 1 不可…</tspan><tspan x="11" dy="18">2. 乘法公式逆用（連用兩次平方差 a⁴−</tspan><tspan x="11" dy="18">b⁴ 與整體代換完全平方式）</tspan><tspan x="11" dy="18">3. 首項係數不為 1 之十字交乘法與長</tspan><tspan x="11" dy="18">方形拼圖邊長建模</tspan>
-      </text>
-    </g><path d="M 481 171.2 L 481 181.2 L 159 181.2 L 159 185.2" fill="none" stroke="#1d588a" stroke-width="2" stroke-linejoin="round"/><polygon points="159,191.2 154,183.2 164,183.2" fill="#1d588a"/>
-    <g transform="translate(14, 193.2)">
-      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#1c6b48" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f6ef"/>
-      <rect y="22" width="290" height="10" fill="#e8f6ef"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1c6b48"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">03</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#155237">核心破題路徑（出手 SOP）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">任何因式分解第一秒永遠檢查「有沒有共</tspan><tspan x="11" dy="18">同因式（含數字最大公因數與最低次文字</tspan><tspan x="11" dy="18">符號）可先提出」！注意括號變號鐵律：</tspan><tspan x="11" dy="18">y−x ＝ −(x−y)（奇次方提負號）…</tspan>
-      </text>
-    </g><path d="M 308 252.2 L 327 252.2" stroke="#c97b1e" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,252.2 325,247.2 325,257.2" fill="#c97b1e"/>
-    <g transform="translate(336, 193.2)">
-      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#c97b1e" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#fdf3e2"/>
-      <rect y="22" width="290" height="10" fill="#fdf3e2"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#9a5208"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">04</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#7d4105">紅燈避坑防線（必檢驗算）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">公因式要提乾淨，且每一項都要除以公因</tspan><tspan x="11" dy="18">式。</tspan>
-      </text>
-    </g>
-      </svg>
-    </div>
-  </div>
+  <section class="hn-myths">
+    <h2><span class="hn-sec">五</span>常見的想法，哪裡不對</h2>
+    <div class="hn-myth"><h3>只要把多項式中的部分數字或字母提出到括號外，讓算式看起來有出現乘號，就算已經完成因式分解。</h3><p>拿 6x³−6x 來測試：若只寫成 x(6x²−6)，括號內依然藏有公因式 6，且剩下的 (x²−1) 還能用平方差再拆成 (x＋1)(x−1)，因此完整分解應是 6x(x＋1)(x−1)。代 x＝2 檢驗，原式 6×8−12＝36，結果 6×2×3×1＝36 才算收工。另如 3x²＋6x＋5 若寫成 3x(x＋2)＋5，最外層仍有 ＋5 隔開，根本不是乘積形式，完全不符合因式分解的定義。</p><p class="hn-why"><b>原因</b>在國中整係數多項式因式分解的標準定義中，分解結果必須寫成「數字公因式」與「不可再分解的正次數多項式因式」的純粹乘積。只要外層還夾帶未被包裹的加減號，或者任一括號內部仍存在非 1 的公因數或可拆解的二次結構，代表尚有隱藏因式沒有釋放出來；在後續解方程式或分式約分時，未提乾淨的寫法極易造成漏解或無法約分。</p></div><div class="hn-myth"><h3>二項式只要同時包含平方項和常數平方數，就一定能夠套用乘法公式拆成兩個一次因式的乘積。</h3><p>比較 x²＋9 與 9−x²：若把 x²＋9 硬套成 (x＋3)(x−3)，代 x＝1 時原式是 10，右邊卻變成 4×(−2)＝−8；若改寫成 (x＋3)²，代 x＝1 變成 16 依然不等於 10。同理 4x²＋25 代 x＝0 得到 25，但 (2x＋5)(2x−5) 卻算出 −25。反觀 9−x² 符合前後一正一負，寫成 (3＋x)(3−x) 展開就是 9−x²，成功分解。</p><p class="hn-why"><b>原因</b>平方差公式 A²−B²＝(A＋B)(A−B) 成立的先決條件是「兩個平方項符號相反」。當兩個平方項同號（例如 A²＋B² 且 B≠0）時，任意實數代入均滿足 A²＋B²≥B²＞0，數值恆為正數而永遠不可能出現零。由於實數範圍內的一次因式乘積只要取讓某個括號為零的值，乘積必定為零，產生直接矛盾，因此平方和在實數範圍內不可拆為一次式乘積。</p></div><div class="hn-myth"><h3>使用十字交乘法分解二次三項式時，只要尾數拆出的兩個數字相加等於中間係數就表示分解正確。</h3><p>嘗試分解 3x²＋10x＋8：常數項 8 只能拆成 (1,8) 或 (2,4)，兩數相加分別是 9 與 6，怎麼湊都得不到 10，但其實它能分解成 (3x＋4)(x＋2)，展開驗證 3x²＋6x＋4x＋8＝3x²＋10x＋8 完全相符。又如 6x²＋13x＋6，若只看尾數 6 的因數和永遠湊不到 13，真正的分解是 (2x＋3)(3x＋2)，交叉乘積為 4＋9＝13。</p><p class="hn-why"><b>原因</b>十字交乘背後其實是分配律的逆運算：(px＋m)(qx＋n)＝pqx²＋(pn＋qm)x＋mn。唯有首項係數 p＝q＝1 的特殊情況下，中間項才會簡化為 m＋n；一旦首項係數不是 1，中間項係數取決於「斜向交叉相乘後再相加」的 pn＋qm。因此只檢查常數相加，會漏掉首項係數對中間項的放大倍數，甚至把可分解題目誤判成質式。</p></div>
+    <p class="hn-reminder"><b>本章提醒</b>公因式要提乾淨，且每一項都要除以公因式。</p>
   </section>
 
-  <!-- School Midterm & CAP Exam Archetypes (Full-Width Stacked Cards) -->
-  <section class="full-section" id="cap-prep">
-    <h2><span class="sec-num">06</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
-    <div class="exam-radar-bar">
-      <p><strong>【命題定位】</strong>近七年會考（109～115）考查 6 次 · 八上第三次段考代數核心與解二次方程式基石（國二上 · 第二次段考）</p>
-      <p><strong>【會考實況】</strong>依 109–115 年會考題目與單元對應整理，本單元「因式分解」七年累計出題 3 題（111–115 年官方統計平均通過率約 74%），年度分布為 111年1題、112年1題、113年1題，代表真題包括：113 年數學第 10 題（官方通過率 65%，評量目標：評量學生是否能利用提公因式做因式分解）。</p>
-      <p><strong>【核心破題心法】</strong><span class="recall-target">任何因式分解第一秒永遠檢查「有沒有共同因式（含數字最大公因數與最低次文字符號）可先提出」！注意括號變號鐵律：<code class="supp-code">y−x ＝ −(x−y)</code>（奇次方提負號），但 <code class="supp-code">(y−x)² ＝ (x−y)²</code>（偶次方直接相等不變號！）；十字交乘拆完後，務必花 3 秒乘回中間一次項驗算正負號，並檢查每個括號內是否已分解到不能再分解！</span></p>
-    </div>
-    <div class="archetype-stack">
-      <div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 I</span>
-          <strong class="arch-title">奇偶次方相反括號（x−y vs y−x）提公因式與「提盡為 1 不可漏項」防呆</strong>
-          <span class="arch-timing">八上第三次段考必考基礎變號題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：① <code class="supp-code">(3−x) ＝ −(x−3)</code>，故 <code class="supp-code">+5(3−x)</code> 改寫為 <code class="supp-code">−5(x−3)</code>；但平方項 <code class="supp-code">(4−x)² ＝ (x−4)²</code> 偶次方完全相等不必變負號！② 當某一整項剛好就是公因式本尊（如 <code class="supp-code">(x−2)(3x＋1) − (x−2)</code>），提出 <code class="supp-code">(x−2)</code> 後原位必須留下 <code class="supp-code">−1</code>（得 <code class="supp-code">(x−2)(3x)</code>），絕不能憑空消失變成 0！</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步統一所有相反括號的字母順序（奇次提負、偶次照抄） ➔ 第 2 步提出最大公因式後點算剩餘括號內項數是否與原式項數一致 ➔ 第 3 步合併中括號內同類項並檢查能否再提常數。</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 II</span>
-          <strong class="arch-title">乘法公式逆用（連用兩次平方差 a⁴−b⁴ 與整體代換完全平方式）</strong>
-          <span class="arch-timing">八上第三次段考核心計算題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：因式分解要求「分解到不能再分解為止」：<code class="supp-code">x⁴ − 16 ＝ (x²)² − 4² ＝ (x²＋4)(x²−4) ＝ (x²＋4)(x＋2)(x−2)</code>（注意實數範圍內平方和 <code class="supp-code">x²＋4</code> 不能再分解！）；三項式 <code class="supp-code">a² ± 2ab ＋ b² ＝ (a ± b)²</code> 須同時滿足首尾皆為正平方項且中間項絕對值等於 <code class="supp-code">2ab</code>。</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步兩項相減優先試平方差 <code class="supp-code">A²−B²＝(A＋B)(A−B)</code> ➔ 第 2 步緊盯拆出的 <code class="supp-code">(A−B)</code> 是否仍為二次平方差需做第二次分解 ➔ 第 3 步三項式先驗首尾平方根乘積的 2 倍是否吻合中間項。</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 III</span>
-          <strong class="arch-title">首項係數不為 1 之十字交乘法與長方形拼圖邊長建模</strong>
-          <span class="arch-timing">八上第三次段考與會考高頻題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：拼成大長方形的總面積 ＝ 2x² ＋ 7x ＋ 6 ＝ 長 × 寬；十字交乘常數項為正（+6）時兩數同號（視一次項正負同正或同負），常數項為負（−12）時兩數異號（絕對值大者跟隨一次項正負號）！</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步列出總面積二次三項式並按降冪排列（若首項為負先提負號！） ➔ 第 2 步十字交乘配湊中間一次項係數 ➔ 第 3 步橫寫兩括號 <code class="supp-code">(2x＋3)(x＋2)</code> 並依題意算周長 <code class="supp-code">2×(長＋寬)</code>。</span></p>
-      </div>
-    </div>
+  <section>
+    <h2><span class="hn-sec">六</span>遇到題目，怎麼選方法<small>從題目的線索開始</small></h2>
+    <table class="note-table hn-choose">
+      <thead><tr><th style="width:27%">題目這樣說</th><th style="width:43%">可以這樣做</th><th>別和什麼弄混</th></tr></thead>
+      <tbody><tr><th scope="row">題目給的是二項式（例如 ax²＋b、a²−b² 或括號平方相減），要求在實數範圍內作徹底因式分解。</th><td>第一時間先抓出係數的最大公因數與字母最低次方，例如 18x²−8 先提 2 成 2(9x²−4)。接著看括號內兩項的符號：若一正一負（含 −x²＋16 這種倒著寫的形式），重新排成「正減負」後立刻套用 A²−B²＝(A＋B)(A−B)；若括號內為兩平方相加（如 x²＋9 或 4x²＋25），立即判定不可再拆成實係數一次因式。</td><td>最易混淆的是「平方差」與「平方和」以及「負平方和 −x²−16」：後者提出負號成 −(x²＋16) 仍是不可分解的平方和，不可跟 −x²＋16＝(4＋x)(4−x) 搞混。另外若兩項還有像 x³−9x 的共用文字 x，一定要先提 x 才不會漏掉一次因式 x。</td></tr><tr><th scope="row">題目給的是標準二次三項式 ax²＋bx＋c（含帶共同係數或帶有負首項係數的情形）。</th><td>先確認是否能提公因數或把首項負號提出（例如 −2x²＋10x−12 先寫成 −2(x²−5x＋6)），降低係數大小。第二步快速檢查首尾兩項是否皆為完全平方數且中間項恰好等於正負 2√(ac)：符合就直接寫成 (px±q)²；不符合則把首項與尾項的因數列成上下兩行，調整正負號讓斜向交叉乘積之和等於一次項係數 b。</td><td>小心分辨完全平方 4x²−12x＋9＝(2x−3)² 與一般十字交乘 4x²−13x＋9＝(4x−9)(x−1)，差別只在中間項是 −12 還是 −13；另外也要警惕 4x²−12x−9 這種尾數為負的式子，因為負數不可能是實數的平方，絕不能套用完全平方公式。</td></tr><tr><th scope="row">題目出現四項以上的多項式，或帶有重複出現的括號結構（如 (x−2) 與 (2−x) 混搭）。</th><td>有明顯重複括號時優先把括號視為整體提出或用換元法簡化，遇相反式立刻用 (b−a)＝−(a−b) 改寫對齊。若為四項展開式，先試「二二配對」找出共同一次括號（減號加括號務必全部變號）；若前三項剛好構成完全平方且第四項是獨立平方數（如 x²−2xy＋y²−9），立即改採「三一分組」，先成 (x−y)²−3² 再接平方差。</td><td>如果某一種二二配對提不出共同括號，未必代表題目無解，很可能只是擺放順序不合，應試著將第一項改與第三項配對，或改檢驗三一分組的完全平方結構；別混淆「一組括號提完沒東西」與「無公因式」，整組提完必留 1。</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- Worked Reasoning + Pitfall Defense Radar (Balanced 2-Column Strip) -->
-  <div class="dual-strip">
-    <section class="work-card">
-      <h2><span class="sec-num">07</span>示範與推理</h2>
-      <p class="ex-prompt">分解 3x²−27，再求 3x²−27＝0 的解。</p>
-      <ol class="steps"><li><span class="recall-target">先提出共同因數 3：3(x²−9)。</span></li><li><span class="recall-target">x²−9 是平方差，因此原式＝3(x＋3)(x−3)。</span></li><li><span class="recall-target">令乘積為 0，得到 x＋3＝0 或 x−3＝0，所以 x＝−3 或 3。</span></li></ol>
-    </section>
-    <section class="pitfall-card">
-      <h2><span class="sec-num">08</span>易錯避坑雷達</h2>
-      <p>公因式要提乾淨，且每一項都要除以公因式。</p>
-      <p class="supp-tip"><strong>【防呆驗算檢核】</strong>分解式本身不是「答案為 3」；求解要先有等於零的方程式條件。</p>
-      <div class="clinic-box">
-        <strong class="clinic-hd">【考場抓錯診所】因式分解 x²−5x−6。</strong>
-        <p><strong>常見錯步：</strong>找兩個數，相乘是 6、相加是 5：2 和 3。</p>
-        <p><strong>診斷與正解：</strong>相乘為 −6，表示兩數一正一負；相加為 −5，表示負的絕對值較大：−6 和 1。所以 x²−5x−6＝（x−6）（x＋1）。展開檢查：x²＋x−6x−6＝x²−5x−6。</p>
-      </div>
-    </section>
-  </div>
-
-  <!-- Authentic 5-Step Exam Practice (Core Units) OR CAP Pattern Variation (Supplements) -->
-  <section class="full-section">
-    <h2><span class="sec-num">09</span>實戰典範例題與五步階梯詳解</h2>
-    <div class="exam-worked-box">
-      <p class="exam-worked-stem">【110 會考補考精選改編】首項係數大於 1 之十字交乘法因式分解與係數求和：若將二次多項式 2x² − 5x − 12 因式分解成 (2x ＋ a)(x ＋ b)，其中 a、b 皆為整數，請問 a ＋ b 的值為何？</p>
-      <ul class="exam-worked-opts"><li><strong>(A)</strong> −1</li><li><strong>(B)</strong> 1</li><li><strong>(C)</strong> −5</li><li><strong>(D)</strong> 5</li></ul>
-      <details class="answer-panel">
-        <summary>✓ 正確答案（A）· 展開五步階梯詳解</summary>
-        <div class="answer-body">
-          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】目標將二次三項式 <code class="supp-code">2x² − 5x − 12</code> 分解為 <code class="supp-code">(2x ＋ a)(x ＋ b)</code>，其中二次項已拆定為 <code class="supp-code">2x</code> 與 <code class="supp-code">x</code>，常數項乘積 <code class="supp-code">a × b ＝ −12</code>（負數代表一正一負），且交叉相乘和須等於一次項係數 <code class="supp-code">−5</code>。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱十字交乘法（A-8-5）：展開 <code class="supp-code">(2x ＋ a)(x ＋ b) ＝ 2x² ＋ (2b ＋ a)x ＋ ab</code>，故整數對 <code class="supp-code">(a, b)</code> 必須同時滿足 <code class="supp-code">ab ＝ −12</code> 且 <code class="supp-code">a ＋ 2b ＝ −5</code>。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
-1. 首項係數拆為 <code class="supp-code">2</code> 與 <code class="supp-code">1</code>。
-2. 常數項 <code class="supp-code">−12</code> 拆為異號整數對測試交叉和：
-   • 試配 <code class="supp-code">a ＝ ＋3</code>（對 1x）、<code class="supp-code">b ＝ −4</code>（對 2x）：交叉相乘和 ＝ <code class="supp-code">2 × (−4) ＋ 1 × 3 ＝ −8 ＋ 3 ＝ −5</code>，精準命中中間項 <code class="supp-code">−5x</code>！
-3. 橫寫因式分解結果：<code class="supp-code">2x² − 5x − 12 ＝ (2x ＋ 3)(x − 4)</code>。
-4. 對照 <code class="supp-code">(2x ＋ a)(x ＋ b)</code> 得 <code class="supp-code">a ＝ 3</code>、<code class="supp-code">b ＝ −4</code>，故所求 <code class="supp-code">a ＋ b ＝ 3 ＋ (−4) ＝ −1</code>，選 (A)！</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
-• 選項 (B) 錯誤：正負號拆反成 <code class="supp-code">(2x − 3)(x ＋ 4)</code>，展開中間項變成 <code class="supp-code">＋5x</code> 而非 <code class="supp-code">−5x</code>。
-• 選項 (C) 錯誤：誤將原多項式一次項係數 <code class="supp-code">−5</code> 直接當成 <code class="supp-code">a ＋ b</code>（僅當首項係數為 1 時 <code class="supp-code">a＋b</code> 才會等於一次項係數！此題首項為 2，故 <code class="supp-code">a＋2b＝−5 ≠ a＋b</code>！）。
-• 選項 (D) 錯誤：誤取絕對值相加 <code class="supp-code">3 ＋ 4 ＝ 7</code> 或符號錯誤。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】十字交乘寫出橫式時切記「直拆、交叉驗、橫著寫」！寫完立刻心算展開 <code class="supp-code">(2x＋3)(x−4) ＝ 2x² − 8x ＋ 3x − 12 ＝ 2x² − 5x − 12</code>，3 秒鐘確保百分百得分！</li></ol>
-        </div>
-      </details>
-    </div>
-  </section>
-
-  <!-- Active Recall Self-Test + Myth Buster + Handwriting Lines + 1/3/7/14 Spaced Repetition -->
-  <section class="recall-section">
-    <h2><span class="sec-num">10</span>闔上筆記，試著回想（主動提取自測）</h2>
-    <ol class="questions">
-      <li>x²−16＝？<ul class="options"><li>A．(x−4)²</li><li>B．(x−8)(x＋2)</li><li>C．(x−4)(x＋4)</li><li>D．(x−16)(x＋1)</li></ul></li><li>x²＋7x＋12 的分解是？<ul class="options"><li>A．(x＋3)(x＋4)</li><li>B．(x＋2)(x＋6)</li><li>C．(x−3)(x−4)</li><li>D．(x＋1)(x＋12)</li></ul></li>
-      <li><strong>費曼遷移任務：</strong>比較 x²−9 與 x²＋9，何者可在實數範圍用平方差分解？</li>
-    </ol>
-    <div class="quick-myth-box">
-      <strong>⚡ 一句破迷思快問快答：</strong>如何將 3x³−12x 分解到整係數下不能再分？<br>
-      <span class="quiet">思考提示：先找兩項共有的部分，再看括號。</span>
-    </div>
-    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
-    <details class="answer-panel">
-      <summary>參考解答與自評</summary>
-      <div class="answer-body">
-        <p><strong>第 1 題：</strong>C（(x−4)(x＋4)）。平方差公式：x²−4²＝(x−4)(x＋4)。</p><p><strong>第 2 題：</strong>A（(x＋3)(x＋4)）。3＋4＝7、3×4＝12，乘回得到原式。</p>
-        <p><strong>一句破迷思解答：</strong>提出 3x 得 3x(x²−4)，再用平方差得到 3x(x−2)(x＋2)。乘回去可查漏掉的 x。</p>
-        <p><strong>進階自測參考：</strong>在整數範圍內將多項式 3x²(x − 2) ＋ 12(2 − x) 徹底因式分解，並說明每一步使用的分解技巧。 ➔ 第 1 步（變號對齊公因式）：將 (2−x) 改寫為 −(x−2)，原式 ＝ 3x²(x−2) − 12(x−2)。第 2 步（提出公因式 3(x−2)）：＝ 3(x−2)(x² − 4)。第 3 步（平方差公式徹底分解）：x²−4 ＝ (x＋2)(x−2)，故原式 ＝ 3(x−2)(x＋2)(x−2) ＝ 3(x−2)²(x＋2)。</p>
-        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
-      </div>
-    </details>
+  <section class="recall-section" id="cap-prep">
+    <h2><span class="hn-sec">七</span>闔上筆記，試著回想<small>先寫，再看解答</small></h2>
+    <ol class="questions"><li>想把 x²＋7x＋12 排成長方形，右下角的 12 格應該排成幾乘幾？</li><li>x²−16＝？<ul class="options"><li>(A) (x−4)²</li><li>(B) (x−8)(x＋2)</li><li>(C) (x−4)(x＋4)</li><li>(D) (x−16)(x＋1)</li></ul></li><li>x²＋7x＋12 的分解是？<ul class="options"><li>(A) (x＋3)(x＋4)</li><li>(B) (x＋2)(x＋6)</li><li>(C) (x−3)(x−4)</li><li>(D) (x＋1)(x＋12)</li></ul></li><li>已知兩個整係數多項式分別為 A＝6x²−16x−6 與 B＝2x³−18x。將 A 與 B 各自作徹底因式分解後，下列哪一個選項是兩者必定共同擁有的一次公因式？<ul class="options"><li>(A) x＋3</li><li>(B) 3x＋1</li><li>(C) x−3</li><li>(D) 3x−1</li></ul></li><li>比較 x²−9 與 x²＋9，何者可在實數範圍用平方差分解？<span class="quiet">（開放題，寫完請說明用了哪一條重點）</span></li></ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="sr-bar">
-      <span><strong>科學間隔複習追蹤（1 / 3 / 7 / 14 天）</strong> <small class="quiet screen-only" id="sr-status"></small></span>
-      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      <span>隔幾天再想一次，記得更久 <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="間隔複習紀錄">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> 第 1 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> 第 3 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> 第 7 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> 第 14 天</label>
       </div>
-      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ 第 1 天</span><span>□ 第 3 天</span><span>□ 第 7 天</span><span>□ 第 14 天</span></div>
     </div>
+    <details class="answer-panel">
+      <summary>參考解答</summary>
+      <ol class="answer-body"><li value="1">找相乘為 12、相加為 7 的兩數，是 3 與 4。所以排成 3×4，因式分解為 (x＋3)(x＋4)。</li><li value="2"><strong>(C)</strong>　平方差公式：x²−4²＝(x−4)(x＋4)。</li><li value="3"><strong>(A)</strong>　3＋4＝7、3×4＝12，乘回得到原式。</li><li value="4"><strong>(C)</strong>　先將 A 提出公因式 2，寫成 A＝2(3x²−8x−3)，避免直接對 6x²−16x−6 做十字交乘時遺漏共同倍數。對 3x²−8x−3 使用十字交乘，首項拆成 3 與 1、尾項拆成 ＋1 與 −3，交叉和為 3×(−3)＋1×1＝−8，故 A＝2(3x＋1)(x−3)。將 B 提出公因式 2x 得 B＝2x(x²−9)，再套用平方差公式徹底分解為 B＝2x(x＋3)(x−3)。比對兩者的全部一次因式，A 含有 (3x＋1) 與 (x−3)，B 含有 x、(x＋3) 與 (x−3)，共同擁有的一次公因式為 (x−3)，故選 (C)。<br><span class="quiet">留意：考場常把正負符號恰巧相反的二次式搭配平方差題目一起考，只要一個負號放錯，假因式 (x＋3) 就會剛好撞上 B 的真因式。分解完立刻將找到的候選根代回 A 與 B 確認同時歸零，是最穩的防呆盾牌。</span></li></ol>
+    </details>
   </section>
 
-  <!-- Official 108 Curriculum Citations & Links -->
   <footer>
-    <p><strong>課綱依據</strong>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=43" target="_blank" rel="noopener">A-8-4（PDF 43 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=43" target="_blank" rel="noopener">A-8-5（PDF 43 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=13" target="_blank" rel="noopener">a-IV-6（PDF 13 頁）</a></p>
-
-    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/math-8" target="_blank" rel="noopener">均一｜8 年級數學</a> · 知行學院學霸講義 A4 主版（A3 版等比放大 141%）</p>
-    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/math-11">因式分解</a> ｜ <strong>相關課綱補強</strong>　<a href="./math-polynomial.html">一元多項式的項、係數與次數</a></p>
+    <p>課綱依據　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=43" target="_blank" rel="noopener">A-8-4（第 43 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=43" target="_blank" rel="noopener">A-8-5（第 43 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=13" target="_blank" rel="noopener">a-IV-6（第 13 頁）</a></p>
+    <p>延伸閱讀　<a href="https://www.junyiacademy.org/topics/math-8" target="_blank" rel="noopener">均一｜8 年級數學</a></p>
+    <p class="note-links screen-only">互動課程　<a href="../../#/lesson/math-11">因式分解</a><br>相關補強　<a href="./math-polynomial.html">一元多項式的項、係數與次數</a></p>
   </footer>
 </article>
   <nav class="chapter-seq-nav screen-only" aria-label="同科目 A3 上下章導覽">

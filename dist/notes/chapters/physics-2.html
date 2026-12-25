@@ -3,35 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="知行學院國中 108 課綱學霸重點講義（教科書級大字排版 × 雙視覺圖解 × 完整課綱與考題攻略），提供網頁版、A4 主版與 A3 等比放大版 PDF。">
-  <title>聲音與波動（A4 學霸重點講義）｜知行學院重點筆記</title>
+  <meta name="description" content="知行學院國中講義：每章一張主圖、逐步讀圖、附理由的例題與自測解答，提供網頁、A4 與 A3 放大版 PDF。">
+  <title>聲音與波動講義｜知行學院重點筆記</title>
   <link rel="stylesheet" href="../notes.css">
   <script src="../notes.js" defer></script>
 </head>
 <body>
 <a class="skip screen-only" href="#main">跳到主要內容</a>
 <header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
-  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 講義</span></a>
   <a href="../index.html#catalog">章節目錄</a>
   <a href="../index.html#downloads">A4 / A3 整冊下載</a>
   <a href="../cap.html">會考題型總覽</a>
-  <a href="../index.html#sources">均一與課綱依據</a>
+  <a href="../index.html#sources">參考資料</a>
   <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
 </nav></header>
 <main id="main" class="shell note-shell">
   <div class="note-toolbar screen-only">
     <div class="actions">
-      <a class="button" download href="../pdf/physics-2.pdf">⬇ 下載 A4 重點講義 PDF</a>
-      <a class="button outline" href="../a3/physics-2.html">🔍 切換 A3 放大版（141%）</a>
-      <a class="button outline" download href="../pdf-a3/physics-2.pdf">⬇ 下載 A3 放大版 PDF</a>
-      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
-      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+      <a class="button" download href="../pdf/physics-2.pdf">下載 A4 PDF</a>
+      <a class="button outline" href="../a3/physics-2.html">看 A3 放大版</a>
+      <a class="button outline" download href="../pdf-a3/physics-2.pdf">下載 A3 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>遮住重點</button>
+      <button class="button outline" type="button" id="print-note" hidden>列印</button>
     </div>
     <a href="../index.html?subject=physics#catalog" class="quiet">← 回理化・物理目錄</a>
   </div>
   <article class="note" data-note-id="physics-2" data-domain="自然科學">
-  <!-- Editorial Header -->
   <header class="note-head">
+    <div class="note-head-text">
+      <p class="metadata">理化・物理　國二上學期　近七年會考 7 題</p>
+      <h1>聲音與波動</h1>
+      <p class="core">聲音是介質中的振動傳遞。頻率影響音調，振幅與響度有關；聲速受介質及溫度等條件影響。回聲距離需計算來回路徑。</p>
+    </div>
     <div class="note-head-icon"><svg class="subject-vector-icon" width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="理化・物理學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
     <rect x="2" y="2" width="60" height="60" rx="16" fill="#eff6ff" stroke="#1d4ed8" stroke-opacity="0.28" stroke-width="1.6"/>
 
@@ -42,306 +46,76 @@
         <circle cx="46" cy="24" r="3" fill="#1d4ed8"/>
 
   </svg></div>
-    <div class="note-head-text">
-      <div class="note-head-meta">
-        <span class="metadata">自然科學領域 · 理化・物理 · 國二上學期</span>
-        <span class="pill">核心章節講義</span>
-        <span class="pill">108 課綱 Ka-IV-1 · Ka-IV-5 · tr-IV-1</span>
-        <span class="pill cap-hot">🔥 會考近七年 7 題</span>
-      </div>
-      <h1>聲音與波動</h1>
-      <p class="core"><strong class="core-tag">核心直覺｜</strong>聲音是介質中的振動傳遞。頻率影響音調，振幅與響度有關；聲速受介質及溫度等條件影響。回聲距離需計算來回路徑。</p>
-    </div>
   </header>
 
-  <!-- Learning Outpost: Symmetric 2-Column Cue & Mnemonic Strip -->
-  <div class="prep-strip" aria-label="康乃爾提取線索與記憶口訣">
-    <div class="prep-box">
-      <div class="prep-box-label">▸ 康乃爾提取線索・考場題眼</div>
-      <p>題幹出現「繩波某瞬間波形求質點下一刻振動方向與波速 v＝fλ」、「氣溫 t°C 聲速公式結合山谷／行進船隻鳴笛回聲或海底超聲波聲納」或「試管裝水吹氣／敲擊、弦樂器比較響度、音調、音色與聲速」。</p>
-    </div>
-    <div class="prep-box mnemonic-box">
-      <div class="prep-box-label">★ 學霸記憶口訣錨點</div>
-      <p><span class="recall-target">① 抓基準：音調看仔細（主要對應頻率） ② 分左右：頻率對照振幅，關鍵就在「響度」 ③ 避陷阱：小心「聲音不能在真空中傳遞；越大聲不代表頻率越高」別中計 ④ 穩驗算：最後代回「若直接答 204 m 就把來回距離當單程；實際聲」拿滿分！</span></p>
-    </div>
-  </div>
-
-  <!-- FIGURE 1: Concept Structure Visual Diagram -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">01</span>視覺結構圖解（圖 1：建立核心直覺）</h2>
-
-    <div class="diagram-box">
-      <div class="diagram-header">
-        <span class="diagram-icon">📐</span>
-        <div class="diagram-title-group">
-          <strong>橫波與縱波幾何模型及波速公式</strong>
-          <span class="subtle">波速 v ＝ 頻率 f × 波長 λ ＝ 波長 λ / 週期 T</span>
-        </div>
-      </div>
-      <div class="diagram-svg-wrap">
-        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="波的特性與波速" xmlns="http://www.w3.org/2000/svg">
-    <rect width="540" height="210" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/>
-
-      <!-- Wave Line (Transverse) -->
-      <path d="M 60 110 Q 110 40 160 110 T 260 110 T 360 110 T 460 110" fill="none" stroke="var(--svg-blue, #3b789e)" stroke-width="3"/>
-      <!-- Baseline -->
-      <line x1="40" y1="110" x2="480" y2="110" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.5" stroke-dasharray="4,4"/>
-      <!-- Wavelength Lambda -->
-      <line x1="110" y1="35" x2="210" y2="35" stroke="var(--svg-red, #b84735)" stroke-width="2"/>
-      <polygon points="110,35 118,31 118,39" fill="var(--svg-red, #b84735)"/>
-      <polygon points="210,35 202,31 202,39" fill="var(--svg-red, #b84735)"/>
-      <text x="160" y="28" font-size="13" font-weight="800" fill="var(--svg-red, #b84735)" text-anchor="middle">波長 λ (相鄰波峰間距)</text>
-      <!-- Amplitude A -->
-      <line x1="110" y1="110" x2="110" y2="40" stroke="var(--svg-teal, #2d5c48)" stroke-width="2"/>
-      <polygon points="110,40 106,48 114,48" fill="var(--svg-teal, #2d5c48)"/>
-      <text x="125" y="75" font-size="12" font-weight="700" fill="var(--svg-teal, #2d5c48)">振幅 A</text>
-      <!-- Peak and Trough -->
-      <circle cx="110" cy="40" r="4" fill="var(--svg-red, #b84735)"/>
-      <text x="110" y="55" font-size="11" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">波峰</text>
-      <circle cx="210" cy="180" r="4" fill="var(--svg-blue, #3b789e)"/>
-      <text x="210" y="195" font-size="11" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">波谷</text>
-      <!-- Formula Callout -->
-      <rect x="290" y="45" width="180" height="50" rx="6" fill="var(--svg-tint-amber, #fdf4e3)" stroke="var(--svg-amber, #c4821a)"/>
-      <text x="380" y="68" font-size="14" font-weight="800" fill="var(--svg-amber, #c4821a)" text-anchor="middle">v ＝ f × λ</text>
-      <text x="380" y="86" font-size="11" fill="var(--svg-muted, #687b74)" text-anchor="middle">波速 ＝ 頻率 × 波長</text>
-
-  </svg>
-      </div>
-      <p class="diagram-caption">橫波介質振動方向與波前進方向垂直（如繩波、水波）；縱波振動方向與前進方向平行（如聲波、彈簧疏密波）。</p>
-    </div>
-
+  <section class="hn-figure">
+    <h2><span class="hn-sec">一</span>波的樣子，怎樣變成你聽見的聲音<small>先看圖，再照編號讀</small></h2>
+    <p class="hn-intro">敲一下桌子，桌面把空氣推過去，空氣又推了下一層空氣，聲音便一路傳來。空氣本身沒有從桌子跑到耳朵，只是在原地前後振動。高低、大小與音色，藏在振動的不同特徵裡，分清楚以後，聽音樂也像在讀圖。</p>
+    <figure class="hn-plate"><svg class="concept-svg" viewBox="0 0 540 246" width="100%" style="height:auto" role="img" aria-label="波的樣子，怎樣變成你聽見的聲音" xmlns="http://www.w3.org/2000/svg"><rect x=".6" y=".6" width="538.8" height="244.8" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/><line x1="24" y1="84" x2="304" y2="84" stroke="var(--svg-border, #b9c7c0)" stroke-width="1.4" stroke-dasharray="5,4"/><path d="M30 84 L35.5 75.2 L41 67 L46.5 60 L52 54.6 L57.5 51.2 L63 50 L68.5 51.2 L74 54.6 L79.5 60 L85 67 L90.5 75.2 L96 84 L101.5 92.8 L107 101 L112.5 108 L118 113.4 L123.5 116.8 L129 118 L134.5 116.8 L140 113.4 L145.5 108 L151 101 L156.5 92.8 L162 84 L167.5 75.2 L173 67 L178.5 60 L184 54.6 L189.5 51.2 L195 50 L200.5 51.2 L206 54.6 L211.5 60 L217 67 L222.5 75.2 L228 84 L233.5 92.8 L239 101 L244.5 108 L250 113.4 L255.5 116.8 L261 118 L266.5 116.8 L272 113.4 L277.5 108 L283 101 L288.5 92.8 L294 84" fill="none" stroke="var(--svg-blue, #2f6c93)" stroke-width="2.8" stroke-linejoin="round"/><circle cx="63" cy="50" r="4.5" fill="var(--svg-red, #b03f2e)"/><circle cx="195" cy="50" r="4.5" fill="var(--svg-red, #b03f2e)"/><line x1="63" y1="34" x2="195" y2="34" stroke="var(--svg-red, #b03f2e)" stroke-width="1.8"/><polygon points="195,34 186.1,38.6 186.1,29.4" fill="var(--svg-red, #b03f2e)"/><polygon points="63,34 71.9,29.4 71.9,38.6" fill="var(--svg-red, #b03f2e)"/><text x="129" y="26" font-size="13" font-weight="700" fill="var(--svg-red, #b03f2e)" text-anchor="middle">波長 λ</text><line x1="63" y1="84" x2="63" y2="54" stroke="var(--svg-amber, #a8690c)" stroke-width="2"/><polygon points="63,54 67.8,63.2 58.2,63.2" fill="var(--svg-amber, #a8690c)"/><polygon points="63,84 58.2,74.8 67.8,74.8" fill="var(--svg-amber, #a8690c)"/><text x="63" y="104" font-size="12.5" font-weight="700" fill="var(--svg-amber, #a8690c)" text-anchor="middle">振幅</text><text x="164" y="142" font-size="17" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">v ＝ f × λ</text><text x="164" y="164" font-size="12.5" fill="var(--svg-ink, #1e3831)" text-anchor="middle">波速＝頻率×波長</text><rect x="326" y="14" width="198" height="46" rx="7" fill="var(--svg-tint-blue, #e8f3fa)" stroke="var(--svg-blue, #2f6c93)" stroke-width="1.6"/><text x="425" y="32.3" font-size="13" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">頻率高 → 音調高</text><text x="425" y="51.1" font-size="13" fill="var(--svg-ink, #1e3831)" text-anchor="middle">小鼓、短弦、細弦</text><rect x="326" y="68" width="198" height="46" rx="7" fill="var(--svg-tint-amber, #fdf4e3)" stroke="var(--svg-amber, #a8690c)" stroke-width="1.6"/><text x="425" y="86.3" font-size="13" font-weight="700" fill="var(--svg-amber, #a8690c)" text-anchor="middle">振幅大 → 聲音大</text><text x="425" y="105.1" font-size="13" fill="var(--svg-ink, #1e3831)" text-anchor="middle">用力敲、離得近</text><rect x="326" y="122" width="198" height="46" rx="7" fill="var(--svg-tint-purple, #f0ebf7)" stroke="var(--svg-purple, #6d528f)" stroke-width="1.6"/><text x="425" y="140.3" font-size="13" font-weight="700" fill="var(--svg-purple, #6d528f)" text-anchor="middle">波形不同 → 音色不同</text><text x="425" y="159.1" font-size="13" fill="var(--svg-ink, #1e3831)" text-anchor="middle">鋼琴和小提琴</text><polygon points="24,186 40,186 40,228 24,228" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-ink, #1e3831)" stroke-width="1.6" stroke-linejoin="round"/><text x="32" y="242" font-size="11" fill="var(--svg-ink, #1e3831)" text-anchor="middle">人</text><polygon points="286,180 304,180 304,232 286,232" fill="var(--svg-card, #ffffff)" stroke="var(--svg-ink, #1e3831)" stroke-width="1.6" stroke-linejoin="round"/><line x1="48" y1="198" x2="280" y2="198" stroke="var(--svg-blue, #2f6c93)" stroke-width="2"/><polygon points="280,198 270.8,202.8 270.8,193.2" fill="var(--svg-blue, #2f6c93)"/><line x1="280" y1="216" x2="48" y2="216" stroke="var(--svg-red, #b03f2e)" stroke-width="2"/><polygon points="48,216 57.2,211.2 57.2,220.8" fill="var(--svg-red, #b03f2e)"/><text x="164" y="192" font-size="12" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">去</text><text x="164" y="232" font-size="12" font-weight="700" fill="var(--svg-red, #b03f2e)" text-anchor="middle">回</text><rect x="326" y="184" width="198" height="48" rx="7" fill="var(--svg-tint-red, #faece8)" stroke="var(--svg-red, #b03f2e)" stroke-width="1.6"/><text x="425" y="203.3" font-size="13" font-weight="700" fill="var(--svg-red, #b03f2e)" text-anchor="middle">回聲走來回</text><text x="425" y="222.1" font-size="13" fill="var(--svg-ink, #1e3831)" text-anchor="middle">距離＝波速×時間÷2</text><circle cx="206" cy="34" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="206" y="38.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">1</text><circle cx="48" cy="62" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="48" y="66.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">2</text><circle cx="326" cy="14" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="326" y="18.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">3</text><circle cx="326" cy="184" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="326" y="188.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">4</text></svg></figure>
+    <ol class="hn-guide" aria-label="照著編號讀圖"><li><span class="hn-no" aria-hidden="true">1</span><p><strong>波長量兩個相同位置</strong>　<span class="recall-target">從波峰到下一個波峰，或波谷到波谷，就是一個波長。只量波峰到波谷，只有半個波長，是讀圖題常見的陷阱。</span></p></li><li><span class="hn-no" aria-hidden="true">2</span><p><strong>振幅從中間量起</strong>　<span class="recall-target">由中線到波峰才是振幅。振幅越大，聲音通常越響；頻率沒有因此改變，所以大聲不等於高音。</span></p></li><li><span class="hn-no" aria-hidden="true">3</span><p><strong>頻率決定高低</strong>　<span class="recall-target">每秒振動 440 次是 440 赫。物體越短、越細、越緊，通常振動越快，音調較高。人耳大約能聽 20 到 20000 赫。</span></p></li><li><span class="hn-no" aria-hidden="true">4</span><p><strong>回聲要除以二</strong>　<span class="recall-target">聲音走到牆，再走回來，算出的路程包含兩趟。題目若問「聲音走了多遠」就不用除；問「牆離你多遠」才要除以二。</span></p></li></ol>
+    <p class="hn-misread"><b>容易看成</b>聲音越大，傳得越快。</p><p class="hn-misread is-right"><b>其實是</b>用力拍手只讓振幅變大，走得快慢由介質決定。在同一間教室裡，輕聲和大聲幾乎同時到你耳邊。</p>
   </section>
 
-  <!-- Core Knowledge Comparison Table + Concept Contrasts -->
-  <section class="note-section">
-    <h2><span class="sec-num">02</span>章節核心重點完整比較表<span class="sec-subtitle">108 課綱關鍵定義 × 課本實例</span></h2>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:21%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:34%;">課本實例與應用</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">音調</th><td><span class="recall-target">主要對應頻率</span></td><td><span class="recall-target">頻率越高，音調越高</span></td></tr><tr><th scope="row">響度</th><td><span class="recall-target">與振幅、距離等有關</span></td><td><span class="recall-target">同條件下振幅較大通常較響</span></td></tr><tr><th scope="row">音色</th><td><span class="recall-target">與波形及泛音組成有關</span></td><td><span class="recall-target">同音調仍能分辨不同樂器</span></td></tr><tr><th scope="row">傳播</th><td><span class="recall-target">需要介質；真空不能傳聲</span></td><td><span class="recall-target">聲音在介質中傳遞能量，不把空氣整團搬到耳朵</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="contrast-block">
-      <div class="contrast-title">▲ 易混觀念紅綠燈辨析（考場最常搞混的成對概念）</div>
-      <div class="note-table-wrap">
-        <table class="note-table contrast-table">
-          <thead><tr><th style="width:23%;">易混成對概念</th><th style="width:45%;">關鍵分界與辨析</th><th style="width:32%;">經典對照實例</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">波速 v（只由介質種類與溫度決定）vs. 頻率 f（只由波源決定）vs. 波長 λ（v/f）</th><td><span class="recall-target">同一均勻介質且溫度不變下，無論你喊得多大聲（振幅變大）或唱得多高音（頻率變高），聲音在空氣中傳遞的波速 v 完全不變！因此同介質下音調變高（f 變大）時，波長 λ 必成反比變短！反之若聲音從空氣傳進水裡，波源沒換故頻率 f 絕不改變，因水中聲速較快（約 1500 m/s），波長 λ 會同步拉長！</span></td><td><span class="recall-target">聲速隨介質排列通常為：固體（鐵軌）＞ 液體（海水）＞ 氣體（空氣），且真空中聲速＝0（完全不能傳聲！）；空氣中溫度每升高 1°C，聲速增加約 0.6 m/s（v＝331＋0.6T）。</span></td></tr><tr><th scope="row">聲音三要素：響度（振幅・分貝 dB）vs. 音調（頻率・赫茲 Hz）vs. 音色（波形）</th><td><span class="recall-target">① 響度（音量大小）：取決於振動振幅，單位分貝（dB），決定聲音傳得遠不遠；② 音調（聲音高低）：取決於每秒振動次數頻率（Hz），弦越「短、細、緊」或空氣柱越「短」，振動越快、頻率越高、音調越高！③ 音色（音品）：取決於波形，讓你能閉眼分辨同一個 Do 音是小提琴還是長笛吹的！</span></td><td><span class="recall-target">極易混淆陷阱：「用力撥吉他弦」只會增加振幅（變更響亮），不會改變頻率（音調不變）；手指按住較短弦長或轉緊弦鈕才會讓音調升高！</span></td></tr><tr><th scope="row">橫波（繩波・振動 ⊥ 前進）vs. 縱波（聲波・振動 ∥ 前進）與週期 T、頻率 f 倒數關係</th><td><span class="recall-target">振動 1 次完整全波（包含 4 個振幅路徑！）所需時間叫週期 T（秒/次），每秒振動次數叫頻率 f（次/秒＝Hz），兩者互為倒數（T×f＝1）！特別注意：人耳聽覺範圍為 20 Hz～20,000 Hz，超過 20,000 Hz 為超聲波（蝙蝠、海豚、產檢與聲納探測用）；而回聲要聽得清楚，障礙物至少距聲源約 17 公尺（來回 ≥ 0.1 秒）！</span></td><td><span class="recall-target">回聲距離公式永遠別忘「除以 2」：d ＝ (v × t) ÷ 2！（因聲音走了「去＋回」兩趟單程距離！）。</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+  <section class="hn-worked">
+    <h2><span class="hn-sec">二</span>看著圖，解一題</h2>
+    <p class="hn-problem">船向海底發聲，4 秒後收到回聲，海水聲速 1500 公尺／秒，海深多少？若聲音是魚群在 1 秒時反射回來呢？</p>
+    <ol class="steps"><li><span class="recall-target">4 秒內共走 1500×4＝6000 公尺。</span></li><li><span class="recall-target">這是來回距離，海深為 3000 公尺。</span></li><li><span class="recall-target">魚群的回聲走 1500 公尺，單程是 750 公尺。</span></li></ol>
+    <p class="hn-check"><b>回頭檢查</b>先回來的魚群較淺，次序合理；若忘了除以二，魚群仍會比海底淺，看不出錯，所以每次都要在圖上標「去」與「回」。</p>
   </section>
 
-  <!-- 3-Publisher Comparison Horizontal Matrix -->
-  <section class="note-section pub-section">
-    <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材焦點對照</h2>
-    <div class="note-table-wrap">
-      <table class="note-table pub-table">
-        <thead><tr><th style="width:28%;">版本與編排焦點</th><th style="width:72%;">課本切入重點與學習提醒</th></tr></thead>
-        <tbody>
-          <tr><td><span class="pub-badge knsh">康軒</span><span class="pub-tag">從實例理解</span></td><td>音調：主要對應頻率。</td></tr><tr><td><span class="pub-badge hl">翰林</span><span class="pub-tag">比較判準</span></td><td>與振幅、距離等有關｜實例與界線：同條件下振幅較大通常較響</td></tr><tr><td><span class="pub-badge nani">南一</span><span class="pub-tag">動手推理</span></td><td>解題三步思維鏈：聲音先從人到牆，再由牆反射回來，因此總路程是牆距的兩倍。 ➔ 總路程＝340×0.6＝204 m。</td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section>
+    <h2><span class="hn-sec">三</span>重點整理<small>規則、意思與例子</small></h2>
+    <table class="note-table">
+      <thead><tr><th style="width:20%">項目</th><th style="width:44%">規則與意思</th><th>例子</th></tr></thead>
+      <tbody><tr><th scope="row">音調</th><td><span class="recall-target">主要對應頻率</span></td><td>頻率越高，音調越高</td></tr><tr><th scope="row">響度</th><td><span class="recall-target">與振幅、距離等有關</span></td><td>同條件下振幅較大通常較響</td></tr><tr><th scope="row">音色</th><td><span class="recall-target">與波形及泛音組成有關</span></td><td>同音調仍能分辨不同樂器</td></tr><tr><th scope="row">傳播</th><td><span class="recall-target">需要介質；真空不能傳聲</span></td><td>聲音在介質中傳遞能量，不把空氣整團搬到耳朵</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- Deep Supplement & Boundary Verification Table (Core Units) -->
-  <section class="full-section">
-    <h2><span class="sec-num">04</span>深度補充與邊界檢核：波速介質決定律、氣溫聲速修正與等速移動鳴笛回聲測距</h2>
-    <ul class="deep-points">
-      <li>波速公式 v＝f×λ＝λ/T 中，波速 v 僅由「傳播介質種類與物理狀態（如氣溫、繩張力、水深）」決定，與波源振動頻率 f 及振幅無關；同介質同溫下若頻率加倍，波速維持不變而波長減半。</li><li>乾燥無風空氣中聲速隨攝氏溫度 T 線性增加：v＝331＋0.6T（m/s），例如 15°C 時聲速為 340 m/s、25°C 時為 346 m/s；一般傳聲快慢順序為固體＞液體＞氣體，真空無介質故完全無法傳聲。</li><li>鳴笛回聲測距務必畫出路徑線段圖：靜止鳴笛時 d＝v×t÷2；若車或船以等速 u「駛向」山壁鳴笛，經過 t 秒聽到回聲，則「聲波走的路程＋車前進路程＝2d」，即 (v＋u)t＝2d（駛離則為 (v−u)t＝2d）。</li>
-    </ul>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">同介質變頻率</th><td><span class="recall-target">空氣 15°C 下發射 200 Hz 樂音與 25000 Hz 超聲波</span></td><td><span class="recall-target">兩者波速皆為 340 m/s！超聲波頻率高、波長短，並非波速快</span></td></tr><tr><th scope="row">響度 vs 音調</th><td><span class="recall-target">用力敲擊同一音叉：振幅變大（分貝升高），頻率不變</span></td><td><span class="recall-target">傳得更遠更響亮，但音調高低與聲速皆維持不變</span></td></tr><tr><th scope="row">靜止回聲計算</th><td><span class="recall-target">氣溫 20°C（v＝343 m/s），鳴笛後 2.0 s 聽見回聲</span></td><td><span class="recall-target">山壁距離 d＝343×2.0÷2＝343 m（切忌忘記除以 2）</span></td></tr><tr><th scope="row">等速接近回聲</th><td><span class="recall-target">船以 10 m/s 駛向山崖鳴笛，4.0 s 後聽見回聲（v＝340 m/s）</span></td><td><span class="recall-target">鳴笛處距山崖 d＝(340＋10)×4.0÷2＝700 m；聽見時距山崖 660 m</span></td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section>
+    <h2><span class="hn-sec">四</span>示範與推理<small>左邊寫步驟，右邊說理由</small></h2>
+    <p class="hn-problem">氣溫為 15 ℃（乾燥空氣聲速取 340 公尺／秒）的平直蘇花公路上，一輛接駁車正以等速 20 公尺／秒筆直朝前方垂直岩壁前進。駕駛在某位置按下一聲短喇叭，經 3.0 秒後恰好聽見岩壁反射回來的回聲。請計算駕駛「按喇叭瞬間」車子距離岩壁多遠，以及「聽見回聲瞬間」車子距離岩壁多遠？</p>
+    <table class="note-table hn-steps">
+      <thead><tr><th style="width:52%">步驟</th><th>為什麼可以這樣做</th></tr></thead>
+      <tbody><tr><td><b class="hn-step-no">1</b>設按喇叭瞬間車子離岩壁的距離為 d₀ 公尺，並標示這 3.0 秒內有兩個角色同時移動：聲波從起點往岩壁飛去再折返；接駁車則持續朝岩壁縮短距離。</td><td><span class="recall-target">靜止回聲可直接用 v × t ÷ 2，但這題接收者正在向前迎接回聲，若盲套靜止公式一定算錯，先畫位移圖才能看見兩段路徑不等長。</span></td></tr><tr><td><b class="hn-step-no">2</b>計算 3.0 秒內接駁車前進的位移：車子位移 ＝ 20 公尺／秒 × 3.0 秒 ＝ 60 公尺，代表聽見回聲時車子離岩壁只剩 (d₀ − 60) 公尺。</td><td><span class="recall-target">車子與岩壁同側相向靠近，所以回程距離會比去程少了整整 60 公尺；若車輛是遠離岩壁行駛，回程就必須改成加上位移。</span></td></tr><tr><td><b class="hn-step-no">3</b>計算 3.0 秒內聲波走過的總路程：聲波總路程 ＝ 340 公尺／秒 × 3.0 秒 ＝ 1020 公尺。此總路程必須等於去程 d₀ 加上回程 (d₀ − 60)。</td><td><span class="recall-target">無論聲波撞牆與否，它在空氣中飛行的速率始終固定於 340 公尺／秒，因此總時間乘以聲速永遠等於聲音實際經過的折線全長。</span></td></tr><tr><td><b class="hn-step-no">4</b>列式求解：d₀ ＋ (d₀ − 60) ＝ 1020 → 2 × d₀ − 60 ＝ 1020 → 2 × d₀ ＝ 1080 → d₀ ＝ 540 公尺。</td><td><span class="recall-target">把總路程加上車子少走的那 60 公尺，剛好補足兩個完整的去程 d₀，避免心算時不小心把減號移項成減 60。</span></td></tr><tr><td><b class="hn-step-no">5</b>求聽見回聲時距離並代回驗算：d₁ ＝ 540 − 60 ＝ 480 公尺。驗算去程 540 ＋ 回程 480 ＝ 1020 公尺，1020 ÷ 340 ＝ 3.0 秒，完全吻合。</td><td><span class="recall-target">注意到 540 與 480 的平均值恰好等於 510 公尺，也就是誤套靜止公式 340 × 3 ÷ 2 的數字，正好印證移動時兩端距離對稱分布於 510 上下 30 公尺。</span></td></tr></tbody>
+    </table>
+    <p class="hn-check"><b>帶走一句</b>遇到發聲體或聽者正在移動的回聲題，放棄背死公式，改守住「總路程 ＝ 聲速 × 時間 ＝ 去程 ＋ 回程」的不變原則，畫簡圖標出起點、折返點與終點即可迎刃而解。</p>
   </section>
 
-  <!-- FIGURE 2: Exam-Solving Decision & Strategy Flowchart SVG -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">05</span>考場破題心智路線圖（圖 2：題型分流與解題決策）</h2>
-    <div class="diagram-box">
-    <div class="diagram-header">
-      <div class="diagram-title-group">
-        <strong>聲音與波動 · 考場解題四步心智路線圖</strong>
-        <span class="subtle">考場反射路徑：抓題眼 ➔ 分流題型 ➔ 套用破題策略 ➔ 避坑驗算</span>
-      </div>
-    </div>
-    <div class="diagram-svg-wrap">
-      <svg class="exam-flow-svg" viewBox="0 0 640 326" width="100%" style="height:auto" role="img" aria-label="聲音與波動 考場解題四步心智路線圖" xmlns="http://www.w3.org/2000/svg">
-        <rect x="1" y="1" width="638" height="324" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
-
-    <g transform="translate(14, 14)">
-      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#1a6345" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e7f5ee"/>
-      <rect y="22" width="290" height="10" fill="#e7f5ee"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1a6345"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">01</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#1a6345">審題抓題眼（題幹關鍵訊號）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">題幹出現「繩波某瞬間波形求質點下一刻</tspan><tspan x="11" dy="18">振動方向與波速 v＝fλ」、「氣溫 t°C</tspan><tspan x="11" dy="18">聲速公式結合山谷／行進船隻鳴笛回聲或</tspan><tspan x="11" dy="18">海底超聲波聲納」或「試管裝水…</tspan>
-      </text>
-    </g><path d="M 308 92 L 327 92" stroke="#1a6345" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,92 325,87 325,97" fill="#1a6345"/>
-    <g transform="translate(336, 14)">
-      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#1d588a" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e8f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1d588a"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">02</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#16466f">鎖定必考題型（段考 × 會考）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">1. 週期繩波波形圖：振幅、波長陷阱與</tspan><tspan x="11" dy="18">質點下一瞬間運動方向</tspan><tspan x="11" dy="18">2. 氣溫聲速公式、海底超聲波聲納與等</tspan><tspan x="11" dy="18">速行進船隻鳴笛回聲</tspan><tspan x="11" dy="18">3. 試管水位高低「吹氣 vs 敲擊」音調</tspan><tspan x="11" dy="18">反轉與聲音三要素辨析</tspan>
-      </text>
-    </g><path d="M 481 171.2 L 481 181.2 L 159 181.2 L 159 185.2" fill="none" stroke="#1d588a" stroke-width="2" stroke-linejoin="round"/><polygon points="159,191.2 154,183.2 164,183.2" fill="#1d588a"/>
-    <g transform="translate(14, 193.2)">
-      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#1c6b48" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f6ef"/>
-      <rect y="22" width="290" height="10" fill="#e8f6ef"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1c6b48"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">03</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#155237">核心破題路徑（出手 SOP）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">判讀橫波質點運動方向直接將整條波形往</tspan><tspan x="11" dy="18">傳播方向「微移一小格」，對照原位置看</tspan><tspan x="11" dy="18">往上還往下；回聲與聲納牢記「來回雙倍</tspan><tspan x="11" dy="18">路程 d＝v×t÷2」。</tspan>
-      </text>
-    </g><path d="M 308 252.2 L 327 252.2" stroke="#c97b1e" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,252.2 325,247.2 325,257.2" fill="#c97b1e"/>
-    <g transform="translate(336, 193.2)">
-      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#c97b1e" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#fdf3e2"/>
-      <rect y="22" width="290" height="10" fill="#fdf3e2"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#9a5208"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">04</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#7d4105">紅燈避坑防線（必檢驗算）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">聲音不能在真空中傳遞；越大聲不代表頻</tspan><tspan x="11" dy="18">率越高。</tspan>
-      </text>
-    </g>
-      </svg>
-    </div>
-  </div>
+  <section class="hn-myths">
+    <h2><span class="hn-sec">五</span>常見的想法，哪裡不對</h2>
+    <div class="hn-myth"><h3>頻率越高的超音波能量肯定越強、傳得也越遠，所以海豚跟船用聲納一定要挑高頻率才夠穿越整片太平洋。</h3><p>實務上恰恰相反：藍鯨為了在數百公里外的深海互相聯絡，發出的是 15 至 25 赫茲的極低頻聲波，能跨越整個海盆；反觀醫療產檢或近距離工業探傷使用的超音波，頻率高達數百萬赫茲，穿透人體軟組織幾十公分就衰減殆盡，且遇到空氣縫隙幾乎全被反射，根本連一張厚紙板或乾燥皮膚都難以跨越遠距，必須塗抹導電凝膠趕走氣泡。</p><p class="hn-why"><b>原因</b>決定聲波在均勻介質中傳遞速度的是介質性質，不是頻率。高頻超音波的波長很短，能描繪細微邊界、提高影像解析度，但每單位距離的振動循環次數遠多於低頻波，介質分子摩擦損耗也因此劇烈許多，導致能量衰減迅速。相反地，低頻聲波波長較長、繞射能力較佳且單位距離損耗少，才適合長距離水下通訊或遠洋地震監測。</p></div><div class="hn-myth"><h3>把音箱音量從 50 分貝調高到 100 分貝，聲音的強度與能量剛好變成原來的 2 倍，聽起來差不多吵兩次。</h3><p>若兩倍音量只是多開一顆相同喇叭，在生活感受中，同時開啟 10 台一模一樣的除草機，分貝計只會多出 10 分貝，而不是乘以 10 倍。如果原本是 50 分貝的辦公室環境，跳到 100 分貝相當於電鑽或大型施工現場就在耳邊轟鳴，噪音計讀數雖然只增加 2 倍數字，但單位面積承受的聲波能量實際上已經暴增 100000 倍，足以迅速傷害內耳聽覺毛細胞。</p><p class="hn-why"><b>原因</b>分貝並不是線性等差刻度，而是為了壓縮人耳能承受的龐大能量範圍所設計的對數指標。每增加 10 分貝，代表聲波強度變為原來的 10 倍；增加 20 分貝變為 10 × 10 ＝ 100 倍；增加 30 分貝則達 1000 倍。因此從 50 分貝升至 100 分貝共差 50 分貝，相當於 5 個 10 分貝階梯，總強度倍率是 10⁵ ＝ 100000 倍，絕對不能直接拿數值相除。</p></div><div class="hn-myth"><h3>把同一個正在發聲的音叉直接插進裝滿水的玻璃缸，因為聲音進水變快了，音調一定會跟著瞬間拉高。</h3><p>假設老師先用木槌敲響一隻 512 赫茲的音叉，再把音叉柄底端貼近水槽，水下麥克風錄到聲波速度從 340 公尺／秒躍升為 1500 公尺／秒，此時再分析水下錄音的頻譜，主峰頻率依然穩穩落在 512 赫茲，聽起來依舊是標準高音 Do，並不會突然飆升到八度以上的 2258 赫茲。真正產生巨大變化的數值是波長，由約 0.66 公尺拉長到將近 2.93 公尺。</p><p class="hn-why"><b>原因</b>你的說法只在「聲波速度變快」這半句成立，漏掉頻率由發聲波源決定的關鍵前提。跨入不同介質時，水分子必須配合音叉振動節奏每秒同步晃動 512 次，因此頻率維持不變。依據波速公式 v ＝ f × λ，既然速度 v 變大而頻率 f 固定，唯一跟著同比例拉長的就是相鄰兩個密部間的距離，也就是波長 λ。</p></div>
+    <p class="hn-reminder"><b>本章提醒</b>聲音不能在真空中傳遞；越大聲不代表頻率越高。</p>
   </section>
 
-  <!-- School Midterm & CAP Exam Archetypes (Full-Width Stacked Cards) -->
-  <section class="full-section" id="cap-prep">
-    <h2><span class="sec-num">06</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
-    <div class="exam-radar-bar">
-      <p><strong>【命題定位】</strong>近七年會考考查 5 次 · 八上第二次段考絕對核心、會考圖形與計算雙棲題（國二上 · 第一次段考）</p>
-      <p><strong>【會考實況】</strong>依 109–115 年會考題目與單元對應整理，本單元「聲音與波動」七年累計出題 7 題（111–115 年官方統計平均通過率約 63%），年度分布為 109年1題、110年1題、111年1題、112年1題、113年1題、114年1題、115年1題，代表真題包括：115 年自然第 16 題（官方通過率 70%。</p>
-      <p><strong>【核心破題心法】</strong><span class="recall-target">判讀橫波質點運動方向直接將整條波形往傳播方向「微移一小格」，對照原位置看往上還往下；回聲與聲納牢記「來回雙倍路程 d＝v×t÷2」，遇移動船隻畫線段圖用「聲走距離±船走距離＝2L」；比較聲速永遠先看「介質種類與溫度是否相同」，同溫空氣中無論大聲小聲、高音低音或超聲波，聲速 100% 相等！</span></p>
-    </div>
-    <div class="archetype-stack">
-      <div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 I</span>
-          <strong class="arch-title">週期繩波波形圖：振幅、波長陷阱與質點下一瞬間運動方向</strong>
-          <span class="arch-timing">八上第二次段考必考圖形判讀與公式計算題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：橫波介質只在原地上下垂直振動，絕不會隨波水平前進！振幅 R ＝（波峰至波谷垂直距離）÷ 2；波長 λ ＝（相鄰波峰至波谷水平距離）× 2 ＝ 4 個振幅對應的水平區間；波速 v ＝ f × λ ＝ λ ÷ T，且同一條均質繩子張力不變時，甩動變快（f 變大）只會使波長 λ 變短，波速 v 維持不變。</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步先將垂直總高除以 2 得振幅、水平半波乘以 2 得完整波長 λ ➔ 第 2 步換算每秒次數得頻率 f（Hz）算 v＝fλ ➔ 第 3 步用虛線把波形往波前進方向微移一點點，由實線指向虛線即為質點瞬時速度方向。</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 II</span>
-          <strong class="arch-title">氣溫聲速公式、海底超聲波聲納與等速行進船隻鳴笛回聲</strong>
-          <span class="arch-timing">八上第二次段考核心計算題與素養情境題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：乾燥無風空氣中聲速 v ＝ 331 ＋ 0.6t（m/s），介質傳聲快慢一般為固體＞液體＞氣體（真空＝0）；靜止測距 d ＝ v×t÷2；當船以速率 v_船「駛向」山壁鳴笛經 t 秒聽到回聲時，聲音走的路程與船前進的路程總和恰為鳴笛處到山壁距離 L 的兩倍，即 (v_聲 ＋ v_船)×t ＝ 2L（若駛離則為 (v_聲 − v_船)×t ＝ 2L）。</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步先代氣溫 t 算出當時聲速 v_聲（或確認海水中聲速） ➔ 第 2 步區分測距對象是「靜止（直接 v×t÷2）」還是「等速接近／遠離（畫折返線段列 2L 總和式）」 ➔ 第 3 步看清題目問「鳴笛瞬間距離」還是「聽到回聲瞬間距離」。</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 III</span>
-          <strong class="arch-title">試管水位高低「吹氣 vs 敲擊」音調反轉與聲音三要素辨析</strong>
-          <span class="arch-timing">八上第二次段考實驗探究題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：聲音三要素中，響度取決於振幅（單位分貝 dB，每增加 10 dB 聲音強度變 10 倍）、音調取決於振動頻率 Hz（發聲體越輕、薄、短、細、緊，頻率越高音調越高）、音色取決於波形；向試管口「吹氣」時發聲體是「管內空氣柱」（水越多➔空氣柱越短➔音調越高），而「敲擊」試管時發聲體是「玻璃管與水柱」（水越多➔質量越重➔振動越慢音調越低）！</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步先圈出動作是「吹氣（看空氣柱長短）」還是「敲擊（看水量多少）」 ➔ 第 2 步套用「短輕快高、長重慢低」排出頻率（音調）順序 ➔ 第 3 步確認同溫同介質下所有聲音傳播速率皆相同，不受三要素影響。</span></p>
-      </div>
-    </div>
+  <section>
+    <h2><span class="hn-sec">六</span>遇到題目，怎麼選方法<small>從題目的線索開始</small></h2>
+    <table class="note-table hn-choose">
+      <thead><tr><th style="width:27%">題目這樣說</th><th style="width:43%">可以這樣做</th><th>別和什麼弄混</th></tr></thead>
+      <tbody><tr><th scope="row">題幹出現「間隔幾秒聽到回聲」「拍手／鳴笛／聲納測距」，且可能有氣溫或船車移動資訊時。</th><td>第一步先看題目是否指定氣溫，若寫 25 ℃ 卻偷套 340 公尺／秒就會偏掉 6 公尺／秒；若給「閃電到雷聲」則屬於單程傳播，切勿除以二。第二步確認發聲者與聽者在這段時間是否靜止：靜止就直接用 d ＝ v × t ÷ 2；若正在等速移動，先算載具位移 Δx，再按「迎向牆減、遠離牆加」列出 d₀ ＋ (d₀ ± Δx) ＝ v × t 求解。</td><td>回聲測距與閃電測距最容易混在一起：雷聲是雲層直接打過來的單趟聲波，不需折返，因此時間直接乘聲速；牆壁與海底反射一定包含去程與回程兩段。此外若單位給毫秒，要先除以 1000 換算成秒再代入。</td></tr><tr><th scope="row">題目給出波形圖、密疏分布圖或樂器發聲比較，詢問頻率、週期、波長、波速、音調與響度變化。</th><td>第一步先認清座標軸：橫軸是時間就直接讀週期 T；橫軸是距離就直接讀波長 λ，兩張圖絕不可混看。第二步計算波峰或密部數量時，務必從波峰到波峰數「間隔數」而非點數，相鄰密到疏只算 0.5 λ。第三步比大小時抓源頭：介質不變就鎖定 v，再反推 f 與 λ 成反比；波源不變就鎖定 f，再順推 v 與 λ 成正比。</td><td>常有學生把振幅當成波長的一部分，或把「波形圖上下拉高」誤讀成頻率變快。記住上下拉高只代表振幅與響度增加；左右變擠、單位時間內擠進更多完整波，才代表頻率與音調升高；波形輪廓形狀本身則反映音色。</td></tr><tr><th scope="row">題目詢問各種生活樂器、水瓶、弦線、吸管哨或敲打現象，要求判斷誰的音調比較高。</th><td>第一步先用筆圈出真正產生振動的物體：用嘴吹管或吹瓶，圈住「空氣柱」；用槌敲瓶或敲金屬片，圈住「容器與液體總質量」；撥弦圈住「有效振動弦長」。第二步逐一對照「輕、短、緊、細」四字訣：質量越輕、長度越短、張力越緊、線徑越細，每秒振動次數就越多。第三步若題幹同時改動兩個條件，判斷是否缺乏控制變因而無法單純結論。</td><td>最兇的雙胞胎陷阱就是「同一排不同水位玻璃杯」：用湯匙敲擊時，水位越高越重，音調越低；用嘴巴平吹杯口時，水位越高代表上方空氣柱越短，音調反而越高。兩者順序完全顛倒，動筆前務必先圈出動詞是「敲」還是「吹」。</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- Worked Reasoning + Pitfall Defense Radar (Balanced 2-Column Strip) -->
-  <div class="dual-strip">
-    <section class="work-card">
-      <h2><span class="sec-num">07</span>示範與推理</h2>
-      <p class="ex-prompt">聲速以 340 m/s 計，喊叫後 0.6 秒聽到牆面回聲，牆距多遠？</p>
-      <ol class="steps"><li><span class="recall-target">聲音先從人到牆，再由牆反射回來，因此總路程是牆距的兩倍。</span></li><li><span class="recall-target">總路程＝340×0.6＝204 m。</span></li><li><span class="recall-target">單程牆距＝204÷2＝102 m。</span></li></ol>
-    </section>
-    <section class="pitfall-card">
-      <h2><span class="sec-num">08</span>易錯避坑雷達</h2>
-      <p>聲音不能在真空中傳遞；越大聲不代表頻率越高。</p>
-      <p class="supp-tip"><strong>【防呆驗算檢核】</strong>若直接答 204 m 就把來回距離當單程；實際聲速還會隨介質與溫度改變。</p>
-
-    </section>
-  </div>
-
-  <!-- Authentic 5-Step Exam Practice (Core Units) OR CAP Pattern Variation (Supplements) -->
-  <section class="full-section">
-    <h2><span class="sec-num">09</span>實戰典範例題與五步階梯詳解</h2>
-    <div class="exam-worked-box">
-      <p class="exam-worked-stem">【會考繩波經典圖意改編】橫波質點瞬時運動方向判讀與波速計算：一連續週期橫波沿水平拉緊的彈性繩「向右（＋x 方向）」傳播。某瞬間觀察繩上依序有 A（位於波峰）、B（位於平衡位置，在波峰 A 右側的下坡段）、C（位於相鄰波谷）三個標記點。已知此時波峰 A 到相鄰波谷 C 的「水平距離」為 15 cm，波峰至波谷的「垂直高度差」為 8 cm，且繩上任一標記點每分鐘皆完成 120 次完整上下振動。請問在該瞬間「標記點 B 下一瞬間的運動方向」、「此繩波的振幅」與「波速 v」依序為何？</p>
-      <ul class="exam-worked-opts"><li><strong>(A)</strong> 標記點 B 向上運動、振幅為 4 cm、波速為 60 cm/s</li><li><strong>(B)</strong> 標記點 B 向下運動、振幅為 4 cm、波速為 60 cm/s</li><li><strong>(C)</strong> 標記點 B 向上運動、振幅為 8 cm、波速為 30 cm/s</li><li><strong>(D)</strong> 標記點 B 向右隨波前進、振幅為 4 cm、波速為 3,600 cm/s</li></ul>
-      <details class="answer-panel">
-        <summary>✓ 正確答案（A）· 展開五步階梯詳解</summary>
-        <div class="answer-body">
-          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】鎖定四大關鍵條件：① 橫波向右傳播，A 在波峰、B 在 A 右側平衡位置（下坡處）、C 在相鄰波谷；② A 到 C 水平距離（半個波長）＝ 15 cm；③ 波峰至波谷垂直高度差（兩倍振幅）＝ 8 cm；④ 每分鐘（60 秒）振動 120 次。目標求 B 點下一刻方向、振幅與波速。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱波動特徵與波速公式（Ka-IV-1）：① 橫波介質振動方向垂直於波傳播方向，用「波形微移法」將波形往右微移即可看出質點位移方向；② 振幅 R ＝ 垂直峰谷總高 ÷ 2；③ 波長 λ ＝ 相鄰波峰至波谷水平距離 × 2；④ 頻率 f ＝ 振動次數 ÷ 秒數（Hz），波速 v ＝ f × λ。</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
-1. 判讀標記點 B 下一瞬間運動方向：因為波向右傳播，B 點左方的波峰 A 下一瞬間會向右傳遞過來取代 B 的水平位置，將波形往右微移一小段，可見平衡位置上的 B 點必須「向上運動」以迎接波峰。
-2. 求繩波振幅 R：波峰到波谷包含上下兩個振幅，故 R ＝ 8 cm ÷ 2 ＝ 4 cm。
-3. 求完整波長 λ 與頻率 f：相鄰波峰 A 到相鄰波谷 C 的水平距離為 0.5 λ ＝ 15 cm，故完整波長 λ ＝ 15 × 2 ＝ 30 cm；每 60 秒振動 120 次，故頻率 f ＝ 120 ÷ 60 ＝ 2 Hz。
-4. 求波速 v：代入 v ＝ f × λ ＝ 2 Hz × 30 cm ＝ 60 cm/s，完全吻合選項 (A)。</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
-• 選項 (B) 錯誤：看到 B 位於「下坡段」就直覺誤判 B 向下動（若波向左傳 B 才會向下動；向右傳時背風面下坡點一律向上抬升）。
-• 選項 (C) 錯誤：同時掉入兩大尺寸陷阱——把峰谷垂直差 8 cm 直接當振幅（未除以 2），又把半波長 15 cm 直接當波長算得 2 × 15 ＝ 30 cm/s。
-• 選項 (D) 錯誤：誤以為繩子介質 B 會跟著波一起「向右前進」（違反波只傳能量不傳介質鐵律），且算頻率時忘記把每分鐘 120 次除以 60 秒，誤算成 120 × 30 ＝ 3,600 cm/s。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】康軒版與翰林版提供一個超快口訣判讀橫波質點方向：「逆著波前進方向看過去（往波源看），看到波峰就往上動、看到波谷就往下動！」本題波向右傳，站在 B 點往左（波源方向）看正是波峰 A，1 秒判定 B 必向上動！雙重驗證無誤。</li></ol>
-        </div>
-      </details>
-    </div>
-  </section>
-
-  <!-- Active Recall Self-Test + Myth Buster + Handwriting Lines + 1/3/7/14 Spaced Repetition -->
-  <section class="recall-section">
-    <h2><span class="sec-num">10</span>闔上筆記，試著回想（主動提取自測）</h2>
-    <ol class="questions">
-      <li>頻率增加，主要改變聲音哪項性質？<ul class="options"><li>A．音調變高</li><li>B．聲速必變快</li><li>C．音量必變大</li><li>D．不能傳播</li></ul></li><li>回聲 0.5 秒後傳回，聲速 340 m/s，牆距離約？<ul class="options"><li>A．85 m</li><li>B．170 m</li><li>C．340 m</li><li>D．680 m</li></ul></li>
-      <li><strong>費曼遷移任務：</strong>用橡皮筋比較張力不同的音調，說明控制哪些條件。</li>
-    </ol>
-    <div class="quick-myth-box">
-      <strong>⚡ 一句破迷思快問快答：</strong>同一條繩上波速固定，振動頻率加倍，波長如何變？<br>
-      <span class="quiet">思考提示：一秒內要容納兩倍的波峰。</span>
-    </div>
-    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
-    <details class="answer-panel">
-      <summary>參考解答與自評</summary>
-      <div class="answer-body">
-        <p><strong>第 1 題：</strong>A（音調變高）。音調主要由振動頻率決定，頻率越高音調越高。</p><p><strong>第 2 題：</strong>A（85 m）。0.5 秒是來回時間，單程距離 340×0.5÷2＝85 m。</p>
-        <p><strong>一句破迷思解答：</strong>波速等於頻率乘波長，頻率加倍時波長減半。振幅描述偏離平衡位置的程度，無法代替波長。</p>
-        <p><strong>進階自測參考：</strong>在氣溫 25°C 的無風環境下，一輛巡邏車以 14 m/s 等速率筆直駛向正前方高聳山壁並鳴按喇叭，駕駛在鳴笛後 3.0 秒聽到山壁反射的回聲。求：(1) 當時空氣聲速；(2) 按喇叭瞬間車子距山壁多少公尺？ ➔ (1) 空氣聲速 v＝331＋0.6×25＝331＋15＝346 m/s。(2) 在 3.0 秒內，聲波共走 346×3.0＝1038 m，巡邏車前進 14×3.0＝42 m；因「聲波路程＋車行路程＝按喇叭瞬間距離 d 的兩倍（2d）」，得 2d＝1038＋42＝1080 m，故按喇叭瞬間距山壁 d＝540 m（驗算：聽到回聲時距山壁 540−42＝498 m，聲波去程 540 m＋回程 498 m＝1038 m，1038÷346＝3.0 s 無誤）。</p>
-        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
-      </div>
-    </details>
+  <section class="recall-section" id="cap-prep">
+    <h2><span class="hn-sec">七</span>闔上筆記，試著回想<small>先寫，再看解答</small></h2>
+    <ol class="questions"><li>在同一空氣中，把聲音頻率從 200 赫變成 400 赫，波速與波長怎麼變？</li><li>頻率增加，主要改變聲音哪項性質？<ul class="options"><li>(A) 音調變高</li><li>(B) 聲速必變快</li><li>(C) 音量必變大</li><li>(D) 不能傳播</li></ul></li><li>回聲 0.5 秒後傳回，聲速 340 m/s，牆距離約？<ul class="options"><li>(A) 85 m</li><li>(B) 170 m</li><li>(C) 340 m</li><li>(D) 680 m</li></ul></li><li>教室在氣溫 15 ℃（聲速 340 公尺／秒）進行音叉聲波實驗。儀器在同一瞬時捕捉到波形分布：從第 1 個密部中心起算，沿波前進方向量至緊接著其後的第 4 個疏部中心，總距離恰好為 2.38 公尺。若此時將教室冷氣關閉使氣溫升至 30 ℃（聲速 349 公尺／秒），而音叉維持原振動頻率發聲，則聲音的頻率與波長將變為多少？<ul class="options"><li>(A) 頻率變為 513 赫茲，波長維持 0.68 公尺</li><li>(B) 頻率維持 500 赫茲，波長增為 0.698 公尺</li><li>(C) 頻率維持 429 赫茲，波長增為 0.814 公尺</li><li>(D) 頻率維持 500 赫茲，波長減為 0.662 公尺</li></ul></li><li>用橡皮筋比較張力不同的音調，說明控制哪些條件。<span class="quiet">（開放題，寫完請說明用了哪一條重點）</span></li></ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="sr-bar">
-      <span><strong>科學間隔複習追蹤（1 / 3 / 7 / 14 天）</strong> <small class="quiet screen-only" id="sr-status"></small></span>
-      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      <span>隔幾天再想一次，記得更久 <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="間隔複習紀錄">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> 第 1 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> 第 3 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> 第 7 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> 第 14 天</label>
       </div>
-      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ 第 1 天</span><span>□ 第 3 天</span><span>□ 第 7 天</span><span>□ 第 14 天</span></div>
     </div>
+    <details class="answer-panel">
+      <summary>參考解答</summary>
+      <ol class="answer-body"><li value="1">空氣條件相同，波速不變；頻率變 2 倍，波長就變成一半。</li><li value="2"><strong>(A)</strong>　音調主要由振動頻率決定，頻率越高音調越高。</li><li value="3"><strong>(A)</strong>　0.5 秒是來回時間，單程距離 340×0.5÷2＝85 m。</li><li value="4"><strong>(B)</strong>　先數清楚距離內包含幾個波長：第 1 個密部到第 4 個密部之間有 3 個完整波長，緊接着其後的第 4 個疏部還要再多出半個波長，總計 3.5 個波長。由總長求 15 ℃ 時的原始波長：λ ＝ 2.38 ÷ 3.5 ＝ 0.68 公尺。接著利用 v ＝ f × λ 求出音叉頻率：f ＝ 340 ÷ 0.68 ＝ 500 赫茲。判斷氣溫升至 30 ℃ 時哪個物理量不變：頻率只由音叉本身振動決定，因此仍維持 500 赫茲；聲速升為 331 ＋ 0.6 × 30 ＝ 349 公尺／秒。重算升溫後的新波長：λ&#39; ＝ 349 ÷ 500 ＝ 0.698 公尺，對照選項可知正確答案為 (B)。<br><span class="quiet">留意：考題凡是寫「第 1 個密部到第 N 個疏部」，最容易犯的錯是直接把 N − 1 當成波長數。動手在草稿紙畫出「密—疏—密—疏」的小弧線一格格數完再除，並提醒自己「換溫度只改速度與波長，絕不改音叉頻率」。</span></li></ol>
+    </details>
   </section>
 
-  <!-- Official 108 Curriculum Citations & Links -->
   <footer>
-    <p><strong>課綱依據</strong>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf" target="_blank" rel="noopener">十二年國教自然科學課程綱要</a>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=32" target="_blank" rel="noopener">Ka-IV-1（PDF 32 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=32" target="_blank" rel="noopener">Ka-IV-5（PDF 32 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=25" target="_blank" rel="noopener">tr-IV-1（PDF 25 頁）</a></p>
-
-    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/cooc" target="_blank" rel="noopener">均一｜酷課雲學科專區</a> · 知行學院學霸講義 A4 主版（A3 版等比放大 141%）</p>
-    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/physics-2">聲音與波動</a></p>
+    <p>課綱依據　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf" target="_blank" rel="noopener">十二年國教自然科學課程綱要</a>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=32" target="_blank" rel="noopener">Ka-IV-1（第 32 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=32" target="_blank" rel="noopener">Ka-IV-5（第 32 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf#page=25" target="_blank" rel="noopener">tr-IV-1（第 25 頁）</a></p>
+    <p>延伸閱讀　<a href="https://www.junyiacademy.org/topics/cooc" target="_blank" rel="noopener">均一｜酷課雲學科專區</a></p>
+    <p class="note-links screen-only">互動課程　<a href="../../#/lesson/physics-2">聲音與波動</a></p>
   </footer>
 </article>
   <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">

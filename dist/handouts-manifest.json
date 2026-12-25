@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-24",
+  "generatedAt": "2026-12-25",
   "files": [
     {
       "unitId": "math-1",
@@ -7,9 +7,9 @@
       "grade": 7,
       "term": 1,
       "subject": "math",
-      "path": "downloads/handouts/math-1.pdf",
-      "bytes": 301002,
-      "pages": 3
+      "path": "notes/pdf/math-1.pdf",
+      "bytes": 431877,
+      "pages": 4
     },
     {
       "unitId": "math-2",
@@ -17,9 +17,9 @@
       "grade": 7,
       "term": 1,
       "subject": "math",
-      "path": "downloads/handouts/math-2.pdf",
-      "bytes": 267619,
-      "pages": 3
+      "path": "notes/pdf/math-2.pdf",
+      "bytes": 437494,
+      "pages": 4
     },
     {
       "unitId": "math-3",
@@ -27,9 +27,9 @@
       "grade": 7,
       "term": 1,
       "subject": "math",
-      "path": "downloads/handouts/math-3.pdf",
-      "bytes": 240244,
-      "pages": 3
+      "path": "notes/pdf/math-3.pdf",
+      "bytes": 471487,
+      "pages": 4
     },
     {
       "unitId": "math-4",
@@ -37,9 +37,9 @@
       "grade": 7,
       "term": 1,
       "subject": "math",
-      "path": "downloads/handouts/math-4.pdf",
-      "bytes": 294772,
-      "pages": 3
+      "path": "notes/pdf/math-4.pdf",
+      "bytes": 472385,
+      "pages": 4
     },
     {
       "unitId": "math-5",
@@ -47,9 +47,9 @@
       "grade": 7,
       "term": 2,
       "subject": "math",
-      "path": "downloads/handouts/math-5.pdf",
-      "bytes": 222507,
-      "pages": 3
+      "path": "notes/pdf/math-5.pdf",
+      "bytes": 476228,
+      "pages": 5
     },
     {
       "unitId": "math-6",
@@ -57,9 +57,9 @@
       "grade": 7,
       "term": 2,
       "subject": "math",
-      "path": "downloads/handouts/math-6.pdf",
-      "bytes": 209633,
-      "pages": 3
+      "path": "notes/pdf/math-6.pdf",
+      "bytes": 473487,
+      "pages": 4
     },
     {
       "unitId": "math-7",
@@ -67,9 +67,9 @@
       "grade": 7,
       "term": 2,
       "subject": "math",
-      "path": "downloads/handouts/math-7.pdf",
-      "bytes": 226091,
-      "pages": 3
+      "path": "notes/pdf/math-7.pdf",
+      "bytes": 471541,
+      "pages": 4
     },
     {
       "unitId": "math-8",
@@ -77,9 +77,9 @@
       "grade": 7,
       "term": 2,
       "subject": "math",
-      "path": "downloads/handouts/math-8.pdf",
-      "bytes": 280919,
-      "pages": 3
+      "path": "notes/pdf/math-8.pdf",
+      "bytes": 480763,
+      "pages": 4
     },
     {
       "unitId": "math-9",
@@ -87,9 +87,9 @@
       "grade": 8,
       "term": 1,
       "subject": "math",
-      "path": "downloads/handouts/math-9.pdf",
-      "bytes": 273814,
-      "pages": 3
+      "path": "notes/pdf/math-9.pdf",
+      "bytes": 423175,
+      "pages": 4
     },
     {
       "unitId": "math-10",
@@ -97,9 +97,9 @@
       "grade": 8,
       "term": 1,
       "subject": "math",
-      "path": "downloads/handouts/math-10.pdf",
-      "bytes": 278669,
-      "pages": 3
+      "path": "notes/pdf/math-10.pdf",
+      "bytes": 450333,
+      "pages": 4
     },
     {
       "unitId": "math-11",
@@ -107,9 +107,9 @@
       "grade": 8,
       "term": 1,
       "subject": "math",
-      "path": "downloads/handouts/math-11.pdf",
-      "bytes": 282571,
-      "pages": 3
+      "path": "notes/pdf/math-11.pdf",
+      "bytes": 421441,
+      "pages": 4
     },
     {
       "unitId": "math-12",
@@ -117,9 +117,9 @@
       "grade": 8,
       "term": 1,
       "subject": "math",
-      "path": "downloads/handouts/math-12.pdf",
-      "bytes": 287130,
-      "pages": 3
+      "path": "notes/pdf/math-12.pdf",
+      "bytes": 430982,
+      "pages": 4
     },
     {
       "unitId": "math-13",
@@ -127,9 +127,9 @@
       "grade": 8,
       "term": 2,
       "subject": "math",
-      "path": "downloads/handouts/math-13.pdf",
-      "bytes": 310276,
-      "pages": 3
+      "path": "notes/pdf/math-13.pdf",
+      "bytes": 481534,
+      "pages": 4
     },
     {
       "unitId": "math-14",
@@ -137,9 +137,9 @@
       "grade": 8,
       "term": 2,
       "subject": "math",
-      "path": "downloads/handouts/math-14.pdf",
-      "bytes": 223331,
-      "pages": 3
+      "path": "notes/pdf/math-14.pdf",
+      "bytes": 443964,
+      "pages": 4
     },
     {
       "unitId": "math-15",
@@ -147,9 +147,9 @@
       "grade": 8,
       "term": 2,
       "subject": "math",
-      "path": "downloads/handouts/math-15.pdf",
-      "bytes": 286461,
-      "pages": 3
+      "path": "notes/pdf/math-15.pdf",
+      "bytes": 438429,
+      "pages": 4
     },
     {
       "unitId": "math-16",
@@ -157,9 +157,9 @@
       "grade": 9,
       "term": 1,
       "subject": "math",
-      "path": "downloads/handouts/math-16.pdf",
-      "bytes": 296242,
-      "pages": 3
+      "path": "notes/pdf/math-16.pdf",
+      "bytes": 453926,
+      "pages": 4
     },
     {
       "unitId": "math-17",
@@ -167,9 +167,9 @@
       "grade": 9,
       "term": 1,
       "subject": "math",
-      "path": "downloads/handouts/math-17.pdf",
-      "bytes": 264145,
-      "pages": 3
+      "path": "notes/pdf/math-17.pdf",
+      "bytes": 417588,
+      "pages": 4
     },
     {
       "unitId": "math-18",
@@ -177,9 +177,9 @@
       "grade": 9,
       "term": 2,
       "subject": "math",
-      "path": "downloads/handouts/math-18.pdf",
-      "bytes": 222872,
-      "pages": 3
+      "path": "notes/pdf/math-18.pdf",
+      "bytes": 463151,
+      "pages": 4
     },
     {
       "unitId": "math-19",
@@ -187,9 +187,9 @@
       "grade": 9,
       "term": 2,
       "subject": "math",
-      "path": "downloads/handouts/math-19.pdf",
-      "bytes": 258279,
-      "pages": 3
+      "path": "notes/pdf/math-19.pdf",
+      "bytes": 539671,
+      "pages": 5
     },
     {
       "unitId": "chinese-1",
@@ -197,9 +197,9 @@
       "grade": 7,
       "term": 1,
       "subject": "chinese",
-      "path": "downloads/handouts/chinese-1.pdf",
-      "bytes": 391708,
-      "pages": 3
+      "path": "notes/pdf/chinese-1.pdf",
+      "bytes": 636093,
+      "pages": 4
     },
     {
       "unitId": "chinese-2",
@@ -207,9 +207,9 @@
       "grade": 7,
       "term": 2,
       "subject": "chinese",
-      "path": "downloads/handouts/chinese-2.pdf",
-      "bytes": 272298,
-      "pages": 3
+      "path": "notes/pdf/chinese-2.pdf",
+      "bytes": 643453,
+      "pages": 4
     },
     {
       "unitId": "chinese-3",
@@ -217,9 +217,9 @@
       "grade": 8,
       "term": 1,
       "subject": "chinese",
-      "path": "downloads/handouts/chinese-3.pdf",
-      "bytes": 243383,
-      "pages": 3
+      "path": "notes/pdf/chinese-3.pdf",
+      "bytes": 538273,
+      "pages": 5
     },
     {
       "unitId": "chinese-4",
@@ -227,9 +227,9 @@
       "grade": 8,
       "term": 2,
       "subject": "chinese",
-      "path": "downloads/handouts/chinese-4.pdf",
-      "bytes": 251101,
-      "pages": 3
+      "path": "notes/pdf/chinese-4.pdf",
+      "bytes": 590533,
+      "pages": 4
     },
     {
       "unitId": "chinese-5",
@@ -237,9 +237,9 @@
       "grade": 9,
       "term": 1,
       "subject": "chinese",
-      "path": "downloads/handouts/chinese-5.pdf",
-      "bytes": 268512,
-      "pages": 3
+      "path": "notes/pdf/chinese-5.pdf",
+      "bytes": 663477,
+      "pages": 4
     },
     {
       "unitId": "chinese-6",
@@ -247,9 +247,9 @@
       "grade": 9,
       "term": 2,
       "subject": "chinese",
-      "path": "downloads/handouts/chinese-6.pdf",
-      "bytes": 280861,
-      "pages": 3
+      "path": "notes/pdf/chinese-6.pdf",
+      "bytes": 670422,
+      "pages": 5
     },
     {
       "unitId": "english-1",
@@ -257,9 +257,9 @@
       "grade": 7,
       "term": 1,
       "subject": "english",
-      "path": "downloads/handouts/english-1.pdf",
-      "bytes": 284938,
-      "pages": 3
+      "path": "notes/pdf/english-1.pdf",
+      "bytes": 443635,
+      "pages": 5
     },
     {
       "unitId": "english-2",
@@ -267,9 +267,9 @@
       "grade": 7,
       "term": 2,
       "subject": "english",
-      "path": "downloads/handouts/english-2.pdf",
-      "bytes": 223569,
-      "pages": 3
+      "path": "notes/pdf/english-2.pdf",
+      "bytes": 471492,
+      "pages": 5
     },
     {
       "unitId": "english-3",
@@ -277,9 +277,9 @@
       "grade": 8,
       "term": 1,
       "subject": "english",
-      "path": "downloads/handouts/english-3.pdf",
-      "bytes": 220700,
-      "pages": 3
+      "path": "notes/pdf/english-3.pdf",
+      "bytes": 454681,
+      "pages": 5
     },
     {
       "unitId": "english-4",
@@ -287,9 +287,9 @@
       "grade": 8,
       "term": 2,
       "subject": "english",
-      "path": "downloads/handouts/english-4.pdf",
-      "bytes": 213566,
-      "pages": 3
+      "path": "notes/pdf/english-4.pdf",
+      "bytes": 458407,
+      "pages": 5
     },
     {
       "unitId": "english-5",
@@ -297,9 +297,9 @@
       "grade": 9,
       "term": 1,
       "subject": "english",
-      "path": "downloads/handouts/english-5.pdf",
-      "bytes": 299562,
-      "pages": 3
+      "path": "notes/pdf/english-5.pdf",
+      "bytes": 462999,
+      "pages": 5
     },
     {
       "unitId": "english-6",
@@ -307,9 +307,9 @@
       "grade": 9,
       "term": 2,
       "subject": "english",
-      "path": "downloads/handouts/english-6.pdf",
-      "bytes": 316641,
-      "pages": 3
+      "path": "notes/pdf/english-6.pdf",
+      "bytes": 551572,
+      "pages": 4
     },
     {
       "unitId": "math-20",
@@ -317,9 +317,9 @@
       "grade": 9,
       "term": 1,
       "subject": "math",
-      "path": "downloads/handouts/math-20.pdf",
-      "bytes": 202935,
-      "pages": 3
+      "path": "notes/pdf/math-20.pdf",
+      "bytes": 422940,
+      "pages": 5
     },
     {
       "unitId": "chinese-7",
@@ -327,9 +327,9 @@
       "grade": 7,
       "term": 1,
       "subject": "chinese",
-      "path": "downloads/handouts/chinese-7.pdf",
-      "bytes": 319242,
-      "pages": 3
+      "path": "notes/pdf/chinese-7.pdf",
+      "bytes": 546916,
+      "pages": 5
     },
     {
       "unitId": "chinese-8",
@@ -337,9 +337,9 @@
       "grade": 7,
       "term": 2,
       "subject": "chinese",
-      "path": "downloads/handouts/chinese-8.pdf",
-      "bytes": 357572,
-      "pages": 3
+      "path": "notes/pdf/chinese-8.pdf",
+      "bytes": 572585,
+      "pages": 5
     },
     {
       "unitId": "chinese-9",
@@ -347,9 +347,9 @@
       "grade": 8,
       "term": 1,
       "subject": "chinese",
-      "path": "downloads/handouts/chinese-9.pdf",
-      "bytes": 331804,
-      "pages": 3
+      "path": "notes/pdf/chinese-9.pdf",
+      "bytes": 581978,
+      "pages": 5
     },
     {
       "unitId": "chinese-10",
@@ -357,9 +357,9 @@
       "grade": 8,
       "term": 2,
       "subject": "chinese",
-      "path": "downloads/handouts/chinese-10.pdf",
-      "bytes": 298472,
-      "pages": 3
+      "path": "notes/pdf/chinese-10.pdf",
+      "bytes": 621203,
+      "pages": 5
     },
     {
       "unitId": "chinese-11",
@@ -367,9 +367,9 @@
       "grade": 9,
       "term": 1,
       "subject": "chinese",
-      "path": "downloads/handouts/chinese-11.pdf",
-      "bytes": 317370,
-      "pages": 3
+      "path": "notes/pdf/chinese-11.pdf",
+      "bytes": 734835,
+      "pages": 5
     },
     {
       "unitId": "chinese-12",
@@ -377,9 +377,9 @@
       "grade": 9,
       "term": 2,
       "subject": "chinese",
-      "path": "downloads/handouts/chinese-12.pdf",
-      "bytes": 362664,
-      "pages": 3
+      "path": "notes/pdf/chinese-12.pdf",
+      "bytes": 594130,
+      "pages": 5
     },
     {
       "unitId": "english-7",
@@ -387,9 +387,9 @@
       "grade": 7,
       "term": 1,
       "subject": "english",
-      "path": "downloads/handouts/english-7.pdf",
-      "bytes": 210224,
-      "pages": 3
+      "path": "notes/pdf/english-7.pdf",
+      "bytes": 464803,
+      "pages": 5
     },
     {
       "unitId": "english-8",
@@ -397,9 +397,9 @@
       "grade": 7,
       "term": 2,
       "subject": "english",
-      "path": "downloads/handouts/english-8.pdf",
-      "bytes": 212276,
-      "pages": 3
+      "path": "notes/pdf/english-8.pdf",
+      "bytes": 436353,
+      "pages": 4
     },
     {
       "unitId": "english-9",
@@ -407,9 +407,9 @@
       "grade": 8,
       "term": 1,
       "subject": "english",
-      "path": "downloads/handouts/english-9.pdf",
-      "bytes": 225139,
-      "pages": 3
+      "path": "notes/pdf/english-9.pdf",
+      "bytes": 463581,
+      "pages": 5
     },
     {
       "unitId": "english-10",
@@ -417,9 +417,9 @@
       "grade": 8,
       "term": 2,
       "subject": "english",
-      "path": "downloads/handouts/english-10.pdf",
-      "bytes": 217943,
-      "pages": 3
+      "path": "notes/pdf/english-10.pdf",
+      "bytes": 473676,
+      "pages": 5
     },
     {
       "unitId": "english-11",
@@ -427,9 +427,9 @@
       "grade": 9,
       "term": 1,
       "subject": "english",
-      "path": "downloads/handouts/english-11.pdf",
-      "bytes": 222301,
-      "pages": 3
+      "path": "notes/pdf/english-11.pdf",
+      "bytes": 449200,
+      "pages": 5
     },
     {
       "unitId": "english-12",
@@ -437,9 +437,9 @@
       "grade": 9,
       "term": 2,
       "subject": "english",
-      "path": "downloads/handouts/english-12.pdf",
-      "bytes": 206757,
-      "pages": 3
+      "path": "notes/pdf/english-12.pdf",
+      "bytes": 431313,
+      "pages": 4
     },
     {
       "unitId": "math-21",
@@ -447,9 +447,9 @@
       "grade": 7,
       "term": 2,
       "subject": "math",
-      "path": "downloads/handouts/math-21.pdf",
-      "bytes": 208744,
-      "pages": 3
+      "path": "notes/pdf/math-21.pdf",
+      "bytes": 427681,
+      "pages": 4
     },
     {
       "unitId": "math-22",
@@ -457,9 +457,9 @@
       "grade": 8,
       "term": 2,
       "subject": "math",
-      "path": "downloads/handouts/math-22.pdf",
-      "bytes": 241888,
-      "pages": 3
+      "path": "notes/pdf/math-22.pdf",
+      "bytes": 467089,
+      "pages": 4
     },
     {
       "unitId": "math-23",
@@ -467,9 +467,9 @@
       "grade": 8,
       "term": 2,
       "subject": "math",
-      "path": "downloads/handouts/math-23.pdf",
-      "bytes": 222330,
-      "pages": 3
+      "path": "notes/pdf/math-23.pdf",
+      "bytes": 419623,
+      "pages": 4
     },
     {
       "unitId": "math-24",
@@ -477,9 +477,9 @@
       "grade": 8,
       "term": 2,
       "subject": "math",
-      "path": "downloads/handouts/math-24.pdf",
-      "bytes": 215187,
-      "pages": 3
+      "path": "notes/pdf/math-24.pdf",
+      "bytes": 400813,
+      "pages": 4
     },
     {
       "unitId": "math-25",
@@ -487,9 +487,9 @@
       "grade": 9,
       "term": 1,
       "subject": "math",
-      "path": "downloads/handouts/math-25.pdf",
-      "bytes": 297502,
-      "pages": 3
+      "path": "notes/pdf/math-25.pdf",
+      "bytes": 418437,
+      "pages": 4
     },
     {
       "unitId": "math-26",
@@ -497,9 +497,9 @@
       "grade": 9,
       "term": 2,
       "subject": "math",
-      "path": "downloads/handouts/math-26.pdf",
-      "bytes": 252451,
-      "pages": 3
+      "path": "notes/pdf/math-26.pdf",
+      "bytes": 471828,
+      "pages": 4
     },
     {
       "unitId": "math-27",
@@ -507,9 +507,9 @@
       "grade": 9,
       "term": 2,
       "subject": "math",
-      "path": "downloads/handouts/math-27.pdf",
-      "bytes": 304021,
-      "pages": 3
+      "path": "notes/pdf/math-27.pdf",
+      "bytes": 492833,
+      "pages": 4
     },
     {
       "unitId": "chinese-13",
@@ -517,9 +517,9 @@
       "grade": 8,
       "term": 1,
       "subject": "chinese",
-      "path": "downloads/handouts/chinese-13.pdf",
-      "bytes": 322033,
-      "pages": 3
+      "path": "notes/pdf/chinese-13.pdf",
+      "bytes": 685979,
+      "pages": 5
     },
     {
       "unitId": "chinese-14",
@@ -527,9 +527,9 @@
       "grade": 8,
       "term": 2,
       "subject": "chinese",
-      "path": "downloads/handouts/chinese-14.pdf",
-      "bytes": 334582,
-      "pages": 3
+      "path": "notes/pdf/chinese-14.pdf",
+      "bytes": 727975,
+      "pages": 5
     },
     {
       "unitId": "chinese-15",
@@ -537,9 +537,9 @@
       "grade": 9,
       "term": 1,
       "subject": "chinese",
-      "path": "downloads/handouts/chinese-15.pdf",
-      "bytes": 339411,
-      "pages": 3
+      "path": "notes/pdf/chinese-15.pdf",
+      "bytes": 750832,
+      "pages": 4
     },
     {
       "unitId": "chinese-16",
@@ -547,9 +547,9 @@
       "grade": 9,
       "term": 2,
       "subject": "chinese",
-      "path": "downloads/handouts/chinese-16.pdf",
-      "bytes": 310540,
-      "pages": 3
+      "path": "notes/pdf/chinese-16.pdf",
+      "bytes": 702937,
+      "pages": 4
     },
     {
       "unitId": "english-13",
@@ -557,9 +557,9 @@
       "grade": 7,
       "term": 2,
       "subject": "english",
-      "path": "downloads/handouts/english-13.pdf",
-      "bytes": 288220,
-      "pages": 3
+      "path": "notes/pdf/english-13.pdf",
+      "bytes": 491486,
+      "pages": 5
     },
     {
       "unitId": "english-14",
@@ -567,9 +567,9 @@
       "grade": 8,
       "term": 1,
       "subject": "english",
-      "path": "downloads/handouts/english-14.pdf",
-      "bytes": 222016,
-      "pages": 3
+      "path": "notes/pdf/english-14.pdf",
+      "bytes": 465419,
+      "pages": 5
     },
     {
       "unitId": "english-15",
@@ -577,9 +577,9 @@
       "grade": 9,
       "term": 1,
       "subject": "english",
-      "path": "downloads/handouts/english-15.pdf",
-      "bytes": 213571,
-      "pages": 3
+      "path": "notes/pdf/english-15.pdf",
+      "bytes": 417797,
+      "pages": 5
     },
     {
       "unitId": "english-16",
@@ -587,9 +587,9 @@
       "grade": 9,
       "term": 2,
       "subject": "english",
-      "path": "downloads/handouts/english-16.pdf",
-      "bytes": 251124,
-      "pages": 3
+      "path": "notes/pdf/english-16.pdf",
+      "bytes": 586605,
+      "pages": 5
     },
     {
       "unitId": "biology-1",
@@ -597,9 +597,9 @@
       "grade": 7,
       "term": 1,
       "subject": "biology",
-      "path": "downloads/handouts/biology-1.pdf",
-      "bytes": 310221,
-      "pages": 3
+      "path": "notes/pdf/biology-1.pdf",
+      "bytes": 555215,
+      "pages": 4
     },
     {
       "unitId": "biology-2",
@@ -607,9 +607,9 @@
       "grade": 7,
       "term": 1,
       "subject": "biology",
-      "path": "downloads/handouts/biology-2.pdf",
-      "bytes": 343865,
-      "pages": 3
+      "path": "notes/pdf/biology-2.pdf",
+      "bytes": 607541,
+      "pages": 5
     },
     {
       "unitId": "biology-3",
@@ -617,9 +617,9 @@
       "grade": 7,
       "term": 1,
       "subject": "biology",
-      "path": "downloads/handouts/biology-3.pdf",
-      "bytes": 326165,
-      "pages": 3
+      "path": "notes/pdf/biology-3.pdf",
+      "bytes": 591940,
+      "pages": 4
     },
     {
       "unitId": "biology-4",
@@ -627,9 +627,9 @@
       "grade": 7,
       "term": 2,
       "subject": "biology",
-      "path": "downloads/handouts/biology-4.pdf",
-      "bytes": 337688,
-      "pages": 3
+      "path": "notes/pdf/biology-4.pdf",
+      "bytes": 615890,
+      "pages": 5
     },
     {
       "unitId": "biology-5",
@@ -637,9 +637,9 @@
       "grade": 7,
       "term": 2,
       "subject": "biology",
-      "path": "downloads/handouts/biology-5.pdf",
-      "bytes": 321033,
-      "pages": 3
+      "path": "notes/pdf/biology-5.pdf",
+      "bytes": 557959,
+      "pages": 5
     },
     {
       "unitId": "biology-6",
@@ -647,9 +647,9 @@
       "grade": 7,
       "term": 2,
       "subject": "biology",
-      "path": "downloads/handouts/biology-6.pdf",
-      "bytes": 342964,
-      "pages": 3
+      "path": "notes/pdf/biology-6.pdf",
+      "bytes": 634464,
+      "pages": 5
     },
     {
       "unitId": "physics-1",
@@ -657,9 +657,9 @@
       "grade": 8,
       "term": 1,
       "subject": "physics",
-      "path": "downloads/handouts/physics-1.pdf",
-      "bytes": 242992,
-      "pages": 3
+      "path": "notes/pdf/physics-1.pdf",
+      "bytes": 508897,
+      "pages": 4
     },
     {
       "unitId": "physics-2",
@@ -667,9 +667,9 @@
       "grade": 8,
       "term": 1,
       "subject": "physics",
-      "path": "downloads/handouts/physics-2.pdf",
-      "bytes": 306710,
-      "pages": 3
+      "path": "notes/pdf/physics-2.pdf",
+      "bytes": 572159,
+      "pages": 4
     },
     {
       "unitId": "physics-3",
@@ -677,9 +677,9 @@
       "grade": 8,
       "term": 1,
       "subject": "physics",
-      "path": "downloads/handouts/physics-3.pdf",
-      "bytes": 283969,
-      "pages": 3
+      "path": "notes/pdf/physics-3.pdf",
+      "bytes": 517075,
+      "pages": 4
     },
     {
       "unitId": "physics-4",
@@ -687,9 +687,9 @@
       "grade": 8,
       "term": 2,
       "subject": "physics",
-      "path": "downloads/handouts/physics-4.pdf",
-      "bytes": 225717,
-      "pages": 3
+      "path": "notes/pdf/physics-4.pdf",
+      "bytes": 542862,
+      "pages": 4
     },
     {
       "unitId": "physics-5",
@@ -697,9 +697,9 @@
       "grade": 9,
       "term": 1,
       "subject": "physics",
-      "path": "downloads/handouts/physics-5.pdf",
-      "bytes": 311328,
-      "pages": 3
+      "path": "notes/pdf/physics-5.pdf",
+      "bytes": 492250,
+      "pages": 4
     },
     {
       "unitId": "physics-6",
@@ -707,9 +707,9 @@
       "grade": 9,
       "term": 1,
       "subject": "physics",
-      "path": "downloads/handouts/physics-6.pdf",
-      "bytes": 304738,
-      "pages": 3
+      "path": "notes/pdf/physics-6.pdf",
+      "bytes": 503995,
+      "pages": 4
     },
     {
       "unitId": "physics-7",
@@ -717,9 +717,9 @@
       "grade": 9,
       "term": 2,
       "subject": "physics",
-      "path": "downloads/handouts/physics-7.pdf",
-      "bytes": 288948,
-      "pages": 3
+      "path": "notes/pdf/physics-7.pdf",
+      "bytes": 529664,
+      "pages": 4
     },
     {
       "unitId": "chemistry-1",
@@ -727,9 +727,9 @@
       "grade": 8,
       "term": 1,
       "subject": "chemistry",
-      "path": "downloads/handouts/chemistry-1.pdf",
-      "bytes": 243569,
-      "pages": 3
+      "path": "notes/pdf/chemistry-1.pdf",
+      "bytes": 429680,
+      "pages": 4
     },
     {
       "unitId": "chemistry-2",
@@ -737,8 +737,8 @@
       "grade": 8,
       "term": 1,
       "subject": "chemistry",
-      "path": "downloads/handouts/chemistry-2.pdf",
-      "bytes": 306156,
+      "path": "notes/pdf/chemistry-2.pdf",
+      "bytes": 418563,
       "pages": 3
     },
     {
@@ -747,8 +747,8 @@
       "grade": 8,
       "term": 2,
       "subject": "chemistry",
-      "path": "downloads/handouts/chemistry-3.pdf",
-      "bytes": 292191,
+      "path": "notes/pdf/chemistry-3.pdf",
+      "bytes": 400078,
       "pages": 3
     },
     {
@@ -757,9 +757,9 @@
       "grade": 8,
       "term": 2,
       "subject": "chemistry",
-      "path": "downloads/handouts/chemistry-4.pdf",
-      "bytes": 320050,
-      "pages": 3
+      "path": "notes/pdf/chemistry-4.pdf",
+      "bytes": 389013,
+      "pages": 4
     },
     {
       "unitId": "chemistry-5",
@@ -767,8 +767,8 @@
       "grade": 8,
       "term": 2,
       "subject": "chemistry",
-      "path": "downloads/handouts/chemistry-5.pdf",
-      "bytes": 310476,
+      "path": "notes/pdf/chemistry-5.pdf",
+      "bytes": 438409,
       "pages": 3
     },
     {
@@ -777,8 +777,8 @@
       "grade": 9,
       "term": 2,
       "subject": "chemistry",
-      "path": "downloads/handouts/chemistry-6.pdf",
-      "bytes": 356973,
+      "path": "notes/pdf/chemistry-6.pdf",
+      "bytes": 488429,
       "pages": 3
     },
     {
@@ -787,8 +787,8 @@
       "grade": 9,
       "term": 1,
       "subject": "earth",
-      "path": "downloads/handouts/earth-1.pdf",
-      "bytes": 344753,
+      "path": "notes/pdf/earth-1.pdf",
+      "bytes": 445673,
       "pages": 3
     },
     {
@@ -797,9 +797,9 @@
       "grade": 9,
       "term": 1,
       "subject": "earth",
-      "path": "downloads/handouts/earth-2.pdf",
-      "bytes": 272051,
-      "pages": 3
+      "path": "notes/pdf/earth-2.pdf",
+      "bytes": 452637,
+      "pages": 4
     },
     {
       "unitId": "earth-3",
@@ -807,9 +807,9 @@
       "grade": 9,
       "term": 1,
       "subject": "earth",
-      "path": "downloads/handouts/earth-3.pdf",
-      "bytes": 260612,
-      "pages": 3
+      "path": "notes/pdf/earth-3.pdf",
+      "bytes": 596370,
+      "pages": 5
     },
     {
       "unitId": "earth-4",
@@ -817,9 +817,9 @@
       "grade": 9,
       "term": 2,
       "subject": "earth",
-      "path": "downloads/handouts/earth-4.pdf",
-      "bytes": 237336,
-      "pages": 3
+      "path": "notes/pdf/earth-4.pdf",
+      "bytes": 557976,
+      "pages": 5
     },
     {
       "unitId": "earth-5",
@@ -827,8 +827,8 @@
       "grade": 9,
       "term": 2,
       "subject": "earth",
-      "path": "downloads/handouts/earth-5.pdf",
-      "bytes": 236641,
+      "path": "notes/pdf/earth-5.pdf",
+      "bytes": 402010,
       "pages": 3
     },
     {
@@ -837,9 +837,9 @@
       "grade": 9,
       "term": 2,
       "subject": "earth",
-      "path": "downloads/handouts/earth-6.pdf",
-      "bytes": 371374,
-      "pages": 3
+      "path": "notes/pdf/earth-6.pdf",
+      "bytes": 520975,
+      "pages": 4
     },
     {
       "unitId": "biology-7",
@@ -847,9 +847,9 @@
       "grade": 7,
       "term": 1,
       "subject": "biology",
-      "path": "downloads/handouts/biology-7.pdf",
-      "bytes": 370253,
-      "pages": 3
+      "path": "notes/pdf/biology-7.pdf",
+      "bytes": 615289,
+      "pages": 5
     },
     {
       "unitId": "biology-8",
@@ -857,9 +857,9 @@
       "grade": 7,
       "term": 1,
       "subject": "biology",
-      "path": "downloads/handouts/biology-8.pdf",
-      "bytes": 299452,
-      "pages": 3
+      "path": "notes/pdf/biology-8.pdf",
+      "bytes": 601193,
+      "pages": 4
     },
     {
       "unitId": "biology-9",
@@ -867,9 +867,9 @@
       "grade": 7,
       "term": 2,
       "subject": "biology",
-      "path": "downloads/handouts/biology-9.pdf",
-      "bytes": 301283,
-      "pages": 3
+      "path": "notes/pdf/biology-9.pdf",
+      "bytes": 603145,
+      "pages": 4
     },
     {
       "unitId": "biology-10",
@@ -877,9 +877,9 @@
       "grade": 7,
       "term": 2,
       "subject": "biology",
-      "path": "downloads/handouts/biology-10.pdf",
-      "bytes": 237986,
-      "pages": 3
+      "path": "notes/pdf/biology-10.pdf",
+      "bytes": 559559,
+      "pages": 5
     },
     {
       "unitId": "biology-11",
@@ -887,9 +887,9 @@
       "grade": 7,
       "term": 2,
       "subject": "biology",
-      "path": "downloads/handouts/biology-11.pdf",
-      "bytes": 291290,
-      "pages": 3
+      "path": "notes/pdf/biology-11.pdf",
+      "bytes": 511263,
+      "pages": 4
     },
     {
       "unitId": "biology-12",
@@ -897,9 +897,9 @@
       "grade": 7,
       "term": 2,
       "subject": "biology",
-      "path": "downloads/handouts/biology-12.pdf",
-      "bytes": 312572,
-      "pages": 3
+      "path": "notes/pdf/biology-12.pdf",
+      "bytes": 719865,
+      "pages": 5
     },
     {
       "unitId": "physics-8",
@@ -907,9 +907,9 @@
       "grade": 8,
       "term": 1,
       "subject": "physics",
-      "path": "downloads/handouts/physics-8.pdf",
-      "bytes": 315944,
-      "pages": 3
+      "path": "notes/pdf/physics-8.pdf",
+      "bytes": 395122,
+      "pages": 4
     },
     {
       "unitId": "physics-9",
@@ -917,9 +917,9 @@
       "grade": 8,
       "term": 1,
       "subject": "physics",
-      "path": "downloads/handouts/physics-9.pdf",
-      "bytes": 326831,
-      "pages": 3
+      "path": "notes/pdf/physics-9.pdf",
+      "bytes": 431462,
+      "pages": 4
     },
     {
       "unitId": "physics-10",
@@ -927,9 +927,9 @@
       "grade": 8,
       "term": 2,
       "subject": "physics",
-      "path": "downloads/handouts/physics-10.pdf",
-      "bytes": 327315,
-      "pages": 3
+      "path": "notes/pdf/physics-10.pdf",
+      "bytes": 504683,
+      "pages": 4
     },
     {
       "unitId": "physics-11",
@@ -937,9 +937,9 @@
       "grade": 9,
       "term": 2,
       "subject": "physics",
-      "path": "downloads/handouts/physics-11.pdf",
-      "bytes": 284793,
-      "pages": 3
+      "path": "notes/pdf/physics-11.pdf",
+      "bytes": 558442,
+      "pages": 4
     },
     {
       "unitId": "physics-12",
@@ -947,9 +947,9 @@
       "grade": 9,
       "term": 2,
       "subject": "physics",
-      "path": "downloads/handouts/physics-12.pdf",
-      "bytes": 363278,
-      "pages": 3
+      "path": "notes/pdf/physics-12.pdf",
+      "bytes": 422075,
+      "pages": 4
     },
     {
       "unitId": "physics-13",
@@ -957,9 +957,9 @@
       "grade": 9,
       "term": 2,
       "subject": "physics",
-      "path": "downloads/handouts/physics-13.pdf",
-      "bytes": 257734,
-      "pages": 3
+      "path": "notes/pdf/physics-13.pdf",
+      "bytes": 405733,
+      "pages": 4
     },
     {
       "unitId": "chemistry-7",
@@ -967,9 +967,9 @@
       "grade": 8,
       "term": 2,
       "subject": "chemistry",
-      "path": "downloads/handouts/chemistry-7.pdf",
-      "bytes": 290569,
-      "pages": 3
+      "path": "notes/pdf/chemistry-7.pdf",
+      "bytes": 438004,
+      "pages": 4
     },
     {
       "unitId": "chemistry-8",
@@ -977,9 +977,9 @@
       "grade": 8,
       "term": 2,
       "subject": "chemistry",
-      "path": "downloads/handouts/chemistry-8.pdf",
-      "bytes": 378501,
-      "pages": 3
+      "path": "notes/pdf/chemistry-8.pdf",
+      "bytes": 436221,
+      "pages": 4
     },
     {
       "unitId": "chemistry-9",
@@ -987,9 +987,9 @@
       "grade": 8,
       "term": 2,
       "subject": "chemistry",
-      "path": "downloads/handouts/chemistry-9.pdf",
-      "bytes": 373575,
-      "pages": 3
+      "path": "notes/pdf/chemistry-9.pdf",
+      "bytes": 428025,
+      "pages": 4
     },
     {
       "unitId": "chemistry-10",
@@ -997,9 +997,9 @@
       "grade": 8,
       "term": 2,
       "subject": "chemistry",
-      "path": "downloads/handouts/chemistry-10.pdf",
-      "bytes": 298652,
-      "pages": 3
+      "path": "notes/pdf/chemistry-10.pdf",
+      "bytes": 475011,
+      "pages": 4
     },
     {
       "unitId": "chemistry-11",
@@ -1007,9 +1007,9 @@
       "grade": 9,
       "term": 2,
       "subject": "chemistry",
-      "path": "downloads/handouts/chemistry-11.pdf",
-      "bytes": 278567,
-      "pages": 3
+      "path": "notes/pdf/chemistry-11.pdf",
+      "bytes": 462246,
+      "pages": 4
     },
     {
       "unitId": "chemistry-12",
@@ -1017,9 +1017,9 @@
       "grade": 9,
       "term": 2,
       "subject": "chemistry",
-      "path": "downloads/handouts/chemistry-12.pdf",
-      "bytes": 312144,
-      "pages": 3
+      "path": "notes/pdf/chemistry-12.pdf",
+      "bytes": 474632,
+      "pages": 4
     },
     {
       "unitId": "earth-7",
@@ -1027,9 +1027,9 @@
       "grade": 9,
       "term": 1,
       "subject": "earth",
-      "path": "downloads/handouts/earth-7.pdf",
-      "bytes": 287914,
-      "pages": 3
+      "path": "notes/pdf/earth-7.pdf",
+      "bytes": 434546,
+      "pages": 4
     },
     {
       "unitId": "earth-8",
@@ -1037,9 +1037,9 @@
       "grade": 9,
       "term": 1,
       "subject": "earth",
-      "path": "downloads/handouts/earth-8.pdf",
-      "bytes": 354394,
-      "pages": 3
+      "path": "notes/pdf/earth-8.pdf",
+      "bytes": 437753,
+      "pages": 4
     },
     {
       "unitId": "earth-9",
@@ -1047,9 +1047,9 @@
       "grade": 9,
       "term": 1,
       "subject": "earth",
-      "path": "downloads/handouts/earth-9.pdf",
-      "bytes": 370864,
-      "pages": 3
+      "path": "notes/pdf/earth-9.pdf",
+      "bytes": 450797,
+      "pages": 4
     },
     {
       "unitId": "earth-10",
@@ -1057,9 +1057,9 @@
       "grade": 9,
       "term": 2,
       "subject": "earth",
-      "path": "downloads/handouts/earth-10.pdf",
-      "bytes": 347270,
-      "pages": 3
+      "path": "notes/pdf/earth-10.pdf",
+      "bytes": 395544,
+      "pages": 4
     },
     {
       "unitId": "biology-13",
@@ -1067,9 +1067,9 @@
       "grade": 7,
       "term": 2,
       "subject": "biology",
-      "path": "downloads/handouts/biology-13.pdf",
-      "bytes": 347569,
-      "pages": 3
+      "path": "notes/pdf/biology-13.pdf",
+      "bytes": 590043,
+      "pages": 5
     },
     {
       "unitId": "biology-14",
@@ -1077,9 +1077,9 @@
       "grade": 7,
       "term": 1,
       "subject": "biology",
-      "path": "downloads/handouts/biology-14.pdf",
-      "bytes": 286213,
-      "pages": 3
+      "path": "notes/pdf/biology-14.pdf",
+      "bytes": 553664,
+      "pages": 5
     },
     {
       "unitId": "physics-14",
@@ -1087,9 +1087,9 @@
       "grade": 8,
       "term": 1,
       "subject": "physics",
-      "path": "downloads/handouts/physics-14.pdf",
-      "bytes": 318505,
-      "pages": 3
+      "path": "notes/pdf/physics-14.pdf",
+      "bytes": 416950,
+      "pages": 4
     },
     {
       "unitId": "physics-15",
@@ -1097,9 +1097,9 @@
       "grade": 9,
       "term": 1,
       "subject": "physics",
-      "path": "downloads/handouts/physics-15.pdf",
-      "bytes": 307428,
-      "pages": 3
+      "path": "notes/pdf/physics-15.pdf",
+      "bytes": 408517,
+      "pages": 4
     },
     {
       "unitId": "chemistry-13",
@@ -1107,9 +1107,9 @@
       "grade": 8,
       "term": 1,
       "subject": "chemistry",
-      "path": "downloads/handouts/chemistry-13.pdf",
-      "bytes": 293763,
-      "pages": 3
+      "path": "notes/pdf/chemistry-13.pdf",
+      "bytes": 455548,
+      "pages": 4
     },
     {
       "unitId": "chemistry-14",
@@ -1117,8 +1117,8 @@
       "grade": 8,
       "term": 2,
       "subject": "chemistry",
-      "path": "downloads/handouts/chemistry-14.pdf",
-      "bytes": 304489,
+      "path": "notes/pdf/chemistry-14.pdf",
+      "bytes": 358006,
       "pages": 3
     },
     {
@@ -1127,9 +1127,9 @@
       "grade": 9,
       "term": 1,
       "subject": "earth",
-      "path": "downloads/handouts/earth-11.pdf",
-      "bytes": 363612,
-      "pages": 3
+      "path": "notes/pdf/earth-11.pdf",
+      "bytes": 446930,
+      "pages": 4
     },
     {
       "unitId": "earth-12",
@@ -1137,9 +1137,9 @@
       "grade": 9,
       "term": 2,
       "subject": "earth",
-      "path": "downloads/handouts/earth-12.pdf",
-      "bytes": 328074,
-      "pages": 3
+      "path": "notes/pdf/earth-12.pdf",
+      "bytes": 429115,
+      "pages": 4
     },
     {
       "unitId": "history-1",
@@ -1147,9 +1147,9 @@
       "grade": 7,
       "term": 1,
       "subject": "history",
-      "path": "downloads/handouts/history-1.pdf",
-      "bytes": 274903,
-      "pages": 3
+      "path": "notes/pdf/history-1.pdf",
+      "bytes": 468670,
+      "pages": 4
     },
     {
       "unitId": "history-2",
@@ -1157,9 +1157,9 @@
       "grade": 7,
       "term": 1,
       "subject": "history",
-      "path": "downloads/handouts/history-2.pdf",
-      "bytes": 278882,
-      "pages": 3
+      "path": "notes/pdf/history-2.pdf",
+      "bytes": 473037,
+      "pages": 4
     },
     {
       "unitId": "history-3",
@@ -1167,9 +1167,9 @@
       "grade": 7,
       "term": 2,
       "subject": "history",
-      "path": "downloads/handouts/history-3.pdf",
-      "bytes": 277397,
-      "pages": 3
+      "path": "notes/pdf/history-3.pdf",
+      "bytes": 485431,
+      "pages": 4
     },
     {
       "unitId": "history-4",
@@ -1177,9 +1177,9 @@
       "grade": 7,
       "term": 2,
       "subject": "history",
-      "path": "downloads/handouts/history-4.pdf",
-      "bytes": 262739,
-      "pages": 3
+      "path": "notes/pdf/history-4.pdf",
+      "bytes": 459639,
+      "pages": 4
     },
     {
       "unitId": "history-5",
@@ -1187,9 +1187,9 @@
       "grade": 8,
       "term": 1,
       "subject": "history",
-      "path": "downloads/handouts/history-5.pdf",
-      "bytes": 272675,
-      "pages": 3
+      "path": "notes/pdf/history-5.pdf",
+      "bytes": 484732,
+      "pages": 4
     },
     {
       "unitId": "history-6",
@@ -1197,8 +1197,8 @@
       "grade": 8,
       "term": 2,
       "subject": "history",
-      "path": "downloads/handouts/history-6.pdf",
-      "bytes": 271901,
+      "path": "notes/pdf/history-6.pdf",
+      "bytes": 482794,
       "pages": 3
     },
     {
@@ -1207,9 +1207,9 @@
       "grade": 9,
       "term": 1,
       "subject": "history",
-      "path": "downloads/handouts/history-7.pdf",
-      "bytes": 269158,
-      "pages": 3
+      "path": "notes/pdf/history-7.pdf",
+      "bytes": 492361,
+      "pages": 4
     },
     {
       "unitId": "history-8",
@@ -1217,8 +1217,8 @@
       "grade": 9,
       "term": 2,
       "subject": "history",
-      "path": "downloads/handouts/history-8.pdf",
-      "bytes": 276451,
+      "path": "notes/pdf/history-8.pdf",
+      "bytes": 474064,
       "pages": 3
     },
     {
@@ -1227,8 +1227,8 @@
       "grade": 7,
       "term": 1,
       "subject": "geography",
-      "path": "downloads/handouts/geography-1.pdf",
-      "bytes": 303184,
+      "path": "notes/pdf/geography-1.pdf",
+      "bytes": 358716,
       "pages": 3
     },
     {
@@ -1237,8 +1237,8 @@
       "grade": 7,
       "term": 1,
       "subject": "geography",
-      "path": "downloads/handouts/geography-2.pdf",
-      "bytes": 341577,
+      "path": "notes/pdf/geography-2.pdf",
+      "bytes": 511311,
       "pages": 3
     },
     {
@@ -1247,8 +1247,8 @@
       "grade": 7,
       "term": 2,
       "subject": "geography",
-      "path": "downloads/handouts/geography-3.pdf",
-      "bytes": 337505,
+      "path": "notes/pdf/geography-3.pdf",
+      "bytes": 431715,
       "pages": 3
     },
     {
@@ -1257,8 +1257,8 @@
       "grade": 8,
       "term": 1,
       "subject": "geography",
-      "path": "downloads/handouts/geography-4.pdf",
-      "bytes": 265899,
+      "path": "notes/pdf/geography-4.pdf",
+      "bytes": 480135,
       "pages": 3
     },
     {
@@ -1267,8 +1267,8 @@
       "grade": 8,
       "term": 2,
       "subject": "geography",
-      "path": "downloads/handouts/geography-5.pdf",
-      "bytes": 252548,
+      "path": "notes/pdf/geography-5.pdf",
+      "bytes": 498851,
       "pages": 3
     },
     {
@@ -1277,8 +1277,8 @@
       "grade": 9,
       "term": 1,
       "subject": "geography",
-      "path": "downloads/handouts/geography-6.pdf",
-      "bytes": 256576,
+      "path": "notes/pdf/geography-6.pdf",
+      "bytes": 487637,
       "pages": 3
     },
     {
@@ -1287,8 +1287,8 @@
       "grade": 9,
       "term": 2,
       "subject": "geography",
-      "path": "downloads/handouts/geography-7.pdf",
-      "bytes": 275451,
+      "path": "notes/pdf/geography-7.pdf",
+      "bytes": 510933,
       "pages": 3
     },
     {
@@ -1297,8 +1297,8 @@
       "grade": 7,
       "term": 1,
       "subject": "civics",
-      "path": "downloads/handouts/civics-1.pdf",
-      "bytes": 262619,
+      "path": "notes/pdf/civics-1.pdf",
+      "bytes": 483923,
       "pages": 3
     },
     {
@@ -1307,8 +1307,8 @@
       "grade": 7,
       "term": 2,
       "subject": "civics",
-      "path": "downloads/handouts/civics-2.pdf",
-      "bytes": 261109,
+      "path": "notes/pdf/civics-2.pdf",
+      "bytes": 463987,
       "pages": 3
     },
     {
@@ -1317,8 +1317,8 @@
       "grade": 8,
       "term": 1,
       "subject": "civics",
-      "path": "downloads/handouts/civics-3.pdf",
-      "bytes": 241038,
+      "path": "notes/pdf/civics-3.pdf",
+      "bytes": 428334,
       "pages": 3
     },
     {
@@ -1327,8 +1327,8 @@
       "grade": 8,
       "term": 2,
       "subject": "civics",
-      "path": "downloads/handouts/civics-4.pdf",
-      "bytes": 266830,
+      "path": "notes/pdf/civics-4.pdf",
+      "bytes": 441379,
       "pages": 3
     },
     {
@@ -1337,8 +1337,8 @@
       "grade": 9,
       "term": 1,
       "subject": "civics",
-      "path": "downloads/handouts/civics-5.pdf",
-      "bytes": 329896,
+      "path": "notes/pdf/civics-5.pdf",
+      "bytes": 400528,
       "pages": 3
     },
     {
@@ -1347,8 +1347,8 @@
       "grade": 9,
       "term": 2,
       "subject": "civics",
-      "path": "downloads/handouts/civics-6.pdf",
-      "bytes": 278527,
+      "path": "notes/pdf/civics-6.pdf",
+      "bytes": 509289,
       "pages": 3
     },
     {
@@ -1357,9 +1357,9 @@
       "grade": 7,
       "term": 1,
       "subject": "history",
-      "path": "downloads/handouts/history-9.pdf",
-      "bytes": 332043,
-      "pages": 3
+      "path": "notes/pdf/history-9.pdf",
+      "bytes": 504859,
+      "pages": 4
     },
     {
       "unitId": "history-10",
@@ -1367,8 +1367,8 @@
       "grade": 8,
       "term": 1,
       "subject": "history",
-      "path": "downloads/handouts/history-10.pdf",
-      "bytes": 398498,
+      "path": "notes/pdf/history-10.pdf",
+      "bytes": 479096,
       "pages": 3
     },
     {
@@ -1377,8 +1377,8 @@
       "grade": 8,
       "term": 2,
       "subject": "history",
-      "path": "downloads/handouts/history-11.pdf",
-      "bytes": 326205,
+      "path": "notes/pdf/history-11.pdf",
+      "bytes": 499763,
       "pages": 3
     },
     {
@@ -1387,8 +1387,8 @@
       "grade": 9,
       "term": 1,
       "subject": "history",
-      "path": "downloads/handouts/history-12.pdf",
-      "bytes": 300875,
+      "path": "notes/pdf/history-12.pdf",
+      "bytes": 471520,
       "pages": 3
     },
     {
@@ -1397,9 +1397,9 @@
       "grade": 7,
       "term": 1,
       "subject": "geography",
-      "path": "downloads/handouts/geography-8.pdf",
-      "bytes": 302884,
-      "pages": 3
+      "path": "notes/pdf/geography-8.pdf",
+      "bytes": 435243,
+      "pages": 4
     },
     {
       "unitId": "geography-9",
@@ -1407,8 +1407,8 @@
       "grade": 8,
       "term": 1,
       "subject": "geography",
-      "path": "downloads/handouts/geography-9.pdf",
-      "bytes": 308035,
+      "path": "notes/pdf/geography-9.pdf",
+      "bytes": 487995,
       "pages": 3
     },
     {
@@ -1417,9 +1417,9 @@
       "grade": 9,
       "term": 1,
       "subject": "geography",
-      "path": "downloads/handouts/geography-10.pdf",
-      "bytes": 333310,
-      "pages": 3
+      "path": "notes/pdf/geography-10.pdf",
+      "bytes": 503073,
+      "pages": 4
     },
     {
       "unitId": "civics-7",
@@ -1427,9 +1427,9 @@
       "grade": 7,
       "term": 1,
       "subject": "civics",
-      "path": "downloads/handouts/civics-7.pdf",
-      "bytes": 307501,
-      "pages": 3
+      "path": "notes/pdf/civics-7.pdf",
+      "bytes": 482622,
+      "pages": 4
     },
     {
       "unitId": "civics-8",
@@ -1437,8 +1437,8 @@
       "grade": 8,
       "term": 2,
       "subject": "civics",
-      "path": "downloads/handouts/civics-8.pdf",
-      "bytes": 288516,
+      "path": "notes/pdf/civics-8.pdf",
+      "bytes": 447836,
       "pages": 3
     },
     {
@@ -1447,9 +1447,9 @@
       "grade": 9,
       "term": 1,
       "subject": "civics",
-      "path": "downloads/handouts/civics-9.pdf",
-      "bytes": 313304,
-      "pages": 3
+      "path": "notes/pdf/civics-9.pdf",
+      "bytes": 441196,
+      "pages": 4
     },
     {
       "unitId": "history-13",
@@ -1457,8 +1457,8 @@
       "grade": 7,
       "term": 2,
       "subject": "history",
-      "path": "downloads/handouts/history-13.pdf",
-      "bytes": 407163,
+      "path": "notes/pdf/history-13.pdf",
+      "bytes": 488567,
       "pages": 3
     },
     {
@@ -1467,8 +1467,8 @@
       "grade": 8,
       "term": 2,
       "subject": "history",
-      "path": "downloads/handouts/history-14.pdf",
-      "bytes": 322771,
+      "path": "notes/pdf/history-14.pdf",
+      "bytes": 467504,
       "pages": 3
     },
     {
@@ -1477,8 +1477,8 @@
       "grade": 9,
       "term": 2,
       "subject": "history",
-      "path": "downloads/handouts/history-15.pdf",
-      "bytes": 335641,
+      "path": "notes/pdf/history-15.pdf",
+      "bytes": 481980,
       "pages": 3
     },
     {
@@ -1487,9 +1487,9 @@
       "grade": 7,
       "term": 2,
       "subject": "geography",
-      "path": "downloads/handouts/geography-11.pdf",
-      "bytes": 332162,
-      "pages": 3
+      "path": "notes/pdf/geography-11.pdf",
+      "bytes": 513054,
+      "pages": 4
     },
     {
       "unitId": "geography-12",
@@ -1497,9 +1497,9 @@
       "grade": 8,
       "term": 2,
       "subject": "geography",
-      "path": "downloads/handouts/geography-12.pdf",
-      "bytes": 341136,
-      "pages": 3
+      "path": "notes/pdf/geography-12.pdf",
+      "bytes": 535766,
+      "pages": 4
     },
     {
       "unitId": "geography-13",
@@ -1507,8 +1507,8 @@
       "grade": 9,
       "term": 1,
       "subject": "geography",
-      "path": "downloads/handouts/geography-13.pdf",
-      "bytes": 343552,
+      "path": "notes/pdf/geography-13.pdf",
+      "bytes": 470127,
       "pages": 3
     },
     {
@@ -1517,9 +1517,9 @@
       "grade": 7,
       "term": 2,
       "subject": "civics",
-      "path": "downloads/handouts/civics-10.pdf",
-      "bytes": 306394,
-      "pages": 3
+      "path": "notes/pdf/civics-10.pdf",
+      "bytes": 466076,
+      "pages": 4
     },
     {
       "unitId": "civics-11",
@@ -1527,9 +1527,9 @@
       "grade": 8,
       "term": 1,
       "subject": "civics",
-      "path": "downloads/handouts/civics-11.pdf",
-      "bytes": 345265,
-      "pages": 3
+      "path": "notes/pdf/civics-11.pdf",
+      "bytes": 416423,
+      "pages": 4
     },
     {
       "unitId": "civics-12",
@@ -1537,9 +1537,9 @@
       "grade": 9,
       "term": 1,
       "subject": "civics",
-      "path": "downloads/handouts/civics-12.pdf",
-      "bytes": 370804,
-      "pages": 3
+      "path": "notes/pdf/civics-12.pdf",
+      "bytes": 418432,
+      "pages": 4
     },
     {
       "unitId": "visual-1",
@@ -1547,8 +1547,8 @@
       "grade": 7,
       "term": 1,
       "subject": "visual",
-      "path": "downloads/handouts/visual-1.pdf",
-      "bytes": 261977,
+      "path": "notes/pdf/visual-1.pdf",
+      "bytes": 472043,
       "pages": 3
     },
     {
@@ -1557,8 +1557,8 @@
       "grade": 8,
       "term": 1,
       "subject": "visual",
-      "path": "downloads/handouts/visual-2.pdf",
-      "bytes": 263541,
+      "path": "notes/pdf/visual-2.pdf",
+      "bytes": 456733,
       "pages": 3
     },
     {
@@ -1567,8 +1567,8 @@
       "grade": 9,
       "term": 2,
       "subject": "visual",
-      "path": "downloads/handouts/visual-3.pdf",
-      "bytes": 265986,
+      "path": "notes/pdf/visual-3.pdf",
+      "bytes": 477143,
       "pages": 3
     },
     {
@@ -1577,8 +1577,8 @@
       "grade": 7,
       "term": 1,
       "subject": "music",
-      "path": "downloads/handouts/music-1.pdf",
-      "bytes": 225248,
+      "path": "notes/pdf/music-1.pdf",
+      "bytes": 374557,
       "pages": 3
     },
     {
@@ -1587,8 +1587,8 @@
       "grade": 8,
       "term": 1,
       "subject": "music",
-      "path": "downloads/handouts/music-2.pdf",
-      "bytes": 248785,
+      "path": "notes/pdf/music-2.pdf",
+      "bytes": 463788,
       "pages": 3
     },
     {
@@ -1597,8 +1597,8 @@
       "grade": 9,
       "term": 2,
       "subject": "music",
-      "path": "downloads/handouts/music-3.pdf",
-      "bytes": 251990,
+      "path": "notes/pdf/music-3.pdf",
+      "bytes": 486028,
       "pages": 3
     },
     {
@@ -1607,8 +1607,8 @@
       "grade": 7,
       "term": 1,
       "subject": "performing",
-      "path": "downloads/handouts/performing-1.pdf",
-      "bytes": 277285,
+      "path": "notes/pdf/performing-1.pdf",
+      "bytes": 467967,
       "pages": 3
     },
     {
@@ -1617,8 +1617,8 @@
       "grade": 8,
       "term": 1,
       "subject": "performing",
-      "path": "downloads/handouts/performing-2.pdf",
-      "bytes": 266155,
+      "path": "notes/pdf/performing-2.pdf",
+      "bytes": 467170,
       "pages": 3
     },
     {
@@ -1627,8 +1627,8 @@
       "grade": 9,
       "term": 2,
       "subject": "performing",
-      "path": "downloads/handouts/performing-3.pdf",
-      "bytes": 271023,
+      "path": "notes/pdf/performing-3.pdf",
+      "bytes": 505433,
       "pages": 3
     },
     {
@@ -1637,8 +1637,8 @@
       "grade": 7,
       "term": 1,
       "subject": "computing",
-      "path": "downloads/handouts/computing-1.pdf",
-      "bytes": 238287,
+      "path": "notes/pdf/computing-1.pdf",
+      "bytes": 429426,
       "pages": 3
     },
     {
@@ -1647,8 +1647,8 @@
       "grade": 8,
       "term": 1,
       "subject": "computing",
-      "path": "downloads/handouts/computing-2.pdf",
-      "bytes": 242504,
+      "path": "notes/pdf/computing-2.pdf",
+      "bytes": 395636,
       "pages": 3
     },
     {
@@ -1657,8 +1657,8 @@
       "grade": 9,
       "term": 2,
       "subject": "computing",
-      "path": "downloads/handouts/computing-3.pdf",
-      "bytes": 261190,
+      "path": "notes/pdf/computing-3.pdf",
+      "bytes": 481972,
       "pages": 3
     },
     {
@@ -1667,8 +1667,8 @@
       "grade": 7,
       "term": 1,
       "subject": "technology",
-      "path": "downloads/handouts/technology-1.pdf",
-      "bytes": 255057,
+      "path": "notes/pdf/technology-1.pdf",
+      "bytes": 436772,
       "pages": 3
     },
     {
@@ -1677,8 +1677,8 @@
       "grade": 8,
       "term": 1,
       "subject": "technology",
-      "path": "downloads/handouts/technology-2.pdf",
-      "bytes": 261256,
+      "path": "notes/pdf/technology-2.pdf",
+      "bytes": 448978,
       "pages": 3
     },
     {
@@ -1687,8 +1687,8 @@
       "grade": 9,
       "term": 2,
       "subject": "technology",
-      "path": "downloads/handouts/technology-3.pdf",
-      "bytes": 269707,
+      "path": "notes/pdf/technology-3.pdf",
+      "bytes": 476532,
       "pages": 3
     },
     {
@@ -1697,8 +1697,8 @@
       "grade": 7,
       "term": 1,
       "subject": "health",
-      "path": "downloads/handouts/health-1.pdf",
-      "bytes": 270461,
+      "path": "notes/pdf/health-1.pdf",
+      "bytes": 512393,
       "pages": 3
     },
     {
@@ -1707,8 +1707,8 @@
       "grade": 8,
       "term": 1,
       "subject": "health",
-      "path": "downloads/handouts/health-2.pdf",
-      "bytes": 255705,
+      "path": "notes/pdf/health-2.pdf",
+      "bytes": 443658,
       "pages": 3
     },
     {
@@ -1717,8 +1717,8 @@
       "grade": 9,
       "term": 2,
       "subject": "health",
-      "path": "downloads/handouts/health-3.pdf",
-      "bytes": 274555,
+      "path": "notes/pdf/health-3.pdf",
+      "bytes": 541003,
       "pages": 3
     },
     {
@@ -1727,8 +1727,8 @@
       "grade": 7,
       "term": 1,
       "subject": "pe",
-      "path": "downloads/handouts/pe-1.pdf",
-      "bytes": 256669,
+      "path": "notes/pdf/pe-1.pdf",
+      "bytes": 456633,
       "pages": 3
     },
     {
@@ -1737,8 +1737,8 @@
       "grade": 8,
       "term": 1,
       "subject": "pe",
-      "path": "downloads/handouts/pe-2.pdf",
-      "bytes": 259138,
+      "path": "notes/pdf/pe-2.pdf",
+      "bytes": 453066,
       "pages": 3
     },
     {
@@ -1747,8 +1747,8 @@
       "grade": 9,
       "term": 2,
       "subject": "pe",
-      "path": "downloads/handouts/pe-3.pdf",
-      "bytes": 261690,
+      "path": "notes/pdf/pe-3.pdf",
+      "bytes": 494078,
       "pages": 3
     },
     {
@@ -1757,8 +1757,8 @@
       "grade": 7,
       "term": 1,
       "subject": "home",
-      "path": "downloads/handouts/home-1.pdf",
-      "bytes": 255162,
+      "path": "notes/pdf/home-1.pdf",
+      "bytes": 453188,
       "pages": 3
     },
     {
@@ -1767,8 +1767,8 @@
       "grade": 8,
       "term": 1,
       "subject": "home",
-      "path": "downloads/handouts/home-2.pdf",
-      "bytes": 260122,
+      "path": "notes/pdf/home-2.pdf",
+      "bytes": 505922,
       "pages": 3
     },
     {
@@ -1777,8 +1777,8 @@
       "grade": 9,
       "term": 2,
       "subject": "home",
-      "path": "downloads/handouts/home-3.pdf",
-      "bytes": 246607,
+      "path": "notes/pdf/home-3.pdf",
+      "bytes": 463754,
       "pages": 3
     },
     {
@@ -1787,8 +1787,8 @@
       "grade": 7,
       "term": 1,
       "subject": "scout",
-      "path": "downloads/handouts/scout-1.pdf",
-      "bytes": 259393,
+      "path": "notes/pdf/scout-1.pdf",
+      "bytes": 473619,
       "pages": 3
     },
     {
@@ -1797,8 +1797,8 @@
       "grade": 8,
       "term": 1,
       "subject": "scout",
-      "path": "downloads/handouts/scout-2.pdf",
-      "bytes": 273811,
+      "path": "notes/pdf/scout-2.pdf",
+      "bytes": 450205,
       "pages": 3
     },
     {
@@ -1807,8 +1807,8 @@
       "grade": 9,
       "term": 2,
       "subject": "scout",
-      "path": "downloads/handouts/scout-3.pdf",
-      "bytes": 271304,
+      "path": "notes/pdf/scout-3.pdf",
+      "bytes": 477661,
       "pages": 3
     },
     {
@@ -1817,8 +1817,8 @@
       "grade": 7,
       "term": 1,
       "subject": "guidance",
-      "path": "downloads/handouts/guidance-1.pdf",
-      "bytes": 256209,
+      "path": "notes/pdf/guidance-1.pdf",
+      "bytes": 465015,
       "pages": 3
     },
     {
@@ -1827,8 +1827,8 @@
       "grade": 8,
       "term": 1,
       "subject": "guidance",
-      "path": "downloads/handouts/guidance-2.pdf",
-      "bytes": 259591,
+      "path": "notes/pdf/guidance-2.pdf",
+      "bytes": 422741,
       "pages": 3
     },
     {
@@ -1837,8 +1837,8 @@
       "grade": 9,
       "term": 2,
       "subject": "guidance",
-      "path": "downloads/handouts/guidance-3.pdf",
-      "bytes": 265053,
+      "path": "notes/pdf/guidance-3.pdf",
+      "bytes": 459995,
       "pages": 3
     },
     {
@@ -1847,8 +1847,8 @@
       "grade": 7,
       "term": 1,
       "subject": "local",
-      "path": "downloads/handouts/local-1.pdf",
-      "bytes": 248865,
+      "path": "notes/pdf/local-1.pdf",
+      "bytes": 430521,
       "pages": 3
     },
     {
@@ -1857,8 +1857,8 @@
       "grade": 7,
       "term": 2,
       "subject": "local",
-      "path": "downloads/handouts/local-2.pdf",
-      "bytes": 258959,
+      "path": "notes/pdf/local-2.pdf",
+      "bytes": 475838,
       "pages": 3
     },
     {
@@ -1867,8 +1867,8 @@
       "grade": 8,
       "term": 1,
       "subject": "local",
-      "path": "downloads/handouts/local-3.pdf",
-      "bytes": 252871,
+      "path": "notes/pdf/local-3.pdf",
+      "bytes": 441750,
       "pages": 3
     },
     {
@@ -1877,8 +1877,8 @@
       "grade": 8,
       "term": 2,
       "subject": "local",
-      "path": "downloads/handouts/local-4.pdf",
-      "bytes": 268733,
+      "path": "notes/pdf/local-4.pdf",
+      "bytes": 418820,
       "pages": 3
     }
   ]

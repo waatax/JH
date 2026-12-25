@@ -1,0 +1,514 @@
+{
+ "english-10": {
+  "dialogue": [
+   {
+    "student": "老師，我寫「這碗牛肉麵聞起來很香」，就寫 The beef noodle soup smells sweetly.，因為香是形容聞起來這個動作的樣子，照理說修飾動詞不是該用副詞 sweetly 嗎？",
+    "teacher": "這正是多數國二生第一次遇到感官連綴動詞時最容易踩進去的慣性陷阱。請先把中文裡的「香」拆成文法功能看：這句話的主詞是「牛肉麵」，它本身並沒有鼻子，不可能主動做出「用力聞」的動作！這裡的 smells 是連綴動詞，功用幾乎等於縮小的 be 動詞（is），目的只是把後面的狀態連回主詞身上，等於說「牛肉麵聞起來是香的」。既然描寫的是名詞主詞的性質，後面就必須接形容詞 sweet，而不能接副詞 sweetly。反過來，如果你寫 The chef smelled the soup carefully.（廚師仔細聞了這碗湯），廚師有鼻子、真的做了聞的動作，smell 才是行為動詞，這時候修飾「聞的方式」才需要副詞 carefully。下次只要先問一句：「主詞自己會做這個感官動作嗎？」就能立刻分辨該接形容詞還是副詞。",
+    "insight": "連綴動詞就像變裝的 be 動詞：主詞不會主動聞、嚐、看，後面描寫主詞狀態必接形容詞；主詞真的在操作動作，才配副詞。"
+   },
+   {
+    "student": "那我想誇同學「這主意聽起來超棒」，寫 That sounds like great. 或 That sounds a great idea. 都可以嗎？反正中文都會講「聽起來像很棒」或「聽起來是個好主意」呀！",
+    "teacher": "我們把這兩個詞性放在天平上比一比，就會發現 like 是一把精準的卡榫。當連綴動詞後面只有單純的形容詞時，例如 great、strange、tired，直接接上去就好，不需要也不可以插進 like，所以正確講法是 That sounds great.，寫成 sounds like great 就多出一個沒人接住的介系詞 like。反過來，一旦後面換成名詞或名詞片語，像是 a great idea、a rock band、fresh mango，就必須把介系詞 like 當作橋樑卡在中間，變成 That sounds like a great idea.。如果你漏掉 like 寫成 sounds a great idea，聽起來就像在說「這件事發出一個好主意的聲音」，文法完全卡死。記住一個秒檢口訣：「形不加，名要加」——單純形容詞直接貼，遇到名詞片語一定要請 like 出場搭橋。",
+    "insight": "連綴動詞後接語法遵守鐵律「形不加、名要加」：純形容詞直接接，出現名詞或名詞片語時務必補上介系詞 like。"
+   },
+   {
+    "student": "剛才小考有一題 I saw the boy ____ into the convenience store.，選項同時有 run 和 running，我覺得兩個都通，為什麼老師解答卻只給了 run 呢？",
+    "teacher": "感官動詞 see、hear、watch、notice 的受詞後面，確實能接原形動詞（裸不定詞）或 V-ing，但它們拍出來的鏡頭語言完全不同！用原形 run 代表你像看完整支短影片一樣，目擊男孩「從街口一路跑到走進超商」的整個動作起訖，而且 into the convenience store 帶出明確的終點完成感；若用 running，則像按下手機快門拍出一張靜止照片，強調你經過的「那一瞬間」他正在朝裡面跑。如果是考場出現明確時間點，像是 when I passed by、right now，或者描寫進行中的畫面（singing loudly in the rain），就優先挑 V-ing；如果整句呈現完整發生的事件、結果終點或日常習慣（often hear her practice），原形動詞最精準。切記絕對不能選 to run 或 ran，感官動詞主動句型裡完全不收 to V，也禁止重複寫過去式動詞。",
+    "insight": "感官動詞＋受詞後的原形是「錄影看全程」，V-ing 是「快門抓瞬間」；至於 to V 與過去式，則一律不得混入受詞補語位置。"
+   },
+   {
+    "student": "最高級我每次都會忘記加 the，但更讓我困惑的是，為什麼課本有時寫 tallest in my class，有時又寫 tallest of the three？還有 my best friend 為什麼不用寫 my the best friend？",
+    "teacher": "這三個問題剛好把最高級的三條關鍵防線一次串起來。第一，一般形容詞最高級（三者或三者以上比較）前面必須放定冠詞 the，用來標記「唯一排在頂端的那一個」，但是一旦前面已經出現 my、his、Taiwan's 這類所有格或指示代名詞，位置就被佔滿了，英文不能把 my 和 the 擠在一起，所以只能說 my best friend，不能寫 my the best friend。第二，介系詞 in 和 of 的分工很直覺：in 後面放「範圍、場所或單數群體名詞」，例如 in my class、in Taiwan、in the world，把人放進那個容器裡比較；of 後面則放「同類複數名詞、具體數量或代名詞」，例如 of the three、of all the students、of them，把所有比較對象攤在桌上點名。第三，別忘記 one of the＋最高級＋複數名詞，整串主詞的核心其實是單數的 one，動詞要配 is 或 was 喔。",
+    "insight": "最高級先看前門：有所有格就不放 the；再看後門：範圍場所用 in，點名同類數量或 all 用 of；遇 one of 記得配複數名詞與單數動詞。"
+   },
+   {
+    "student": "補充講義又冒出 as...as、more and more 還有 The more, the better，好多比較級公式攪在一起，我寫 not as taller as 為什麼被扣光分數？",
+    "teacher": "你把「同等比較」和「差等比較」的零件混裝在同一臺機器裡了！首先，as...as（和……一樣）與否定型 not as/so...as（不如……）的兩把夾子中間，永遠只夾「原級」形容詞或副詞，絕對禁止放比較級 taller 或 more careful，所以要寫成 not as tall as。第二，「越來越……」的結構是「比較級＋and＋比較級」，短音節重複變化，如 colder and colder、bigger and bigger；長音節為了不讓字太長，只重複 more，寫成 more and more popular，千萬別寫成 more popular and more popular。第三，「越……就越……」是雙重比較級子句：The＋比較級（＋主詞＋動詞）, the＋比較級（＋主詞＋動詞），例如 The earlier you start, the fewer mistakes you will make.，而且前半句雖然談未來，動詞依然要遵循條件句原則用現在式，後半句才用 will。這四套公式各自獨立，畫出框框就不容易互撞。",
+    "insight": "同等比較 as...as 只夾原級；單向遞增採比較級 and 比較級（長字用 more and more）；雙重連動句型 The＋比較級, the＋比較級，前句表未來時保持現在式。"
+   }
+  ],
+  "refutations": [
+   {
+    "myth": "只要英文句子裡出現 look、smell、taste、feel，後面接的修飾語就一定只能是形容詞，出現副詞就是文法錯誤。",
+    "verdict": "迷思破解",
+    "counterexample": "請對照這兩組完全正確的英文句子：第一組「The night market stinky tofu smells strong.（夜市臭豆腐聞起來味道很濃）」vs「The health inspector smelled the oil carefully.（衛生稽查員仔細聞了那鍋油）」；第二組「Mom looks happy today.（媽媽今天看起來很開心）」vs「Dad looked carefully at the recipe before cooking.（爸爸煮飯前仔細看了食譜）」。在這兩組對照的第二句中，carefully 都是標準副詞，沒有任何文法問題。",
+    "mechanism": "look、smell、taste、feel 在英語裡都同時擁有「連綴動詞」與「行為／感官動詞」兩套身分。判定關鍵在於「主詞是否主動執行感知動作」：當主詞是被感受的對象（豆腐、湯、主意）或呈現外在狀態（媽媽看起來開心），它是連綴動詞，後面必接形容詞作為主詞補語；當主詞有意識地做出看、聞、嚐、摸的動作時，它回歸一般動作動詞，自然能用副詞修飾動作的方式。特別提醒 feel 之後若接 well，此處 well 是形容詞「身體健康的」，並非副詞。",
+    "quickCheck": {
+     "q": "判斷句子「The baker tasted the new bread slowly.」是否正確，並指出 tasted 的詞性功能。",
+     "a": "完全正確。主詞 the baker 主動品嚐麵包，因此 tasted 在此是行為動詞，後面搭配副詞 slowly 修飾品嚐的速度與方式，並非描寫麵包味道的連綴動詞。"
+    }
+   },
+   {
+    "myth": "感官動詞 see、hear、watch 後面的受詞補語，填原形動詞和填 V-ing 意思完全一樣，考場隨便挑一個寫都會得分。",
+    "verdict": "部分成立但缺關鍵條件",
+    "counterexample": "假設老師要你翻譯「我剛剛經過音樂教室時，聽到怡君正在拉小提琴」，寫 I heard Yi-chun playing the violin when I walked by. 才能準確表達經過那一刻的進行畫面；但若你要描述完整事件「昨天我親眼看著那隻黑貓跳過矮牆逃走」，寫 I watched the black cat jump over the wall yesterday. 才會傳達「從起跳到落地」的完整過程。此外，若題幹給了 every morning 等習慣提示，用原形動詞（hear him practice every morning）才符合語意。",
+    "mechanism": "雖然在部分沒有時間限制的單句中，原形動詞與 V-ing 在語法結構上都合法，但兩者承載的「視角長度」截然不同。原形動詞（裸不定詞）壓縮並包覆整個事件的開端、過程與結束，適用於陳述事實、日常習慣與已完成的動作；V-ing（現在分詞）則放大某一個切面，專門捕捉動作正在進行的當下。會考或段考常在句中埋入 when I walked in、Look!、right then 或明確終點介系詞片語，考驗學生能否根據時間線索選出最精準的補語型態。",
+    "quickCheck": {
+     "q": "句子「When I opened the balcony door, I noticed two birds ____ a nest on the branch.」較適合填 build 還是 building？",
+     "a": "較適合填 building。因為 When I opened the balcony door 給出了「推開門那一瞬間」的時間切點，強調目擊鳥兒當下正在築巢的進行畫面，而非築完整個巢的全程。"
+    }
+   },
+   {
+    "myth": "形容詞最高級的前面不論出現什麼詞，一律都要加上定冠詞 the，少寫 the 的句子全部都是錯的。",
+    "verdict": "迷思破解",
+    "counterexample": "看看這三個常見的道地句子：「She is my closest teammate on the track team.（她是我在田徑隊最親密的隊友）」、「Alishan's highest sunrise spot draws hikers every winter.（阿里山最高的日出景點每到冬天都吸引登山客）」以及「The weather feels most comfortable in autumn.（秋天的天氣感覺最舒服）」。前兩句都因前面已存在所有格 my 和 Alishan's 而省去 the，第三句則在副詞性質的評比中省略；此外 Most students like bubble tea. 的 most 意思是「大多數的」，根本不是最高級。",
+    "mechanism": "英文名詞片語前方的「限定詞插槽」通常一次只能塞入一個核心限定詞，定冠詞 the 與所有格（my、your、his、our、Taiwan's）互相排斥，因此遇到所有格時必須讓位給所有格，絕對不能疊加寫成 my the closest teammate。另一方面，在沒有所有格或特定固定片語（如 at best、at least）的情況下，形容詞最高級修飾名詞或放在 be 動詞後進行三者以上評比時，定冠詞 the 依然不可或缺，像是 Mt. Jade is the highest peak in Taiwan. 若漏掉 the 就會立刻扣分。",
+    "quickCheck": {
+     "q": "改錯：「This is Eric's the most expensive camera in his studio.」這句哪裡出錯？怎麼修正？",
+     "a": "錯在所有格 Eric's 和定冠詞 the 同時擠在限定詞位置。修正方式是刪去 the，改為 This is Eric's most expensive camera in his studio.。"
+    }
+   }
+  ],
+  "fadedLadder": {
+   "fullExample": {
+    "title": "臺南夜間小吃食記五步校正與整合範例",
+    "problem": "小妍去臺南夜市吃完鹹粥、牛肉湯與芒果冰後寫了五句草稿：「(1) The milkfish soup smells deliciously and tastes like fresh. (2) I watched the vendor poured hot soup into the bowl. (3) The mango ice is not as sweeter as the cake. (4) This stall is most popular of all the night market. (5) More people wait in line, slower the service gets.」請逐句診斷並改寫為正確英文。",
+    "steps": [
+     {
+      "step": "修正第 (1) 句連綴動詞補語：把副詞 deliciously 改回形容詞 delicious，並刪掉 fresh 前面多餘的 like，寫成 The milkfish soup smells delicious and tastes fresh.。",
+      "why": "湯本身不會聞也不會嚐，smells 與 tastes 都是連綴動詞，後面接純形容詞不可加 -ly 變副詞，也沒有名詞出現，因此不能保留介系詞 like。"
+     },
+     {
+      "step": "修正第 (2) 句感官動詞補語：把過去式 poured 改回原形動詞 pour（強調倒湯完整過程）或 pouring（強調當下動作），寫成 I watched the vendor pour hot soup into the bowl.。",
+      "why": "主要子句已用 watched 標明過去時間，受詞 the vendor 後方的動作不可重複變過去式；若寫完整「把湯倒進碗裡」這件事，裸不定詞 pour 最自然。"
+     },
+     {
+      "step": "修正第 (3) 句否定同等比較：將比較級 sweeter 降回原級 sweet，改寫為 The mango ice is not as sweet as the cake.（或 not so sweet as）。",
+      "why": "not as/so ... as 結構像一對夾住原級的固定模具，不論肯定或否定，兩字中間永遠禁止放入 -er 或 more 的比較級變化，否則形成雙重比較錯誤。"
+     },
+     {
+      "step": "修正第 (4) 句最高級冠詞與介系詞：補上定冠詞 the，並把範圍地點 night market 前方的 of 改為 in，寫成 This stall is the most popular in the whole night market.。",
+      "why": "前面沒有所有格，一般形容詞最高級前必加 the；且 the night market 屬於單數場所範圍名詞而非複數同類對象，須搭配介系詞 in 才合語法。"
+     },
+     {
+      "step": "修正第 (5) 句雙重比較連動句型：補齊兩個句首的 The，並將 slow 的比較級寫進後半句，改寫為 The more people wait in line, the slower the service gets.。",
+      "why": "「越……就越……」必須嚴格遵守 The＋比較級＋主詞＋動詞, the＋比較級＋主詞＋動詞 的鏡像框架，兩端都要有 the 與比較級，缺少任何一半就無法成句。"
+     }
+    ],
+    "takeaway": "整合長篇英文評述時，建議採取「詞性→補語→比較框架→冠詞與介系詞」四層檢查法：先定連綴與感官動詞身分，再檢核比較級有沒有誤塞原級或漏掉 the，五個錯誤一次掃清。"
+   },
+   "completion": {
+    "title": "花蓮七星潭晨間觀察紀錄半填空演練",
+    "problem": "子豪在花蓮海邊參加淨灘與生態導覽，寫下紀錄：「As the sun rose, the sea breeze felt cool and I noticed a volunteer ______ plastic bottles along the shore while the waves grew louder and louder.」請依上下文判斷最適合填入的選項。",
+    "givenBefore": "句首已給出時間子句 As the sun rose 與連綴動詞片語 felt cool（涼爽的，正確搭配形容詞）。接著出現感官動詞 noticed 與受詞 a volunteer，後方還透過 while 帶出同時進行的背景變化 grew louder and louder。",
+    "blankPrompt": "請根據感官動詞 noticed 後方的補語規則以及 while 呈現的同步進行畫面，選出唯一合適的動詞型態填入空格。",
+    "options": [
+     "to pick up",
+     "picked up",
+     "picking up",
+     "picks up"
+    ],
+    "answer": 2,
+    "explain": "本題同時測試「感官動詞禁用型態」與「進行視角」。首先 noticed 的受詞補語絕不可填入不定詞 to pick up（選項 A 錯），也不可與主句過去式 noticed 重複使用過去式 picked up（選項 B 錯），更不可出現單數第三人稱現在式 picks up（選項 D 錯）。其次，句中 while the waves grew louder and louder 呈現出兩個同步發生的連續畫面，填現在分詞 picking up（選項 C）既符合感官動詞文法，又能準確捕捉「我注意到志工當下正在撿拾寶特瓶」的進行動態。"
+   },
+   "challenge": {
+    "title": "高雄港區音樂市集複合語法實戰",
+    "stem": "讀完這句校園英文報的市集報導草稿後，選出唯一全部符合語法規範且語意最完整的句子修正版本：「That open-air concert sounded ____ a summer dream, and the earlier visitors arrived, ____ seats they could get near the stage.」",
+    "options": [
+     "very / the best",
+     "like / the better",
+     "as / better",
+     "to / the more good"
+    ],
+    "answer": 1,
+    "steps": [
+     "先檢視前半句空格後的詞性：a summer dream 是由冠詞＋名詞構成的名詞片語，不是純形容詞。",
+     "連綴動詞 sounded 後面要接名詞片語時，必須填入介系詞 like 當作橋樑，立刻排除 very、as、to 三個不搭的選項。",
+     "再檢視後半句結構：前半部已有 the earlier visitors arrived（The＋比較級），屬於「越……就越……」連動句型，後半部也必須對稱接上 the＋比較級名詞片語。",
+     "good 的不規則比較級是 better（並非 more good），加上必須保留 the，因此唯一完全正確的組合是 like / the better，故本題選 (B)。"
+    ],
+    "diagnostics": [
+     "(A) 錯誤。very 只能修飾形容詞或副詞，不能直接放在連綴動詞與名詞片語之間；且後半句應搭配比較級 the better 而非最高級 the best。",
+     "(B) 正確。sounded like 精準銜接名詞片語 a summer dream，後半句 the better 則與前面的 the earlier 嚴格構成雙重比較級連動句型。",
+     "(C) 錯誤。連綴動詞後面表示「聽起來像……」應用 like 而非 as（as 多用於同等比較 as...as 或身分作為）；後半句也漏掉了必需的定冠詞 the。",
+     "(D) 錯誤。to 不能與 sounded 搭配引出比喻名詞；此外 good 屬於不規則變化，比較級必須寫作 better，寫成 more good 屬於嚴重構詞錯誤。"
+    ],
+    "trapAlert": "看到單一長句同時塞進兩個空白時，切忌只憑第一個空格直覺作答！這類複合題常在前半句設「like＋名詞」，後半句再偷藏「不規則比較級 more good」或「漏掉 the」的陷阱，必須兩格雙重驗證才能鎖定正解。"
+   }
+  },
+  "decisionTree": [
+   {
+    "trigger": "題目動詞出現 look、sound、smell、taste、feel，要求選擇後面接形容詞、副詞、like＋名詞或 V/V-ing 時",
+    "model": "先判主詞主被動與有無受詞，再切「純形容詞／like＋名詞／副詞／補語」。",
+    "steps": "第一步：看動詞後面有沒有出現「獨立的受詞（人或物）」。若有，像 feel the earth shake 或 look at the boy run，它已轉為感官或片語動詞，跳入補語流程。第二步：若無受詞，問「主詞自己是否主動做出感官動作？」主詞是食物、音樂、天氣或人呈外在神態時為連綴動詞，繼續看第三步；主詞主動聞、嚐、看且修飾方式時，選副詞。第三步：連綴動詞後面接單純形容詞就直接填原級（若無比較）；若接名詞或名詞片語，必補 like。",
+    "distinguish": "最容易混淆的是 look 與 look at、feel 的雙重身分。look 無介系詞時是連綴動詞「看起來」（look tired），加 at 後變成行為動詞「看」（look carefully at the map）；feel 接 happy/cold 是連綴動詞，接 me trembling 則是感官動詞。另外注意 well 當「身體健康」解時是形容詞，She feels well today. 完全正確，不可誤以為錯用副詞。",
+    "verify5s": "把動詞替換成 is/are/was 默念一遍：意思依然通順（The soup is delicious.），代表它是連綴動詞，立刻鎖定形容詞或 like＋名詞！"
+   },
+   {
+    "trigger": "句子主結構出現 see、hear、watch、notice、listen to、look at，後方緊接著受詞與另一個動作空白時",
+    "model": "感官動詞受詞補語二分法：主動看全程選原形 V，抓瞬間選 V-ing，排除 to V。",
+    "steps": "第一步：確認前方核心動詞確為感官動詞（注意 watch 與 notice 是感官動詞，但 want、tell、ask、order 不是）。第二步：判斷受詞對後方動作是主動執行還是被動承受；國中階段主動句居多，直接劃掉 to V、現在單數 -s 與重複的過去式選項。第三步：搜尋句子裡的時間線索與動詞性質——若出現 when I entered、right then、while 等定格詞，優先選 V-ing；若出現 every day、always 或完整終點（into、across、away），優先選原形動詞。",
+    "distinguish": "千萬別把「感官動詞」和「情緒／意志動詞（want, tell, ask, teach, encourage）」搞混，後者受詞後必接 to V（Mom told me to clean the room.）。另外也要辨明 hear of/about（聽說）不是直接接動作的感官動詞；還有若句首是感官動詞被動語態（He was seen to leave...），必須把省略的 to 放回去，和主動句 I saw him leave. 恰好相反。",
+    "verify5s": "先遮住選項裡的 to V 與過去式，剩下原形 V 與 V-ing 後，只需找句中有無「當下切點詞」或「全程／習慣詞」就能快速定案。"
+   },
+   {
+    "trigger": "句中出現 as、than、and 重複結構、句首 The＋形容詞，或 in/of＋範圍群體提示詞時",
+    "model": "比較句型四格掃描：原級同等、遞增雙拼、雙重連動、最高級範圍。",
+    "steps": "第一步：看到成對 as...as 或 not so/as...as，直接鎖定「原級」形容詞或副詞，刪掉所有 -er/-est/more/most。第二步：看到單一 than，鎖定「比較級」，並核對兩邊比較的對象等級對等（例如氣候比氣候，不可把臺灣的氣候拿去比日本這個國家）。第三步：看到「越來越……」用比較級 and 比較級（多音節寫 more and more＋原級）；看到句首 The＋比較級＋子句＋逗號，確認後半句也採 the＋比較級＋子句。第四步：範圍出現三者以上（in＋場所／of＋複數）時使用最高級，先檢查有無所有格佔位，沒有就必補 the。",
+    "distinguish": "學生最常把 much/even/far/a lot 放在最高級前面誤用，事實上這些程度副詞主要用來「修飾比較級」（much taller, even more exciting），不可寫成 *much tallest（最高級可配 by far 或 very 置於 the 後，但國中必考的是修飾比較級）。另外遇到 one of the＋最高級，務必確認後面名詞已改複數且後接單數動詞，以免在主謂一致丟分。",
+    "verify5s": "默數句子共有「幾個比較對象」：1 個沒比→原級；2 個→比較級（或 not as...as）；3 個以上→最高級（無所有格必加 the），同時掃描 in/of 有無配對。"
+   }
+  ],
+  "inquiryLab": {
+   "title": "校園食農市集攤位評鑑與英語快報審稿室",
+   "context": "嘉義縣某國中於 2026 年 11 月舉辦秋季食農市集，雙語社的四位記者走訪四個熱門攤位，記錄單價、平均等待時間、評審風味分數（滿分 10 分）與現場烹調觀察筆記，準備刊登在全校英文週報。總編發現記者的英文初稿混雜了數據判讀誤差與文法漏洞，請你擔任副主編完成審核。",
+   "passage": "【雙語社食農市集現場統計表（2026 年 11 月 14 日）】\n攤位 A｜炙燒玉米杯 (Grilled Corn Cup)｜單價：60 元｜平均等待：8 分鐘｜甜度分：9.2｜受訪回訪意願：88%｜現場觀察：學生志工正在將醬汁均勻刷上玉米，空氣飄出奶油香氣。\n攤位 B｜梅漬芭樂盒 (Plum Guava Box)｜單價：45 元｜平均等待：2 分鐘｜脆度分：9.5｜受訪回訪意願：82%｜現場觀察：志工俐落削好整盤芭樂裝盒，清脆聲吸引許多低年級同學駐足。\n攤位 C｜芋泥鮮奶麻糬 (Taro Milk Mochi)｜單價：75 元｜平均等待：12 分鐘｜綿密分：9.6｜受訪回訪意願：94%｜現場觀察：社長提醒大家「越晚來，排隊越長，芋泥也越快賣完」。\n攤位 D｜黑糖冬瓜檸檬 (Winter Melon Lemon)｜單價：45 元｜平均等待：4 分鐘｜清爽分：9.0｜受訪回訪意願：79%｜現場觀察：顧客喝完第一口驚呼味道像現採檸檬一樣清新。\n\n【記者英文初稿節錄】\nLine 1: Stall B's guava box is as expensive as Stall D's winter melon lemon drink.\nLine 2: When we passed Stall A, we smelled something butterly and saw a volunteer brushing sauce onto the corn.\nLine 3: Stall C's mochi looks like soft, and it is the most popular of all four stalls.\nLine 4: Student helpers told us that the late you come, the long the line becomes.",
+   "questions": [
+    {
+     "stem": "對照表格數據與英文比較級規則，下列關於四個攤位的英文敘述，何者「數值與文法皆完全正確」？",
+     "options": [
+      "Stall C is less expensive than Stall A, and it has the shortest waiting time.",
+      "Stall D is not as popular as Stall B, yet its drink is cheaper than Stall A's corn.",
+      "Stall A has the highest returning rate of all four stalls in the school fair.",
+      "Stall B is the cheapest stall in the fair, and no other stall costs 45 dollars."
+     ],
+     "answer": 1,
+     "steps": [
+      "檢核選項 (A)：攤位 C 單價 75 元比攤位 A 的 60 元貴，且等待 12 分鐘是最久的，故數值敘述完全顛倒。",
+      "檢核選項 (B)：回訪意願方面，D（79%）確實低於 B（82%），因此 not as popular as 正確（且兩 as 之間用原級 popular）；單價方面，D（45 元）確實便宜於 A（60 元），比較級 cheaper than 亦正確。",
+      "檢核選項 (C)：回訪意願最高的是攤位 C（94%），不是攤位 A（88%），故數據錯誤。",
+      "檢核選項 (D)：攤位 B 與攤位 D 並列 45 元，並非「沒有其他攤位是 45 元」，因此後半句違背表格事實。"
+     ],
+     "diagnostics": [
+      "錯誤。(A) 將 75 元與 60 元的大小關係寫反，且 12 分鐘是四攤最長等待時間而非最短，數據判讀失誤。",
+      "正確。(B) 正確核對回訪意願 79% ＜ 82% 與價格 45 元 ＜ 60 元，同時精準使用 not as＋原級＋as 與 cheaper than 的比較結構。",
+      "錯誤。(C) 忽略表格中攤位 C 高達 94% 的回訪意願，錯把第二高的攤位 A（88%）稱作最高。",
+      "錯誤。(D) 漏看攤位 D 單價同為 45 元，因此無法宣稱 B 是唯一 45 元的最低價攤位（應寫 B is as cheap as D）。"
+     ]
+    },
+    {
+     "stem": "總編要求把記者初稿的 Line 2、Line 3、Line 4 徹底修正，下列哪一組修正版本完全沒有文法錯誤？",
+     "options": [
+      "Line 2: ...we smelled butter and saw a volunteer to brush sauce... / Line 3: ...looks soft... / Line 4: ...the later you come, the longer the line becomes.",
+      "Line 2: ...we smelled something buttery and saw a volunteer brushed sauce... / Line 3: ...looks soft... / Line 4: ...the latest you come, the longer the line becomes.",
+      "Line 2: ...we smelled something buttery and saw a volunteer brushing sauce... / Line 3: ...looks soft, and it is the most popular of all four stalls. / Line 4: ...the later you come, the longer the line becomes.",
+      "Line 2: ...we smelled something buttery and saw a volunteer brush sauce... / Line 3: ...looks like soft, and it is the most popular in all four stalls. / Line 4: ...the more late you come, the more long the line becomes."
+     ],
+     "answer": 2,
+     "steps": [
+      "檢視 Line 2 的三處要點：smell 為連綴動詞，修飾不定代名詞 something 需用形容詞 buttery；butterly 並非正規形容詞用法；When we passed（經過那一刻）屬於進行視角，感官動詞 saw 後宜配 brushing，禁用 to brush 或過去式 brushed。",
+      "檢視 Line 3：soft 是純形容詞，前方必須刪去介系詞 like 成為 looks soft；all four stalls 為複數同類對象，搭配介系詞 of 完全正確。",
+      "檢視 Line 4：late 與 long 都是單音節字，雙重比較級「越晚……越長……」須寫為 the later ..., the longer ...，不可用最高級 latest 或錯誤構詞 more late / more long。",
+      "逐項核對後，只有 (C) 同時滿足所有連綴動詞、感官動詞、介系詞與雙重比較級規則，因此答案選 (C)。"
+     ],
+     "diagnostics": [
+      "錯誤。(A) 的 saw a volunteer to brush 誤加不定詞符號 to，違反感官動詞主動句型必須接原形或 V-ing 的規範。",
+      "錯誤。(B) 的 saw a volunteer brushed 重複使用過去式動詞，且 Line 4 的 the latest 是最高級，破壞雙重比較級對稱。",
+      "正確。(C) 的 something buttery、saw a volunteer brushing、looks soft、of all four stalls 及 the later..., the longer... 每一處語法與語境皆精準無誤。",
+      "錯誤。(D) 保留了多餘的 looks like soft，誤把複數群體前的 of 改成 in，並把單音節比較級誤寫成 more late 與 more long。"
+     ]
+    }
+   ],
+   "openTask": {
+    "prompt": "請你扮演雙語社特派員，根據上方食農市集表格，撰寫一段 5 句以上的英文攤位食評短文：必須正確使用至少 3 個不同的感官連綴動詞（其中至少 1 句搭配 like＋名詞）、1 個最高級陳述與 1 個同等或感官動詞句子，並在最後附上一句中文說明你如何避免常見詞性錯誤。",
+    "sampleResponse": "At the autumn school fair, Stall C's taro milk mochi looks soft and smells wonderful as soon as you step near the table. Its cold winter melon drink partner at Stall D tastes like fresh lemon juice picked straight from the orchard. When I walked past Stall A, I heard visitors cheering and watched a volunteer brush warm butter sauce onto every golden cup. Among all four booths, Stall C is the most popular of all with a 94% returning rate, while Stall B is as cheap as Stall D at 45 dollars. Honestly, this meal felt really special, and the longer you wait in line, the happier you will be after the first bite.\n【防錯說明】我刻意把 looks soft、smells wonderful 的補語都維持在形容詞，只在後面是名詞片語 fresh lemon juice 時才加上 like，並確認 the most popular 前方保留定冠詞 the 且與複數群體配用 of。",
+    "rubric": [
+     "必備句型完整度（40%）：準確使用 3 個不同感官連綴動詞（含 1 句 like＋名詞）、1 句最高級與 1 句感官動詞或同等比較，無漏寫必要元件。",
+     "數據真實與邏輯（30%）：引用的價格、回訪率 94%、45 元並列等資訊與原表格完全一致，比較關係清晰無顛倒。",
+     "詞性防錯與說明（30%）：無形容詞誤用副詞、無漏寫 the 或誤加 to 之錯誤，且中文自檢說明確實點出具體判定依據。"
+    ]
+   }
+  },
+  "prepStudio": {
+   "clinic": {
+    "problem": "小宇寫了一篇澎湖旅遊短文，以下是他檢查語法時寫下的三個修改步驟，請找出哪一步出現錯誤並開出修正處方。",
+    "work": [
+     "第 1 步：把「仙人掌冰吃起來酸酸甜甜的」寫成 The cactus ice tastes sweet and sour.，確認連綴動詞後接形容詞。",
+     "第 2 步：把「昨晚我看到煙火在海面上綻放」寫成 I saw the fireworks burst over the sea last night.，確認感官動詞受詞後接原形動詞。",
+     "第 3 步：把「這趟澎湖之旅是我最棒的夏天回憶」寫成 This trip to Penghu is my the best summer memory in my life.，強調最高級前面一定要加 the。"
+    ],
+    "errorAt": 3,
+    "why": "第 3 步犯了「限定詞疊加」與「介系詞混用」的典型錯誤：名詞片語 best summer memory 前方已經有所有格 my 佔據限定詞插槽，不可再死背「最高級前一定加 the」而塞出 my the best 這種雙重限定結構；此外 in my life 雖然日常可見，但在嚴格對照「我人生中的（眾多夏天回憶）」之所有同類經驗範圍，仍須注意所有格與 the 絕對互斥，不可並列。",
+    "fix": "把多餘的 the 刪除，改寫為 This trip to Penghu is my best summer memory.（若要保留 the，則須拿掉所有格並改寫為 the best summer memory of my life，或視生活範圍寫作 the best summer memory I have ever had）。完成後檢查全文的每個最高級：看到 my/his/our/Taiwan's 就劃掉 the；沒有所有格才保留 the！"
+   },
+   "written": {
+    "stem": "請依序把以下 4 條中文筆記整合改寫為語法正確的英文句子：(1) 這碗花生豆花聞起來像剛磨好的豆漿一樣香。(2) 我走進教室時，注意到全班正在練習最高級句型。(3) 這款保溫瓶的價錢不如那款背包貴。(4) 我們越早出門，路上遇到的紅燈就越少。",
+    "solution": [
+     "句 (1) 處理「聞起來像……」與名詞片語：smell 需搭配介系詞 like 銜接 freshly ground soy milk，寫成 This bowl of peanut tofu pudding smells like freshly ground soy milk.（若強調香氣形容詞，可再補上 and tastes sweet）。",
+     "句 (2) 處理感官動詞與「走進教室那一刻」的進行視角：noticed 後接 the whole class 與現在分詞 practicing，寫成 When I walked into the classroom, I noticed the whole class practicing superlative sentences.",
+     "句 (3) 處理否定同等比較：鎖定 not as/so ... as 結構並維持原級 expensive，寫成 This thermos is not as expensive as that backpack.（留意不可誤寫成 not as more expensive as）。",
+     "句 (4) 處理雙重比較級連動句型：red lights 為可數複數名詞，「越少」應選 fewer 而非 less，寫成 The earlier we leave home, the fewer red lights we will meet on the way.",
+     "最終全篇複檢：確認 (1) 沒漏 like、(2) 沒誤加 to、(3) 維持原級且比較對象同為物品、(4) 前句用現在式 leave、後句用 will meet 且可數名詞正確搭配 fewer。"
+    ],
+    "checks": [
+     "句 (1) 的連綴動詞後若接名詞片語是否補上 like，且沒有誤把形容詞 sweet 改成 sweetly？",
+     "句 (2) 的感官動詞 noticed 後方是否準確選用現在分詞 practicing，並排除 to practice？",
+     "句 (4) 是否同時保有兩個 the＋比較級結構，且可數名詞紅燈正確搭配 fewer 而非 less？"
+    ]
+   },
+   "drills": [
+    {
+     "q": "選擇填空：The old farmer looked ____ at the sky because dark clouds looked ____. （選項：carefully / dark 或 careful / darkly）",
+     "a": "carefully；dark",
+     "why": "第一格有 at 構成行為動詞片語 looked at（仔細看著），需用副詞 carefully 修飾觀看方式；第二格主詞是 dark clouds，looked 為連綴動詞「看起來」，後面必須接形容詞 dark 描寫雲層狀態。"
+    },
+    {
+     "q": "依情境改錯：「Yesterday evening, I heard someone to shout outside and then ran away.」請指出兩處動詞問題並改正。",
+     "a": "刪去 to 改為 shout（或 shouting），並將後段主語補清寫成 ...shout outside and then run away。",
+     "why": "感官動詞 heard 後方的主動受詞補語禁用不定詞 to V，因此 to shout 必須改成原形 shout（完整事件）；後方的 and then 連接兩個並列的受詞動作，也應保持同樣的原形 run 才能正確表達「聽到有人喊叫然後跑掉」。"
+    },
+    {
+     "q": "翻譯挑戰：「越來越多學生認為他是臺灣最認真的教練之一。」（提示：用 more and more 與 one of the...）",
+     "a": "More and more students think (that) he is one of the most hard-working coaches in Taiwan.",
+     "why": "「越來越……」修飾複數可數名詞 students 時寫 More and more；「最……之一」必備架構為 one of the＋最高級＋複數名詞，因此 coaches 不可漏掉字尾 -es，且前方範圍「在臺灣」須用介系詞 in。"
+    }
+   ]
+  }
+ },
+ "english-11": {
+  "dialogue": [
+   {
+    "student": "老師，授予動詞改寫時要換成 to 還是 for，我每次都靠猜的！像是 She bought a gift to her mom. 和 He showed the photo for me.，念起來好像也蠻順的呀，為什麼都不行？",
+    "teacher": "光靠順口最容易失分，你只需要拿一張「宅配單」來做思想實驗就能百分百區分！動詞如果本身帶有「把東西從 A 手裡交、傳、送、教到 B 手上」的方向移動，介系詞就用表示方向箭頭的 to，像是 give、send、show、lend、pass、teach、tell、write、hand，所以「給我」一定是 show the photo to me。相反地，如果你做的事情其實是「先替某人出錢或出力去買、做、煮、烤、訂、找」，對象沒有直接收到你手裡原封不動的東西，而是享受你的勞務與心意，介系詞就用代表「為了／替某人」的 for，像是 buy、make、cook、order、build、get，因此買禮物是 buy a gift for her mom。只要心裡默測：「這動作是直接遞交到對方眼前（to），還是替對方花力氣完成（for）？」就再也不用亂猜了。",
+    "insight": "授予動詞判介系詞靠「方向 vs 勞務」：直接傳遞給對方用 to（give/send/show/lend）；替對方出錢出力完成用 for（buy/make/cook/order）。"
+   },
+   {
+    "student": "老師，那既然 give me the book 等於 give the book to me，為什麼我寫 Give me it. 或 Buy her them. 卻被畫大紅叉？代名詞放中間不是更簡短嗎？",
+    "teacher": "因為英文在資訊焦點上有一個強硬的節奏規律：人稱代名詞 it、them 既短又輕，幾乎沒有重音，如果把它塞到整句的最後面（Give me it.），句尾會突然軟掉、失去重量！因此文法強制規定，一旦「直接受詞（物品）」變成人稱代名詞 it 或 them，就絕對不能排在「人」的後面，必須立刻搬回動詞旁邊，再把人用 to 或 for 送到句尾，寫成 Give it to me. 與 Buy them for her.。另外順便幫你排除三個偽裝授予動詞的頭號臥底：explain、introduce、say！我們絕對不能寫 explain me the rule 或 say me a story，這些動詞根本不能把人放在物前面，永遠只能寫 explain the rule to me 與 say hello to me。記住「輕代名詞靠前站、臥底動詞要加 to」，就能閃開九成考題暗礁。",
+    "insight": "物品一旦代換成代名詞 it／them，必搶佔動詞後方第一順位並加介系詞（give it to me）；explain、introduce、say 等則絕不接受雙受詞倒置。"
+   },
+   {
+    "student": "make 這個字好煩喔！我看過 Mom made me a cake.，也看過 Mom made me cry.，還有 Mom made me happy.，為什麼 made 後面的東西長得完全不一樣？是不是還可以寫 made me to cry？",
+    "teacher": "你其實已經自己抓到國中英文最值錢的「make 三面臉」整理表了！分辨關鍵就是看「me 和後面的詞之間是什麼邏輯關係」。第一張臉是授予動詞：Mom made me a cake.，我和蛋糕是兩個不同東西（我≠蛋糕），意思是媽媽替我做了蛋糕，等於 made a cake for me。第二張臉是使役動詞：Mom made me cry.，哭是我被迫做出的動作，這時 make 是「強迫、促使」，跟 have（指派要求）、let（允許放行）並列三大使役動詞，主動句型受詞後面「絕對禁止加 to」，只能放原形動詞 cry，寫 made me to cry 就是零分紅線！第三張臉是狀態補語用法：Mom made me happy.，happy 描述我變得開心的狀態，因此放形容詞。只要記住「物＝給，原形 V＝逼他做，形容詞＝變成這樣」，make 的三種變化就一清二楚。",
+    "insight": "分辨 make 三面臉看後詞關係：接物品＝替某人做（授予）；接原形動詞＝促使執行（使役，禁加 to）；接形容詞＝使處於該狀態。"
+   },
+   {
+    "student": "老師，我想表達「我買這台腳踏車已經三年了」，就寫 I have bought this bike for three years.，老師說錯了！明明買的動作從三年前持續到現在，加 for three years 哪裡不對？",
+    "teacher": "這是現在完成式進階題裡最狡猾的一種誤區，叫做「瞬間動詞不可硬拉成線」！請你想想「刷卡付錢買下車子（buy）」這個動作本身花了多久？可能只要十秒鐘就結束了！你總不可能站在腳踏車店裡整整付了三年的錢吧？同樣的「瞬間動作」還有 borrow（借入）、leave（離開）、die（過世）、start（開始）、join（加入）。因為這些動詞沒有辦法在時間軸上連續播放，不能跟 for three years 或 since 2023 這種時間長度綁定。正確修法有兩種：一是改用過去式表示單一事件，寫成 I bought this bike three years ago.；二是換成「能一直持續的狀態動詞」，把「買」換成「擁有」have，寫成 I have had this bike for three years.，或把 since 2023 接上過去式子句，例如 I have owned this bike since I turned twelve in 2023.。",
+    "insight": "瞬間動詞（buy/borrow/leave/die/join）無法配 for/since 持續：不是退回過去簡單式配 ago，就是換成持續狀態（have/keep/be away/be dead/be in）。"
+   },
+   {
+    "student": "那現在完成式的已經、還沒有、去過、去了又該怎麼分？特別是 My sister has gone to Japan twice. 為什麼也被老師改掉，說只能用 been to？",
+    "teacher": "我們直接把兩句的畫面演一次就懂了！has gone to Japan 的意思是「人已經飛往日本，現在人根本不在現場」，既然她現在連臺灣都還沒回來，你怎麼能同時講「去過兩次（經驗結算）」？而且因為「人不在場」，I、we、you 通常也不會當 have gone to 的主詞，總不可能對著眼前的自己或對方說「你人已經去別處還沒回來」。要表達「去過而且已經平安回來（經驗）」一定要用 have/has been to＋地點，所以「去過兩次」必須寫成 My sister has been to Japan twice.。如果還想說「已經在日本待了兩週」，則用 have/has been in＋地點＋一段時間。順便檢核完成標記的位置：already 用在肯定句（放 have 後或句尾），just 表「剛剛」，yet 專門用在否定句與疑問句的句尾，三者位置分明不打架。",
+    "insight": "been to 是「去過已回」能配次數，gone to 是「去了未回」禁用次數與第一、二人稱，been in 是「待在當地多久」必配持續時間。"
+   }
+  ],
+  "refutations": [
+   {
+    "myth": "只要動詞後面可以同時接「人」和「物」，改寫成「物在前、人在後」時，介系詞填 to 或 for 其實差不多。",
+    "verdict": "迷思破解",
+    "counterexample": "拿這兩句放進學校生活就會發現語意完全不同：寫 He sent a card for me. 時，意思是「他替我代寄一張卡片（真正的寄件者是我，卡片不是送我的）」；但若要表達「他寄了一張卡片給我」，必須寫 He sent a card to me.！再看 She cooked dinner to her family. 更是嚴重文法錯誤，因為煮晚餐是替家人勞務付出，只能寫 She cooked dinner for her family.。",
+    "mechanism": "授予動詞搭配 to 與 for 背後承載截然不同的語義角色：to 標記「接收終點（recipient）」，適用具方向性交付意義的動詞，如 give、send、show、lend、pass、teach、write、read、hand；for 則標記「受益對象（beneficiary）」，適用代為花錢、製造或準備的動詞，如 buy、make、cook、bake、order、get、build、find。少數動詞如 ask（詢問）更要求搭配專屬介系詞 of（ask a favor of him），因此絕不可把 to 與 for 視為能任意對調的萬用字。",
+    "quickCheck": {
+     "q": "判斷「Could you lend your eraser for me?」哪裡有錯，並寫出正確句子。",
+     "a": "介系詞錯誤。lend 屬於物品直接交付的轉移動詞，應使用 to 而非 for，正確句子為 Could you lend your eraser to me?。"
+    }
+   },
+   {
+    "myth": "使役動詞 make、have、let 的後面不論任何語境，一律只能出現原形動詞，只要出現 to V 或 p.p. 就必錯無疑。",
+    "verdict": "部分成立但缺關鍵條件",
+    "counterexample": "在主動語態中確實是如此，例如 Dad had me wash the car. 與 The coach let us rest. 都必須接原形動詞。然而請看另外兩個完全正確的進階句型：第一，「I had my bike repaired yesterday.（我昨天把腳踏車拿去給人修了）」，腳踏車無法自己修自己，必須用過去分詞 repaired 表被動；第二，「We were made to stand in line.（我們被要求排隊）」，當 make 改成被動語態時，原本省略的 to 必須強制還原。",
+    "mechanism": "判斷使役動詞後面的補語型態，關鍵在於檢視「受詞與後方動作的主被動關係」以及「主句本身是否為被動」。主動句中受詞能親自做出動作（我洗車、我們休息）時，make/have/let 才接裸不定詞（原形 V）；受詞是承受動作的物品（車子被修、頭髮被剪）時，have/make＋受詞後要接過去分詞 p.p. 表達完成或被動結果；至於被動句 be made 必須補回 to 才能接動詞（let 則幾乎不寫被動，改用 be allowed to V）。",
+    "quickCheck": {
+     "q": "比較「I had the barber cut my hair.」與「I had my hair ____.」空格該填什麼型態？",
+     "a": "空格應填 cut（過去分詞，恰好三態同形）；若換成動詞 repair，則必須填 repaired，因為頭髮或車子是被處理的受詞。"
+    }
+   },
+   {
+    "myth": "只要英文句子裡出現了 since 或 for，整句話從頭到尾的每一個動詞都必須改成 have/has＋p.p. 的現在完成式。",
+    "verdict": "迷思破解",
+    "counterexample": "請觀察這兩組標準句：第一組「I have lived in Tainan since I moved here in 2020.（我從 2020 年搬來這裡後就一直住在臺南）」，主句確實是 have lived，但 since 後面的時間子句卻是用過去式 moved，絕不可寫成 since I have moved！第二組「My uncle worked in Hsinchu for four years before he retired in 2024.（我叔叔在 2024 年退休前曾在竹科工作四年）」，這段四年經歷已完全結束，必須用過去式 worked，而非現在完成式。",
+    "mechanism": "since 在複合句中扮演「鎖定過去起點」的座標釘，因此它帶領的時間副詞子句永遠描述某個單一已發生的過去事件，強制搭配過去簡單式；真正負責從那個起點一路拉線到「說話此刻」的只有主句，才需要現在完成式 have/has＋p.p.。同理，for＋一段時間只代表「持續長度」，若該長度緊連至今才用現在完成式；若早已結束在過去（如 before 2024），同樣只能退回過去簡單式表達往事。",
+    "quickCheck": {
+     "q": "改正錯誤句：「Jenny has played the guitar since she has been ten years old.」",
+     "a": "錯在 since 子句誤用現在完成式 has been。since 後方鎖定過去起點，須改為過去式 was，正解為 Jenny has played the guitar since she was ten years old.。"
+    }
+   }
+  ],
+  "fadedLadder": {
+   "fullExample": {
+    "title": "社區繪本志工週記五步除錯與重組範例",
+    "problem": "九年級的柏豪寫了一篇社區志工英文心得，裡頭藏了五個典型文法漏洞：「(1) Last week I gave to the children my favorite comic book. (2) Our teacher asked us clean the bookshelf, and let us to read stories. (3) The principal made me it for the new kids. (4) I have joined this club since two years. (5) My partner has gone to Taipei for a training class twice.」請逐句修復並說明判定依據。",
+    "steps": [
+     {
+      "step": "修正第 (1) 句授予動詞語序：把直接受詞與介系詞片語排順，改寫成 Last week I gave my favorite comic book to the children.（或 gave the children my favorite comic book）。",
+      "why": "授予動詞若要使用介系詞 to，必須遵循「動詞＋物品＋to＋人」的固定結構，不可把介系詞與人插到物品前面，否則結構完全錯亂。"
+     },
+     {
+      "step": "修正第 (2) 句混合要求與使役動詞：在 clean 前補上 to，同時刪去 read 前多餘的 to，寫成 Our teacher asked us to clean the bookshelf and let us read stories.。",
+      "why": "asked 不是使役動詞，受詞後強制接不定詞 to clean；反過來 let 是道地使役動詞，受詞後強制接原形動詞 read，兩者規則正好相反，並列時最容易互傳錯病。"
+     },
+     {
+      "step": "修正第 (3) 句物品代名詞位置與語意：先將代名詞 it 貼緊動詞並搭上 for（表示替新生製作），如原意是指派「我替新生做那件作品」，寫成 The principal made it for the new kids.（或 had me make it for the new kids）。",
+      "why": "made me it 違背代名詞必緊接動詞的鐵律，且「校長讓我製作它給新生」的完整使役表達應為 had/made me make it for them，拆開語意才不至於讓 me 和 it 撞車。"
+     },
+     {
+      "step": "修正第 (4) 句瞬間動詞與 since／for 誤搭：把時間標記 since two years 改為 for two years，並把瞬間動詞 joined 換成持續狀態 be in，寫成 I have been in this club for two years.（或保留過去式 I joined this club two years ago.）。",
+      "why": "two years 是一段時間長度而非起點，必用 for 不可用 since；且「加入社團」是瞬間完成動作，搭配 for two years 時必須轉換為可持續的狀態動詞 have been in。"
+     },
+     {
+      "step": "修正第 (5) 句經驗與去而未歸標記：將 has gone to 改寫為 has been to，成為 My partner has been to Taipei for a training class twice.。",
+      "why": "句尾 twice 明確標記「累積兩次的往返經驗」，唯有 have/has been to 能表達去過且已回來；has gone to 代表目前人尚未返回，無法配合次數結算。"
+     }
+    ],
+    "takeaway": "高分處理國三複合句型的核心心法是「三檢核不混線」：雙受詞檢核代名詞與 to/for、受詞補語檢核使役裸 V 與要求 to V、完成式檢核時間詞（since/for/ago）與動詞是否能持續。"
+   },
+   "completion": {
+    "title": "臺中舊城腳踏車社修繕紀錄半填空演練",
+    "problem": "社團紀錄寫著：「Since our workshop ______ in 2022, our mentor has had every student check the brakes carefully before every ride.」請選出空格中唯一正確的動詞型態。",
+    "givenBefore": "主句已明確出現現在完成式 has had（並正確搭配使役結構 every student check the brakes，使用原形動詞 check）。句子開頭由 Since 帶出一個明確包含過去年分 in 2022 的時間副詞子句。",
+    "blankPrompt": "請根據 since 時間副詞子句的時態搭配原則以及後方 in 2022 的提示，從四個選項中選出正確動詞。",
+    "options": [
+     "has opened",
+     "opened",
+     "opens",
+     "had open"
+    ],
+    "answer": 1,
+    "explain": "本題鎖定的是 since 子句的時態鐵律。雖然整句話在表達從過去一路持續至今的狀態，但這個「拉線至今」的任務已經交由後面的主句 has had 負責了；Since 引導的時間副詞子句用來釘住「2022 年開設工坊」這個單一過去起點，搭配過去簡單式 opened（選項 B）才正確。選項 (A) has opened 會造成雙重完成式錯誤；選項 (C) opens 與 in 2022 嚴重衝突；選項 (D) had open 則是拼寫與過去分詞構詞都錯誤的干擾項。"
+   },
+   "challenge": {
+    "title": "園遊會籌備指令與進度追蹤複合挑戰",
+    "stem": "下列哪一個英文句子在授予動詞代名詞位置、使役動詞否定／原形結構以及現在完成式用法上「三項全部正確」？",
+    "options": [
+     "The leader handed me it and told us not leave the booth before five.",
+     "Our teacher made us not to stay up late because we have prepared since three days.",
+     "Tina bought them for the guests, and our coach has let her rest for twenty minutes.",
+     "We haven't finished the poster already, so Dad had the printer printed ten extra copies."
+    ],
+    "answer": 2,
+    "steps": [
+     "先逐一檢驗選項 (A)：handed me it 違反代名詞必靠前站原則（應為 handed it to me），且 told us not leave 漏掉了不定詞 to（應為 not to leave）。",
+     "檢驗選項 (B)：使役動詞 made 的否定原形結構應為 not stay 而非 not to stay；且 three days 是時間長度，應搭配 for 而非 since。",
+     "檢驗選項 (C)：bought them for the guests 完全符合代名詞置前＋for 受益介系詞；後半句 has let her rest 亦正確結合現在完成式、使役原形 rest 與 for＋時間長度。",
+     "檢驗選項 (D)：否定完成句尾應配 yet 而非 already，且物品 copies 被印出時應用過去分詞 printed，但整句前半句已錯，因此唯一三項全對的是 (C)。"
+    ],
+    "diagnostics": [
+     "(A) 錯誤。直接受詞代名詞 it 不可置於人 me 之後，須改為 handed it to me；同時 tell＋受詞否定結構必保留 to（not to leave）。",
+     "(B) 錯誤。make＋受詞後方的否定補語禁加 to，應寫作 made us not stay up late；此外 since 不可接長度 three days，應改為 for three days。",
+     "(C) 正確。them 緊接動詞並正確搭配勞務受益介系詞 for；has let her rest 則同步滿足現在完成式持續、使役動詞原形與 for＋長度規則。",
+     "(D) 錯誤。現在完成式否定句尾必須使用 yet 取代 already（haven't finished ... yet）；後半句 had the printer printed 的主被動關係也混亂（印表機或印刷廠為主動，應寫 print ten copies，或寫 had ten copies printed）。"
+    ],
+    "trapAlert": "考場常把「使役否定 not V」與「一般要求否定 not to V」交錯考驗，而且故意在長句尾巴藏一個 already/yet 或 since/for 陷阱！檢查時務必分段切開，不要因為前半句看似順暢就整題放行。"
+   }
+  },
+  "decisionTree": [
+   {
+    "trigger": "動詞後方出現「人」與「物」兩個元素，或選項同時比較 to、for、of 與代名詞排列順序時",
+    "model": "先排假授予動詞，再檢代名詞是否搶位，最後依「交付 vs 勞務」定 to/for。",
+    "steps": "第一步：確認動詞是不是真正的授予動詞；若出現 explain、introduce、repeat、say、describe，立刻刪掉「V＋人＋物」結構，一律鎖定「V＋物＋to＋人」。第二步：檢查「物」是否為人稱代名詞 it 或 them；若是，必選「V＋it/them＋介系詞＋人」，直接淘汰 V＋人＋it/them。第三步：若確定要寫介系詞，判斷動詞是否具有直接移轉給對方之意：give/send/show/lend/pass/teach/write/hand 選 to；buy/make/cook/bake/order/build/get/find 選 for；ask（詢問問題或幫忙）則選 of。",
+    "distinguish": "最隱蔽的混淆動詞是 write、read 與 buy、make。寫信給朋友（write a letter to him）和唸故事給妹妹聽（read a story to her）都帶有傳遞方向，因此用 to；替朋友訂飲料（order drinks for him）和做卡片給媽媽（make a card for her）都是先付出勞務，因此用 for。別忘記 send someone a box 與 send a box to someone 語意等價，但代名詞 it 出現時只剩下唯一排法。",
+    "verify5s": "掃描「it/them 是否緊貼動詞後方」＋默念「直接遞給他用 to、替他做好用 for」，5 秒內雙重過關。"
+   },
+   {
+    "trigger": "句子出現 make、have、let、help、get、ask、tell、want＋受詞＋動詞空白時",
+    "model": "先分類型（裸 V vs to V），再看受詞與動作之間是「主動」還是「被動」。",
+    "steps": "第一步：將前方動詞歸隊：make/have/let（三大真使役）歸 A 隊；ask/tell/want/order/get/allow/encourage 歸 B 隊；help 歸雙用隊（後接原形或 to V 皆可）。第二步：若為 A 隊，判斷句型是主動還是被動（be made）——主動句裡受詞親自執行動作填原形動詞 V（否定填 not V）；受詞是承受動作的物品填過去分詞 p.p.（如 had my car washed）；若主句是 be made 被動語態則必補回 to V。第三步：若為 B 隊，主動句一律填 to V（否定填 not to V），不與使役混用。",
+    "distinguish": "學生最容易被 get 和 help 混淆！雖然 get 在中文裡常翻成「叫／讓某人去做」，但它並不屬於裸不定詞陣營，一定要寫 get him to fix the computer；而 help 後接原形或 to V 都可以，不要誤刪以為錯。另外要注意 make 後接形容詞（made the room bright）是描述結果狀態，並非漏掉動詞。",
+    "verify5s": "圈出前面的動詞名字：看到 make/have/let 先查「主動→裸 V、物品被做→p.p.」，其他要求類一律把 to 留著。"
+   },
+   {
+    "trigger": "句子出現 since、for、ago、yesterday、last、already、yet、just、ever、How long 或 been/gone 時",
+    "model": "時間軸畫點 vs 畫線：有起點＋持續才配完成式，並同步排雷瞬間動詞與 been/gone。",
+    "steps": "第一步：找出時間關鍵字。出現 yesterday、last night、three days ago、in 2019（單獨出現無 since）或 When did...? 時，直接退回過去簡單式。第二步：出現 since＋過去時間點／過去式子句、for＋一段時間、How long、already、yet、just、ever、never、before 時，鎖定現在完成式 have/has＋p.p.，並特別檢查 since 後方的子句必須維持過去式。第三步：若搭配 for 或 since，檢查動詞是否為瞬間動作（buy/borrow/leave/die/join/start）；若是，改成可持續動詞或狀態（have/keep/be away/be dead/be in）。第四步：遇到地點動詞時，有次數或第一、二人稱必選 been to，人不在場且無次數才選 gone to。",
+    "distinguish": "最大雙重陷阱是「already 與 yet」以及「How long 與 When」。already 幾乎只配肯定完成句，yet 配否定與疑問句句尾；How long 問「多久（線）」通常配現在完成式，When 問「何時（點）」絕對只能配過去簡單式（不可問 *When have you arrived?）。遇到過去已經徹底結束的 for 區間（He lived here for 2 years before 2020.）也要果斷選過去式。",
+    "verify5s": "用手指在草稿上畫符號：「點」寫過去式，「線」寫現在完成式，遇 buy/die/join 立刻確認能不能拉長成一條線！"
+   }
+  ],
+  "inquiryLab": {
+   "title": "宜蘭礁溪青銀共創烘焙坊志工服務紀錄分析",
+   "context": "宜蘭縣礁溪某國中四位九年級生長期在社區青銀共創烘焙坊擔任志工，老師於 2026 年 12 月整理出服務總表與週報筆記，準備用來申請年度志工服務獎章。請依據精確的年資計算與英語文法規則，協助審定他們的英文簡介。",
+   "passage": "【礁溪烘焙坊志工服務統計（基準日：2026 年 12 月）】\n志工姓名｜加入月份｜累計總時數｜本週現場狀況與師傅指派紀錄\n林品妤 (Pin-yu)｜2021 年 12 月｜180 小時｜目前在店裡；過去五年每年穩定服務 36 小時。師傅讓她親自設計新包裝並把包裝盒交給長輩。\n陳宥翔 (Yu-hsiang)｜2023 年 6 月｜105 小時｜目前不在店裡，今天早上搭火車去臺北參加烘焙展尚未返回；先前已去過花蓮交流分店 2 次。\n黃子寧 (Tzu-ning)｜2024 年 12 月｜72 小時｜目前在店裡；昨天師傅要求她替社區長輩烤兩盤南瓜司康。\n張凱文 (Kai-wen)｜2025 年 12 月｜36 小時｜目前在店裡；去年他向烘焙坊買了一本食譜並一直保留到現在，今天把食譜借給子寧看。\n\n【團隊累積總時數】：393 小時（180 ＋ 105 ＋ 72 ＋ 36）。\n\n【英文簡介初稿問題句】\nDraft A: Pin-yu has joined the bakery for five years, and the baker let her to design new boxes.\nDraft B: Yu-hsiang has gone to the Hualien branch twice, and he has been to Taipei this morning.\nDraft C: Yesterday Tzu-ning baked two trays of scones to the elders after the baker made her do it.\nDraft D: Kai-wen bought a recipe book last year, and today he lent it for Tzu-ning.",
+   "questions": [
+    {
+     "stem": "對照基準日 2026 年 12 月的服務統計表，下列哪一個英文陳述在「時間數學計算」與「完成式語法」上完全正確？",
+     "options": [
+      "Pin-yu has joined the bakery since December 2021, and she has served for 180 hours.",
+      "Tzu-ning has been a volunteer in the bakery since December 2024, so she has helped for two years.",
+      "Yu-hsiang has worked there for four years, and he has gone to Hualien twice.",
+      "The four students have worked for 383 hours in total since they started helping."
+     ],
+     "answer": 1,
+     "steps": [
+      "檢核選項 (A)：joined 是瞬間動作，不可直接用完成式 has joined 配起點 since December 2021，應改寫為 has been in the bakery 或 has volunteered at the bakery。",
+      "檢核選項 (B)：從 2024 年 12 月到基準日 2026 年 12 月剛好滿 2 年（2026 − 2024 ＝ 2），且 has been a volunteer 為可持續狀態，搭配 since December 2024 與後半句 for two years 皆正確無誤。",
+      "檢核選項 (C)：2023 年 6 月到 2026 年 12 月是 3 年 6 個月，不是 4 年；而且去過花蓮兩次應寫 has been to Hualien twice，不可用 has gone to。",
+      "檢核選項 (D)：四人總時數經驗算為 180 ＋ 105 ＋ 72 ＋ 36 ＝ 393 小時，選項寫成 383 小時差了 10 小時，計算錯誤。"
+     ],
+     "diagnostics": [
+      "錯誤。(A) 誤把瞬間動詞 joined 當作持續動詞與 since 連用；若保留 joined 須退回過去簡單式 joined in December 2021。",
+      "正確。(B) 精確算出 2026 年 12 月減 2024 年 12 月為整整兩年，並使用持續狀態 has been a volunteer 合法搭配 since。",
+      "錯誤。(C) 同時犯兩錯：年資計算 3 年半誤報成 4 年，以及「去過兩次」誤用代表未回的 has gone to。",
+      "錯誤。(D) 總和驗算錯誤（正確為 393 小時而非 383 小時），導致數據陳述失真。"
+     ]
+    },
+    {
+     "stem": "如果要同時把 Draft A、Draft C、Draft D 的授予與使役動詞漏洞全部修好，下列哪一組改寫最正確？",
+     "options": [
+      "Draft A: ...let her design new boxes. / Draft C: ...baked two trays of scones for the elders... / Draft D: ...lent it to Tzu-ning.",
+      "Draft A: ...let her designing new boxes. / Draft C: ...baked two trays of scones for the elders... / Draft D: ...lent Tzu-ning it.",
+      "Draft A: ...let her design new boxes. / Draft C: ...baked the elders for two trays of scones... / Draft D: ...lent it to Tzu-ning.",
+      "Draft A: ...let her to design new boxes. / Draft C: ...baked two trays of scones to the elders... / Draft D: ...lent it for Tzu-ning."
+     ],
+     "answer": 0,
+     "steps": [
+      "檢視 Draft A 的使役動詞 let：主動句受詞 her 後面必須接原形動詞 design，刪去多餘的 to，排除 (B) 的 designing 與 (D) 的 to design。",
+      "檢視 Draft C 的授予動詞 bake：「替長輩烤司康」屬於勞務付出，改為物在前時應搭介系詞 for，寫成 baked two trays of scones for the elders，排除 (C) 錯亂語序 baked the elders for...。",
+      "檢視 Draft D 的代名詞與 lend：直接受詞是代名詞 it 必緊貼動詞，且 lend 為直接轉移動詞須搭配介系詞 to，寫成 lent it to Tzu-ning。",
+      "綜合比對後，唯一在三條修改處全數精準的選項為 (A)。"
+     ],
+     "diagnostics": [
+      "正確。(A) 正確修正 let＋受詞＋原形 design、bake 勞務受益介系詞 for，以及 lend 轉移介系詞 to 加上代名詞 it 置前規則。",
+      "錯誤。(B) 讓使役動詞 let 後誤接分詞 designing，且在 Draft D 違規寫出代名詞置後的 lent Tzu-ning it。",
+      "錯誤。(C) 的 Draft C 寫成 baked the elders for...，在語序上變成「烤了長輩」，完全顛倒人與物及介系詞位置。",
+      "錯誤。(D) 原封不動保留了原稿的三處錯誤：let... to design、baked... to 與 lent... for。"
+     ]
+    }
+   ],
+   "openTask": {
+    "prompt": "請依表格情境撰寫 5 句英文申請簡介：內容需包含「2 組授予動詞等價改寫句對（1 組用 to、1 組用 for）」、「1 句使用 let 或 make 的使役動詞句」，以及「1 句含 since 或 for 的現在完成式句子（需與表格年資一致）」，最後附上一句中文自評檢核。",
+    "sampleResponse": "Pin-yu gave the gift boxes to the elders. (= Pin-yu gave the elders the gift boxes.)\nTzu-ning baked pumpkin scones for the community elders. (= Tzu-ning baked the community elders pumpkin scones.)\nThe head baker let Pin-yu design the new paper boxes by herself.\nKai-wen has kept his recipe book for one year since he bought it in December 2025.\nIn fact, all four volunteers have contributed 393 hours to the bakery as of December 2026.\n【中文自評檢核】我確認 gave（直接交付）用 to、baked（勞務烘烤）用 for；使役動詞 let 後方採用原形動詞 design 未加 to；kept 屬於持續狀態動詞才能搭配 for one year，且 since 後的子句正確維持過去式 bought。",
+    "rubric": [
+     "雙組授予改寫正確（35%）：確實寫出 1 組 to 與 1 組 for 的等價轉換句對，兩邊語意相同且無代名詞置後違規。",
+     "使役動詞句型無誤（30%）：正確使用 let 或 make＋受詞＋原形動詞，未混入不定詞 to V 或進行式 V-ing。",
+     "完成式與數據檢核（35%）：since/for 時間詞與持續動詞正確配對，年資計算與總時數 393 小時符合基準日 2026 年 12 月之原表。"
+    ]
+   }
+  },
+  "prepStudio": {
+   "clinic": {
+    "problem": "九年級的恩豪整理了一份「偏鄉募書活動」的三步英文解題筆記，請查出錯誤究竟發生在哪一步，並說明如何修正。",
+    "work": [
+     "第 1 步：把「志工昨天把繪本寄給圖書館」寫成 Volunteers sent the picture books to the library yesterday.，判斷 send 為轉移動詞搭 to。",
+     "第 2 步：把「老師請大家把紙箱搬進教室」寫成 The teacher had everyone move the boxes into the classroom.，判斷 had 為使役動詞搭原形 move。",
+     "第 3 步：把「我們已經買了十箱書兩個禮拜，組長已經去郵局兩次」寫成 We have bought ten boxes of books for two weeks, and our leader has gone to the post office twice."
+    ],
+    "errorAt": 3,
+    "why": "第 3 步同時踩中兩大高頻雷區：第一，「買（buy）」屬於瞬間完成的交易動作，不可與時間長度 for two weeks 硬搭現在完成式，否則語意荒謬；第二，句尾的 twice 代表已經往返結束的「兩次經驗」，不能使用表示人尚未返回的 has gone to，必須改用 has been to。前兩步的授予動詞介系詞 to 與使役動詞原形 move 反而都完全正確。",
+    "fix": "將前半句改為持續擁有狀態（We have had ten boxes of books for two weeks.）或退回過去簡單式（We bought ten boxes of books two weeks ago.）；將後半句的 has gone to 修正為 has been to（and our leader has been to the post office twice.）。複檢時只要看見 for/since 與 twice，立刻啟動「瞬間動詞檢查」與「been/gone 分流」兩道濾網！"
+   },
+   "written": {
+    "stem": "請完成以下 4 題句型整合改寫：(1) 將 Mom bought a blue jacket for me. 改用「代名詞替換夾克」重寫。(2) 將「那首畢業歌讓我感到難過，卻也讓我笑了」翻成 1 句英文，用兩次 make。(3) 合併兩句為 since 現在完成式：Tom started playing the guitar in 2023. He still plays the guitar in December 2026. (4) 用英文區分「他去過臺東兩次」與「他去臺東還沒回來」。",
+    "solution": [
+     "第 (1) 題：jacket 代換成單數受格代名詞 it 後，強制緊接在動詞後面並保留勞務介系詞 for，正解為 Mom bought it for me.（絕不可寫成 Mom bought me it.）。",
+     "第 (2) 題：同時展現 make 接形容詞（狀態）與接原形動詞（使役），寫成 That graduation song made me sad, yet it also made me smile.。",
+     "第 (3) 題：用 since 鎖定過去起點 2023（或 since he started playing the guitar in 2023），主句改用現在完成式，寫成 Tom has played the guitar since 2023.（亦可補充持續時間 for three years，驗算 2026 − 2023 ＝ 3 年）。",
+     "第 (4) 題：往返經驗「去過兩次」寫作 He has been to Taitung twice.；人尚未返回「去了臺東」寫作 He has gone to Taitung.。",
+     "全卷校驗：確認代名詞 it 靠前、make 後方無多餘 to、since 子句沒有誤用完成式、且 been to 與 gone to 的次數語意完全對齊。"
+    ],
+    "checks": [
+     "第 (1) 題代名詞 it 是否放在介系詞 for 之前，而不是塞在句子最後一個字？",
+     "第 (2) 題的 make＋受詞＋原形 smile 之間是否沒有偷插不定詞符號 to？",
+     "第 (3) 題主句是否採現在完成式且年數驗算正確，第 (4) 題是否正確區隔 been to 與 gone to？"
+    ]
+   },
+   "drills": [
+    {
+     "q": "改錯：「Could you explain me this math question again? I lost the notes yesterday.」",
+     "a": "Could you explain this math question to me again?",
+     "why": "explain 是標準的「非授予動詞」，無法採「動詞＋人＋物」的雙受詞語序，必須把物品放前面，再透過介系詞 to 引出聽講對象 me。"
+    },
+    {
+     "q": "填入正確動詞型態：「I had the technician ____ my laptop, and I also had my old phone ____.」（均用 repair）",
+     "a": "repair；repaired",
+     "why": "第一格的受詞 the technician 能主動執行修理動作，因此使役動詞 had 後接原形 repair；第二格的受詞 my old phone 是被修理的對象，必須改用過去分詞 repaired。"
+    },
+    {
+     "q": "句型轉換：請將「My grandfather died five years ago.」改寫成含 for five years 的等義現在完成式句子。",
+     "a": "My grandfather has been dead for five years.",
+     "why": "die 屬於瞬間動作，不可寫成 *has died for five years。須改用表達持續狀態的形容詞 dead 搭配 be 動詞完成式 has been dead，才能合理銜接五年的時間長度。"
+    }
+   ]
+  }
+ }
+}

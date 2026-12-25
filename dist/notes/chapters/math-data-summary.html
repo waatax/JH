@@ -3,35 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="知行學院國中 108 課綱學霸重點講義（教科書級大字排版 × 雙視覺圖解 × 完整課綱與考題攻略），提供網頁版、A4 主版與 A3 等比放大版 PDF。">
-  <title>統計數據、集中趨勢與極端值（A4 學霸重點講義）｜知行學院重點筆記</title>
+  <meta name="description" content="知行學院國中講義：每章一張主圖、逐步讀圖、附理由的例題與自測解答，提供網頁、A4 與 A3 放大版 PDF。">
+  <title>統計數據、集中趨勢與極端值講義｜知行學院重點筆記</title>
   <link rel="stylesheet" href="../notes.css">
   <script src="../notes.js" defer></script>
 </head>
 <body>
 <a class="skip screen-only" href="#main">跳到主要內容</a>
 <header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
-  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 講義</span></a>
   <a href="../index.html#catalog">章節目錄</a>
   <a href="../index.html#downloads">A4 / A3 整冊下載</a>
   <a href="../cap.html">會考題型總覽</a>
-  <a href="../index.html#sources">均一與課綱依據</a>
+  <a href="../index.html#sources">參考資料</a>
   <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
 </nav></header>
 <main id="main" class="shell note-shell">
   <div class="note-toolbar screen-only">
     <div class="actions">
-      <a class="button" download href="../pdf/math-data-summary.pdf">⬇ 下載 A4 重點講義 PDF</a>
-      <a class="button outline" href="../a3/math-data-summary.html">🔍 切換 A3 放大版（141%）</a>
-      <a class="button outline" download href="../pdf-a3/math-data-summary.pdf">⬇ 下載 A3 放大版 PDF</a>
-      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
-      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+      <a class="button" download href="../pdf/math-data-summary.pdf">下載 A4 PDF</a>
+      <a class="button outline" href="../a3/math-data-summary.html">看 A3 放大版</a>
+      <a class="button outline" download href="../pdf-a3/math-data-summary.pdf">下載 A3 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>遮住重點</button>
+      <button class="button outline" type="button" id="print-note" hidden>列印</button>
     </div>
     <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
   </div>
   <article class="note" data-note-id="math-data-summary" data-domain="數學">
-  <!-- Editorial Header -->
   <header class="note-head">
+    <div class="note-head-text">
+      <p class="metadata">數學　國一下學期　課綱補強</p>
+      <h1>統計數據、集中趨勢與極端值</h1>
+      <p class="core">平均數描述均分結果，中位數描述排序後的中央，眾數描述出現頻率最高的值。先問要回答哪個問題，再選摘要數據。</p>
+    </div>
     <div class="note-head-icon"><svg class="subject-vector-icon" width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
     <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
 
@@ -42,294 +46,70 @@
         <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
 
   </svg></div>
-    <div class="note-head-text">
-      <div class="note-head-meta">
-        <span class="metadata">數學領域 · 數學 · 國一下學期</span>
-        <span class="pill supp">課綱完整性補強</span>
-        <span class="pill">108 課綱 D-7-2</span>
-        <span class="pill cap-hot">🔥 會考近七年 4 題</span>
-      </div>
-      <h1>統計數據、集中趨勢與極端值</h1>
-      <p class="core"><strong class="core-tag">核心直覺｜</strong>平均數描述均分結果，中位數描述排序後的中央，眾數描述出現頻率最高的值。先問要回答哪個問題，再選摘要數據。</p>
-    </div>
   </header>
 
-  <!-- Learning Outpost: Symmetric 2-Column Cue & Mnemonic Strip -->
-  <div class="prep-strip" aria-label="康乃爾提取線索與記憶口訣">
-    <div class="prep-box">
-      <div class="prep-box-label">▸ 康乃爾提取線索・考場題眼</div>
-      <p>核心課綱節點：平均數、中位數、眾數；題幹常出現與「坐標與資料圖表」相連的條件判讀或變式計算。</p>
-    </div>
-    <div class="prep-box mnemonic-box">
-      <div class="prep-box-label">★ 學霸記憶口訣錨點</div>
-      <p><span class="recall-target">三步串聯記憶：平均數 ➔ 中位數 ➔ 眾數</span></p>
-    </div>
-  </div>
-
-  <!-- FIGURE 1: Concept Structure Visual Diagram -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">01</span>視覺結構圖解（圖 1：建立核心直覺）</h2>
-    <div class="diagram-box">
-    <div class="diagram-header">
-      <div class="diagram-title-group">
-        <strong>統計數據、集中趨勢與極端值 · 課綱核心架構圖解</strong>
-        <span class="subtle">三階概念拆解：辨識定義 ➔ 核心機制 ➔ 實例判準</span>
-      </div>
-    </div>
-    <div class="diagram-svg-wrap">
-      <svg class="concept-svg" viewBox="0 0 640 236" width="100%" style="height:auto" role="img" aria-label="統計數據、集中趨勢與極端值 核心架構圖解" xmlns="http://www.w3.org/2000/svg">
-        <rect x="1" y="1" width="638" height="234" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
-
-      <g transform="translate(14, 13)">
-        <rect width="192" height="210" rx="10" fill="#ffffff" stroke="#184e77" stroke-width="1.6"/>
-        <rect width="192" height="34" rx="10" fill="#e7f2fa"/>
-        <rect y="24" width="192" height="10" fill="#e7f2fa"/>
-        <text x="10" y="22" font-size="13" font-weight="800" fill="#184e77">
-          <tspan x="10" dy="0">01 平均數</tspan>
-        </text>
-        <text x="10" y="54" font-size="12" fill="#162627">
-          <tspan x="10" dy="0">總和除以資料筆數。</tspan>
-        </text>
-        <line x1="10" y1="72" x2="182" y2="72" stroke="#cfdcd8" stroke-width="1" stroke-dasharray="3.5,2.5"/>
-        <text x="10" y="91" font-size="11.2" fill="#3b5253">
-          <tspan x="10" dy="0">實例：2、3、3、8 的平</tspan><tspan x="10" dy="16.2">均是 4。</tspan>
-        </text>
-      </g><path d="M 209 118 L 218 118" stroke="#184e77" stroke-width="2.2" stroke-linecap="round"/><polygon points="223,118 215,113 215,123" fill="#184e77"/>
-      <g transform="translate(224, 13)">
-        <rect width="192" height="210" rx="10" fill="#ffffff" stroke="#1d5b8c" stroke-width="1.6"/>
-        <rect width="192" height="34" rx="10" fill="#e8f3fb"/>
-        <rect y="24" width="192" height="10" fill="#e8f3fb"/>
-        <text x="10" y="22" font-size="13" font-weight="800" fill="#164972">
-          <tspan x="10" dy="0">02 中位數</tspan>
-        </text>
-        <text x="10" y="54" font-size="12" fill="#162627">
-          <tspan x="10" dy="0">先排序。偶數筆取中間兩</tspan><tspan x="10" dy="17.8">值的平均。</tspan>
-        </text>
-        <line x1="10" y1="90" x2="182" y2="90" stroke="#cfdcd8" stroke-width="1" stroke-dasharray="3.5,2.5"/>
-        <text x="10" y="109" font-size="11.2" fill="#3b5253">
-          <tspan x="10" dy="0">實例：2、3、5、8 的中</tspan><tspan x="10" dy="16.2">位數是 4。</tspan>
-        </text>
-      </g><path d="M 419 118 L 428 118" stroke="#1d5b8c" stroke-width="2.2" stroke-linecap="round"/><polygon points="433,118 425,113 425,123" fill="#1d5b8c"/>
-      <g transform="translate(434, 13)">
-        <rect width="192" height="210" rx="10" fill="#ffffff" stroke="#8c4c10" stroke-width="1.6"/>
-        <rect width="192" height="34" rx="10" fill="#fdf3e2"/>
-        <rect y="24" width="192" height="10" fill="#fdf3e2"/>
-        <text x="10" y="22" font-size="13" font-weight="800" fill="#7d4108">
-          <tspan x="10" dy="0">03 眾數</tspan>
-        </text>
-        <text x="10" y="54" font-size="12" fill="#162627">
-          <tspan x="10" dy="0">找出現次數最高的值，可</tspan><tspan x="10" dy="17.8">同時有多個。</tspan>
-        </text>
-        <line x1="10" y1="90" x2="182" y2="90" stroke="#cfdcd8" stroke-width="1" stroke-dasharray="3.5,2.5"/>
-        <text x="10" y="109" font-size="11.2" fill="#3b5253">
-          <tspan x="10" dy="0">實例：2、2、5、5、8 的</tspan><tspan x="10" dy="16.2">眾數是 2 和 5。</tspan>
-        </text>
-      </g>
-      </svg>
-    </div>
-    <p class="diagram-caption">平均數描述均分結果，中位數描述排序後的中央，眾數描述出現頻率最高的值。先問要回答哪個問題，再選摘要數據。</p>
-  </div>
-  </section>
-
-  <!-- Core Knowledge Comparison Table + Concept Contrasts -->
-  <section class="note-section">
-    <h2><span class="sec-num">02</span>章節核心重點完整比較表<span class="sec-subtitle">108 課綱關鍵定義 × 課本實例</span></h2>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:21%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:34%;">課本實例與應用</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">平均數</th><td><span class="recall-target">總和除以資料筆數。</span></td><td><span class="recall-target">2、3、3、8 的平均是 4。</span></td></tr><tr><th scope="row">中位數</th><td><span class="recall-target">先排序。偶數筆取中間兩值的平均。</span></td><td><span class="recall-target">2、3、5、8 的中位數是 4。</span></td></tr><tr><th scope="row">眾數</th><td><span class="recall-target">找出現次數最高的值，可同時有多個。</span></td><td><span class="recall-target">2、2、5、5、8 的眾數是 2 和 5。</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-
+  <section class="hn-figure">
+    <h2><span class="hn-sec">一</span>一個很大的數，會拉走平均<small>先看圖，再照編號讀</small></h2>
+    <p class="hn-intro">五天通勤分別是 10、12、13、15、55 分鐘，平均竟有 21 分鐘，比四天都長。平均沒有算錯，只是塞車那一天太重，把它拉了過去。摘要數據像用一句話說故事，選哪一句，要看你想回答什麼。</p>
+    <figure class="hn-plate"><svg class="concept-svg" viewBox="0 0 540 246" width="100%" style="height:auto" role="img" aria-label="一個很大的數，會拉走平均" xmlns="http://www.w3.org/2000/svg"><rect x=".6" y=".6" width="538.8" height="244.8" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/><line x1="40" y1="96" x2="300" y2="96" stroke="var(--svg-ink, #1e3831)" stroke-width="2"/><circle cx="84" cy="82" r="7" fill="var(--svg-blue, #2f6c93)"/><circle cx="92.8" cy="82" r="7" fill="var(--svg-blue, #2f6c93)"/><circle cx="97.2" cy="82" r="7" fill="var(--svg-blue, #2f6c93)"/><circle cx="106" cy="82" r="7" fill="var(--svg-blue, #2f6c93)"/><circle cx="282" cy="82" r="7" fill="var(--svg-red, #b03f2e)"/><line x1="40" y1="96" x2="40" y2="101" stroke="var(--svg-ink, #1e3831)" stroke-width="1.4"/><text x="40" y="116" font-size="12" fill="var(--svg-ink, #1e3831)" text-anchor="middle">0</text><line x1="84" y1="96" x2="84" y2="101" stroke="var(--svg-ink, #1e3831)" stroke-width="1.4"/><text x="84" y="116" font-size="12" fill="var(--svg-ink, #1e3831)" text-anchor="middle">10</text><line x1="128" y1="96" x2="128" y2="101" stroke="var(--svg-ink, #1e3831)" stroke-width="1.4"/><text x="128" y="116" font-size="12" fill="var(--svg-ink, #1e3831)" text-anchor="middle">20</text><line x1="172" y1="96" x2="172" y2="101" stroke="var(--svg-ink, #1e3831)" stroke-width="1.4"/><text x="172" y="116" font-size="12" fill="var(--svg-ink, #1e3831)" text-anchor="middle">30</text><line x1="216" y1="96" x2="216" y2="101" stroke="var(--svg-ink, #1e3831)" stroke-width="1.4"/><text x="216" y="116" font-size="12" fill="var(--svg-ink, #1e3831)" text-anchor="middle">40</text><line x1="260" y1="96" x2="260" y2="101" stroke="var(--svg-ink, #1e3831)" stroke-width="1.4"/><text x="260" y="116" font-size="12" fill="var(--svg-ink, #1e3831)" text-anchor="middle">50</text><line x1="304" y1="96" x2="304" y2="101" stroke="var(--svg-ink, #1e3831)" stroke-width="1.4"/><text x="304" y="116" font-size="12" fill="var(--svg-ink, #1e3831)" text-anchor="middle">60</text><polygon points="128,126 120,140 136,140" fill="var(--svg-teal, #2d5c48)" stroke="var(--svg-teal, #2d5c48)" stroke-width="1" stroke-linejoin="round"/><text x="136" y="156" font-size="13.5" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">平均 21</text><line x1="97" y1="66" x2="97" y2="46" stroke="var(--svg-amber, #a8690c)" stroke-width="2"/><text x="97" y="38" font-size="13.5" font-weight="700" fill="var(--svg-amber, #a8690c)" text-anchor="middle">中位數 13</text><text x="282" y="62" font-size="13" font-weight="700" fill="var(--svg-red, #b03f2e)" text-anchor="middle">極端值 55</text><text x="170" y="184" font-size="13" fill="var(--svg-ink, #1e3831)" text-anchor="middle">五天的通勤時間（分鐘）</text><text x="170" y="208" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">平均像翹翹板的支點</text><rect x="330" y="16" width="194" height="48" rx="7" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-teal, #2d5c48)" stroke-width="1.6"/><text x="427" y="35.3" font-size="13" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">平均數</text><text x="427" y="54.1" font-size="13" fill="var(--svg-ink, #1e3831)" text-anchor="middle">總和÷個數，大家平分</text><rect x="330" y="73" width="194" height="48" rx="7" fill="var(--svg-tint-amber, #fdf4e3)" stroke="var(--svg-amber, #a8690c)" stroke-width="1.6"/><text x="427" y="92.3" font-size="13" font-weight="700" fill="var(--svg-amber, #a8690c)" text-anchor="middle">中位數</text><text x="427" y="111.1" font-size="13" fill="var(--svg-ink, #1e3831)" text-anchor="middle">排好後站在中間</text><rect x="330" y="130" width="194" height="48" rx="7" fill="var(--svg-tint-blue, #e8f3fa)" stroke="var(--svg-blue, #2f6c93)" stroke-width="1.6"/><text x="427" y="149.3" font-size="13" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">眾數</text><text x="427" y="168.1" font-size="13" fill="var(--svg-ink, #1e3831)" text-anchor="middle">出現最多次</text><rect x="330" y="187" width="194" height="48" rx="7" fill="var(--svg-tint-purple, #f0ebf7)" stroke="var(--svg-purple, #6d528f)" stroke-width="1.6"/><text x="427" y="206.3" font-size="13" font-weight="700" fill="var(--svg-purple, #6d528f)" text-anchor="middle">先問用途</text><text x="427" y="225.1" font-size="13" fill="var(--svg-ink, #1e3831)" text-anchor="middle">再決定選哪一個</text><circle cx="100" cy="151" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="100" y="155.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">1</text><circle cx="58" cy="38" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="58" y="42.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">2</text><circle cx="282" cy="84" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="282" y="88.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">3</text><circle cx="330" cy="187" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="330" y="191.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">4</text></svg></figure>
+    <ol class="hn-guide" aria-label="照著編號讀圖"><li><span class="hn-no" aria-hidden="true">1</span><p><strong>平均是平衡點</strong>　<span class="recall-target">把每個數放在尺上，支點在 21 時左右剛好平衡。只改一個遠方的數，支點也會跟著移動，因此它很敏感。</span></p></li><li><span class="hn-no" aria-hidden="true">2</span><p><strong>中位數只在意中間是誰</strong>　<span class="recall-target">五個數排好，中間是第三個 13。即使塞車變成 90 分鐘，中位數仍是 13，較能描述平常的一天。</span></p></li><li><span class="hn-no" aria-hidden="true">3</span><p><strong>極端值不能隨便刪掉</strong>　<span class="recall-target">先查是抄錯，還是真的發生。若是真的，就保留並說明；安排考試出門時間，那一天反而非常重要。</span></p></li><li><span class="hn-no" aria-hidden="true">4</span><p><strong>問題決定工具</strong>　<span class="recall-target">想算一週花多少時間，用平均；想說一般日子，用中位數；鞋店決定多進哪個尺寸，眾數最直接。</span></p></li></ol>
 
   </section>
 
-  <!-- 3-Publisher Comparison Horizontal Matrix -->
-  <section class="note-section pub-section">
-    <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材焦點對照</h2>
-    <div class="note-table-wrap">
-      <table class="note-table pub-table">
-        <thead><tr><th style="width:28%;">版本與編排焦點</th><th style="width:72%;">課本切入重點與學習提醒</th></tr></thead>
-        <tbody>
-          <tr><td><span class="pub-badge knsh">康軒</span><span class="pub-tag">情境圖解對照</span></td><td>銜接同冊「坐標與資料圖表」，以生活情境與圖表導入「平均數」核心觀察。</td></tr><tr><td><span class="pub-badge hl">翰林</span><span class="pub-tag">定義判準比較</span></td><td>強調「中位數」的嚴謹前提與雙向判準，釐清易混淆概念界線。</td></tr><tr><td><span class="pub-badge nani">南一</span><span class="pub-tag">素養遷移實作</span></td><td>結合「眾數」之跨題與生活應用，建議同步搭配均一平台對應單元檢核。</td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section class="hn-worked">
+    <h2><span class="hn-sec">二</span>看著圖，解一題</h2>
+    <p class="hn-problem">五人平均 80 分，後來發現一人的 72 抄成 27。改正後平均多少？</p>
+    <ol class="steps"><li><span class="recall-target">原來總分是 80×5＝400。</span></li><li><span class="recall-target">把 27 改成 72，增加 45，總分成為 445。</span></li><li><span class="recall-target">新平均 445÷5＝89。</span></li></ol>
+    <p class="hn-check"><b>回頭檢查</b>若問中位數，就不能只靠平均算，還要知道其他人的分數和順序。先說清楚哪一項能由已知資料得到，比立刻套公式更重要。</p>
   </section>
 
-  <!-- Deep Supplement & Boundary Verification Table (Core Units) -->
-
-
-  <!-- FIGURE 2: Exam-Solving Decision & Strategy Flowchart SVG -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">04</span>考場破題心智路線圖（圖 2：題型分流與解題決策）</h2>
-    <div class="diagram-box">
-    <div class="diagram-header">
-      <div class="diagram-title-group">
-        <strong>統計數據、集中趨勢與極端值 · 考場解題四步心智路線圖</strong>
-        <span class="subtle">考場反射路徑：抓題眼 ➔ 分流題型 ➔ 套用破題策略 ➔ 避坑驗算</span>
-      </div>
-    </div>
-    <div class="diagram-svg-wrap">
-      <svg class="exam-flow-svg" viewBox="0 0 640 274.8" width="100%" style="height:auto" role="img" aria-label="統計數據、集中趨勢與極端值 考場解題四步心智路線圖" xmlns="http://www.w3.org/2000/svg">
-        <rect x="1" y="1" width="638" height="272.8" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
-
-    <g transform="translate(14, 14)">
-      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#184e77" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e7f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e7f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#184e77"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">01</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#184e77">審題抓題眼（題幹關鍵訊號）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">核心課綱節點：平均數、中位數、眾數；</tspan><tspan x="11" dy="18">題幹常出現與「坐標與資料圖表」相連的</tspan><tspan x="11" dy="18">條件判讀或變式計算。</tspan>
-      </text>
-    </g><path d="M 308 73 L 327 73" stroke="#184e77" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,73 325,68 325,78" fill="#184e77"/>
-    <g transform="translate(336, 14)">
-      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#1d588a" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e8f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1d588a"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">02</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#16466f">鎖定必考題型（段考 × 會考）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">1. 平均數：定義與情境直接應用</tspan><tspan x="11" dy="18">2. 中位數與眾數整合判讀</tspan><tspan x="11" dy="18">3. 統計數據、集中趨勢與極端值：綜合</tspan><tspan x="11" dy="18">生活情境與反例辨識</tspan>
-      </text>
-    </g><path d="M 481 134.8 L 481 144.8 L 159 144.8 L 159 148.8" fill="none" stroke="#1d588a" stroke-width="2" stroke-linejoin="round"/><polygon points="159,154.8 154,146.8 164,146.8" fill="#1d588a"/>
-    <g transform="translate(14, 156.8)">
-      <rect width="290" height="104" rx="10" fill="#ffffff" stroke="#1c6b48" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f6ef"/>
-      <rect y="22" width="290" height="10" fill="#e8f6ef"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1c6b48"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">03</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#155237">核心破題路徑（出手 SOP）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">先辨識「平均數」的前提條件，再結合「</tspan><tspan x="11" dy="18">中位數」與「眾數」分步推理，最後代回</tspan><tspan x="11" dy="18">原題核對單位與界線。</tspan>
-      </text>
-    </g><path d="M 308 208.8 L 327 208.8" stroke="#c97b1e" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,208.8 325,203.8 325,213.8" fill="#c97b1e"/>
-    <g transform="translate(336, 156.8)">
-      <rect width="290" height="104" rx="10" fill="#ffffff" stroke="#c97b1e" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#fdf3e2"/>
-      <rect y="22" width="290" height="10" fill="#fdf3e2"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#9a5208"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">04</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#7d4105">紅燈避坑防線（必檢驗算）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">平均數 20 分鐘仍然算對了。解讀時要</tspan><tspan x="11" dy="18">說明它對 55 分鐘這筆極端值較敏感。</tspan>
-      </text>
-    </g>
-      </svg>
-    </div>
-  </div>
+  <section>
+    <h2><span class="hn-sec">三</span>重點整理<small>規則、意思與例子</small></h2>
+    <table class="note-table">
+      <thead><tr><th style="width:20%">項目</th><th style="width:44%">規則與意思</th><th>例子</th></tr></thead>
+      <tbody><tr><th scope="row">平均數</th><td><span class="recall-target">總和除以資料筆數。</span></td><td>2、3、3、8 的平均是 4。</td></tr><tr><th scope="row">中位數</th><td><span class="recall-target">先排序。偶數筆取中間兩值的平均。</span></td><td>2、3、5、8 的中位數是 4。</td></tr><tr><th scope="row">眾數</th><td><span class="recall-target">找出現次數最高的值，可同時有多個。</span></td><td>2、2、5、5、8 的眾數是 2 和 5。</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- School Midterm & CAP Exam Archetypes (Full-Width Stacked Cards) -->
-  <section class="full-section" id="cap-prep">
-    <h2><span class="sec-num">05</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
-    <div class="exam-radar-bar">
-      <p><strong>【命題定位】</strong>對照均一教育平台與 108 課綱（D-7-2）之國中核心延伸補強節點</p>
-      <p><strong>【會考實況】</strong>對應歷屆會考高頻練法：「列聯表、排除條件與統計摘要」（4 題參照）。</p>
-      <p><strong>【核心破題心法】</strong><span class="recall-target">先辨識「平均數」的前提條件，再結合「中位數」與「眾數」分步推理，最後代回原題核對單位與界線。</span></p>
-    </div>
-    <div class="archetype-stack">
-      <div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">題型一</span>
-          <strong class="arch-title">平均數：定義與情境直接應用</strong>
-          <span class="arch-timing">段考基礎概念判別</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>總和除以資料筆數。（例：2、3、3、8 的平均是 4。）</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">先確認題幹前提是否符合「平均數」，再套用對應規則與實例判準作答。</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">題型二</span>
-          <strong class="arch-title">中位數與眾數整合判讀</strong>
-          <span class="arch-timing">段考／會考進階比較</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>先排序。偶數筆取中間兩值的平均。；找出現次數最高的值，可同時有多個。</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">將已知數據或文本線索對照表格條件，逐項比較異同並排除誘答選項。</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">題型三</span>
-          <strong class="arch-title">統計數據、集中趨勢與極端值：綜合生活情境與反例辨識</strong>
-          <span class="arch-timing">素養推理與跨章遷移</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>平均數描述均分結果，中位數描述排序後的中央，眾數描述出現頻率最高的值。先問要回答哪個問題，再選摘要數據。（銜接主單元「坐標與資料圖表」，對應課綱 D-7-2）。</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">依示範推理步驟分步拆解，最後核對前提、單位與適用界線，主動避開易錯陷阱。</span></p>
-      </div>
-    </div>
+  <section>
+    <h2><span class="hn-sec">四</span>示範與推理<small>一步一步寫出理由</small></h2>
+    <p class="hn-problem">五人通勤為 10、10、12、13、55 分鐘。哪個摘要較接近多數人的經驗？</p>
+    <ol class="steps"><li><span class="recall-target">平均是 100÷5＝20 分鐘。</span></li><li><span class="recall-target">排序後中央是 12 分鐘，眾數 10 分鐘。</span></li><li><span class="recall-target">四人落在 10 到 13 分鐘，中位數比平均數更接近這一群。</span></li></ol>
   </section>
 
-  <!-- Worked Reasoning + Pitfall Defense Radar (Balanced 2-Column Strip) -->
-  <div class="dual-strip">
-    <section class="work-card">
-      <h2><span class="sec-num">06</span>示範與推理</h2>
-      <p class="ex-prompt">五人通勤為 10、10、12、13、55 分鐘。哪個摘要較接近多數人的經驗？</p>
-      <ol class="steps"><li><span class="recall-target">平均是 100÷5＝20 分鐘。</span></li><li><span class="recall-target">排序後中央是 12 分鐘，眾數 10 分鐘。</span></li><li><span class="recall-target">四人落在 10 到 13 分鐘，中位數比平均數更接近這一群。</span></li></ol>
-    </section>
-    <section class="pitfall-card">
-      <h2><span class="sec-num">07</span>易錯避坑雷達</h2>
-      <p>平均數 20 分鐘仍然算對了。解讀時要說明它對 55 分鐘這筆極端值較敏感。</p>
-      <p class="supp-tip"><strong>【防呆驗算檢核】</strong>三步防呆檢核：① 確認題幹條件對應哪一項課綱規則 ② 檢查單位、符號與前提邊界 ③ 代回原題驗證是否踩中上方陷阱。</p>
+  <section class="hn-myths">
+    <h2><span class="hn-sec">五</span>容易弄錯的地方</h2>
 
-    </section>
-  </div>
-
-  <!-- Authentic 5-Step Exam Practice (Core Units) OR CAP Pattern Variation (Supplements) -->
-  <section class="full-section">
-    <h2><span class="sec-num">08</span>會考高頻變式演練：列聯表、排除條件與統計摘要</h2>
-    <div class="exam-worked-box">
-      <p class="exam-worked-stem">【原創會考變式】80 件中有 24 件尺寸過大、30 件外觀不良，其中 10 件兩種問題都有。排除過大或不良後剩幾件？</p>
-      <p style="margin-bottom:.45rem;"><strong>解題檢核線索：</strong>同時有列、欄兩種分類，題目出現「或」「且」「其餘」。圖表也可能用正負值表示增減。</p>
-      <ol class="steps"><li><span class="recall-target">先讀列欄標籤與數值單位。圈要保留的格子再計算。</span></li><li><span class="recall-target">排除 A 或 B 之後，留下既非 A 又非 B。若先做加總扣除，交集須加回一次。</span></li><li><span class="recall-target">有平均、比例時另查分母。合計變動量須保留每筆的正負號。</span></li></ol>
-      <details class="answer-panel">
-        <summary>✓ 展開變式詳解與避錯提醒</summary>
-        <div class="answer-body">
-          <p><strong>參考解析：</strong>剩 80−(24＋30−10)＝36 件。括號內的 44 件把同時有兩種問題者只算一次。</p>
-          <p><strong>考場避錯：</strong>直接減去 A 列小計與 B 欄小計會把交集扣兩次。人數、重量與比例不能共用同一分母。</p>
-        </div>
-      </details>
-    </div>
+    <p class="hn-reminder"><b>本章提醒</b>平均數 20 分鐘仍然算對了。解讀時要說明它對 55 分鐘這筆極端值較敏感。</p>
   </section>
 
-  <!-- Active Recall Self-Test + Myth Buster + Handwriting Lines + 1/3/7/14 Spaced Repetition -->
-  <section class="recall-section">
-    <h2><span class="sec-num">09</span>闔上筆記，試著回想（主動提取自測）</h2>
-    <ol class="questions">
-      <li>資料 1、2、2、4、6，把 6 改成 16，哪個摘要改變？</li>
-      <li><strong>費曼遷移任務：</strong>請結合「平均數」與「中位數」，舉出一個生活或考題應用實例，並寫出判斷依據與檢核方式。</li>
-    </ol>
+  <section>
+    <h2><span class="hn-sec">六</span>遇到題目，怎麼選方法<small>列聯表、排除條件與統計摘要</small></h2>
+    <p><b>題目的線索</b>　同時有列、欄兩種分類，題目出現「或」「且」「其餘」。圖表也可能用正負值表示增減。</p>
+    <ol class="steps"><li>先讀列欄標籤與數值單位。圈要保留的格子再計算。</li><li>排除 A 或 B 之後，留下既非 A 又非 B。若先做加總扣除，交集須加回一次。</li><li>有平均、比例時另查分母。合計變動量須保留每筆的正負號。</li></ol>
+  </section>
 
-    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
-    <details class="answer-panel">
-      <summary>參考解答與自評</summary>
-      <div class="answer-body">
-        <p><strong>第 1 題：</strong>平均從 3 增為 5。中位數和眾數仍為 2。</p>
-
-
-        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
-      </div>
-    </details>
+  <section class="recall-section" id="cap-prep">
+    <h2><span class="hn-sec">七</span>闔上筆記，試著回想<small>先寫，再看解答</small></h2>
+    <ol class="questions"><li>六個成績 60、70、80、84、90、100，中位數是哪一個？</li><li>資料 1、2、2、4、6，把 6 改成 16，哪個摘要改變？</li><li>80 件中有 24 件尺寸過大、30 件外觀不良，其中 10 件兩種問題都有。排除過大或不良後剩幾件？</li></ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="sr-bar">
-      <span><strong>科學間隔複習追蹤（1 / 3 / 7 / 14 天）</strong> <small class="quiet screen-only" id="sr-status"></small></span>
-      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      <span>隔幾天再想一次，記得更久 <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="間隔複習紀錄">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> 第 1 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> 第 3 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> 第 7 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> 第 14 天</label>
       </div>
-      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ 第 1 天</span><span>□ 第 3 天</span><span>□ 第 7 天</span><span>□ 第 14 天</span></div>
     </div>
+    <details class="answer-panel">
+      <summary>參考解答</summary>
+      <ol class="answer-body"><li value="1">個數是偶數，取中間 80 與 84 的平均，為 82。中位數可以不是資料中原本出現的數。</li><li value="2">平均從 3 增為 5。中位數和眾數仍為 2。</li><li value="3">剩 80−(24＋30−10)＝36 件。括號內的 44 件把同時有兩種問題者只算一次。<br><span class="quiet">留意：直接減去 A 列小計與 B 欄小計會把交集扣兩次。人數、重量與比例不能共用同一分母。</span></li></ol>
+    </details>
   </section>
 
-  <!-- Official 108 Curriculum Citations & Links -->
   <footer>
-    <p><strong>課綱依據</strong>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=40" target="_blank" rel="noopener">D-7-2（PDF 40 頁）</a></p>
-
-    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/math-7" target="_blank" rel="noopener">均一｜7 年級數學</a> · 知行學院學霸講義 A4 主版（A3 版等比放大 141%）</p>
-    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/math-8">坐標與資料圖表</a>、<a href="../../#/lesson/math-27">盒狀圖、四分位距與累積次數分配</a></p>
+    <p>課綱依據　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=40" target="_blank" rel="noopener">D-7-2（第 40 頁）</a></p>
+    <p>延伸閱讀　<a href="https://www.junyiacademy.org/topics/math-7" target="_blank" rel="noopener">均一｜7 年級數學</a></p>
+    <p class="note-links screen-only">互動課程　<a href="../../#/lesson/math-8">坐標與資料圖表</a>、<a href="../../#/lesson/math-27">盒狀圖、四分位距與累積次數分配</a></p>
   </footer>
 </article>
   <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">

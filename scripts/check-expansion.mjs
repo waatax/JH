@@ -19,6 +19,8 @@ import { assessmentCases } from '../dist/assessment-evidence.js';
 import { transferPractice } from '../dist/transfer-practice.js';
 import { tvePeriodicUnitData, renderLessonTvePeriodicSection } from '../dist/tve-periodic-mastery.js';
 import { mastery2026Data, renderMasteryUpgradeSection } from '../dist/mastery-2026.js';
+import { cases as shortAnswers } from '../dist/short-answers.js';
+import { figureStrings } from '../dist/figures/index.js';
 
 const baseline = JSON.parse(fs.readFileSync('docs/expansion-baseline.json', 'utf8'));
 const preOptBaselinePath = 'docs/expansion-pre-opt-baseline.json';
@@ -286,6 +288,45 @@ rows.forEach((r, i) => { r.cycle1223Before = cycle1223[i].before; r.cycle1223Add
 const cycle1223Before = cycle1223.reduce((n, x) => n + x.before, 0), cycle1223Added = cycle1223.reduce((n, x) => n + x.added, 0);
 const cycle1223GrowthPercent = Number((cycle1223Added / cycle1223Before * 100).toFixed(2));
 
+// 7. 2026-12-24 cycle（一對一深度精讀家教艙 Deep Tutor Studio ＋ 全 127 課會考核心科找錯與完整示範 ＋ 圖文對讀）：
+//    以嚴格句級去模板字元數衡量，對照 docs/expansion-pre-2026-12-24-baseline.json，全站須 ≥ 20.00%，單一單元下限 8%（不為湊字數而灌水）
+const pre1224Path = 'docs/expansion-pre-2026-12-24-baseline.json';
+const pre1224Baseline = JSON.parse(fs.readFileSync(pre1224Path, 'utf8'));
+const pre1224BeforeById = Object.fromEntries(pre1224Baseline.units.map(u => [u.id, u.chars]));
+const capCoreSubjects = new Set(['chinese', 'english', 'biology', 'physics', 'chemistry', 'earth', 'history', 'geography', 'civics']);
+const deepTutorPacks = Object.assign({}, ...[...new Set(units.map(u => u.subject))].map(s => {
+  const fp = `dist/deep-tutor/${s}.json`;
+  return fs.existsSync(fp) ? JSON.parse(fs.readFileSync(fp, 'utf8')) : {};
+}));
+const prior1224Segs = units.map((u, i) => {
+  const pm = packs[u.id] ? { ...packs[u.id], studio: capCoreSubjects.has(u.subject) ? undefined : packs[u.id].studio } : {};
+  return segments([...priorByUnit[u.id], ...stringsOf(pm), ...(shortAnswers[u.id] || [])]);
+});
+const new1224Segs = units.map(u => segments([
+  ...stringsOf(deepTutorPacks[u.id] || {}),
+  ...figureStrings(u.id),
+  ...(capCoreSubjects.has(u.subject) ? stringsOf(packs[u.id]?.studio || {}) : [])
+]));
+const new1224Freq = tally(new1224Segs);
+const cycle1224 = units.map((u, i) => {
+  const before = pre1224BeforeById[u.id];
+  const added = sumChars(new1224Segs[i], g => new1224Freq.get(g) < 4 && !prior1224Segs[i].has(g));
+  const pct = Number((added / before * 100).toFixed(2));
+  const remaining = Math.max(0, Math.ceil(before * 0.2) - added);
+  return { before, added, pct, remaining };
+});
+rows.forEach((r, i) => {
+  r.cycle1224Before = cycle1224[i].before;
+  r.cycle1224Added = cycle1224[i].added;
+  r.cycle1224GrowthPercent = cycle1224[i].pct;
+  r.remainingTo20Percent1224 = cycle1224[i].remaining;
+});
+const cycle1224Before = cycle1224.reduce((n, x) => n + x.before, 0);
+const cycle1224Added = cycle1224.reduce((n, x) => n + x.added, 0);
+const cycle1224GrowthPercent = Number((cycle1224Added / cycle1224Before * 100).toFixed(2));
+const cycle1224MinUnitGrowth = Math.min(...rows.map(u => u.cycle1224GrowthPercent));
+const cycle1224UnitsAtTarget20 = rows.filter(u => u.remainingTo20Percent1224 === 0).length;
+
 const report = {
   baselineCommit: baseline.commit,
   method: baseline.method,
@@ -318,6 +359,12 @@ const report = {
   cycle1223AddedCharacters: cycle1223Added,
   cycle1223GrowthPercent,
   cycle1223MinimumUnitGrowthPercent: Math.min(...rows.map(u => u.cycle1223GrowthPercent)),
+  cycle1224CountingMethod: '以句為單位去除空白，對照 2026-12-24 優化前基線（含全部既有模組、分級例題與短答挑戰）；出現於 4 課以上之重複句視為模板不計，與該課既有句子相同者不計。',
+  cycle1224BeforeCharacters: cycle1224Before,
+  cycle1224AddedCharacters: cycle1224Added,
+  cycle1224GrowthPercent,
+  cycle1224MinimumUnitGrowthPercent: cycle1224MinUnitGrowth,
+  cycle1224UnitsAtTarget20,
   examDrillQuestions: rows.reduce((n, u) => n + u.drillQuestions, 0),
   writtenQuestions: rows.reduce((n, u) => n + u.writtenQuestions, 0),
   growthPercent: Number((added / baseline.total * 100).toFixed(2)),
@@ -342,5 +389,10 @@ if (belowTarget25.length) {
 }
 if (cycle1223GrowthPercent < 20) {
   console.error(`2026-12-23 cycle growth is ${cycle1223GrowthPercent}%, below 20%.`);
+  if (!process.argv.includes('--report-only')) process.exitCode = 1;
+}
+const belowTarget1224 = rows.filter(u => u.cycle1224GrowthPercent < 8);
+if (cycle1224GrowthPercent < 20 || belowTarget1224.length) {
+  console.error(`2026-12-24 cycle growth is ${cycle1224GrowthPercent}% (min unit ${cycle1224MinUnitGrowth}%, ${belowTarget1224.length} units below 8%).`);
   if (!process.argv.includes('--report-only')) process.exitCode = 1;
 }

@@ -1,5 +1,5 @@
 // Service Worker for Zhixing Junior Academy (知行學院)
-const CACHE_NAME = 'zhixing-cache-v49';
+const CACHE_NAME = 'zhixing-cache-v51';
 
 const STATIC_ASSETS = [
   './',
@@ -14,6 +14,8 @@ const STATIC_ASSETS = [
   './mastery-2026-data.js',
   './prep-mastery-2026.css',
   './prep-mastery-2026.js',
+  './deep-tutor-2026.css',
+  './deep-tutor-2026.js',
   './short-card.js',
   './short-answers.js',
   './three-engine.css',
@@ -54,6 +56,16 @@ const STATIC_ASSETS = [
   './sources.js',
   './labs.js',
   './diagrams.js',
+  './figures/index.js',
+  './figures/kit.js',
+  './figures/math.js',
+  './figures/language.js',
+  './figures/bio-earth.js',
+  './figures/phys-chem.js',
+  './figures/social.js',
+  './figures/life.js',
+  './figures/supplements.js',
+  './figures/misreadings.js',
   './teaching.js',
   './explicit-knowledge-points.js',
   './learning-guide.js',
@@ -138,7 +150,7 @@ self.addEventListener('fetch', event => {
 
   // Revalidate lesson modules on navigation/reload, with an offline fallback.
   // Otherwise a new worker can copy stale HTTP-cache responses into its new cache.
-  const freshBank = /\/practice\/bank\.json$/.test(url.pathname) || /\/(?:cap-bank|cap-ai-coverage|cap-historical-manifest|cap-manifest)\.json$/.test(url.pathname) || /\/cap-explain\/[^/]+\.json$/.test(url.pathname) || /\/prep-mastery\/[^/]+\.json$/.test(url.pathname) || /\/quest\/course\/[^/]+\.json$/.test(url.pathname);
+  const freshBank = /\/practice\/bank\.json$/.test(url.pathname) || /\/(?:cap-bank|cap-ai-coverage|cap-historical-manifest|cap-manifest)\.json$/.test(url.pathname) || /\/cap-explain\/[^/]+\.json$/.test(url.pathname) || /\/prep-mastery\/[^/]+\.json$/.test(url.pathname) || /\/deep-tutor\/[^/]+\.json$/.test(url.pathname) || /\/quest\/course\/[^/]+\.json$/.test(url.pathname);
   if (url.origin === self.location.origin && (event.request.mode === 'navigate' || /\.(?:js|mjs|css)$/.test(url.pathname) || freshBank)) {
     event.respondWith((async () => {
       const cache = await caches.open(CACHE_NAME);

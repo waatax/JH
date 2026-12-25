@@ -4867,7 +4867,9 @@ export function getKnowledgeNode(unitId) {
   };
 }
 
-export function renderKnowledgeMesh(u) {
+export function renderKnowledgeMesh(u, { idPrefix = 'step' } = {}) {
+  const secId = idPrefix === 'studio' ? 'studio-mesh' : 'step-knowledge-mesh';
+  const titleId = idPrefix === 'studio' ? 'studio-mesh-title' : 'mesh-title';
   const node = getKnowledgeNode(u.id);
   const prereqUnits = (node.prerequisites || []).map(id => unitById[id]).filter(Boolean);
   const crossLinks = (node.crossLinks || []).map(c => ({
@@ -4877,13 +4879,13 @@ export function renderKnowledgeMesh(u) {
   })).filter(c => c.targetUnit && c.targetSubject);
 
   return `
-    <section class="lesson-step knowledge-mesh-section" id="step-knowledge-mesh" aria-labelledby="mesh-title">
+    <section class="lesson-step knowledge-mesh-section" id="${secId}" aria-labelledby="${titleId}">
       <div class="step-label">KNOWLEDGE MESH / SYNAPSES & PREREQUISITES</div>
       <div class="mesh-header-row">
         <div class="mesh-title-wrap">
           <span class="mesh-icon">🌐</span>
           <div>
-            <h2 id="mesh-title" style="margin:0 0 4px;font-size:1.25rem;">跨領域知識網絡與先備脈絡圖譜</h2>
+            <h2 id="${titleId}" style="margin:0 0 4px;font-size:1.25rem;">跨領域知識網絡與先備脈絡圖譜</h2>
             <p class="muted" style="margin:0;font-size:0.86rem;">拒絕碎片死記！看清概念在 108 課綱知識神經網絡中的位置與跨學科火花。</p>
           </div>
         </div>

@@ -14,7 +14,7 @@ for(const year of cap.years){for(const s of ['chinese','english','math','social'
 for(const f of cap.files){assert.equal(f.status,'downloaded');const buffer=fs.readFileSync('dist/'+f.path);assert.equal(buffer.length,f.bytes);assert.equal(crypto.createHash('sha256').update(buffer).digest('hex'),f.sha256);assert(buffer.subarray(0,4).equals(Buffer.from('%PDF'))||buffer.subarray(0,2).equals(Buffer.from('PK')))}
 assert.equal(handouts.files.length,units.length);assert.equal(new Set(handouts.files.map(f=>f.unitId)).size,units.length);
 for(const f of handouts.files){assert(unitById[f.unitId]);assert(fs.readFileSync('dist/'+f.path).subarray(0,5).equals(Buffer.from('%PDF-')));assert(f.pages>=1)}
-assert(fs.existsSync('dist/downloads/handouts-all.zip'));
+for(const g of [7,8,9])for(const t of [1,2])assert(fs.existsSync(`dist/notes/pdf/semester-${g}-${t}.pdf`));
 assert.equal(new Set(data.books.map(b=>b.id)).size,data.books.length);
 assert.equal(new Set(data.questions.map(q=>q.id)).size,data.questions.length);
 assert.equal(new Set(data.knowledge.map(k=>k.id)).size,data.knowledge.length);

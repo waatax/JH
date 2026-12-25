@@ -3,35 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="知行學院國中 108 課綱學霸重點講義（教科書級大字排版 × 雙視覺圖解 × 完整課綱與考題攻略），提供網頁版、A4 主版與 A3 等比放大版 PDF。">
-  <title>數位資料、陣列與資料清理（A4 學霸重點講義）｜知行學院重點筆記</title>
+  <meta name="description" content="知行學院國中講義：每章一張主圖、逐步讀圖、附理由的例題與自測解答，提供網頁、A4 與 A3 放大版 PDF。">
+  <title>數位資料、陣列與資料清理講義｜知行學院重點筆記</title>
   <link rel="stylesheet" href="../notes.css">
   <script src="../notes.js" defer></script>
 </head>
 <body>
 <a class="skip screen-only" href="#main">跳到主要內容</a>
 <header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
-  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 講義</span></a>
   <a href="../index.html#catalog">章節目錄</a>
   <a href="../index.html#downloads">A4 / A3 整冊下載</a>
   <a href="../cap.html">會考題型總覽</a>
-  <a href="../index.html#sources">均一與課綱依據</a>
+  <a href="../index.html#sources">參考資料</a>
   <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
 </nav></header>
 <main id="main" class="shell note-shell">
   <div class="note-toolbar screen-only">
     <div class="actions">
-      <a class="button" download href="../pdf/computing-data.pdf">⬇ 下載 A4 重點講義 PDF</a>
-      <a class="button outline" href="../a3/computing-data.html">🔍 切換 A3 放大版（141%）</a>
-      <a class="button outline" download href="../pdf-a3/computing-data.pdf">⬇ 下載 A3 放大版 PDF</a>
-      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
-      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A4</button>
+      <a class="button" download href="../pdf/computing-data.pdf">下載 A4 PDF</a>
+      <a class="button outline" href="../a3/computing-data.html">看 A3 放大版</a>
+      <a class="button outline" download href="../pdf-a3/computing-data.pdf">下載 A3 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>遮住重點</button>
+      <button class="button outline" type="button" id="print-note" hidden>列印</button>
     </div>
     <a href="../index.html?subject=computing#catalog" class="quiet">← 回資訊科技目錄</a>
   </div>
   <article class="note" data-note-id="computing-data" data-domain="科技">
-  <!-- Editorial Header -->
   <header class="note-head">
+    <div class="note-head-text">
+      <p class="metadata">資訊科技　國二下學期　課綱補強</p>
+      <h1>數位資料、陣列與資料清理</h1>
+      <p class="core">資料經量測、編碼或記錄成數位形式後，可以用陣列保留順序，再用迴圈或試算表重複處理。處理前先檢查單位、空值與紀錄範圍。</p>
+    </div>
     <div class="note-head-icon"><svg class="subject-vector-icon" width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="資訊科技學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
     <rect x="2" y="2" width="60" height="60" rx="16" fill="#ecfeff" stroke="#0f766e" stroke-opacity="0.28" stroke-width="1.6"/>
 
@@ -43,280 +47,66 @@
         <line x1="32" y1="41" x2="32" y2="48" stroke="#0f766e" stroke-width="2.4"/>
 
   </svg></div>
-    <div class="note-head-text">
-      <div class="note-head-meta">
-        <span class="metadata">科技領域 · 資訊科技 · 國二下學期</span>
-        <span class="pill supp">課綱完整性補強</span>
-        <span class="pill">108 課綱 資A-IV-2 · 資D-IV-1 · 資D-IV-3 · 資T-IV-1</span>
-
-      </div>
-      <h1>數位資料、陣列與資料清理</h1>
-      <p class="core"><strong class="core-tag">核心直覺｜</strong>資料經量測、編碼或記錄成數位形式後，可以用陣列保留順序，再用迴圈或試算表重複處理。處理前先檢查單位、空值與紀錄範圍。</p>
-    </div>
   </header>
 
-  <!-- Learning Outpost: Symmetric 2-Column Cue & Mnemonic Strip -->
-  <div class="prep-strip" aria-label="康乃爾提取線索與記憶口訣">
-    <div class="prep-box">
-      <div class="prep-box-label">▸ 康乃爾提取線索・考場題眼</div>
-      <p>核心課綱節點：數位化、陣列、清理與分析；題幹常出現與「演算法與問題拆解」相連的條件判讀或變式計算。</p>
-    </div>
-    <div class="prep-box mnemonic-box">
-      <div class="prep-box-label">★ 學霸記憶口訣錨點</div>
-      <p><span class="recall-target">三步串聯記憶：數位化 ➔ 陣列 ➔ 清理與分析</span></p>
-    </div>
-  </div>
-
-  <!-- FIGURE 1: Concept Structure Visual Diagram -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">01</span>視覺結構圖解（圖 1：建立核心直覺）</h2>
-    <div class="diagram-box">
-    <div class="diagram-header">
-      <div class="diagram-title-group">
-        <strong>數位資料、陣列與資料清理 · 課綱核心架構圖解</strong>
-        <span class="subtle">三階概念拆解：辨識定義 ➔ 核心機制 ➔ 實例判準</span>
-      </div>
-    </div>
-    <div class="diagram-svg-wrap">
-      <svg class="concept-svg" viewBox="0 0 640 236" width="100%" style="height:auto" role="img" aria-label="數位資料、陣列與資料清理 核心架構圖解" xmlns="http://www.w3.org/2000/svg">
-        <rect x="1" y="1" width="638" height="234" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
-
-      <g transform="translate(14, 13)">
-        <rect width="192" height="210" rx="10" fill="#ffffff" stroke="#2b4980" stroke-width="1.6"/>
-        <rect width="192" height="34" rx="10" fill="#eaf0fa"/>
-        <rect y="24" width="192" height="10" fill="#eaf0fa"/>
-        <text x="10" y="22" font-size="13" font-weight="800" fill="#2b4980">
-          <tspan x="10" dy="0">01 數位化</tspan>
-        </text>
-        <text x="10" y="54" font-size="12" fill="#162627">
-          <tspan x="10" dy="0">取樣後用有限的數值或符</tspan><tspan x="10" dy="17.8">號記錄。</tspan>
-        </text>
-        <line x1="10" y1="90" x2="182" y2="90" stroke="#cfdcd8" stroke-width="1" stroke-dasharray="3.5,2.5"/>
-        <text x="10" y="109" font-size="11.2" fill="#3b5253">
-          <tspan x="10" dy="0">實例：每分鐘記一次溫度</tspan><tspan x="10" dy="16.2">形成有時間標記的資料。</tspan>
-        </text>
-      </g><path d="M 209 118 L 218 118" stroke="#2b4980" stroke-width="2.2" stroke-linecap="round"/><polygon points="223,118 215,113 215,123" fill="#2b4980"/>
-      <g transform="translate(224, 13)">
-        <rect width="192" height="210" rx="10" fill="#ffffff" stroke="#1d5b8c" stroke-width="1.6"/>
-        <rect width="192" height="34" rx="10" fill="#e8f3fb"/>
-        <rect y="24" width="192" height="10" fill="#e8f3fb"/>
-        <text x="10" y="22" font-size="13" font-weight="800" fill="#164972">
-          <tspan x="10" dy="0">02 陣列</tspan>
-        </text>
-        <text x="10" y="54" font-size="12" fill="#162627">
-          <tspan x="10" dy="0">按索引取得元素，索引起</tspan><tspan x="10" dy="17.8">點依程式語言而異。</tspan>
-        </text>
-        <line x1="10" y1="90" x2="182" y2="90" stroke="#cfdcd8" stroke-width="1" stroke-dasharray="3.5,2.5"/>
-        <text x="10" y="109" font-size="11.2" fill="#3b5253">
-          <tspan x="10" dy="0">實例：多數零起始語言中</tspan><tspan x="10" dy="16.2">[18, 21, 20] 的索引 0</tspan><tspan x="10" dy="16.2">為 18。</tspan>
-        </text>
-      </g><path d="M 419 118 L 428 118" stroke="#1d5b8c" stroke-width="2.2" stroke-linecap="round"/><polygon points="433,118 425,113 425,123" fill="#1d5b8c"/>
-      <g transform="translate(434, 13)">
-        <rect width="192" height="210" rx="10" fill="#ffffff" stroke="#8c4c10" stroke-width="1.6"/>
-        <rect width="192" height="34" rx="10" fill="#fdf3e2"/>
-        <rect y="24" width="192" height="10" fill="#fdf3e2"/>
-        <text x="10" y="22" font-size="13" font-weight="800" fill="#7d4108">
-          <tspan x="10" dy="0">03 清理與分析</tspan>
-        </text>
-        <text x="10" y="54" font-size="12" fill="#162627">
-          <tspan x="10" dy="0">保留原始資料，另存清理</tspan><tspan x="10" dy="17.8">結果和理由。</tspan>
-        </text>
-        <line x1="10" y1="90" x2="182" y2="90" stroke="#cfdcd8" stroke-width="1" stroke-dasharray="3.5,2.5"/>
-        <text x="10" y="109" font-size="11.2" fill="#3b5253">
-          <tspan x="10" dy="0">實例：缺測留空；0 毫米</tspan><tspan x="10" dy="16.2">代表有量測且沒有降雨。</tspan>
-        </text>
-      </g>
-      </svg>
-    </div>
-    <p class="diagram-caption">資料經量測、編碼或記錄成數位形式後，可以用陣列保留順序，再用迴圈或試算表重複處理。處理前先檢查單位、空值與紀錄範圍。</p>
-  </div>
-  </section>
-
-  <!-- Core Knowledge Comparison Table + Concept Contrasts -->
-  <section class="note-section">
-    <h2><span class="sec-num">02</span>章節核心重點完整比較表<span class="sec-subtitle">108 課綱關鍵定義 × 課本實例</span></h2>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:21%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:34%;">課本實例與應用</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">數位化</th><td><span class="recall-target">取樣後用有限的數值或符號記錄。</span></td><td><span class="recall-target">每分鐘記一次溫度形成有時間標記的資料。</span></td></tr><tr><th scope="row">陣列</th><td><span class="recall-target">按索引取得元素，索引起點依程式語言而異。</span></td><td><span class="recall-target">多數零起始語言中 [18, 21, 20] 的索引 0 為 18。</span></td></tr><tr><th scope="row">清理與分析</th><td><span class="recall-target">保留原始資料，另存清理結果和理由。</span></td><td><span class="recall-target">缺測留空；0 毫米代表有量測且沒有降雨。</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-
+  <section class="hn-figure">
+    <h2><span class="hn-sec">一</span>資料先擦乾淨，再請電腦算<small>先看圖，再照編號讀</small></h2>
+    <p class="hn-intro">電腦算平均很快，卻不會自己知道空白是忘了測，還是真的 0 度。資料像剛從花園拔回來的菜，先挑出泥土與壞掉的部分，留下做過什麼處理，再進鍋子。沒有這一步，算得越快，錯得也越快。</p>
+    <figure class="hn-plate"><svg class="concept-svg" viewBox="0 0 540 246" width="100%" style="height:auto" role="img" aria-label="資料先擦乾淨，再請電腦算" xmlns="http://www.w3.org/2000/svg"><rect x=".6" y=".6" width="538.8" height="244.8" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/><rect x="16" y="24" width="232" height="168" rx="6" fill="var(--svg-card, #ffffff)" stroke="var(--svg-blue, #2f6c93)" stroke-width="1.4"/><rect x="16" y="24" width="232" height="28" rx="6" fill="var(--svg-tint-blue, #e8f3fa)"/><text x="43" y="42.5" font-size="12.5" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">日期</text><text x="114" y="42.5" font-size="12.5" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">原始</text><text x="203" y="42.5" font-size="12.5" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">檢查後</text><line x1="16" y1="52" x2="248" y2="52" stroke="var(--svg-border, #b9c7c0)" stroke-width="1"/><text x="43" y="70.5" font-size="12.5" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">一</text><text x="114" y="70.5" font-size="12.5" fill="var(--svg-ink, #1e3831)" text-anchor="middle">22</text><text x="203" y="70.5" font-size="12.5" fill="var(--svg-ink, #1e3831)" text-anchor="middle">22 °C</text><line x1="16" y1="80" x2="248" y2="80" stroke="var(--svg-border, #b9c7c0)" stroke-width="1"/><text x="43" y="98.5" font-size="12.5" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">二</text><text x="114" y="98.5" font-size="12.5" fill="var(--svg-ink, #1e3831)" text-anchor="middle">（空）</text><text x="203" y="98.5" font-size="12.5" fill="var(--svg-ink, #1e3831)" text-anchor="middle">未測，保留空</text><line x1="16" y1="108" x2="248" y2="108" stroke="var(--svg-border, #b9c7c0)" stroke-width="1"/><text x="43" y="126.5" font-size="12.5" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">三</text><text x="114" y="126.5" font-size="12.5" fill="var(--svg-ink, #1e3831)" text-anchor="middle">75.2 °F</text><text x="203" y="126.5" font-size="12.5" fill="var(--svg-ink, #1e3831)" text-anchor="middle">24 °C</text><line x1="16" y1="136" x2="248" y2="136" stroke="var(--svg-border, #b9c7c0)" stroke-width="1"/><text x="43" y="154.5" font-size="12.5" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">四</text><text x="114" y="154.5" font-size="12.5" fill="var(--svg-ink, #1e3831)" text-anchor="middle">260</text><text x="203" y="154.5" font-size="12.5" fill="var(--svg-ink, #1e3831)" text-anchor="middle">再確認</text><line x1="16" y1="164" x2="248" y2="164" stroke="var(--svg-border, #b9c7c0)" stroke-width="1"/><text x="43" y="182.5" font-size="12.5" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">五</text><text x="114" y="182.5" font-size="12.5" fill="var(--svg-ink, #1e3831)" text-anchor="middle">23</text><text x="203" y="182.5" font-size="12.5" fill="var(--svg-ink, #1e3831)" text-anchor="middle">23 °C</text><text x="132" y="214" font-size="14" font-weight="700" fill="var(--svg-red, #b03f2e)" text-anchor="middle">空白不等於 0</text><text x="132" y="236" font-size="12.5" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">260 不能自己猜成 26.0</text><text x="400" y="24" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">陣列像一排有號碼的格子</text><rect x="284" y="40" width="76" height="42" rx="0" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-teal, #2d5c48)" stroke-width="1.6"/><text x="322" y="67.1" font-size="17" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">22</text><text x="322" y="100" font-size="13" fill="var(--svg-muted, #586b64)" text-anchor="middle">0</text><rect x="360" y="40" width="76" height="42" rx="0" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-teal, #2d5c48)" stroke-width="1.6"/><text x="398" y="67.1" font-size="17" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">24</text><text x="398" y="100" font-size="13" fill="var(--svg-muted, #586b64)" text-anchor="middle">1</text><rect x="436" y="40" width="76" height="42" rx="0" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-teal, #2d5c48)" stroke-width="1.6"/><text x="474" y="67.1" font-size="17" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">23</text><text x="474" y="100" font-size="13" fill="var(--svg-muted, #586b64)" text-anchor="middle">2</text><text x="396" y="124" font-size="13" fill="var(--svg-ink, #1e3831)" text-anchor="middle">位置通常從 0 開始數</text><rect x="284" y="140" width="68" height="38" rx="7" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-teal, #2d5c48)" stroke-width="1.6"/><text x="318" y="163.5" font-size="12.5" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">總和 ← 0</text><line x1="355" y1="159" x2="367" y2="159" stroke="var(--svg-ink, #1e3831)" stroke-width="1.8"/><polygon points="367,159 358.1,163.6 358.1,154.4" fill="var(--svg-ink, #1e3831)"/><rect x="370" y="140" width="68" height="38" rx="7" fill="var(--svg-tint-blue, #e8f3fa)" stroke="var(--svg-blue, #2f6c93)" stroke-width="1.6"/><text x="404" y="163.5" font-size="12.5" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">每格相加</text><line x1="441" y1="159" x2="453" y2="159" stroke="var(--svg-ink, #1e3831)" stroke-width="1.8"/><polygon points="453,159 444.1,163.6 444.1,154.4" fill="var(--svg-ink, #1e3831)"/><rect x="456" y="140" width="68" height="38" rx="7" fill="var(--svg-tint-amber, #fdf4e3)" stroke="var(--svg-amber, #a8690c)" stroke-width="1.6"/><text x="490" y="163.5" font-size="12.5" font-weight="700" fill="var(--svg-amber, #a8690c)" text-anchor="middle">除以 3</text><rect x="284" y="192" width="240" height="44" rx="7" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-teal, #2d5c48)" stroke-width="1.6"/><text x="404" y="209.4" font-size="12.5" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">結果：23 °C</text><text x="404" y="227.6" font-size="12.5" fill="var(--svg-ink, #1e3831)" text-anchor="middle">有效資料 3 筆，另 1 筆未測、1 筆待查</text><circle cx="252" cy="94" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="252" y="98.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">1</text><circle cx="252" cy="122" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="252" y="126.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">2</text><circle cx="252" cy="150" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="252" y="154.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">3</text><circle cx="284" cy="40" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="284" y="44.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">4</text></svg></figure>
+    <ol class="hn-guide" aria-label="照著編號讀圖"><li><span class="hn-no" aria-hidden="true">1</span><p><strong>未測不能偷偷填成 0</strong>　<span class="recall-target">如果把空白當 0，平均立刻降低。可以只算有資料的日子，並寫明少了幾天，讓看的人知道限制。</span></p></li><li><span class="hn-no" aria-hidden="true">2</span><p><strong>單位先變成一樣</strong>　<span class="recall-target">華氏 75.2 度換成攝氏 24 度，才和其他數相加。欄位名稱最好直接寫 °C，避免每格靠猜。</span></p></li><li><span class="hn-no" aria-hidden="true">3</span><p><strong>奇怪的數先問，不先刪</strong>　<span class="recall-target">260 可能多打一個 0，也可能是別種單位。查原始紀錄後再改，並留下修改原因；查不到就說待確認。</span></p></li><li><span class="hn-no" aria-hidden="true">4</span><p><strong>位置號碼和第幾個不同</strong>　<span class="recall-target">陣列第 0 格是第一筆。迴圈若走到 3，會超出只有 0、1、2 的資料，這是差一錯誤。</span></p></li></ol>
 
   </section>
 
-  <!-- 3-Publisher Comparison Horizontal Matrix -->
-  <section class="note-section pub-section">
-    <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材焦點對照</h2>
-    <div class="note-table-wrap">
-      <table class="note-table pub-table">
-        <thead><tr><th style="width:28%;">版本與編排焦點</th><th style="width:72%;">課本切入重點與學習提醒</th></tr></thead>
-        <tbody>
-          <tr><td><span class="pub-badge knsh">康軒</span><span class="pub-tag">情境圖解對照</span></td><td>銜接同冊「演算法與問題拆解」，以生活情境與圖表導入「數位化」核心觀察。</td></tr><tr><td><span class="pub-badge hl">翰林</span><span class="pub-tag">定義判準比較</span></td><td>強調「陣列」的嚴謹前提與雙向判準，釐清易混淆概念界線。</td></tr><tr><td><span class="pub-badge nani">南一</span><span class="pub-tag">素養遷移實作</span></td><td>結合「清理與分析」之跨題與生活應用，建議同步搭配均一平台對應單元檢核。</td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section class="hn-worked">
+    <h2><span class="hn-sec">二</span>看著圖，解一題</h2>
+    <p class="hn-problem">五天步數為 6000、空白、7200、70000、6800。要做一週圖表，怎樣處理？</p>
+    <ol class="steps"><li><span class="recall-target">先確認 70000 是真實活動，還是多打一個 0；不能只因為不方便就刪掉。</span></li><li><span class="recall-target">空白標成「未記錄」，圖上留洞，不把線畫到 0。</span></li><li><span class="recall-target">若確認為 7000，修改並在表下註明日期與原因。</span></li></ol>
+    <p class="hn-check"><b>回頭檢查</b>平均只用四筆時，寫「四個有記錄日的平均」。沒有姓名就不要公開姓名，資料是否正確，和使用是否尊重個人，兩件事都要檢查。</p>
   </section>
 
-  <!-- Deep Supplement & Boundary Verification Table (Core Units) -->
-
-
-  <!-- FIGURE 2: Exam-Solving Decision & Strategy Flowchart SVG -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">04</span>考場破題心智路線圖（圖 2：題型分流與解題決策）</h2>
-    <div class="diagram-box">
-    <div class="diagram-header">
-      <div class="diagram-title-group">
-        <strong>數位資料、陣列與資料清理 · 考場解題四步心智路線圖</strong>
-        <span class="subtle">考場反射路徑：抓題眼 ➔ 分流題型 ➔ 套用破題策略 ➔ 避坑驗算</span>
-      </div>
-    </div>
-    <div class="diagram-svg-wrap">
-      <svg class="exam-flow-svg" viewBox="0 0 640 274.8" width="100%" style="height:auto" role="img" aria-label="數位資料、陣列與資料清理 考場解題四步心智路線圖" xmlns="http://www.w3.org/2000/svg">
-        <rect x="1" y="1" width="638" height="272.8" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
-
-    <g transform="translate(14, 14)">
-      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#2b4980" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#eaf0fa"/>
-      <rect y="22" width="290" height="10" fill="#eaf0fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#2b4980"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">01</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#2b4980">審題抓題眼（題幹關鍵訊號）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">核心課綱節點：數位化、陣列、清理與分</tspan><tspan x="11" dy="18">析；題幹常出現與「演算法與問題拆解」</tspan><tspan x="11" dy="18">相連的條件判讀或變式計算。</tspan>
-      </text>
-    </g><path d="M 308 73 L 327 73" stroke="#2b4980" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,73 325,68 325,78" fill="#2b4980"/>
-    <g transform="translate(336, 14)">
-      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#1d588a" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e8f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1d588a"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">02</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#16466f">鎖定必考題型（段考 × 會考）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">1. 數位化：定義與情境直接應用</tspan><tspan x="11" dy="18">2. 陣列與清理與分析整合判讀</tspan><tspan x="11" dy="18">3. 數位資料、陣列與資料清理：綜合生</tspan><tspan x="11" dy="18">活情境與反例辨識</tspan>
-      </text>
-    </g><path d="M 481 134.8 L 481 144.8 L 159 144.8 L 159 148.8" fill="none" stroke="#1d588a" stroke-width="2" stroke-linejoin="round"/><polygon points="159,154.8 154,146.8 164,146.8" fill="#1d588a"/>
-    <g transform="translate(14, 156.8)">
-      <rect width="290" height="104" rx="10" fill="#ffffff" stroke="#1c6b48" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f6ef"/>
-      <rect y="22" width="290" height="10" fill="#e8f6ef"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1c6b48"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">03</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#155237">核心破題路徑（出手 SOP）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">先辨識「數位化」的前提條件，再結合「</tspan><tspan x="11" dy="18">陣列」與「清理與分析」分步推理，最後</tspan><tspan x="11" dy="18">代回原題核對單位與界線。</tspan>
-      </text>
-    </g><path d="M 308 208.8 L 327 208.8" stroke="#c97b1e" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,208.8 325,203.8 325,213.8" fill="#c97b1e"/>
-    <g transform="translate(336, 156.8)">
-      <rect width="290" height="104" rx="10" fill="#ffffff" stroke="#c97b1e" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#fdf3e2"/>
-      <rect y="22" width="290" height="10" fill="#fdf3e2"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#9a5208"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">04</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#7d4105">紅燈避坑防線（必檢驗算）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">總和除以四會把未測誤當成零。練習用公</tspan><tspan x="11" dy="18">開或自行生成的資料，避免填入同學的個</tspan><tspan x="11" dy="18">人資料。</tspan>
-      </text>
-    </g>
-      </svg>
-    </div>
-  </div>
+  <section>
+    <h2><span class="hn-sec">三</span>重點整理<small>規則、意思與例子</small></h2>
+    <table class="note-table">
+      <thead><tr><th style="width:20%">項目</th><th style="width:44%">規則與意思</th><th>例子</th></tr></thead>
+      <tbody><tr><th scope="row">數位化</th><td><span class="recall-target">取樣後用有限的數值或符號記錄。</span></td><td>每分鐘記一次溫度形成有時間標記的資料。</td></tr><tr><th scope="row">陣列</th><td><span class="recall-target">按索引取得元素，索引起點依程式語言而異。</span></td><td>多數零起始語言中 [18, 21, 20] 的索引 0 為 18。</td></tr><tr><th scope="row">清理與分析</th><td><span class="recall-target">保留原始資料，另存清理結果和理由。</span></td><td>缺測留空；0 毫米代表有量測且沒有降雨。</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- School Midterm & CAP Exam Archetypes (Full-Width Stacked Cards) -->
-  <section class="full-section" id="cap-prep">
-    <h2><span class="sec-num">05</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
-    <div class="exam-radar-bar">
-      <p><strong>【命題定位】</strong>對照均一教育平台與 108 課綱（資A-IV-2、資D-IV-1、資D-IV-3、資T-IV-1）之國中核心延伸補強節點</p>
-
-      <p><strong>【核心破題心法】</strong><span class="recall-target">先辨識「數位化」的前提條件，再結合「陣列」與「清理與分析」分步推理，最後代回原題核對單位與界線。</span></p>
-    </div>
-    <div class="archetype-stack">
-      <div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">題型一</span>
-          <strong class="arch-title">數位化：定義與情境直接應用</strong>
-          <span class="arch-timing">段考基礎概念判別</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>取樣後用有限的數值或符號記錄。（例：每分鐘記一次溫度形成有時間標記的資料。）</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">先確認題幹前提是否符合「數位化」，再套用對應規則與實例判準作答。</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">題型二</span>
-          <strong class="arch-title">陣列與清理與分析整合判讀</strong>
-          <span class="arch-timing">段考／會考進階比較</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>按索引取得元素，索引起點依程式語言而異。；保留原始資料，另存清理結果和理由。</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">將已知數據或文本線索對照表格條件，逐項比較異同並排除誘答選項。</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">題型三</span>
-          <strong class="arch-title">數位資料、陣列與資料清理：綜合生活情境與反例辨識</strong>
-          <span class="arch-timing">素養推理與跨章遷移</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>資料經量測、編碼或記錄成數位形式後，可以用陣列保留順序，再用迴圈或試算表重複處理。處理前先檢查單位、空值與紀錄範圍。（銜接主單元「演算法與問題拆解」，對應課綱 資A-IV-2、資D-IV-1、資D-IV-3、資T-IV-1）。</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">依示範推理步驟分步拆解，最後核對前提、單位與適用界線，主動避開易錯陷阱。</span></p>
-      </div>
-    </div>
+  <section>
+    <h2><span class="hn-sec">四</span>示範與推理<small>一步一步寫出理由</small></h2>
+    <p class="hn-problem">四天雨量是 0、8、未測、4 毫米，如何計算已測日平均？</p>
+    <ol class="steps"><li><span class="recall-target">保留 0，把未測記成缺值。</span></li><li><span class="recall-target">已測資料三筆，合計 12 毫米。</span></li><li><span class="recall-target">平均為 4 毫米，結果標明只含已測日。</span></li></ol>
   </section>
 
-  <!-- Worked Reasoning + Pitfall Defense Radar (Balanced 2-Column Strip) -->
-  <div class="dual-strip">
-    <section class="work-card">
-      <h2><span class="sec-num">06</span>示範與推理</h2>
-      <p class="ex-prompt">四天雨量是 0、8、未測、4 毫米，如何計算已測日平均？</p>
-      <ol class="steps"><li><span class="recall-target">保留 0，把未測記成缺值。</span></li><li><span class="recall-target">已測資料三筆，合計 12 毫米。</span></li><li><span class="recall-target">平均為 4 毫米，結果標明只含已測日。</span></li></ol>
-    </section>
-    <section class="pitfall-card">
-      <h2><span class="sec-num">07</span>易錯避坑雷達</h2>
-      <p>總和除以四會把未測誤當成零。練習用公開或自行生成的資料，避免填入同學的個人資料。</p>
-      <p class="supp-tip"><strong>【防呆驗算檢核】</strong>三步防呆檢核：① 確認題幹條件對應哪一項課綱規則 ② 檢查單位、符號與前提邊界 ③ 代回原題驗證是否踩中上方陷阱。</p>
+  <section class="hn-myths">
+    <h2><span class="hn-sec">五</span>容易弄錯的地方</h2>
 
-    </section>
-  </div>
-
-  <!-- Authentic 5-Step Exam Practice (Core Units) OR CAP Pattern Variation (Supplements) -->
+    <p class="hn-reminder"><b>本章提醒</b>總和除以四會把未測誤當成零。練習用公開或自行生成的資料，避免填入同學的個人資料。</p>
+  </section>
 
 
-  <!-- Active Recall Self-Test + Myth Buster + Handwriting Lines + 1/3/7/14 Spaced Repetition -->
-  <section class="recall-section">
-    <h2><span class="sec-num">08</span>闔上筆記，試著回想（主動提取自測）</h2>
-    <ol class="questions">
-      <li>若補得缺測日為 8 毫米，重新算四天平均，並說明資料版本的差異。</li>
-      <li><strong>費曼遷移任務：</strong>請結合「數位化」與「陣列」，舉出一個生活或考題應用實例，並寫出判斷依據與檢核方式。</li>
-    </ol>
 
-    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
-    <details class="answer-panel">
-      <summary>參考解答與自評</summary>
-      <div class="answer-body">
-        <p><strong>第 1 題：</strong>(0＋8＋8＋4)÷4＝5 毫米。新版納入補測資料，應保留原始缺值和補測來源。</p>
-
-
-        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
-      </div>
-    </details>
+  <section class="recall-section" id="cap-prep">
+    <h2><span class="hn-sec">六</span>闔上筆記，試著回想<small>先寫，再看解答</small></h2>
+    <ol class="questions"><li>身高表裡有 158、160、1.62，平均為什麼不能直接算？</li><li>若補得缺測日為 8 毫米，重新算四天平均，並說明資料版本的差異。</li></ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="sr-bar">
-      <span><strong>科學間隔複習追蹤（1 / 3 / 7 / 14 天）</strong> <small class="quiet screen-only" id="sr-status"></small></span>
-      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      <span>隔幾天再想一次，記得更久 <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="間隔複習紀錄">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> 第 1 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> 第 3 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> 第 7 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> 第 14 天</label>
       </div>
-      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ 第 1 天</span><span>□ 第 3 天</span><span>□ 第 7 天</span><span>□ 第 14 天</span></div>
     </div>
+    <details class="answer-panel">
+      <summary>參考解答</summary>
+      <ol class="answer-body"><li value="1">前兩個可能是公分，1.62 是公尺。先確認後統一成 162 公分，才有意義，也要留下轉換紀錄。</li><li value="2">(0＋8＋8＋4)÷4＝5 毫米。新版納入補測資料，應保留原始缺值和補測來源。</li></ol>
+    </details>
   </section>
 
-  <!-- Official 108 Curriculum Citations & Links -->
   <footer>
-    <p><strong>課綱依據</strong>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf" target="_blank" rel="noopener">十二年國教科技課程綱要</a>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf#page=14" target="_blank" rel="noopener">資A-IV-2（PDF 14 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf#page=14" target="_blank" rel="noopener">資D-IV-1（PDF 14 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf#page=15" target="_blank" rel="noopener">資D-IV-3（PDF 15 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf#page=15" target="_blank" rel="noopener">資T-IV-1（PDF 15 頁）</a></p>
-
-    <p><strong>均一／官方延伸資源</strong>　<a href="https://adl.edu.tw/" target="_blank" rel="noopener">教育部因材網｜科技課程入口</a> · 知行學院學霸講義 A4 主版（A3 版等比放大 141%）</p>
-    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/computing-1">演算法與問題拆解</a>、<a href="../../#/lesson/computing-2">變數、條件與迴圈</a>、<a href="../../#/lesson/computing-3">資料、網路與資訊安全</a></p>
+    <p>課綱依據　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf" target="_blank" rel="noopener">十二年國教科技課程綱要</a>　<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf#page=14" target="_blank" rel="noopener">資A-IV-2（第 14 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf#page=14" target="_blank" rel="noopener">資D-IV-1（第 14 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf#page=15" target="_blank" rel="noopener">資D-IV-3（第 15 頁）</a>、<a href="https://stv.naer.edu.tw/data/course_outline/pta_18529_8438379_60115.pdf#page=15" target="_blank" rel="noopener">資T-IV-1（第 15 頁）</a></p>
+    <p>延伸閱讀　<a href="https://adl.edu.tw/" target="_blank" rel="noopener">教育部因材網｜科技課程入口</a></p>
+    <p class="note-links screen-only">互動課程　<a href="../../#/lesson/computing-1">演算法與問題拆解</a>、<a href="../../#/lesson/computing-2">變數、條件與迴圈</a>、<a href="../../#/lesson/computing-3">資料、網路與資訊安全</a></p>
   </footer>
 </article>
   <nav class="chapter-seq-nav screen-only" aria-label="同科目上下章導覽">

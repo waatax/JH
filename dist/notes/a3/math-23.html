@@ -3,38 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="知行學院國中 108 課綱學霸重點講義（教科書級大字排版 × 雙視覺圖解 × 完整課綱與考題攻略），提供網頁版、A4 主版與 A3 等比放大版 PDF。">
-  <title>多邊形的內角和與外角和（A3 等比放大版講義）｜知行學院重點筆記</title>
+  <meta name="description" content="知行學院國中講義：每章一張主圖、逐步讀圖、附理由的例題與自測解答，提供網頁、A4 與 A3 放大版 PDF。">
+  <title>多邊形的內角和與外角和講義（A3 放大版）｜知行學院重點筆記</title>
   <link rel="stylesheet" href="../notes-a3.css">
   <script src="../notes.js" defer></script>
 </head>
 <body>
 <a class="skip screen-only" href="#main">跳到主要內容</a>
 <header class="masthead screen-only"><nav class="shell" aria-label="重點筆記導覽">
-  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 課綱重點講義</span></a>
+  <a class="brand" href="../../"><span class="brand-dot">知</span><span>知行學院 · 講義</span></a>
   <a href="../index.html#catalog">章節目錄</a>
   <a href="../index.html#downloads">A4 / A3 整冊下載</a>
   <a href="../cap.html">會考題型總覽</a>
-  <a href="../index.html#sources">均一與課綱依據</a>
+  <a href="../index.html#sources">參考資料</a>
   <button type="button" id="toggle-theme" class="theme-toggle-btn" hidden aria-label="切換閱讀主題">🌿 柔綠</button>
 </nav></header>
 <main id="main" class="a3-shell">
   <div class="note-toolbar screen-only">
     <div class="actions">
-      <a class="button" download href="../pdf-a3/math-23.pdf">⬇ 下載 A3 放大版 PDF</a>
-      <a class="button outline" href="../chapters/math-23.html">📄 切換 A4 標準版</a>
-      <a class="button outline" download href="../pdf/math-23.pdf">⬇ 下載 A4 PDF</a>
-      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>🙈 遮蔽重點自我提取</button>
-      <button class="button outline" type="button" id="print-note" hidden>🖨️ 列印 A3 放大版</button>
+      <a class="button" download href="../pdf-a3/math-23.pdf">下載 A3 PDF</a>
+      <a class="button outline" href="../chapters/math-23.html">看 A4 版</a>
+      <a class="button outline" download href="../pdf/math-23.pdf">下載 A4 PDF</a>
+      <button class="button outline" type="button" id="toggle-recall" aria-pressed="false" hidden>遮住重點</button>
+      <button class="button outline" type="button" id="print-note" hidden>列印</button>
     </div>
     <a href="../index.html?subject=math#catalog" class="quiet">← 回數學目錄</a>
   </div>
-  <div class="a3-scale-notice screen-only">
-    <span><strong>🔍 A3 等比放大版（297 × 420 mm）</strong>｜直接將 A4 完整講義無損放大 141.4%，分頁結構與圖表比例 100% 一致，字體更大、留白更寬敞，適合教室投影、大紙手寫筆記與護眼閱讀。</span>
-  </div>
   <article class="note" data-note-id="math-23" data-domain="數學">
-  <!-- Editorial Header -->
   <header class="note-head">
+    <div class="note-head-text">
+      <p class="metadata">數學　國二下學期　近七年會考 5 題</p>
+      <h1>多邊形的內角和與外角和</h1>
+      <p class="core">從凸 n 邊形的一個頂點可畫出 (n−3) 條對角線，將多邊形分割成 (n−2) 個三角形，因此 n 邊形內角和＝(n−2)×180°。不論幾邊形，任意凸多邊形的外角和（每一頂點取一個外角）恆等於 360°。</p>
+    </div>
     <div class="note-head-icon"><svg class="subject-vector-icon" width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="數學學科插圖圖示" xmlns="http://www.w3.org/2000/svg">
     <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f4fd" stroke="#1565c0" stroke-opacity="0.28" stroke-width="1.6"/>
 
@@ -45,306 +46,76 @@
         <polygon points="36,48 52,48 52,36" fill="#bbdefb" stroke="#1565c0" stroke-width="1.6"/>
 
   </svg></div>
-    <div class="note-head-text">
-      <div class="note-head-meta">
-        <span class="metadata">數學領域 · 數學 · 國二下學期</span>
-        <span class="pill">核心章節講義</span>
-        <span class="pill">108 課綱 S-8-2 · s-IV-2</span>
-        <span class="pill cap-hot">🔥 會考近七年 5 題</span>
-      </div>
-      <h1>多邊形的內角和與外角和</h1>
-      <p class="core"><strong class="core-tag">核心直覺｜</strong>從凸 n 邊形的一個頂點可畫出 (n−3) 條對角線，將多邊形分割成 (n−2) 個三角形，因此 n 邊形內角和＝(n−2)×180°。不論幾邊形，任意凸多邊形的外角和（每一頂點取一個外角）恆等於 360°。</p>
-    </div>
   </header>
 
-  <!-- Learning Outpost: Symmetric 2-Column Cue & Mnemonic Strip -->
-  <div class="prep-strip" aria-label="康乃爾提取線索與記憶口訣">
-    <div class="prep-box">
-      <div class="prep-box-label">▸ 康乃爾提取線索・考場題眼</div>
-      <p>題幹出現「正 n 邊形每一內角／外角度數」、「沿公園步道繞一圈轉彎角度總和（外角和＝360°）」、「正五邊形與正六邊形共邊緊密拼貼求夾角」或「8 字形（蝴蝶結）對頂三角形角度轉換」。</p>
-    </div>
-    <div class="prep-box mnemonic-box">
-      <div class="prep-box-label">★ 學霸記憶口訣錨點</div>
-      <p><span class="recall-target">① 抓基準：內角和看仔細（簡單 n 邊形內角和＝(n−2)×180°） ② 分左右：內角和對照外角和，關鍵就在「外角和」 ③ 避陷阱：小心「外角和永遠是 360°，與邊數 n 完全無關，不」別中計 ④ 穩驗算：最後代回「若不是正多邊形，單一外角不能決定邊數，題目中的「」拿滿分！</span></p>
-    </div>
-  </div>
-
-  <!-- FIGURE 1: Concept Structure Visual Diagram -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">01</span>視覺結構圖解（圖 1：建立核心直覺）</h2>
-
-    <div class="diagram-box">
-      <div class="diagram-header">
-        <span class="diagram-icon">📐</span>
-        <div class="diagram-title-group">
-          <strong>多邊形內角和分割定理與外角和 360°</strong>
-          <span class="subtle">n 邊形內角和＝(n−2)×180°；凸多邊形外角和恆等於 360°</span>
-        </div>
-      </div>
-      <div class="diagram-svg-wrap">
-        <svg class="concept-svg" viewBox="0 0 540 210" width="100%" style="height:auto" role="img" aria-label="多邊形內角與外角" xmlns="http://www.w3.org/2000/svg">
-    <rect width="540" height="210" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/>
-
-      <!-- Pentagon -->
-      <g transform="translate(60, 40)">
-        <polygon points="60,10 120,45 100,105 20,105 0,45" fill="var(--svg-tint-blue, #e8f3fa)" stroke="var(--svg-blue, #3b789e)" stroke-width="2"/>
-        <line x1="60" y1="10" x2="100" y2="105" stroke="var(--svg-red, #b84735)" stroke-width="1.5" stroke-dasharray="3,3"/>
-        <line x1="60" y1="10" x2="20" y2="105" stroke="var(--svg-red, #b84735)" stroke-width="1.5" stroke-dasharray="3,3"/>
-        <text x="60" y="135" font-size="11" font-weight="800" fill="var(--svg-blue, #3b789e)" text-anchor="middle">五邊形 ➔ 3 個三角形</text>
-        <text x="60" y="152" font-size="10" fill="var(--svg-muted, #687b74)" text-anchor="middle">內角和 ＝ (5−2)×180° ＝ 540°</text>
-      </g>
-      <!-- Exterior 360 Box -->
-      <g transform="translate(260, 50)">
-        <circle cx="110" cy="55" r="45" fill="var(--svg-tint-amber, #fdf4e3)" stroke="var(--svg-amber, #c4821a)" stroke-width="2"/>
-        <path d="M 110 15 A 40 40 0 1 1 109 15" fill="none" stroke="var(--svg-red, #b84735)" stroke-width="3"/>
-        <polygon points="110,12 118,18 118,6" fill="var(--svg-red, #b84735)"/>
-        <text x="110" y="58" font-size="13" font-weight="800" fill="var(--svg-ink, #1e3831)" text-anchor="middle">外角轉一圈</text>
-        <text x="110" y="78" font-size="11" font-weight="700" fill="var(--svg-red, #b84735)" text-anchor="middle">恆為 360°</text>
-        <text x="110" y="130" font-size="11" font-weight="800" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">正 n 邊形每一外角 ＝ 360° / n</text>
-      </g>
-
-  </svg>
-      </div>
-      <p class="diagram-caption">由單一頂點連對角線可切成 (n−2) 個三角形。不論多邊形有多少邊，在外側沿周界旋轉一圈外角和恆為 360°。</p>
-    </div>
-
+  <section class="hn-figure">
+    <h2><span class="hn-sec">一</span>切成三角形，再繞場一周<small>先看圖，再照編號讀</small></h2>
+    <p class="hn-intro">一塊五邊形的地磚，內角加起來是多少？不必逐一測量，從一個角畫出對角線，切成三角形，再數有幾塊就好。至於外角，更像一趟散步：沿著邊走，每到轉角轉一點身，回到起點時，恰好轉了完整的一圈。</p>
+    <figure class="hn-plate"><svg class="concept-svg" viewBox="0 0 540 244" width="100%" style="height:auto" role="img" aria-label="切成三角形，再繞場一周" xmlns="http://www.w3.org/2000/svg"><rect x=".6" y=".6" width="538.8" height="242.8" rx="10" fill="var(--svg-bg, #fbfcfb)" stroke="var(--svg-border, #d6dfd9)" stroke-width="1.2"/><polygon points="60,90 130,34 200,84 178,176 78,176" fill="var(--svg-tint-blue, #e8f3fa)" stroke="var(--svg-blue, #2f6c93)" stroke-width="2.4" stroke-linejoin="round"/><line x1="60" y1="90" x2="200" y2="84" stroke="var(--svg-red, #b03f2e)" stroke-width="2" stroke-dasharray="5,4"/><line x1="60" y1="90" x2="178" y2="176" stroke="var(--svg-red, #b03f2e)" stroke-width="2" stroke-dasharray="5,4"/><text x="130" y="66" font-size="13" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">180°</text><text x="152" y="122" font-size="13" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">180°</text><text x="98" y="156" font-size="13" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">180°</text><text x="130" y="204" font-size="13" font-weight="700" fill="var(--svg-blue, #2f6c93)" text-anchor="middle">五邊形：切成 5−2＝3 個</text><text x="130" y="226" font-size="13" font-weight="700" fill="var(--svg-ink, #1e3831)" text-anchor="middle">內角和 3×180°＝540°</text><polygon points="360,60 440,60 480,120 420,176 340,130" fill="var(--svg-tint-green, #e6f3eb)" stroke="var(--svg-teal, #2d5c48)" stroke-width="2.4" stroke-linejoin="round"/><line x1="440" y1="60" x2="480" y2="60" stroke="var(--svg-amber, #a8690c)" stroke-width="2.4"/><polygon points="480,60 470.2,65.2 470.2,54.8" fill="var(--svg-amber, #a8690c)"/><line x1="480" y1="120" x2="499" y2="148.5" stroke="var(--svg-amber, #a8690c)" stroke-width="2.4"/><polygon points="499,148.5 489.2,143.2 497.8,137.5" fill="var(--svg-amber, #a8690c)"/><line x1="420" y1="176" x2="391" y2="203" stroke="var(--svg-amber, #a8690c)" stroke-width="2.4"/><polygon points="391,203 394.7,192.5 401.7,200.1" fill="var(--svg-amber, #a8690c)"/><line x1="340" y1="130" x2="313" y2="114.5" stroke="var(--svg-amber, #a8690c)" stroke-width="2.4"/><polygon points="313,114.5 324.1,114.9 319,123.9" fill="var(--svg-amber, #a8690c)"/><line x1="360" y1="60" x2="370" y2="25" stroke="var(--svg-amber, #a8690c)" stroke-width="2.4"/><polygon points="370,25 372.3,35.9 362.3,33" fill="var(--svg-amber, #a8690c)"/><path d="M462 60 A22 22 0 0 1 452 78" fill="none" stroke="var(--svg-red, #b03f2e)" stroke-width="2.4" stroke-linejoin="round"/><text x="476" y="82" font-size="12" font-weight="700" fill="var(--svg-red, #b03f2e)" text-anchor="start">外角</text><text x="410" y="120" font-size="14" font-weight="700" fill="var(--svg-teal, #2d5c48)" text-anchor="middle">繞一圈</text><text x="410" y="226" font-size="13" font-weight="700" fill="var(--svg-amber, #a8690c)" text-anchor="middle">外角和永遠 360°</text><circle cx="46" cy="78" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="46" y="82.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">1</text><circle cx="186" cy="58" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="186" y="62.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">2</text><circle cx="452" cy="46" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="452" y="50.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">3</text><circle cx="410" cy="142" r="9" fill="var(--svg-red, #b03f2e)" stroke="var(--svg-card, #ffffff)" stroke-width="1.5"/><text x="410" y="146.2" font-size="12" font-weight="700" fill="var(--svg-card, #ffffff)" text-anchor="middle">4</text></svg></figure>
+    <ol class="hn-guide" aria-label="照著編號讀圖"><li><span class="hn-no" aria-hidden="true">1</span><p><strong>從一個頂點切開</strong>　<span class="recall-target">所有對角線都由同一個頂點出發，不會互相交叉。相鄰的兩個頂點不能連成對角線，所以五邊形只切出三個三角形。</span></p></li><li><span class="hn-no" aria-hidden="true">2</span><p><strong>每塊都是 180 度</strong>　<span class="recall-target">n 邊形切成 n−2 塊，內角和便是 (n−2)×180 度。用四邊形檢查：兩塊，共 360 度，和長方形四個直角相符。</span></p></li><li><span class="hn-no" aria-hidden="true">3</span><p><strong>外角是轉身的角度</strong>　<span class="recall-target">延長一邊，它和下一邊的夾角才是外角。外角與相鄰的內角合成平角，加起來 180 度；整個優角不是外角。</span></p></li><li><span class="hn-no" aria-hidden="true">4</span><p><strong>走一圈剛好轉完一圈</strong>　<span class="recall-target">不論幾邊，每個頂點取一個外角，總和都是 360 度。正多邊形每個外角相等，所以一個外角 40 度，就有 360÷40＝9 邊。</span></p></li></ol>
+    <p class="hn-misread"><b>容易看成</b>多邊形的邊越多，外角加起來也越大。</p><p class="hn-misread is-right"><b>其實是</b>不論幾邊，繞一圈回到原方向都剛好轉 360 度；邊變多，只是每次轉的角度變小。</p>
   </section>
 
-  <!-- Core Knowledge Comparison Table + Concept Contrasts -->
-  <section class="note-section">
-    <h2><span class="sec-num">02</span>章節核心重點完整比較表<span class="sec-subtitle">108 課綱關鍵定義 × 課本實例</span></h2>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:21%;">概念／判準</th><th style="width:45%;">核心規則與原理</th><th style="width:34%;">課本實例與應用</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">內角和</th><td><span class="recall-target">簡單 n 邊形內角和＝(n−2)×180°</span></td><td><span class="recall-target">六邊形內角和＝720°</span></td></tr><tr><th scope="row">外角和</th><td><span class="recall-target">凸多邊形同向取一圈外角和為 360°</span></td><td><span class="recall-target">邊數增加不改變轉一圈的總角度</span></td></tr><tr><th scope="row">正多邊形</th><td><span class="recall-target">每個外角＝360°/n</span></td><td><span class="recall-target">正六邊形每個外角 60°、內角 120°</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="contrast-block">
-      <div class="contrast-title">▲ 易混觀念紅綠燈辨析（考場最常搞混的成對概念）</div>
-      <div class="note-table-wrap">
-        <table class="note-table contrast-table">
-          <thead><tr><th style="width:23%;">易混成對概念</th><th style="width:45%;">關鍵分界與辨析</th><th style="width:32%;">經典對照實例</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">凸多邊形「內角和 (n−2)×180°」vs.「外角和恆 360°」</th><td><span class="recall-target">邊數每多 1 條，內角和就增加 180°；但外角和不管三角形、八邊形還是百邊形，永遠鎖死在 360°！</span></td><td><span class="recall-target">算正 n 邊形單一內角時，別硬套 (n−2)×180°/n，先算外角 360°/n 再用 180° 減它快十倍！</span></td></tr><tr><th scope="row">一個頂點對角線數 (n−3) vs. 全部對角線總條數 n(n−3)/2</th><td><span class="recall-target">每個頂點不能連自己與左右兩鄰點，故可畫 (n−3) 條對角線；n 個頂點每條對角線被首尾各算兩次，故總對角線數＝n(n−3)/2。</span></td><td><span class="recall-target">六邊形單頂點畫 3 條對角線切成 4 個三角形，全部對角線共 6×3÷2＝9 條。</span></td></tr><tr><th scope="row">外角定義：單側延長線（與內角互補 180°）</th><td><span class="recall-target">多邊形每個頂點的一組外角和只取「同方向繞行」的那一個外角（與該內角相加 180°），絕不可把左右兩個外角都算進 360° 裡！</span></td><td><span class="recall-target">在正五邊形頂點處，內角 108°、單一外角 72°，五個外角 5×72°＝360°。</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+  <section class="hn-worked">
+    <h2><span class="hn-sec">二</span>看著圖，解一題</h2>
+    <p class="hn-problem">正五邊形與正方形共用一邊，並排貼在一起，共同頂點外側剩下的角是多少？</p>
+    <ol class="steps"><li><span class="recall-target">正五邊形內角和 540 度，每個內角是 540÷5＝108 度。</span></li><li><span class="recall-target">正方形的內角是 90 度，兩個角在同一頂點相鄰。</span></li><li><span class="recall-target">繞頂點一圈是 360 度，剩下 360−108−90＝162 度。</span></li></ol>
+    <p class="hn-check"><b>回頭檢查</b>108、90、162 相加恰為 360，圖上看起來也是一個大於直角的鈍角，結果合理。</p>
   </section>
 
-  <!-- 3-Publisher Comparison Horizontal Matrix -->
-  <section class="note-section pub-section">
-    <h2><span class="sec-num">03</span>康軒 · 翰林 · 南一 三版教材焦點對照</h2>
-    <div class="note-table-wrap">
-      <table class="note-table pub-table">
-        <thead><tr><th style="width:28%;">版本與編排焦點</th><th style="width:72%;">課本切入重點與學習提醒</th></tr></thead>
-        <tbody>
-          <tr><td><span class="pub-badge knsh">康軒</span><span class="pub-tag">8年級下：3-1三角形與多邊形的內角與外角 【第一次評量週】。</span></td><td>內角和：簡單 n 邊形內角和＝(n−2)×180°。</td></tr><tr><td><span class="pub-badge hl">翰林</span><span class="pub-tag">比較判準</span></td><td>凸多邊形同向取一圈外角和為 360°｜實例與界線：邊數增加不改變轉一圈的總角度</td></tr><tr><td><span class="pub-badge nani">南一</span><span class="pub-tag">動手推理</span></td><td>解題三步思維鏈：同向外角繞一圈共 360°，邊數 n＝360÷24＝15。 ➔ 內外相鄰角互補，每個內角＝180−24＝156°。</td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section>
+    <h2><span class="hn-sec">三</span>重點整理<small>規則、意思與例子</small></h2>
+    <table class="note-table">
+      <thead><tr><th style="width:20%">項目</th><th style="width:44%">規則與意思</th><th>例子</th></tr></thead>
+      <tbody><tr><th scope="row">內角和</th><td><span class="recall-target">簡單 n 邊形內角和＝(n−2)×180°</span></td><td>六邊形內角和＝720°</td></tr><tr><th scope="row">外角和</th><td><span class="recall-target">凸多邊形同向取一圈外角和為 360°</span></td><td>邊數增加不改變轉一圈的總角度</td></tr><tr><th scope="row">正多邊形</th><td><span class="recall-target">每個外角＝360°/n</span></td><td>正六邊形每個外角 60°、內角 120°</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- Deep Supplement & Boundary Verification Table (Core Units) -->
-  <section class="full-section">
-    <h2><span class="sec-num">04</span>深度補充與邊界檢核：凸多邊形內外角和、正六邊形 30-60-90 邊心距與旋轉對稱極值</h2>
-    <ul class="deep-points">
-      <li>從凸 n 邊形單一頂點出發可連出 (n−3) 條對角線（扣掉自己與左右兩相鄰頂點），將多邊形無重疊分割為 (n−2) 個三角形，因此內角和 ＝ (n−2)×180°（S-8-2），且 n 邊形對角線總條數為 n(n−3)/2。</li><li>任意凸多邊形的一組外角和恆為 360°（繞多邊形外圍走一圈共轉向 360°，與邊數 n 完全無關！）；因此遇到正 n 邊形角度與邊數互推題，永遠優先算「單一外角 ＝ 360°/n ＝ 180° − 單一內角」，比解 (n−2)×180°/n 方程式快上三倍！</li><li>會考幾何素養高頻考正多邊形中心拆解與包裝極值：正六邊形連中心可拆成 6 個邊長為 a 的正三角形，最大跨距（對頂角距離）為 2a，最小跨距（兩平行對邊垂直距離）利用 30°-60°-90° 直角三角形（邊比 1：√3：2）得 √3a。</li>
-    </ul>
-    <div class="note-table-wrap">
-      <table class="note-table">
-        <thead><tr><th style="width:22%;">進階辨識</th><th style="width:44%;">解題做法與公式</th><th style="width:34%;">邊界檢核防線</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">對角線與分割三角形數</th><td><span class="recall-target">凸 n 邊形過一頂點畫 (n−3) 條對角線，切成 (n−2) 個 △</span></td><td><span class="recall-target">八邊形切出 6 個三角形，內角和＝6×180°＝1080°，總對角線 20 條</span></td></tr><tr><th scope="row">正多邊形外角秒殺法</th><td><span class="recall-target">正 n 邊形一內角 150° ⇒ 一外角 30° ⇒ n＝360°÷30°＝12</span></td><td><span class="recall-target">正多邊形每繞中心旋轉 (360°/n) 的整數倍即可與原圖形完全重合</span></td></tr><tr><th scope="row">正六邊形 30-60-90 邊心距</th><td><span class="recall-target">邊長 a 正六邊形中心到頂點＝a，中心到邊垂直距離＝(√3/2)a</span></td><td><span class="recall-target">兩平行對邊距離＝√3a，正六邊形面積＝6×(√3/4)a²＝(3√3/2)a²</span></td></tr><tr><th scope="row">多邊形截去一角邊數變化</th><td><span class="recall-target">正方形剪去一角，依刀線是否過頂點變成三、四或五邊形</span></td><td><span class="recall-target">每多一個頂點內角和增加 180°，但無論變幾邊形外角和仍恆為 360°</span></td></tr>
-        </tbody>
-      </table>
-    </div>
+  <section>
+    <h2><span class="hn-sec">四</span>示範與推理<small>左邊寫步驟，右邊說理由</small></h2>
+    <p class="hn-problem">已知某個凸正 n 邊形中，一個內角的度數恰好是一個外角度數的 4 倍再多 30°。請求出：(1) 此正多邊形的每個外角、每個內角與邊數 n；(2) 此正多邊形的內角總和；(3) 這個正多邊形總共可以畫出幾條不重複的對角線？</p>
+    <table class="note-table hn-steps">
+      <thead><tr><th style="width:52%">步驟</th><th>為什麼可以這樣做</th></tr></thead>
+      <tbody><tr><td><b class="hn-step-no">1</b>設這個正 n 邊形的單一外角為 x°，利用同頂點內外角互補，把單一內角表示為 (180−x)°，再依題意列出一次方程式：180−x＝4x＋30。</td><td><span class="recall-target">只設一個未知數 x 並優先表達較小的外角，能避開直接對 n 列分式方程式，計算量最小且最不易弄錯括號正負號。</span></td></tr><tr><td><b class="hn-step-no">2</b>解方程式：將 −x 移至右邊、30 移至左邊，得 180−30＝4x＋x，即 150＝5x，求出單一外角 x＝30°；因此單一內角為 180°−30°＝150°。</td><td><span class="recall-target">立刻回代原敘述驗算：4×30°＋30°＝120°＋30°＝150°，確認 150° 確為 30° 的 4 倍多 30°，同時兩角相加也恰好 180°。</span></td></tr><tr><td><b class="hn-step-no">3</b>應用凸多邊形外角和恆為 360° 的性質，且正多邊形每個外角皆相等，故邊數 n＝360°÷30°＝12，確認此圖形為正十二邊形。</td><td><span class="recall-target">正整數檢核很重要：若 360° 無法被算出來的 x 整除，代表前面方程式列錯或數值矛盾；此處 360÷30＝12 為整數，幾何意義成立。</span></td></tr><tr><td><b class="hn-step-no">4</b>計算內角和：將 n＝12 代入 (n−2)×180°，得到 (12−2)×180°＝10×180°＝1800°（也可直接用 12×150°＝1800° 雙重驗證）。</td><td><span class="recall-target">兩種方法各自從「三角形分割」與「單角倍乘」切入，只要得出完全一致的 1800°，就能大幅降低考場粗心風險。</span></td></tr><tr><td><b class="hn-step-no">5</b>計算不重複對角線總數：正十二邊形每個頂點可畫 12−3＝9 條對角線，12 個頂點合計 12×9＝108 次；但每條對角線連接兩頂點各被算 2 次，故總數為 108÷2＝54 條。</td><td><span class="recall-target">必須牢記除以 2 的理由：從 A 連到 C 與從 C 連到 A 是同一條線段；用小圖形正方形檢驗 4×(4−3)÷2＝2 條即可確定公式無誤。</span></td></tr></tbody>
+    </table>
+    <p class="hn-check"><b>帶走一句</b>遇到「正多邊形單角條件反推幾何量」的題型，黃金順序永遠是：設外角 x → 用互補列一次式 → 以 360°÷x 求 n → 雙法驗算內角和與 n(n−3)÷2 對角線數。</p>
   </section>
 
-  <!-- FIGURE 2: Exam-Solving Decision & Strategy Flowchart SVG -->
-  <section class="note-diagram-card">
-    <h2><span class="sec-num">05</span>考場破題心智路線圖（圖 2：題型分流與解題決策）</h2>
-    <div class="diagram-box">
-    <div class="diagram-header">
-      <div class="diagram-title-group">
-        <strong>多邊形的內角和與外角和 · 考場解題四步心智路線圖</strong>
-        <span class="subtle">考場反射路徑：抓題眼 ➔ 分流題型 ➔ 套用破題策略 ➔ 避坑驗算</span>
-      </div>
-    </div>
-    <div class="diagram-svg-wrap">
-      <svg class="exam-flow-svg" viewBox="0 0 640 326" width="100%" style="height:auto" role="img" aria-label="多邊形的內角和與外角和 考場解題四步心智路線圖" xmlns="http://www.w3.org/2000/svg">
-        <rect x="1" y="1" width="638" height="324" rx="12" fill="#f7faf9" stroke="#ccd9d5" stroke-width="1.2"/>
-
-    <g transform="translate(14, 14)">
-      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#184e77" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e7f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e7f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#184e77"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">01</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#184e77">審題抓題眼（題幹關鍵訊號）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">題幹出現「正 n 邊形每一內角／外角度</tspan><tspan x="11" dy="18">數」、「沿公園步道繞一圈轉彎角度總和</tspan><tspan x="11" dy="18">（外角和＝360°）」。</tspan>
-      </text>
-    </g><path d="M 308 92 L 327 92" stroke="#184e77" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,92 325,87 325,97" fill="#184e77"/>
-    <g transform="translate(336, 14)">
-      <rect width="290" height="155.2" rx="10" fill="#ffffff" stroke="#1d588a" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f2fa"/>
-      <rect y="22" width="290" height="10" fill="#e8f2fa"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1d588a"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">02</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#16466f">鎖定必考題型（段考 × 會考）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">1. 正 n 邊形內外角比例逆推邊數 n 與</tspan><tspan x="11" dy="18">對角線分割三角形數</tspan><tspan x="11" dy="18">2. 兩個正多邊形「共用一邊（內疊或外</tspan><tspan x="11" dy="18">拼）」結合周角 360° 與等腰三角…</tspan><tspan x="11" dy="18">3. 步道散步「轉彎角＝外角」陷阱與凹</tspan><tspan x="11" dy="18">四邊形（飛鏢模型）／五角星頂角和</tspan>
-      </text>
-    </g><path d="M 481 171.2 L 481 181.2 L 159 181.2 L 159 185.2" fill="none" stroke="#1d588a" stroke-width="2" stroke-linejoin="round"/><polygon points="159,191.2 154,183.2 164,183.2" fill="#1d588a"/>
-    <g transform="translate(14, 193.2)">
-      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#1c6b48" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#e8f6ef"/>
-      <rect y="22" width="290" height="10" fill="#e8f6ef"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#1c6b48"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">03</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#155237">核心破題路徑（出手 SOP）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">解正多邊形角度題「外角永遠比內角好用</tspan><tspan x="11" dy="18">十倍」！因為無論正幾邊形，外角和永遠</tspan><tspan x="11" dy="18">固定 360°，每一個外角 ＝ 360° ÷ n。</tspan>
-      </text>
-    </g><path d="M 308 252.2 L 327 252.2" stroke="#c97b1e" stroke-width="2.2" stroke-linecap="round"/><polygon points="334,252.2 325,247.2 325,257.2" fill="#c97b1e"/>
-    <g transform="translate(336, 193.2)">
-      <rect width="290" height="118.8" rx="10" fill="#ffffff" stroke="#c97b1e" stroke-width="1.6"/>
-      <rect width="290" height="32" rx="10" fill="#fdf3e2"/>
-      <rect y="22" width="290" height="10" fill="#fdf3e2"/>
-      <rect x="9" y="6.5" width="24" height="19" rx="5" fill="#9a5208"/>
-      <text x="21" y="20" text-anchor="middle" font-size="11.2" font-weight="800" fill="#ffffff">04</text>
-      <text x="40" y="20.5" font-size="12.8" font-weight="800" fill="#7d4105">紅燈避坑防線（必檢驗算）</text>
-      <text x="11" y="51" font-size="12" fill="#162627">
-        <tspan x="11" dy="0">外角和永遠是 360°，與邊數 n 完全無</tspan><tspan x="11" dy="18">關，不要將外角和誤算為隨邊數增加；多</tspan><tspan x="11" dy="18">邊形每一個頂點的內角與其外角互補（相</tspan><tspan x="11" dy="18">加等於 180°）。</tspan>
-      </text>
-    </g>
-      </svg>
-    </div>
-  </div>
+  <section class="hn-myths">
+    <h2><span class="hn-sec">五</span>常見的想法，哪裡不對</h2>
+    <div class="hn-myth"><h3>把一個正多邊形的邊數直接加倍成 2n 邊，它的內角和與外角和都會同步放大為原來的兩倍。</h3><p>拿最簡單的正方形（n＝4）實測：正方形內角和是 (4−2)×180°＝360°，外角和是 360°。現在把邊數加倍到正八邊形（2n＝8）：內角和變成 (8−2)×180°＝6×180°＝1080°，是原本 360° 的 3 倍，絕非 2 倍（720°）；外角和仍舊是 8×45°＝360°，倍率是 1 倍，完全沒有變大！若從正三角形（n＝3，內角和 180°）加倍到正六邊形（2n＝6，內角和 720°），倍率更變成 4 倍，外角和照樣停留在 360°。</p><p class="hn-why"><b>原因</b>內角和公式 (n−2)×180° 並不是正比關係，它包含一個負的常數偏移項 −360°。當 n 變成 2n 時，新內角和為 (2n−2)×180°＝2×[(n−2)×180°]＋360°，會比原本的兩倍再額外多出 360°。相對地，外角和計算式 180°×n−(n−2)×180° 會將含 n 的兩項完全消去，本質上是常數 360°，不會因邊數倍增產生任何變化。</p></div><div class="hn-myth"><h3>只要把任何多邊形每個頂點的外角各自取一個加起來，總和不用檢查圖形形狀就必然等於 360°。</h3><p>考慮一個內凹的飛鏢形四邊形（凹四邊形），四個內角分別為 40°、30°、30° 與優角 260°（驗證內角和：40°＋30°＋30°＋260°＝360°，完全可由等腰三角形底邊內凹構成）。在三個銳角頂點處，無向補角依序為 140°、150°、150°；而在 260° 的凹角頂點處，將其中一邊向外延長會伸入圖形內部，與另一邊的夾角為 260°−180°＝80°。若把這四個正角直接相加，會得到 140°＋150°＋150°＋80°＝520°，明顯不等於 360°！</p><p class="hn-why"><b>原因</b>課綱口訣「外角和恆等於 360°」背後隱藏兩個關鍵前提：第一，圖形必須是「凸多邊形」，使每條邊向同方向延長都落在圖形外側、所有轉彎都朝同一旋轉方向（凹角處的轉彎方向與其餘頂點相反，必須記為 −80° 才會讓 140°＋150°＋150°−80°＝360°）；第二，每個頂點僅能計入一個外角，若誤把對頂的兩個外角同時累加，結果會變兩倍成為 720°。</p></div><div class="hn-myth"><h3>正多邊形的判定只要檢查所有內角相等即可，一旦內角全等，各邊長度與外角相等性都會自動成立。</h3><p>在所有邊數 n≥4 的多邊形中都能輕鬆舉出反例。例如一個長 7 公分、寬 3 公分的矩形，四個內角皆為 90°（內角全等、外角也全為 90°），但長寬不相等就不是正方形。換成六邊形也能如法炮製：把六條邊長依序設為 2、5、2、5、2、5 公分，並沿用正六邊形六個方向（每次轉 60°），對邊互相平行且向量總和剛好閉合為零，六個內角仍舊全都是 120°，周長 21 公分，卻完全稱不上正六邊形。</p><p class="hn-why"><b>原因</b>外角與內角互補，所以「內角全等」確實能推出「外角全等」，以及每個內角公式 (n−2)×180°÷n，但角度無法單獨鎖住邊長比例。把多邊形的平行對邊同時推開或縮近，角度完全不變，邊長卻會改變。因此正多邊形定義必須綁定雙重條件：「各邊等長」且「各內角相等」。唯有三角形不存在平行對邊可任意伸縮，才具備等角必等邊的特例。</p></div>
+    <p class="hn-reminder"><b>本章提醒</b>外角和永遠是 360°，與邊數 n 完全無關，不要將外角和誤算為隨邊數增加；多邊形每一個頂點的內角與其外角互補（相加等於 180°）。</p>
   </section>
 
-  <!-- School Midterm & CAP Exam Archetypes (Full-Width Stacked Cards) -->
-  <section class="full-section" id="cap-prep">
-    <h2><span class="sec-num">06</span>段考 × 會考 必考題型全覽與破題 SOP</h2>
-    <div class="exam-radar-bar">
-      <p><strong>【命題定位】</strong>近七年會考（109～115）考查 6 次 · 八下第二次段考與會考幾何角度必考高頻題（國二下 · 第二次段考）</p>
-      <p><strong>【會考實況】</strong>依 109–115 年會考題目與單元對應整理，本單元「多邊形的內角和與外角和」七年累計出題 5 題（111–115 年官方統計平均通過率約 61%），年度分布為 109年1題、112年1題、113年1題、114年1題、115年1題，代表真題包括：115 年數學第 15 題（官方通過率 64%。</p>
-      <p><strong>【核心破題心法】</strong><span class="recall-target">解正多邊形角度題「外角永遠比內角好用十倍」！因為無論正幾邊形，外角和永遠固定 <code class="supp-code">360°</code>，每一個外角 <code class="supp-code">＝ 360° ÷ n</code>，再用 <code class="supp-code">180° − 外角</code> 秒得每一個內角（熟記常客：正五邊形內角 <code class="supp-code">108°</code>、正六邊形 <code class="supp-code">120°</code>、正八邊形 <code class="supp-code">135°</code>、正十邊形 <code class="supp-code">144°</code>、正十二邊形 <code class="supp-code">150°</code>）！遇到步道轉彎題，注意「轉彎角」指的是「前進延長線與新方向的夾角（即外角）而非內角」！</span></p>
-    </div>
-    <div class="archetype-stack">
-      <div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 I</span>
-          <strong class="arch-title">正 n 邊形內外角比例逆推邊數 n 與對角線分割三角形數</strong>
-          <span class="arch-timing">八下第二次段考必考秒殺題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：同一頂點的「內角 ＋ 外角 ＝ 180°」；若內角＝4×外角，則 5×外角＝180° ⇒ 外角＝36°，邊數 <code class="supp-code">n ＝ 360° ÷ 36° ＝ 10</code>（正十邊形）！從 n 邊形單一頂點可畫 <code class="supp-code">(n − 3)</code> 條對角線（扣除自己與左右兩鄰點），分成 <code class="supp-code">(n − 2)</code> 個三角形。</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步利用 <code class="supp-code">內角 ＋ 外角 ＝ 180°</code> 先算出「一個外角」 ➔ 第 2 步用 <code class="supp-code">360° ÷ 一個外角</code> 秒得邊數 n ➔ 第 3 步看清第二問是問內角和 <code class="supp-code">(n−2)×180°</code> 還是單頂點對角線數 <code class="supp-code">n−3</code>。</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 II</span>
-          <strong class="arch-title">兩個正多邊形「共用一邊（內疊或外拼）」結合周角 360° 與等腰三角形求夾角</strong>
-          <span class="arch-timing">八下第二次段考與會考最高頻圖形題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：因為兩個正多邊形「共用一條邊」，代表「兩個正多邊形的所有邊長通通相等」！因此在拼貼頂點處，兩條相鄰外邊必構成一個「等腰三角形」！先用 <code class="supp-code">360° − 正五邊形內角 108° − 正六邊形內角 120° ＝ 132°</code> 求出等腰頂角，再用 <code class="supp-code">(180° − 132°) ÷ 2 ＝ 24°</code> 求出底角！</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步標出正五邊形內角 <code class="supp-code">108°</code>、正六邊形內角 <code class="supp-code">120°</code>、正方形 <code class="supp-code">90°</code>、正三角形 <code class="supp-code">60°</code> ➔ 第 2 步繞共端點一圈 360°（外拼相減、內疊直接相減）求出夾角 ➔ 第 3 步必抓隱含「共邊 ⇒ 等邊長 ⇒ 等腰三角形」求底角！</span></p>
-      </div><div class="archetype-card">
-        <div class="arch-header">
-          <span class="pill">段考題型 III</span>
-          <strong class="arch-title">步道散步「轉彎角＝外角」陷阱與凹四邊形（飛鏢模型）／五角星頂角和</strong>
-          <span class="arch-timing">八下第二次段考生活情境與飛鏢星形題</span>
-        </div>
-        <p class="arch-know"><strong>必備知識：</strong>回推必備知識：① 人往前走轉彎時，轉過的角度是「原前進方向延長線」與「新路線」的夾角，這正是幾何上的【外角】（<code class="supp-code">180° − 內角</code>）！繞封閉凸多邊形完整轉完 N 個頂點面朝原出發方向，總轉彎角恆為 <code class="supp-code">360°</code>（若在最後一個頂點停下沒轉最後一次彎，則少轉那一個外角！）；② 凹四邊形連接凹頂點延長線由兩次外角定理立得凹處外角等於三尖角和；標準五角星五個尖角和恆為 <code class="supp-code">180°</code>。</p>
-        <p class="arch-sop">⚡ 破題 SOP：<span class="recall-target">第 1 步畫出人原本直走虛線箭頭，確認「轉彎角 ＝ 180° − 內角（外角）」 ➔ 第 2 步數清楚總共轉了幾次彎、最後到達終點時有沒有再轉回原朝向！</span></p>
-      </div>
-    </div>
+  <section>
+    <h2><span class="hn-sec">六</span>遇到題目，怎麼選方法<small>從題目的線索開始</small></h2>
+    <table class="note-table hn-choose">
+      <thead><tr><th style="width:27%">題目這樣說</th><th style="width:43%">可以這樣做</th><th>別和什麼弄混</th></tr></thead>
+      <tbody><tr><th scope="row">題幹出現「正 n 邊形」並給出「單一內角、單一外角、或兩角之間的倍數與差值關係」，要求反求邊數 n 或總和。</th><td>第一步，立刻檢查是否標明「正」多邊形，若是則所有外角必相等。第二步，優先找出單一外角度數；若題目給的是單一內角，立刻用 180°−內角 換成外角；若給內外角關係，則設外角為 x°，內角為 180°−x° 列出一次方程式求解。第三步，用 360°÷x 算出邊數 n，確認結果為大於等於 3 的整數後，再依需求補算內角和或對角線總數。</td><td>與「一般不規則凸多邊形」題型的最大差異在於：不規則多邊形的外角彼此不一定相等，絕對不能直接拿 360°÷n 當作其中一個外角，必須改走「全部已知角先換外角再用 360° 扣除」的總帳路線。</td></tr><tr><th scope="row">題幹給出不規則凸多邊形的多個內外角（常含未知數 x 或比例），或者出現多邊形共邊、共用頂點拼貼求夾角。</th><td>第一步，數清楚多邊形共有幾條邊與幾個頂點，確定內角和目標為 (n−2)×180°、外角和目標為 360°。第二步，觀察已知條件集中在內角還是外角：內角較多時直接以內角和列總帳，外角較多或有轉彎比例時先將少數內角補成 180°−內角 統一轉進外角帳本。第三步，遇到共邊拼貼，直接在共用頂點標出 360° 周角與各圖形內外角，並檢查共用邊是否連鎖產生等腰三角形。</td><td>不要和「單一頂點延長線」混淆：延長同一條邊構成的是平角 180°（內角＋外角）；兩圖形共邊貼在兩側圍一圈構成的是周角 360°。同時要確認比例分配的是外角還是內角，避免求出份數後忘記做 180° 換算。</td></tr><tr><th scope="row">題幹詢問「可畫幾條對角線、分成幾個三角形」，或詢問「哪些正多邊形瓷磚能單獨或組合無縫密鋪平面」。</th><td>第一步，分清題目問「從一個頂點出發」還是「所有頂點合計」：前者分別是對角線 n−3 條與三角形 n−2 個；後者對角線總數為 n(n−3)÷2，切記除以 2 消除重複計數。第二步，面對鋪磚密鋪問題，先算單一正多邊形內角 180°−360°÷n。第三步，檢查 360° 能否被該內角整除（或組合內角相加是否恰為 360°），只要出現餘數就代表會留縫隙或互相重疊。</td><td>此處極易將「單頂點對角線 n−3」與「分割三角形 n−2」寫反，也常有人忘記正多邊形能單獨密鋪平面其實只有正三角形、正方形與正六邊形三種，看到正五邊形（108°）或正八邊形（135°）千萬別憑外觀覺得對稱就能單獨貼滿地板。</td></tr></tbody>
+    </table>
   </section>
 
-  <!-- Worked Reasoning + Pitfall Defense Radar (Balanced 2-Column Strip) -->
-  <div class="dual-strip">
-    <section class="work-card">
-      <h2><span class="sec-num">07</span>示範與推理</h2>
-      <p class="ex-prompt">一個正多邊形每個外角為 24°，求邊數、每個內角與內角和。</p>
-      <ol class="steps"><li><span class="recall-target">同向外角繞一圈共 360°，邊數 n＝360÷24＝15。</span></li><li><span class="recall-target">內外相鄰角互補，每個內角＝180−24＝156°。</span></li><li><span class="recall-target">內角和＝(15−2)×180＝2340°；也等於 15×156。</span></li></ol>
-    </section>
-    <section class="pitfall-card">
-      <h2><span class="sec-num">08</span>易錯避坑雷達</h2>
-      <p>外角和永遠是 360°，與邊數 n 完全無關，不要將外角和誤算為隨邊數增加；多邊形每一個頂點的內角與其外角互補（相加等於 180°）。</p>
-      <p class="supp-tip"><strong>【防呆驗算檢核】</strong>若不是正多邊形，單一外角不能決定邊數，題目中的「正」是必要條件。</p>
-      <div class="clinic-box">
-        <strong class="clinic-hd">【考場抓錯診所】求正八邊形每一個內角的度數。</strong>
-        <p><strong>常見錯步：</strong>八邊形可以切成 8 個三角形，內角和＝180°×8＝1440°。</p>
-        <p><strong>診斷與正解：</strong>內角和＝（8−2）×180°＝1080°，每個內角＝1080°÷8＝135°。用外角更快：360°÷8＝45°，180°−45°＝135°，兩種方法互相驗證。</p>
-      </div>
-    </section>
-  </div>
-
-  <!-- Authentic 5-Step Exam Practice (Core Units) OR CAP Pattern Variation (Supplements) -->
-  <section class="full-section">
-    <h2><span class="sec-num">09</span>實戰典範例題與五步階梯詳解</h2>
-    <div class="exam-worked-box">
-      <p class="exam-worked-stem">【109 會考數學精選改編】正多邊形內角度數逆推邊數與內角和計算：已知一個正多邊形的每一個內角均為 144°，請問這個正多邊形的「邊數」是多少？且其所有內角的「內角和」為多少度？</p>
-      <ul class="exam-worked-opts"><li><strong>(A)</strong> 邊數為 8，內角和為 1,080°</li><li><strong>(B)</strong> 邊數為 10，內角和為 1,440°</li><li><strong>(C)</strong> 邊數為 12，內角和為 1,800°</li><li><strong>(D)</strong> 邊數為 15，內角和為 2,340°</li></ul>
-      <details class="answer-panel">
-        <summary>✓ 正確答案（B）· 展開五步階梯詳解</summary>
-        <div class="answer-body">
-          <ol class="exam-steps-list"><li>【第 1 步：審題定位 · 題眼與已知】圖形為各邊等長、各內角相等的「正多邊形」，已知單一內角 <code class="supp-code">＝ 144°</code>，求邊數 <code class="supp-code">n</code> 與內角總和 <code class="supp-code">S</code>。</li><li>【第 2 步：破題關鍵 · 課綱概念與核心公式】依據 108 課綱多邊形內外角定理（S-8-2）：
-1. 每一頂點的內角與外角互補：<code class="supp-code">一個外角 ＝ 180° − 一個內角</code>。
-2. 任意凸多邊形外角和恆等於 <code class="supp-code">360°</code>，正 n 邊形每個外角相等，故 <code class="supp-code">邊數 n ＝ 360° ÷ 一個外角</code>！</li><li>【第 3 步：階梯推導 · 逐步拆解運算／推理過程】
-1. 先求每一個外角的度數：<code class="supp-code">180° − 144° ＝ 36°</code>。
-2. 利用外角和 360° 秒求邊數：<code class="supp-code">n ＝ 360° ÷ 36° ＝ 10</code>（正十邊形）。
-3. 求內角和：<code class="supp-code">S ＝ 10 × 144° ＝ 1,440°</code>（公式驗算：<code class="supp-code">(10 − 2) × 180° ＝ 8 × 180° ＝ 1,440°</code>），完全符合選項 (B)！</li><li>【第 4 步：易錯陷阱 · 混淆選項逐項剖析與迷思防線】
-• 選項 (A) 錯誤：正八邊形外角為 <code class="supp-code">360°÷8＝45°</code>，內角為 <code class="supp-code">135°</code> 而非 <code class="supp-code">144°</code>。
-• 選項 (C) 錯誤：正十二邊形外角為 <code class="supp-code">30°</code>，內角為 <code class="supp-code">150°</code>。
-• 選項 (D) 錯誤：正十五邊形外角為 <code class="supp-code">24°</code>，內角為 <code class="supp-code">156°</code>。</li><li>【第 5 步：版本對照 · 跨版本教材提點與大考心法】千萬不要列 <code class="supp-code">(n−2)×180°/n ＝ 144°</code> 去解分數方程式！轉個彎先算外角 <code class="supp-code">180°−144°＝36°</code>，<code class="supp-code">360÷36＝10</code>，3 秒鐘心算零失誤！</li></ol>
-        </div>
-      </details>
-    </div>
-  </section>
-
-  <!-- Active Recall Self-Test + Myth Buster + Handwriting Lines + 1/3/7/14 Spaced Repetition -->
-  <section class="recall-section">
-    <h2><span class="sec-num">10</span>闔上筆記，試著回想（主動提取自測）</h2>
-    <ol class="questions">
-      <li>一個凸八邊形的內角和是多少度？<ul class="options"><li>A．900°</li><li>B．1080°</li><li>C．1260°</li><li>D．1440°</li></ul></li><li>若一個正多邊形的每一個外角都是 36°，則這個正多邊形是幾邊形？<ul class="options"><li>A．八邊形</li><li>B．九邊形</li><li>C．十邊形</li><li>D．十二邊形</li></ul></li>
-      <li><strong>費曼遷移任務：</strong>畫一個五邊形，將每一邊向同一方向延長標出五個外角，說明五個外角拼在一起為什麼剛好是一個周角 360°。</li>
-    </ol>
-    <div class="quick-myth-box">
-      <strong>⚡ 一句破迷思快問快答：</strong>正多邊形每個外角 24°，內角和多少？<br>
-      <span class="quiet">思考提示：沿周界走一圈會轉幾度？</span>
-    </div>
-    <div class="writing-lines" aria-hidden="true"><span></span><span></span></div>
-    <details class="answer-panel">
-      <summary>參考解答與自評</summary>
-      <div class="answer-body">
-        <p><strong>第 1 題：</strong>B（1080°）。凸 n 邊形內角和公式為 (n−2)×180°，八邊形內角和為 (8−2)×180°＝6×180°＝1080°。</p><p><strong>第 2 題：</strong>C（十邊形）。任意凸多邊形外角和為 360°，正多邊形邊數 n＝360°÷36°＝10，故為正十邊形。</p>
-        <p><strong>一句破迷思解答：</strong>360÷24＝15 邊，每個內角 156°，總和 2340°。也可用 (15−2)×180° 核對。</p>
-        <p><strong>進階自測參考：</strong>一個邊長為 6 公分的正六邊形鐵片，其一內角度數、兩最遠頂點距離，以及兩條平行對邊之間的垂直距離各為多少？ ➔ ① 正六邊形一外角 ＝ 360°÷6 ＝ 60°，故一內角 ＝ 180°−60° ＝ 120°；② 中心連六頂點分成 6 個邊長 6 公分的正三角形，通過中心的對角線（兩最遠頂點距離）＝ 2×6 ＝ 12 公分；③ 中心到任一邊的垂直距離（正三角形高）＝ 6×(√3/2) ＝ 3√3 公分，故兩平行對邊垂直距離 ＝ 2×3√3 ＝ 6√3 公分。</p>
-        <p><strong>遷移檢核：</strong>對照上方核心比較表與避坑雷達，寫出判斷依據、適用條件與驗算步驟。</p>
-      </div>
-    </details>
+  <section class="recall-section" id="cap-prep">
+    <h2><span class="hn-sec">七</span>闔上筆記，試著回想<small>先寫，再看解答</small></h2>
+    <ol class="questions"><li>正多邊形的一個內角是 150 度，它有幾邊？用外角會不會比較快？</li><li>一個凸八邊形的內角和是多少度？<ul class="options"><li>(A) 900°</li><li>(B) 1080°</li><li>(C) 1260°</li><li>(D) 1440°</li></ul></li><li>若一個正多邊形的每一個外角都是 36°，則這個正多邊形是幾邊形？<ul class="options"><li>(A) 八邊形</li><li>(B) 九邊形</li><li>(C) 十邊形</li><li>(D) 十二邊形</li></ul></li><li>將一個正八邊形 ABCDEFGH 與一個正五邊形 BCKLM 放在同一平面上，使兩圖形共用一條邊 BC，且分別位於直線 BC 的兩側（內部互不重疊）。連接頂點 A 與頂點 M 形成 △ABM，請求出 ∠ABM 與 ∠BMA 的度數分別為何？<ul class="options"><li>(A) ∠ABM ＝ 117°，∠BMA ＝ 63°</li><li>(B) ∠ABM ＝ 117°，∠BMA ＝ 31.5°</li><li>(C) ∠ABM ＝ 27°，∠BMA ＝ 76.5°</li><li>(D) ∠ABM ＝ 108°，∠BMA ＝ 36°</li></ul></li><li>畫一個五邊形，將每一邊向同一方向延長標出五個外角，說明五個外角拼在一起為什麼剛好是一個周角 360°。<span class="quiet">（開放題，寫完請說明用了哪一條重點）</span></li></ol>
+    <div class="writing-lines" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="sr-bar">
-      <span><strong>科學間隔複習追蹤（1 / 3 / 7 / 14 天）</strong> <small class="quiet screen-only" id="sr-status"></small></span>
-      <div class="sr-checks screen-only" role="group" aria-label="1、3、7、14 天間隔複習打卡">
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> D1 初學</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> D3 回想</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> D7 複檢</label>
-        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> D14 精熟</label>
+      <span>隔幾天再想一次，記得更久 <small class="quiet screen-only" id="sr-status"></small></span>
+      <div class="sr-checks screen-only" role="group" aria-label="間隔複習紀錄">
+        <label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d1"> 第 1 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d3"> 第 3 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d7"> 第 7 天</label><label class="sr-check-label"><input type="checkbox" class="sr-check" data-stage="d14"> 第 14 天</label>
       </div>
-      <div class="sr-print-boxes" aria-hidden="true"><span>□ D1 初學</span><span>□ D3 回想</span><span>□ D7 複檢</span><span>□ D14 精熟</span></div>
+      <div class="sr-print-boxes" aria-hidden="true"><span>□ 第 1 天</span><span>□ 第 3 天</span><span>□ 第 7 天</span><span>□ 第 14 天</span></div>
     </div>
+    <details class="answer-panel">
+      <summary>參考解答</summary>
+      <ol class="answer-body"><li value="1">外角是 30 度，360÷30＝12，所以是十二邊形，比列內角和方程式更快。</li><li value="2"><strong>(B)</strong>　凸 n 邊形內角和公式為 (n−2)×180°，八邊形內角和為 (8−2)×180°＝6×180°＝1080°。</li><li value="3"><strong>(C)</strong>　任意凸多邊形外角和為 360°，正多邊形邊數 n＝360°÷36°＝10，故為正十邊形。</li><li value="4"><strong>(B)</strong>　先由外角求兩個正多邊形的內角：正八邊形每個外角＝360°÷8＝45°，每個內角＝180°−45°＝135°；正五邊形每個外角＝360°÷5＝72°，每個內角＝180°−72°＝108°。在共用頂點 B 的周圍，兩圖形分居直線 BC 兩側且不重疊，∠ABC、∠CBM 與 ∠ABM 三角剛好拼滿一個周角 360°，故 ∠ABM＝360°−135°−108°＝117°（也可想成延長 CB 過 B 點，∠ABM 恰好等於兩外角之和 45°＋72°＝117°）。由於正八邊形與正五邊形各自每邊等長，且共用同一條邊 BC，推得線段 AB＝BC＝BM，所以 △ABM 是一個以 B 為頂角、AM 為底邊的等腰三角形，兩底角 ∠BAM＝∠BMA。利用三角形內角和 180° 計算底角：∠BMA＝(180°−117°)÷2＝63°÷2＝31.5°；回代驗算 117°＋31.5°＋31.5°＝180°，兩角度依序為 117° 與 31.5°，對應選項 (B)。<br><span class="quiet">留意：共邊拼貼題有兩大隱藏陷阱：其一，「位於直線兩側」對應 360° 減兩內角（等於兩外角相加），「位於同一側」才是兩內角相減；其二，共邊本身會傳遞等長條件 AB＝BC＝BM，千萬別只顧算角度而沒發現隱藏的等腰三角形。</span></li></ol>
+    </details>
   </section>
 
-  <!-- Official 108 Curriculum Citations & Links -->
   <footer>
-    <p><strong>課綱依據</strong>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=41" target="_blank" rel="noopener">S-8-2（PDF 41 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=13" target="_blank" rel="noopener">s-IV-2（PDF 13 頁）</a></p>
-
-    <p><strong>均一／官方延伸資源</strong>　<a href="https://www.junyiacademy.org/topics/math-8" target="_blank" rel="noopener">均一｜8 年級數學</a> · 知行學院學霸講義 A4 主版（A3 版等比放大 141%）</p>
-    <p class="note-links screen-only"><strong>完整互動教學頁</strong>　<a href="../../#/lesson/math-23">多邊形的內角和與外角和</a> ｜ <strong>相關課綱補強</strong>　<a href="./math-triangle-angles.html">角的關係、三角形邊角與存在條件</a></p>
+    <p>課綱依據　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW" target="_blank" rel="noopener">教育部發布數學領域課程綱要（107 年 7 月 26 日）</a>　<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=41" target="_blank" rel="noopener">S-8-2（第 41 頁）</a>、<a href="https://edu.law.moe.gov.tw/Download.ashx?FileID=31051&amp;id=GL001788&amp;type=LAW#page=13" target="_blank" rel="noopener">s-IV-2（第 13 頁）</a></p>
+    <p>延伸閱讀　<a href="https://www.junyiacademy.org/topics/math-8" target="_blank" rel="noopener">均一｜8 年級數學</a></p>
+    <p class="note-links screen-only">互動課程　<a href="../../#/lesson/math-23">多邊形的內角和與外角和</a><br>相關補強　<a href="./math-triangle-angles.html">角的關係、三角形邊角與存在條件</a></p>
   </footer>
 </article>
   <nav class="chapter-seq-nav screen-only" aria-label="同科目 A3 上下章導覽">
