@@ -86,9 +86,18 @@
 
 
 
+  <section class="transfer" id="transfer">
+    <h2><span class="hn-sec">六</span>連回主題，換情境思考<small>讀完後，試著說明適用條件</small></h2>
+    <h3>運算思維四基石（拆解、模式識別、抽象化、演算法）與搜尋排序效率比較</h3>
+    <ol class="steps"><li>運算思維（Computational Thinking）解決複雜問題四大步驟（資A-IV-1、運t-IV-4）：① 問題拆解（把大專題切成數個獨立易處理的小子問題）；② 模式識別（觀察歷史資料或子問題間重複出現的共同規律趨勢）；③ 抽象化（過濾刪除無關細節雜訊，只保留核心關鍵特徵建立模型，如捷運路線圖）；④ 演算法設計（擬定明確、有限步驟、可執行的解決規則，以文字、流程圖或虛擬碼呈現）！</li><li>兩大經典搜尋演算法對決：循序搜尋法從頭逐筆比對，資料「不需事先排序」，最差需找 N 次；二分搜尋法每次取正中央數值比對砍半範圍，速度極快（N 筆最多只需找滿足 2ᵏ ≥ N 的 k 次，如 1,000 筆最多 10 次！），但致命前提是「資料必須已經事先由小到大（或由大到小）排序完成」！</li></ol>
+
+
+
+    <p class="screen-only"><a href="../seven-years.html">七年會考檢測</a>　<a href="../seven-years.pdf">下載五科 35 題推理與補充講義</a></p>
+  </section>
   <section class="recall-section" id="cap-prep">
-    <h2><span class="hn-sec">六</span>闔上筆記，試著回想<small>先寫，再看解答</small></h2>
-    <ol class="questions"><li>身高表裡有 158、160、1.62，平均為什麼不能直接算？</li><li>若補得缺測日為 8 毫米，重新算四天平均，並說明資料版本的差異。</li><li><b class="task-kind">概念比較</b>用自己的話說明「數位化」與「陣列」，各舉一例，再說明例子如何對應概念。</li></ol>
+    <h2><span class="hn-sec">七</span>闔上筆記，試著回想<small>先寫，再看解答</small></h2>
+    <ol class="questions"><li>身高表裡有 158、160、1.62，平均為什麼不能直接算？</li><li>若補得缺測日為 8 毫米，重新算四天平均，並說明資料版本的差異。</li><li><b class="task-kind">概念比較</b>用自己的話說明「數位化」與「陣列」，各舉一例，再說明例子如何對應概念。</li><li><b class="task-kind">跨情境練習</b>在一個已經由小到大排好序、包含 500 個不重複正整數的名單中，若電腦使用「二分搜尋法」查找某個特定學號是否存在，在最壞（運氣最差）的情況下，最多需要比對幾次就能確定結果？</li></ol>
     <div class="writing-lines" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="sr-bar">
       <span>隔幾天再想一次，記得更久 <small class="quiet screen-only" id="sr-status"></small></span>
@@ -99,7 +108,7 @@
     </div>
     <details class="answer-panel">
       <summary>參考解答</summary>
-      <ol class="answer-body"><li value="1">前兩個可能是公分，1.62 是公尺。先確認後統一成 162 公分，才有意義，也要留下轉換紀錄。</li><li value="2">(0＋8＋8＋4)÷4＝5 毫米。新版納入補測資料，應保留原始缺值和補測來源。</li><li value="3"><b>數位化</b>　取樣後用有限的數值或符號記錄。　每分鐘記一次溫度形成有時間標記的資料。<br><b>陣列</b>　按索引取得元素，索引起點依程式語言而異。　多數零起始語言中 [18, 21, 20] 的索引 0 為 18。</li></ol>
+      <ol class="answer-body"><li value="1">前兩個可能是公分，1.62 是公尺。先確認後統一成 162 公分，才有意義，也要留下轉換紀錄。</li><li value="2">(0＋8＋8＋4)÷4＝5 毫米。新版納入補測資料，應保留原始缺值和補測來源。</li><li value="3"><b>數位化</b>　取樣後用有限的數值或符號記錄。　每分鐘記一次溫度形成有時間標記的資料。<br><b>陣列</b>　按索引取得元素，索引起點依程式語言而異。　多數零起始語言中 [18, 21, 20] 的索引 0 為 18。</li><li value="4">因為 2⁸ ＝ 256 ＜ 500 ≤ 2⁹ ＝ 512，每次比對淘汰一半範圍，最多只需要比對 9 次即可百分百確定找到或確認名單中無此學號！</li></ol>
     </details>
   </section>
 

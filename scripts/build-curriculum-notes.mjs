@@ -22,6 +22,9 @@ import { units, subjects, subjectById, unitById } from '../dist/curriculum.js';
 import { officialAlignment, officialSources } from '../dist/official-alignment-data.js';
 import { teachingTables } from '../dist/teaching.js';
 import { workedCases } from '../dist/worked-cases.js';
+import { supplements as extensions } from '../dist/supplements.js';
+import { probes } from './cap-transfer.mjs';
+import { reasoning } from './cap-reasoning.mjs';
 import { figures, svgOf } from '../dist/figures/index.js';
 import { getSubjectIconSVG } from '../dist/lesson-illustrations.js';
 import { addedNotes } from './curriculum-note-supplements.mjs';
@@ -271,6 +274,13 @@ function renderStudyNote(note, printOnly = false) {
   const [wProblem, ...wRest] = f.worked, wCheck = wRest.pop();
   const full = deep?.fadedLadder?.fullExample;
   const challenge = deep?.fadedLadder?.challenge;
+  const extension = extensions[note.links[0]];
+  const transfer = probes.filter(p => p.unit === note.id);
+  const practiceFocus = {
+    english: '英聽練習時先遮住逐字稿。第一遍記人物、場所和目的，再聽一次核對否定、改口與最後決定。例如原約三點，改口說 half an hour later，最後是三點半。用原音驗證，不靠選項中重複的單字。',
+    chinese: '寫作時先把題目改寫成一句要回答的問題，選一個有轉折的場景，寫出行動與結果。例如先寫「我把票讓給他」，再交代做決定前的猶豫及事後的變化。回讀末段，檢查是否回答原題。',
+    math: '非選題要讓讀者能重算。先定義未知數與單位，再寫關係式和理由，最後代回題目。若平方得到兩根，都要逐一檢查原式與情境限制，並說明捨去哪一根及原因。'
+  }[note.subject];
 
   // 自測題與解答
   const qs = [], as = [];
@@ -285,6 +295,7 @@ function renderStudyNote(note, printOnly = false) {
     add(`<b class="task-kind">概念比較</b>用自己的話說明「${say(a)}」與「${say(b)}」，各舉一例，再說明例子如何對應概念。`,
       `<b>${say(a)}</b>　${say(meaningA)}　${say(useA)}<br><b>${say(b)}</b>　${say(meaningB)}　${say(useB)}`);
   }
+  add(`<b class="task-kind">跨情境練習</b>${say(extension.task)}`, say(extension.answer));
   const bridge = deep?.fadedLadder?.completion;
   if (bridge) {
     add(`<b class="task-kind">接續推理</b>${say(bridge.problem)}<p class="cue"><b>已知推理　</b>${say(bridge.givenBefore)}</p>${say(bridge.blankPrompt)}${optionList(bridge.options)}`, `<strong>(${'ABCD'[bridge.answer]})</strong>　${say(bridge.explain)}`);
@@ -354,6 +365,18 @@ function renderStudyNote(note, printOnly = false) {
     <ol class="steps">${cap.steps.map(s => `<li>${say(s)}</li>`).join('')}</ol>
   </section>` : ''}
 
+  <section class="transfer" id="transfer">
+    ${h(note.kind === 'supplement' ? '連回主題，換情境思考' : '延伸知識與應用', '讀完後，試著說明適用條件')}
+    <h3>${say(extension.title)}</h3>
+    <ol class="steps">${extension.points.map(t => `<li>${say(t)}</li>`).join('')}</ol>
+    ${transfer.map(p => `<div class="hn-myth"><h3>${p.year} 年會考・第 ${p.no} 題｜${esc(p.cues[0])}</h3><p>${say(p.rule)}</p><p class="hn-why"><b>推論</b><span class="recall-target">${say(p.reason)}</span></p></div>`).join('')}
+    ${practiceFocus ? `<p class="hn-check"><b>換一種考法</b>${practiceFocus}</p>` : ''}
+    ${printOnly ? '' : reasoning.filter(x=>x.unit===note.id).map(x=>{
+      const [year,subject,no]=x.id.split('-');
+      return `<details class="hn-check"><summary>${year} 年第 ${no} 題・${x.pick?'試著推論':'補充知識'}　${link('../../downloads/cap/'+year+'-'+subject+'.pdf','查看原卷')}</summary><p>${say(x.reason)}</p></details>`;
+    }).join('')}
+    ${printOnly ? '' : '<p class="screen-only"><a href="../seven-years.html">七年會考檢測</a>　<a href="../seven-years.pdf">下載五科 35 題推理與補充講義</a></p>'}
+  </section>
   <section class="recall-section" id="cap-prep">
     ${h('闔上筆記，試著回想', '先寫，再看解答')}
     <ol class="questions">${qs.join('')}${note.apply ? `<li>${say(note.apply)}<span class="quiet">（開放題，寫完請說明用了哪一條重點）</span></li>` : ''}</ol>
@@ -527,6 +550,7 @@ function indexPage() {
 <main id="main" class="shell">
   <header class="intro">
     <h1>國中各科講義</h1>
+    <p><a href="./seven-years.html">109–115 年會考檢測結果與逐題補強索引</a></p>
     <p class="lede">${baseNotes.length} 章課程和 ${addedNotes.length} 份課綱補強，每份都從一張圖講起，接著說明重點、示範解題、釐清常見的誤會，最後留給你自己回想。A3 版內容相同，字放大 1.41 倍，適合張貼或在旁邊寫筆記。</p>
     <p class="progress-pill" id="notes-progress-pill" hidden></p>
     <dl class="study-guide">${guide.map(([label, body]) => `<div><dt>${esc(label)}</dt><dd>${esc(body)}</dd></div>`).join('')}</dl>

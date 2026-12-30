@@ -86,9 +86,18 @@
 
 
 
+  <section class="transfer" id="transfer">
+    <h2><span class="hn-sec">六</span>連回主題，換情境思考<small>讀完後，試著說明適用條件</small></h2>
+    <h3>結構化程式三大控制流程（循序、選擇、重複）、變數交換與迴圈邊界除錯</h3>
+    <ol class="steps"><li>所有結構化程式皆由「循序結構、選擇（條件分支）結構、重複（迴圈）結構」三種基本積木組合而成；程式中的賦值符號 x = x + 2（或 x ← x + 2）代表「把變數 x 目前的值取出加 2 後，存回 x 抽屜覆蓋舊值」；欲交換兩變數 a, b 內容，必須借用第三個暫存變數 temp（temp = a; a = b; b = temp），否則直接互指會導致第一個變數原值被覆蓋消失！</li><li>追蹤迴圈（for 計數迴圈 / while 當型條件迴圈 / Scratch 重複直到...）必畫「變數追蹤表」：特別注意 ① 多重條件 if ... elif ... else 由上往下遇到第一個成立條件執行完即整組跳出，較嚴格的高門檻條件（如 score &gt;= 90）必須寫在寬鬆條件（score &gt;= 60）前面！② 跳出 while (i &lt;= 5) 迴圈瞬間，計數變數 i 的值已經變成打破條件的 6（或超過門檻那一步）！</li></ol>
+
+
+
+    <p class="screen-only"><a href="../seven-years.html">七年會考檢測</a>　<a href="../seven-years.pdf">下載五科 35 題推理與補充講義</a></p>
+  </section>
   <section class="recall-section" id="cap-prep">
-    <h2><span class="hn-sec">六</span>闔上筆記，試著回想<small>先寫，再看解答</small></h2>
-    <ol class="questions"><li>把全班的輔導紀錄貼給 AI，請它「整理重點」，有什麼問題？</li><li>在程式設計中，為什麼把常用計算寫成「函式」比直接複製貼上十次更好？列出兩個理由。</li><li><b class="task-kind">概念比較</b>用自己的話說明「模組化與函式」與「生成式 AI 批判識讀」，各舉一例，再說明例子如何對應概念。</li></ol>
+    <h2><span class="hn-sec">七</span>闔上筆記，試著回想<small>先寫，再看解答</small></h2>
+    <ol class="questions"><li>把全班的輔導紀錄貼給 AI，請它「整理重點」，有什麼問題？</li><li>在程式設計中，為什麼把常用計算寫成「函式」比直接複製貼上十次更好？列出兩個理由。</li><li><b class="task-kind">概念比較</b>用自己的話說明「模組化與函式」與「生成式 AI 批判識讀」，各舉一例，再說明例子如何對應概念。</li><li><b class="task-kind">跨情境練習</b>追蹤程式片段：初始 total ← 0、n ← 2；執行 當 (n &lt;= 8) 重複執行：{ total ← total + n ; n ← n + 3 }。請問迴圈結束跳出時，total 與 n 的最終數值各為多少？</li></ol>
     <div class="writing-lines" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="sr-bar">
       <span>隔幾天再想一次，記得更久 <small class="quiet screen-only" id="sr-status"></small></span>
@@ -99,7 +108,7 @@
     </div>
     <details class="answer-panel">
       <summary>參考解答</summary>
-      <ol class="answer-body"><li value="1">那是敏感個資，可能不能輸入。先取得規定與同意，並使用不含姓名的教學例子，不把方便放在隱私前面。</li><li value="2">① 提高重複使用率並縮短程式碼；② 日後規則變更或發現錯誤時，只需修改函式內一處，不必十處逐一找錯。</li><li value="3"><b>模組化與函式</b>　把重複執行的步驟封裝成函式，定義清楚的「輸入參數」與「回傳值」，主程式只需呼叫即可。　寫一次 calcAverage(scores) 就能重複算出各科平均，避免複製貼上改漏。<br><b>生成式 AI 批判識讀</b>　AI 依據機率生成文字與圖像，可能出現「幻覺」（編造錯誤法條、虛構數據或假來源），務必以官方一手資料交叉驗證。　善用 AI 輔助發想與檢核思路，但絕不將其當作最終事實權威或直接抄襲交作業。</li></ol>
+      <ol class="answer-body"><li value="1">那是敏感個資，可能不能輸入。先取得規定與同意，並使用不含姓名的教學例子，不把方便放在隱私前面。</li><li value="2">① 提高重複使用率並縮短程式碼；② 日後規則變更或發現錯誤時，只需修改函式內一處，不必十處逐一找錯。</li><li value="3"><b>模組化與函式</b>　把重複執行的步驟封裝成函式，定義清楚的「輸入參數」與「回傳值」，主程式只需呼叫即可。　寫一次 calcAverage(scores) 就能重複算出各科平均，避免複製貼上改漏。<br><b>生成式 AI 批判識讀</b>　AI 依據機率生成文字與圖像，可能出現「幻覺」（編造錯誤法條、虛構數據或假來源），務必以官方一手資料交叉驗證。　善用 AI 輔助發想與檢核思路，但絕不將其當作最終事實權威或直接抄襲交作業。</li><li value="4">逐輪追蹤：第1輪 n=2(≤8) → total=0+2=2, n 變 5；第2輪 n=5(≤8) → total=2+5=7, n 變 8；第3輪 n=8(≤8) → total=7+8=15, n 變 11；檢查 11 &lt;= 8 為假跳出迴圈！故最終 total ＝ 15，且 n ＝ 11（切勿誤寫 n＝8）！</li></ol>
     </details>
   </section>
 

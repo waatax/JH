@@ -96,9 +96,18 @@
     </table>
   </section>
 
+  <section class="transfer" id="transfer">
+    <h2><span class="hn-sec">七</span>延伸知識與應用<small>讀完後，試著說明適用條件</small></h2>
+    <h3>結構化程式三大控制流程（循序、選擇、重複）、變數交換與迴圈邊界除錯</h3>
+    <ol class="steps"><li>所有結構化程式皆由「循序結構、選擇（條件分支）結構、重複（迴圈）結構」三種基本積木組合而成；程式中的賦值符號 x = x + 2（或 x ← x + 2）代表「把變數 x 目前的值取出加 2 後，存回 x 抽屜覆蓋舊值」；欲交換兩變數 a, b 內容，必須借用第三個暫存變數 temp（temp = a; a = b; b = temp），否則直接互指會導致第一個變數原值被覆蓋消失！</li><li>追蹤迴圈（for 計數迴圈 / while 當型條件迴圈 / Scratch 重複直到...）必畫「變數追蹤表」：特別注意 ① 多重條件 if ... elif ... else 由上往下遇到第一個成立條件執行完即整組跳出，較嚴格的高門檻條件（如 score &gt;= 90）必須寫在寬鬆條件（score &gt;= 60）前面！② 跳出 while (i &lt;= 5) 迴圈瞬間，計數變數 i 的值已經變成打破條件的 6（或超過門檻那一步）！</li></ol>
+
+
+
+    <p class="screen-only"><a href="../seven-years.html">七年會考檢測</a>　<a href="../seven-years.pdf">下載五科 35 題推理與補充講義</a></p>
+  </section>
   <section class="recall-section" id="cap-prep">
-    <h2><span class="hn-sec">七</span>闔上筆記，試著回想<small>先寫，再看解答</small></h2>
-    <ol class="questions"><li>「x ← x + 1」為什麼不是說 x 等於自己加一？</li><li>x 初值 2，執行 x＝x＋3 兩次後為？<ul class="options"><li>(A) 5</li><li>(B) 6</li><li>(C) 8</li><li>(D) 10</li></ul></li><li>sum 初值 0，累加 1 到 4，最後為？<ul class="options"><li>(A) 4</li><li>(B) 6</li><li>(C) 10</li><li>(D) 24</li></ul></li><li><b class="task-kind">接續推理</b>某程式依分數顯示等級：90 以上「優」、60 至 89「合格」、其他「再努力」。第一個條件為 if score ≥ 90。<p class="cue"><b>已知推理　</b>分數未達 90 才會進入下一個 elif。</p>下一個條件應如何寫，最簡潔而且正確？<ul class="options"><li>(A) elif score ≥ 60</li><li>(B) elif score ≤ 89</li><li>(C) elif score ＞ 90</li><li>(D) elif score ＝ 60</li></ul></li><li><b class="task-kind">獨立挑戰</b>程式：count＝0；for i in range(1, 11)：if i % 3 == 0：count＝count＋1；輸出 count。結果是多少？<ul class="options"><li>(A) 2</li><li>(B) 4</li><li>(C) 3</li><li>(D) 10</li></ul></li><li>手動追蹤迴圈將 1 到 5 加總，每次記錄 sum。<span class="quiet">（開放題，寫完請說明用了哪一條重點）</span></li></ol>
+    <h2><span class="hn-sec">八</span>闔上筆記，試著回想<small>先寫，再看解答</small></h2>
+    <ol class="questions"><li>「x ← x + 1」為什麼不是說 x 等於自己加一？</li><li>x 初值 2，執行 x＝x＋3 兩次後為？<ul class="options"><li>(A) 5</li><li>(B) 6</li><li>(C) 8</li><li>(D) 10</li></ul></li><li>sum 初值 0，累加 1 到 4，最後為？<ul class="options"><li>(A) 4</li><li>(B) 6</li><li>(C) 10</li><li>(D) 24</li></ul></li><li><b class="task-kind">跨情境練習</b>追蹤程式片段：初始 total ← 0、n ← 2；執行 當 (n &lt;= 8) 重複執行：{ total ← total + n ; n ← n + 3 }。請問迴圈結束跳出時，total 與 n 的最終數值各為多少？</li><li><b class="task-kind">接續推理</b>某程式依分數顯示等級：90 以上「優」、60 至 89「合格」、其他「再努力」。第一個條件為 if score ≥ 90。<p class="cue"><b>已知推理　</b>分數未達 90 才會進入下一個 elif。</p>下一個條件應如何寫，最簡潔而且正確？<ul class="options"><li>(A) elif score ≥ 60</li><li>(B) elif score ≤ 89</li><li>(C) elif score ＞ 90</li><li>(D) elif score ＝ 60</li></ul></li><li><b class="task-kind">獨立挑戰</b>程式：count＝0；for i in range(1, 11)：if i % 3 == 0：count＝count＋1；輸出 count。結果是多少？<ul class="options"><li>(A) 2</li><li>(B) 4</li><li>(C) 3</li><li>(D) 10</li></ul></li><li>手動追蹤迴圈將 1 到 5 加總，每次記錄 sum。<span class="quiet">（開放題，寫完請說明用了哪一條重點）</span></li></ol>
     <div class="writing-lines" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="sr-bar">
       <span>隔幾天再想一次，記得更久 <small class="quiet screen-only" id="sr-status"></small></span>
@@ -109,7 +118,7 @@
     </div>
     <details class="answer-panel">
       <summary>參考解答</summary>
-      <ol class="answer-body"><li value="1">它先讀出舊的 x，加一後，再把新值存回 x；等號在數學中表示左右相等，與指定的意思不同。</li><li value="2"><strong>(C)</strong>　第一次變 5，第二次變 8。</li><li value="3"><strong>(C)</strong>　0＋1＋2＋3＋4＝10。</li><li value="4"><strong>(A)</strong>　寫 elif score ≥ 60 就足夠，因為能走到這裡的分數一定小於 90。若寫 score ≤ 89，則 40 分也會成立。最後用 else 處理其餘分數。可用 90、89、60、59 四個值測試邊界。</li><li value="5"><strong>(C)</strong>　i 依序為 1 到 10。除以 3 餘數為 0 的有 3、6、9。每次符合便加 1，因此 count 為 3。<br><span class="quiet">留意：range(1, 11) 不包含 11；% 是取餘數，不是百分比，也不是除法的商。</span></li></ol>
+      <ol class="answer-body"><li value="1">它先讀出舊的 x，加一後，再把新值存回 x；等號在數學中表示左右相等，與指定的意思不同。</li><li value="2"><strong>(C)</strong>　第一次變 5，第二次變 8。</li><li value="3"><strong>(C)</strong>　0＋1＋2＋3＋4＝10。</li><li value="4">逐輪追蹤：第1輪 n=2(≤8) → total=0+2=2, n 變 5；第2輪 n=5(≤8) → total=2+5=7, n 變 8；第3輪 n=8(≤8) → total=7+8=15, n 變 11；檢查 11 &lt;= 8 為假跳出迴圈！故最終 total ＝ 15，且 n ＝ 11（切勿誤寫 n＝8）！</li><li value="5"><strong>(A)</strong>　寫 elif score ≥ 60 就足夠，因為能走到這裡的分數一定小於 90。若寫 score ≤ 89，則 40 分也會成立。最後用 else 處理其餘分數。可用 90、89、60、59 四個值測試邊界。</li><li value="6"><strong>(C)</strong>　i 依序為 1 到 10。除以 3 餘數為 0 的有 3、6、9。每次符合便加 1，因此 count 為 3。<br><span class="quiet">留意：range(1, 11) 不包含 11；% 是取餘數，不是百分比，也不是除法的商。</span></li></ol>
     </details>
   </section>
 

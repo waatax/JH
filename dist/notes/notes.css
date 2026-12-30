@@ -457,3 +457,9 @@ body.recall-mode .recall-target.is-revealed { background: var(--accent-soft); co
  .is-compact .questions>li+li {margin-top:.4rem}
  .is-compact .answer-body li+li {margin-top:.12rem}
 }
+@media print {
+ .transfer h3 {break-after:avoid}
+ .transfer .steps li {break-inside:avoid;line-height:1.5}
+ .transfer .hn-myth {break-inside:avoid;margin-top:.5rem}
+ .transfer .steps li+li {margin-top:.24rem}
+}
