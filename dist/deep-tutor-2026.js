@@ -153,6 +153,21 @@ export function renderDeepTutorContent(u, m, { idPrefix = 'step' } = {}) {
       </div>
     </header>
 
+    <div class="dt26-review">
+      <strong>先判斷，再驗證</strong>
+      <p>逐一讀下面的線索，先說出解法與理由，再展開核對。答錯時，找出哪個條件會改變你的選擇。</p>
+      ${dtree.map((d,i) => `<details>
+        <summary>${i+1}　${esc(d.trigger)}</summary>
+        <p><b>${esc(d.model)}</b>　${esc(d.steps)}</p>
+        <p><b>辨別關鍵</b>　${esc(d.distinguish)}</p>
+      </details>`).join('')}
+      <nav aria-label="本章複習">
+        <a href="notes/chapters/${encodeURIComponent(u.id)}.html">讀圖與例題</a>
+        <a href="notes/chapters/${encodeURIComponent(u.id)}.html#cap-prep">直接自測</a>
+        <a href="notes/pdf/${encodeURIComponent(u.id)}.pdf">A4 講義</a>
+        <a href="notes/pdf-a3/${encodeURIComponent(u.id)}.pdf">A3 放大版</a>
+      </nav>
+    </div>
     <div class="dt26-tabs" role="tablist" aria-label="深度家教艙五大模組切換">
       <button type="button" class="dt26-tab active" role="tab" aria-selected="true" id="${pfx}-tab-dialogue" aria-controls="${pfx}-panel-dialogue" data-dt-tab="dialogue">🗣️ 1. 師生精講對話（${dialogue.length}輪）</button>
       <button type="button" class="dt26-tab" role="tab" aria-selected="false" id="${pfx}-tab-refute" aria-controls="${pfx}-panel-refute" data-dt-tab="refute">🧪 2. 迷思反駁診所（${mythDone}/${refutations.length}）</button>

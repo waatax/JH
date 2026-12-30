@@ -280,10 +280,21 @@ function renderStudyNote(note, printOnly = false) {
   for (const q of note.questions) {
     add(`${say(q.prompt)}${q.options ? optionList(q.options) : ''}`, `${q.options && Number.isInteger(q.answer) ? `<strong>(${'ABCD'[q.answer]})</strong>　` : ''}${say(q.explanation)}`);
   }
+  if (note.kind === 'supplement' && note.points.length >= 2) {
+    const [[a, meaningA, useA], [b, meaningB, useB]] = note.points;
+    add(`<b class="task-kind">概念比較</b>用自己的話說明「${say(a)}」與「${say(b)}」，各舉一例，再說明例子如何對應概念。`,
+      `<b>${say(a)}</b>　${say(meaningA)}　${say(useA)}<br><b>${say(b)}</b>　${say(meaningB)}　${say(useB)}`);
+  }
+  const bridge = deep?.fadedLadder?.completion;
+  if (bridge) {
+    add(`<b class="task-kind">接續推理</b>${say(bridge.problem)}<p class="cue"><b>已知推理　</b>${say(bridge.givenBefore)}</p>${say(bridge.blankPrompt)}${optionList(bridge.options)}`, `<strong>(${'ABCD'[bridge.answer]})</strong>　${say(bridge.explain)}`);
+  }
   if (challenge) {
-    add(`${say(challenge.stem)}${optionList(challenge.options)}`, `<strong>(${'ABCD'[challenge.answer]})</strong>　${challenge.steps.map(step).join('')}${challenge.trapAlert ? `<br><span class="quiet">留意：${say(challenge.trapAlert)}</span>` : ''}`);
-  } else if (cap) {
-    add(say(cap.prompt), `${say(cap.answer)}<br><span class="quiet">留意：${say(cap.trap)}</span>`);
+    add(`<b class="task-kind">獨立挑戰</b>${say(challenge.stem)}${optionList(challenge.options)}`, `<strong>(${'ABCD'[challenge.answer]})</strong>　${challenge.steps.map(step).join('')}${challenge.trapAlert ? `<br><span class="quiet">留意：${say(challenge.trapAlert)}</span>` : ''}`);
+  }
+  for (const pattern of note.capLinkedPatterns) {
+    add(`<b class="task-kind">會考變式</b>${say(pattern.prompt)}`,
+      `<strong>${say(pattern.title)}</strong>　${say(pattern.answer)}<br>判斷線索：${say(pattern.clue)}<br>易錯處：${say(pattern.trap)}`);
   }
 
   return `<article class="note" data-note-id="${esc(note.id)}" data-domain="${esc(subject.domain)}">
@@ -327,7 +338,7 @@ function renderStudyNote(note, printOnly = false) {
 
   <section class="hn-myths">
     ${h(deep ? '常見的想法，哪裡不對' : '容易弄錯的地方')}
-    ${deep ? deep.refutations.slice(0, 3).map(r => `<div class="hn-myth"><h3>${inner(r.myth)}</h3><p>${say(r.counterexample)}</p><p class="hn-why"><b>原因</b>${say(r.mechanism)}</p></div>`).join('') : ''}
+    ${deep ? deep.refutations.map(r => `<div class="hn-myth"><h3>${inner(r.myth)}</h3><p>${say(r.counterexample)}</p><p class="hn-why"><b>原因</b>${say(r.mechanism)}</p></div>`).join('') : ''}
     <p class="hn-reminder"><b>本章提醒</b>${say(note.pitfall)}</p>
   </section>
 
@@ -335,7 +346,7 @@ function renderStudyNote(note, printOnly = false) {
     ${h('遇到題目，怎麼選方法', '從題目的線索開始')}
     <table class="note-table hn-choose">
       <thead><tr><th style="width:27%">題目這樣說</th><th style="width:43%">可以這樣做</th><th>別和什麼弄混</th></tr></thead>
-      <tbody>${deep.decisionTree.slice(0, 4).map(d => `<tr><th scope="row">${say(d.trigger)}</th><td>${model(d.model)}${say(d.steps)}</td><td>${say(d.distinguish)}</td></tr>`).join('')}</tbody>
+      <tbody>${deep.decisionTree.map(d => `<tr><th scope="row">${say(d.trigger)}</th><td>${model(d.model)}${say(d.steps)}</td><td>${say(d.distinguish)}</td></tr>`).join('')}</tbody>
     </table>
   </section>` : cap ? `<section>
     ${h('遇到題目，怎麼選方法', esc(cap.title))}
@@ -803,7 +814,7 @@ if (process.argv.includes('--pdf')) {
   }
 
   // Phase 1: Single-chapter PDFs in fresh Chrome batches of 60 (concurrency 4)
-  await runInBatches(singleJobs, { batchSize: 60, concurrency: sampleOnly ? 2 : 4 });
+  await runInBatches(singleJobs, { batchSize: 60, concurrency: sampleOnly ? 2 : 3 });
   // Phase 2: Multi-chapter semester/subject/CAP bundles in fresh Chrome batches of 6 (concurrency 1 for zero OOM)
   await runInBatches(bundleJobs, { batchSize: 6, concurrency: 1 });
   // 學習資料庫與本頁共用同一套講義 PDF，不另存第二份。
@@ -812,7 +823,7 @@ if (process.argv.includes('--pdf')) {
       const file = `notes/pdf/${u.id}.pdf`, bytes = await fs.readFile(path.join(distDir, file));
       return { unitId: u.id, title: u.title, grade: u.grade, term: u.term, subject: u.subject, path: file, bytes: bytes.length, pages: (bytes.toString('latin1').match(/\/Type\s*\/Page\b/g) || []).length };
     }));
-    await fs.writeFile(path.join(distDir, 'handouts-manifest.json'), JSON.stringify({ generatedAt: '2026-12-25', files }, null, 2));
+    await fs.writeFile(path.join(distDir, 'handouts-manifest.json'), JSON.stringify({ generatedAt: '2026-12-30', files }, null, 2));
   }
   console.log(`PDFs built: ${pendingJobs.length} jobs (A4 ${totalA4Pages}p, A3 ${totalA3Pages}p, parity mismatches: ${parityMismatches}, compact: ${compact.size})`);
 }

@@ -13,6 +13,17 @@ const read = (relative, encoding) => fs.readFileSync(new URL(relative, root), en
 const stat = relative => fs.statSync(new URL(relative, root));
 const catalog = read('index.html', 'utf8');
 const notes = [...units, ...addedNotes];
+for (const note of notes) {
+  const labels = units.includes(note) ? ['接續推理', '獨立挑戰'] : ['概念比較'];
+  for (const edition of ['chapters', 'a3']) {
+    const page = read(`${edition}/${note.id}.html`, 'utf8');
+    for (const label of labels) {
+      assert.ok(page.includes(`class="task-kind">${label}</b>`), `${edition}/${note.id} 缺少${label}`);
+    }
+    const keys = [...page.matchAll(/<li value="(\d+)">/g)];
+    assert.ok(keys.length >= 3 && keys.every((m, i) => Number(m[1]) === i + 1), `${edition}/${note.id} 解答編號`);
+  }
+}
 
 // 1. Structural completeness across all 8 domains & 21 subjects
 assert.equal(new Set(notes.map(note => note.id)).size, notes.length, 'duplicate note ID');

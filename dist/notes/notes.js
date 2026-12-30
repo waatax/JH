@@ -2,6 +2,87 @@
 // Scientific Study Notes Controller: Filtering, Active-Recall Mask, 1/3/7/14-Day Spaced Repetition & Themes.
 
 const SR_KEY = 'zhixing-notes-sr-v1';
+
+// Use the same numbered key as the print edition. Keep the original lists printable.
+for (const article of document.querySelectorAll('article.note')) {
+  const questions = [...article.querySelectorAll('.questions > li')];
+  const answers = [...article.querySelectorAll('.answer-body > li')];
+  const graded = new Map();
+  const progress = document.createElement('p');
+  progress.className = 'screen-only practice-count';
+  progress.setAttribute('role', 'status');
+  const refresh = () => {
+    const results = [...graded.values()];
+    progress.textContent = '選擇題　已答 ' + results.filter(x => x !== null).length + ' / ' + results.length +
+      '　答對 ' + results.filter(Boolean).length + '　待訂正 ' + results.filter(x => x === false).length;
+  };
+  questions.forEach((q, i) => {
+    const answer = answers[i];
+    if (!q.querySelector('.options')) {
+      const draft = document.createElement('textarea');
+      draft.className = 'screen-only practice-draft';
+      draft.setAttribute('aria-label', '第 ' + (i + 1) + ' 題作答區');
+      draft.placeholder = '先寫答案，再指出支持它的線索（離開本頁後不保留）';
+      draft.rows = 3;
+      q.append(draft);
+    }
+    if (!answer) return;
+    const key = answer.textContent.trim().match(/^\(([A-D])\)/)?.[1];
+    const choices = [...q.querySelectorAll('.options > li')];
+    const feedback = document.createElement('div');
+    feedback.className = 'screen-only practice-feedback';
+    feedback.setAttribute('aria-live', 'polite');
+    const reveal = document.createElement('button');
+    reveal.type = 'button';
+    reveal.className = 'screen-only practice-reveal';
+    const show = (open, prefix = '') => {
+      reveal.textContent = open ? '收起解析' : '查看本題解析';
+      reveal.setAttribute('aria-expanded', String(open));
+      feedback.replaceChildren();
+      if (open) feedback.append(prefix, ...[...answer.childNodes].map(n => n.cloneNode(true)));
+    };
+    show(false);
+    reveal.onclick = () => show(!feedback.hasChildNodes());
+    if (key && choices.length === 4) {
+      graded.set(i, null);
+      choices.forEach((li, j) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'practice-choice';
+        button.setAttribute('aria-pressed', 'false');
+        button.append(...li.childNodes);
+        li.append(button);
+        button.onclick = () => {
+          const ok = 'ABCD'[j] === key;
+          graded.set(i, ok);
+          q.querySelectorAll('.practice-choice').forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+          show(true, ok ? '答對了。' : '再試一次。對照以下理由，找出漏看的條件。');
+          refresh();
+        };
+      });
+    }
+    q.append(reveal, feedback);
+  });
+  if (graded.size) {
+    article.querySelector('.questions').before(progress);
+    refresh();
+  }
+  const plate = article.querySelector('.hn-plate');
+  if (plate) {
+    const zoom = document.createElement('button');
+    zoom.type = 'button';
+    zoom.className = 'screen-only practice-reveal';
+    zoom.textContent = '放大圖解';
+    zoom.setAttribute('aria-expanded', 'false');
+    zoom.onclick = () => {
+      const on = plate.classList.toggle('zoomed');
+      zoom.textContent = on ? '還原圖解' : '放大圖解';
+      zoom.setAttribute('aria-expanded', String(on));
+      plate.tabIndex = on ? 0 : -1;
+    };
+    plate.after(zoom);
+  }
+}
 const THEME_KEY = 'zhixing-notes-theme-v1';
 const THEMES = [
   { id: 'sage', label: '柔綠' },

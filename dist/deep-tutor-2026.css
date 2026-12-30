@@ -428,3 +428,11 @@
 .figure-misread { margin: 14px 0 0; line-height: 1.85; }
 .figure-misread b { display: inline-block; min-width: 5em; color: var(--svg-red, #b03f2e); }
 .figure-misread br + b { color: var(--brand); }
+.dt26-review {margin:1rem 0;padding:clamp(.8rem,2vw,1.35rem);border:1px solid #66999780;border-radius:1rem;line-height:1.65;overflow-wrap:anywhere}
+.dt26-review p {margin:.4rem 0}
+.dt26-review summary {cursor:pointer;font-weight:650;padding:.65rem .25rem}
+.dt26-review details {border-top:1px solid #66999766}
+.dt26-review details p {padding-inline:1rem;border-inline-start:3px solid #35978b}
+.dt26-review nav {display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.65rem}
+.dt26-review nav a {border-radius:.55rem;padding:.65rem .9rem;background:#115e59;color:white;text-decoration:none}
+.dt26-review nav a:hover {text-decoration:underline}

@@ -417,3 +417,43 @@ body.recall-mode .recall-target.is-revealed { background: var(--accent-soft); co
   .note h2 { display: block; }
   .note h2 small { display: block; }
 }
+.task-kind {display:inline-block;border:1px solid currentColor;border-radius:.32em;padding:0 .42em;font-size:.84em;margin-right:.55em;color:#107268}
+.questions .cue {border-left:.22em solid #35978b;padding:.15em .7em;margin:.4em 0}
+@media print {
+ .note .questions>li {break-inside:auto;orphans:2;widows:2}
+ .questions .options>li,.cue {break-inside:avoid}
+ .note .questions .options {margin-block:.2rem}
+ .note .questions .options li {margin-block:.08rem;line-height:1.45}
+ .note .answer-body li {break-inside:auto;orphans:2;widows:2}
+ .note .answer-panel {break-inside:auto}
+ .note>section {margin-top:1rem}
+ .cap-group+.cap-group {break-before:auto;margin-top:1rem}
+}
+@media screen {
+ .practice-draft {display:block;box-sizing:border-box;width:100%;resize:vertical;border:1px solid var(--line-strong);border-radius:.6rem;background:var(--surface);color:var(--ink);padding:.65rem;font:inherit;margin-top:.5rem}
+ .task-kind {color:var(--accent)}
+ .practice-count,.practice-feedback:not(:empty) {padding:.75rem 1rem;background:var(--accent-tint);border-left:4px solid var(--accent);margin-block:.6rem}
+ .practice-choice,.practice-reveal {cursor:pointer;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line-strong);border-radius:.6rem;min-height:44px;padding:.45rem .7rem}
+ .practice-choice {width:100%;text-align:left;overflow-wrap:anywhere}
+ .practice-reveal {font-size:.88rem;color:var(--accent);margin:.4rem 0}
+ .practice-choice:hover,.practice-reveal:hover {border-color:var(--accent);background:var(--accent-soft)}
+ .practice-choice[aria-pressed=true] {outline:2px solid var(--accent);background:var(--accent-soft);font-weight:700}
+ .note .hn-plate.zoomed {overflow:auto;max-height:75vh}
+ .note .hn-plate.zoomed svg {min-width:max(900px,155%);max-width:none}
+ .note .questions .options {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.45rem}
+ .questions .options li {margin:0}
+}
+@media print {
+ .practice-choice {all:unset;display:inline}
+}
+@media print {
+ .is-compact.note > section {margin-top:.65rem}
+ .is-compact.note section li,.is-compact.note section > p,.is-compact .hn-myth p {line-height:1.45}
+ .is-compact .note-table th,.is-compact .note-table td {padding:.2rem .38rem;line-height:1.4}
+ .is-compact .hn-plate svg {max-width:36rem}
+ .is-compact .writing-lines span {height:1.35rem}
+ .is-compact .hn-guide {gap:.25rem 1rem}
+ .is-compact .hn-myth,.is-compact .hn-check {padding-block:.22rem}
+ .is-compact .questions>li+li {margin-top:.4rem}
+ .is-compact .answer-body li+li {margin-top:.12rem}
+}

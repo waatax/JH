@@ -1,5 +1,5 @@
 // Service Worker for Zhixing Junior Academy (知行學院)
-const CACHE_NAME = 'zhixing-cache-v51';
+const CACHE_NAME = 'zhixing-cache-v52';
 
 const STATIC_ASSETS = [
   './',
